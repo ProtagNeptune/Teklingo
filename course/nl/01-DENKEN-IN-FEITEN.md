@@ -7,12 +7,12 @@ Regels 1, 2 en 3.
 Stel uzelf vijf vragen voordat u een zin schrijft.
 
 1. **Wie?** De persoon of de organisatie die iets heeft gedaan.
-2. **Heeft wat gedaan?** Eén handeling, met een eenvoudig werkwoord.
+2. **Wat?** Eén handeling, met een eenvoudig werkwoord.
 3. **Wanneer?** Een datum of een periode.
 4. **Hoeveel?** Een getal, als er een is.
 5. **Volgens wie?** De bron.
 
-Een zin die deze vragen beantwoordt met een bron, geeft een feit. Een zin die een indruk geeft, zoals “een groot succes” of “een zwak resultaat”, geeft een oordeel. Helder Nederlands geeft het feit. De lezer oordeelt zelf.
+Gebruik de bron om deze vragen te beantwoorden. Woorden als “een groot succes” of “een zwak resultaat” geven een oordeel. Beschrijf wat er is gebeurd. De lezer oordeelt zelf.
 
 ## Voorbeelden
 
@@ -22,7 +22,7 @@ De voorbeelden en hun bronnen zijn verzonnen.
 |---|---|
 | Het plan was een groot succes. | Volgens het ministerie hebben 12.000 mensen in 2025 werk gevonden door het plan. | <!-- teklingo-lint ignore -->
 | De werkloosheid is erg hoog. | De werkloosheid was 9,4 % in 2025, volgens het statistiekbureau. | <!-- teklingo-lint ignore -->
-| De burgemeester wilde de kiezers tevreden stellen. | Volgens de begroting van de gemeente heeft de burgemeester de gemeentelijke belasting in 2024 met 2 % verlaagd. | <!-- teklingo-lint ignore -->
+| De gemeenteraad wilde de kiezers tevreden stellen. | Volgens het raadsbesluit heeft de gemeenteraad de gemeentelijke belasting in 2024 met 2 % verlaagd. | <!-- teklingo-lint ignore -->
 
 In het derde voorbeeld zegt de bron wat de burgemeester heeft gedaan. De bron zegt niet waarom. Daarom staat er geen motief in de zin (regel 3).
 
@@ -32,10 +32,10 @@ Lees deze week een nieuwsbericht. Kies één zin en stel de vijf vragen. Welke a
 
 ## Oefeningen
 
-Schrijf elke zin als een feit. Verzin zo nodig een geloofwaardig getal en een bron. Zeg dat u ze hebt verzonnen.
+De zinnen zijn verzonnen. Schrijf elke zin als een feit. Verzin zo nodig een getal en een bron. Zeg dat u ze hebt verzonnen.
 
 1. Het nieuwe ziekenhuis was ongelooflijk laat klaar. <!-- teklingo-lint ignore -->
-2. De export is vorig jaar ingestort. <!-- teklingo-lint ignore -->
+2. De export is in 2025 ingestort. <!-- teklingo-lint ignore -->
 3. Het bedrijf schrapte banen om de aandeelhouders blij te maken. <!-- teklingo-lint ignore -->
 4. De president deed een enorme investering in scholen. <!-- teklingo-lint ignore -->
 

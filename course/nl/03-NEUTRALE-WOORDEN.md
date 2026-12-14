@@ -4,7 +4,7 @@ Regels 6 en 7.
 
 ## Het idee
 
-Sommige werkwoorden en bijvoeglijke naamwoorden dragen een oordeel. “Beweren” zegt dat de spreker waarschijnlijk ongelijk heeft. “Toegeven” zegt dat de spreker iets fout heeft gedaan. “Eindelijk” zegt dat het te lang heeft geduurd. Een neutrale tekst gebruikt woorden die iets melden en niet oordelen.
+Sommige woorden voegen een oordeel toe. “Beweren” kan twijfel wekken over wat iemand zegt. “Toegeven” kan de indruk wekken dat iemand iets fout heeft gedaan. “Eindelijk” kan suggereren dat iets te lang heeft geduurd. Beschrijf wat er is gebeurd of wat iemand heeft gezegd.
 
 | Oordeelt | Neutraal |
 |---|---|
@@ -23,18 +23,19 @@ Lees uw zin alsof u de persoon bent over wie de zin gaat. Zou die persoon de zin
 
 ## Oefeningen
 
-Maak elke zin neutraal.
+Maak elke zin neutraal. De zinnen en bronnen zijn verzonnen.
 
 1. De minister gaf toe dat de begroting niet klopte. <!-- teklingo-lint ignore -->
 2. De partij publiceerde eindelijk haar programma, maanden te laat. <!-- teklingo-lint ignore -->
+   De partij had het programma voor 2025-01-15 beloofd. Op de website van de partij staat 2025-04-10 als datum van publicatie.
 3. Er werden slechts 30.000 woningen gebouwd, een ramp voor de regering. <!-- teklingo-lint ignore -->
+   Een controlerapport telt 30.000 gebouwde woningen en noemt een doel van 100.000 woningen.
 4. Het bedrijf schepte op over een recordwinst. <!-- teklingo-lint ignore -->
+   Het jaarverslag van het bedrijf noemt de winst van € 2,1 miljard in 2025 een “record”.
 
 ## Antwoorden
 
-De datums en cijfers in de antwoorden zijn verzonnen.
-
-1. De minister heeft gezegd dat de begroting een fout bevatte.
-2. De partij heeft haar programma op 2025-04-10 gepubliceerd. De partij had het programma aangekondigd voor 2025-01-15.
-3. In totaal zijn er 30.000 woningen gebouwd. Het doel was 100.000 woningen. (Geef het doel als de bron het geeft. Haal “slechts” en “ramp” weg. De zin zegt niet wie de woningen heeft gebouwd, dus de lijdende vorm blijft.)
-4. Het bedrijf heeft gezegd dat zijn winst een “record” was: € 2,1 miljard in 2025. (“Record” mag blijven als de bron dat woord over een cijfer gebruikt. Noem de bron en geef het cijfer.)
+1. De minister heeft gezegd dat de begroting niet klopte.
+2. Volgens de website van de partij heeft zij haar programma op 2025-04-10 gepubliceerd. De partij had het programma voor 2025-01-15 beloofd.
+3. Volgens een controlerapport zijn er 30.000 woningen gebouwd. Het rapport noemt een doel van 100.000 woningen. (De bron noemt geen bouwer. Daarom blijft de lijdende vorm staan.)
+4. Het bedrijf meldt in zijn eigen jaarverslag een winst van € 2,1 miljard in 2025. Het bedrijf noemt dit een “record”.

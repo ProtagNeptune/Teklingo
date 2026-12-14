@@ -5,14 +5,9 @@
 *Teklingo* is een cursus voor mensen. *Teknika* is de vaardigheid (skill) van Teklingo voor AI-agenten. Ze delen 20 regels om te denken en te schrijven in heldere, feitelijke stijlen. Het doel is dat elke tekst bij de eerste keer lezen duidelijk is.
 
 - **Helder Nederlands** (Nederlands zoals het in Nederland wordt geschreven, gebaseerd op de richtlijnen van Direct Duidelijk in de Toolkit Taal van de overheid)
-- **Simple English** (Europees Engels, gebaseerd op de norm ASD-STE100, met Britse spelling)
-- **Français Simple** (Europees Frans, gebaseerd op de gids voor rationeel Frans van GIFAS)
-- **Español Claro** (Europees Spaans, gebaseerd op de gids voor duidelijke communicatie van de gemeente Madrid)
-- **Português Claro** (Europees Portugees, gebaseerd op de gids voor heldere taal van LabX)
-- **Einfaches Deutsch** (Europees Duits, gebaseerd op de stijl Einfache Sprache)
-- **Italiano Chiaro** (Europees Italiaans, gebaseerd op de Italiaanse richtlijn van 2002 over heldere taal bij de overheid)
+- [Alle edities van Teklingo](README.md#languages)
 
-Elke stijl volgt een Europese variant van de taal. Zo volgen de regels, de lessen en het controleprogramma dezelfde afspraken voor woorden, spelling en leestekens. Alle edities staan in [README.md](README.md#languages). Zie ook de [bronnen](SOURCES.md) en de [bestanden van derden](THIRD-PARTY.md).
+De regels, de lessen en het controleprogramma volgen dezelfde afspraken voor woorden, spelling en leestekens. Zie ook de [bronnen](SOURCES.md) en de [bestanden van derden](THIRD-PARTY.md).
 
 ## Begin hier
 
@@ -30,7 +25,6 @@ Elke stijl volgt een Europese variant van de taal. Zo volgen de regels, de lesse
 - [tools/](tools/). Het programma van Teklingo dat een tekst controleert, en het programma dat de lijsten met feiten van Teknika controleert.
 - [LICENSE](LICENSE). De MIT-licentie van deze repository.
 - [README.nl.md](README.nl.md). Dit bestand.
-- [README.md](README.md), [README.fr.md](README.fr.md), [README.es.md](README.es.md), [README.pt.md](README.pt.md), [README.de.md](README.de.md) en [README.it.md](README.it.md). Dit bestand in de andere stijlen.
 - [SOURCES.md](SOURCES.md). Gratis bronnen, en boeken die u kunt kopen of lenen.
 - [THIRD-PARTY.md](THIRD-PARTY.md). De herkomst van elk bestand van derden.
 

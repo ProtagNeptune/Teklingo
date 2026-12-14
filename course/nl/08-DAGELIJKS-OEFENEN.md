@@ -4,7 +4,7 @@ Alle regels.
 
 ## Dagelijks oefenen (15 minuten)
 
-1. **Lezen (5 minuten).** Lees een korte tekst in heldere taal. Een goede bron is een pagina van [Rijksoverheid.nl](https://www.rijksoverheid.nl/onderwerpen/verkiezingen). [SOURCES.md](../../SOURCES.md) geeft meer gratis bronnen.
+1. **Lezen (5 minuten).** Lees een korte tekst in heldere taal. Begin bijvoorbeeld met de pagina over [verkiezingen van Rijksoverheid.nl](https://www.rijksoverheid.nl/themas/overheid-en-democratie/verkiezingen). [SOURCES.md](../../SOURCES.md) geeft meer gratis bronnen.
 2. **Herschrijven (5 minuten).** Neem een alinea uit een moeilijke tekst, zoals een nieuwsbericht, een officieel rapport of een e-mail van uw werk. Herschrijf de alinea in Helder Nederlands.
 3. **Controleren (5 minuten).** Gebruik de checklist hieronder. Voer daarna dit commando uit:
 
@@ -19,17 +19,18 @@ Alle regels.
 ## De checklist
 
 - [ ] Elke zin beantwoordt de vragen die de bron beantwoordt. Wie heeft wat gedaan? Wanneer? Hoeveel? Volgens wie?
+- [ ] Cijfers uit de bron vervangen woorden zoals “veel” en “weinig”.
 - [ ] Er staat geen motief in de tekst dat de bron niet noemt.
-- [ ] Er staat geen “naar verluidt” of “zou hebben” in de tekst.
+- [ ] Elke bewering is vastgesteld of heeft een bron die u noemt. Een onzekerheid uit de bron staat er nog.
 - [ ] Elk “ongeveer”, “minstens” en “in 2023” van de bron staat er nog.
-- [ ] Er staat geen werkwoord of bijvoeglijk naamwoord in de tekst dat oordeelt, zoals “beweren”, “toegeven”, “falen”, “ramp” of “eindelijk”.
+- [ ] Woorden zoals “beweren”, “ramp” en “eindelijk” voegen geen oordeel van de schrijver toe.
 - [ ] De tekst gebruikt gewone woorden. Elke vakterm is één keer uitgelegd.
 - [ ] De tekst gebruikt één woord voor één ding, van begin tot eind.
 - [ ] Elk label is één keer gekozen en wordt steeds op dezelfde manier gebruikt. Namen zijn de gangbare Nederlandse namen. Namen van personen zijn niet vertaald.
 - [ ] Elke zin geeft één feit. Geen zin is langer dan 25 woorden, tenzij de juistheid dat vraagt.
 - [ ] Er staat geen puntkomma, geen gedachtestreepje als leesteken en geen afkorting zoals `bijv.` of `enz.` in de tekst.
 - [ ] De tekst gebruikt de bedrijvende vorm, tenzij de bron niet zegt wie iets heeft gedaan.
-- [ ] Een los feit uit het verleden staat in de voltooid tegenwoordige tijd. Wat nu waar is, staat in de tegenwoordige tijd.
+- [ ] Een los feit uit het verleden staat in de voltooid tegenwoordige tijd. Het vervolg staat in de onvoltooid verleden tijd. Wat nu waar is, staat in de tegenwoordige tijd.
 - [ ] De tekst spreekt de lezer aan met “u”. Exacte datums staan in het ISO-formaat.
 - [ ] Woorden die bij elkaar horen, staan bij elkaar. De tekst volgt de Nederlandse spelling en typografie.
 

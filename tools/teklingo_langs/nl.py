@@ -12,8 +12,8 @@ digits, as the Toolkit Taal does. "group_separator" tells the shared linter
 that a dotted group is right. This module checks spaced groups (40 000) and
 four-digit numbers with a full stop (5.000).
 
-One limit of the shared linter, described in .handoff/nl.md: Dutch writes
-times with a full stop (14.00 uur). The shared decimal check warns on them.
+Dutch writes times with a full stop (14.00 uur). "not_decimal_after"
+tells the shared decimal check to accept this form.
 
 MIT licence, like the rest of Teklingo.
 """
@@ -25,17 +25,15 @@ RULES_FILENAME = "HELDER-NEDERLANDS"
 MONTHS = "januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december"
 
 WORDS = [
-    # Hearsay: "naar verluidt", and "zou(den) ... hebben/zijn" (de minister zou het rapport hebben ontvangen).
-    # "zou ... kunnen" states an uncertainty and is not matched.
-    ("4", r"naar verluidt|naar men zegt|volgens geruchten|het gerucht gaat|er wordt gezegd dat"
-          r"|zou(?:den)?\s+(?:\w+\s+){0,4}?(?:hebben|zijn)",
+    ("4", r"naar verluidt|naar men zegt|volgens geruchten|het gerucht gaat|er wordt gezegd dat",
      "controleer of dit een gerucht is: noem de bron, of laat het weg"),
     ("6", r"beweer(?:t|de|den|d)?|beweren|beweringen?|toegegeven|toegeven|(?:gaf|gaven|geeft|geven)\s+(?:\w+\s+){0,3}?toe"
           r"|opgeschept|opscheppen|(?:schepte|schepten)\s+(?:\w+\s+){0,3}?op"
           r"|faal(?:t|de|den)?|falen|gefaald|draai\s+van\s+180\s+graden|ommezwaai",
      "controleer of het werkwoord oordeelt: schrijf “zeggen”, “heeft het doel niet gehaald” of “is van standpunt veranderd”"),
     ("7", r"leugens?|gelogen|loog|logen|verraad|verraden|schandaal|schandalen|schandalig\w*|schandelijk\w*"
-          r"|ramp(?:en)?|rampzalig\w*|zogenaamde?|eindelijk|massaa?l(?:e)?|dramatisch(?:e)?|record\w*"
+          r"|ramp(?:en)?|rampzalig\w*|zogenaamde?|eindelijk|massa(?:al|le)|dramatisch(?:e)?"
+          r"|record(?:aantal|bedrag|groei|hoogte|omzet|tijd|verlies|winst)?"
           r"|slechts|maar(?=\s+(?:ongeveer\s+)?\d)|ondanks|schokkend(?:e)?",
      "controleer of het woord oordeelt: geef het cijfer of het feit"),
     ("8", r"aanwend\w*|aangewend|aangaande|aanstonds|aanvang(?:en)?|alvorens|alwaar|alsmede|behoudens|bewerkstellig\w*"
@@ -48,10 +46,14 @@ WORDS = [
      "spreek de lezer aan met “u”"),
 ]
 
-# Rule 16. Case-sensitive, so each first letter is given in both cases.
-ABBREVIATIONS = (r"[bB]ijv\.|[dD]\.\s?w\.\s?z\.|[oO]\.\s?a\.|[eE]nz\.|[eE]tc\.|[eE]\.\s?d\.|[iI]\.\s?p\.\s?v\."
-                 r"|[mM]\.\s?b\.\s?t\.|[dD]\.\s?m\.\s?v\.|[tT]\.\s?a\.\s?v\.|[iI]\.\s?v\.\s?m\.|[zZ]\.\s?s\.\s?m\."
-                 r"|[nN]\.\s?a\.\s?v\.|[tT]\.\s?o\.\s?v\.|[tT]\.\s?b\.\s?v\.|[eE]vt\.|[cC]a\.|[rR]esp\.|[jJ]l\.|[cC]\.\s?q\.")
+# Rule 16. The Toolkit Taal advises using few abbreviations. Use warnings
+# for these standard forms, with the same case and boundaries as the core.
+ABBREVIATIONS = None
+STYLE_ABBREVIATIONS = re.compile(
+    r"(?<!\w)(?:[bB]ijv\.|[dD]\.\s?w\.\s?z\.|[oO]\.\s?a\.|[eE]nz\.|[eE]tc\.|[eE]\.\s?d\.|[iI]\.\s?p\.\s?v\."
+    r"|[mM]\.\s?b\.\s?t\.|[dD]\.\s?m\.\s?v\.|[tT]\.\s?a\.\s?v\.|[iI]\.\s?v\.\s?m\.|[zZ]\.\s?s\.\s?m\."
+    r"|[nN]\.\s?a\.\s?v\.|[tT]\.\s?o\.\s?v\.|[tT]\.\s?b\.\s?v\.|[eE]vt\.|[cC]a\.|[rR]esp\.|[jJ]l\.|[cC]\.\s?q\.)(?!\w)"
+)
 
 DATES = [
     r"\b\d{1,2}([-/.])\d{1,2}\1\d{4}\b",
@@ -83,7 +85,7 @@ TYPOGRAPHY = {
     "group_separator": ".",
     "percent_message": "zet een harde spatie voor %: 32 %",
     "spelling": [
-        (r"\w+'\w*", "gebruik de typografische apostrof (’)"),
+        (r"\w+'\w*|(?<!\w)'[knst]\b", "gebruik de typografische apostrof (’)"),
         (r"autos|fotos|radios|videos|euros|kilos|menus|paraplus|alibis|babys|hobbys|cafes",
          "een woord op een lange klinker krijgt een apostrof in het meervoud: foto’s, auto’s, baby’s"),
     ],
@@ -97,11 +99,12 @@ QUOTE_PAIRS = {"“": "”"}
 
 REFERENCE_BEFORE = re.compile(r"(?<!\w)(?:" + REFERENCE + r")\s+$", re.I)
 # Thousands grouped with a space of any kind: Helder Nederlands uses a full stop.
-SPACE_GROUP = re.compile(r"(?<![\w.,/-])\d{1,3}(?:[    ]\d{3})+(?!\w|[.,/-]\d)")
+SPACE_GROUP = re.compile(r"(?<![\w.,/-])\d{1,3}(?:[    ]\d{3})+(?!\w|[./-]\d)")
+# Dutch phone numbers may contain a group of three digits, such as 070 321 45 67.
+PHONE = re.compile(r"(?<!\w)(?:0\d{2}|\+31[  ]\d{2})[  ]\d{3}(?:[  ]\d{2}){2}(?!\w)")
 # A four-digit number grouped with a full stop: 5.000.
-FOUR_DOTTED = re.compile(r"(?<![\w.,/-])\d\.\d{3}(?!\w|[.,/-]\d)")
-# The euro sign with no space before the amount: €430.000.
-EURO = re.compile(r"€(?=\d)")
+FOUR_DOTTED = re.compile(r"(?<![\w.,/-])\d\.\d{3}(?!\w|[./-]\d)")
+EURO = re.compile(r"€[ \t ]*(?=[-−]?\d)")
 # "Ijsland": the ij at the start of a capitalised word takes two capitals.
 IJ = re.compile(r"(?<![\w’'-])Ij(?=[a-zà-ÿ])")
 # "U" or "Uw" with a capital inside a sentence.
@@ -110,10 +113,21 @@ CAPITAL_U = re.compile(r"(?<=[a-zà-ÿ0-9,] )(?:U|Uw)(?![\w’'])")
 TANG = re.compile(r"(?<!\w)(?:heeft|hebben|had|hadden|is|zijn|was|waren|wordt|worden|werd|werden|zal|zullen"
                   r"|kan|kunnen|moet|moeten|wil|willen)\s*,[^,.]{20,},", re.I)
 
+# "Zou ... hebben" can express hearsay or a hypothetical consequence.
+HEARSAY_CONDITIONAL = re.compile(r"\bzou(?:den)?\s+(?:\w+\s+){0,4}?(?:hebben|zijn)\b", re.I)
+IF_CLAUSE = re.compile(r"(?:^|[.!?]\s+)\s*als\s+[^,;.!?]+,\s*$", re.I)
+
 
 def extra_checks(line, prose, add):
+    for m in HEARSAY_CONDITIONAL.finditer(prose):
+        if not IF_CLAUSE.search(prose[:m.start()]):
+            add("warning", "4", "controleer of dit een gerucht is: noem de bron, of laat het weg", prose, m)
+    for m in STYLE_ABBREVIATIONS.finditer(prose):
+        add("warning", "16", MESSAGES[2], prose, m)
+    phones = list(PHONE.finditer(prose))
     for m in SPACE_GROUP.finditer(prose):
-        add("warning", "20", GROUP_MESSAGE, prose, m)
+        if not any(phone.start() <= m.start() and m.end() <= phone.end() for phone in phones):
+            add("warning", "20", GROUP_MESSAGE, prose, m)
     for m in FOUR_DOTTED.finditer(prose):
         if not REFERENCE_BEFORE.search(prose[:m.start()]):
             add("warning", "20", FOUR_MESSAGE, prose, m)
@@ -133,6 +147,8 @@ SELF_TESTS = {
     "good": [
         "Het loket gaat om 14.00 uur open.",
         "Het kost €" + NBSP + "40.000. In 2024 kwamen 1200 mensen. Het rapport noemt 100.000 woningen.",
+        "De huur is €" + NBSP + "4500,50 per maand.",
+        "U kunt de bibliotheek bereiken op 070 321 45 67 of +31 70 321 45 67.",
         "Het parlement heeft de wet op 2024-03-12 aangenomen. De wet stelt een doel van 32" + NBSP + "%. U hebt een gratis account nodig.",
         # Section, table and version numbers are not decimals, and identifying numbers are not grouped.
         "Artikel 4.3 en tabel 1.2 noemen de bron. Het programma staat in versie 2.1. Zie artikel 12500 en les 7.",
@@ -140,9 +156,11 @@ SELF_TESTS = {
         "Het plan geldt vanaf 2024. Het kantoor heeft postcode 5400. De uitgaven waren 1,9 miljoen euro en 3,5 km weg.",
         # An uncertainty that the source states stays.
         "Volgens het rapport kan het plan meer kosten. Volgens de minister zou de prijs kunnen stijgen.",
+        "Als de stichting die factuur had betaald, zou ze geen geld meer hebben gehad.",
         # Dutch letters, the typographic apostrophe, the trema and the hyphen.
         "Het auto-ongeluk en de milieu-inspectie staan in het rapport. Het heeft de foto’s van IJsland beïnvloed.",
         "’s Ochtends is het kantoor open. Zo’n plan kost geld. De baby’s en de alibi’s zijn bekend.",
+        "De technicus zet de recorder aan. De commissie bezoekt de cafés.",
         # Quotes are the words of others: no word check inside them.
         "De minister zei: “Wij hebben gefaald, en het was naar verluidt een schandaal.” Het rapport gebruikt het woord “je”.",
         "Het rapport zegt: “De gemeente heeft het geld middels subsidies aangewend\nen faalde met het plan.” De raad heeft het rapport gelezen.",
@@ -153,9 +171,13 @@ SELF_TESTS = {
         ("Het kost 40 000 euro.", [("warning", "20")]),  # a normal space
         ("Het kost 40" + NBSP + "000 euro.", [("warning", "20")]),
         ("Het kost 40000 euro.", [("warning", "20")]),
+        ("De uitgaven waren 40 000,50 euro.", [("warning", "20")]),
         ("Er kwamen 5.000 mensen.", [("warning", "20")]),
+        ("De huur is €" + NBSP + "4.500,50 per maand.", [("warning", "20")]),
         ("Het kost €430.000.", [("warning", "20")]),
-        ("De minister zou het rapport hebben ontvangen. Naar verluidt is het plan klaar.", [("warning", "4")]),
+        ("Het kost € 430.000.", [("warning", "20")]),
+        ("De minister zou het rapport hebben ontvangen.", [("warning", "4")]),
+        ("Naar verluidt is het plan klaar.", [("warning", "4")]),
         ("De minister gaf de fout toe en beweerde dat het plan werkte. De regering heeft gefaald.", [("warning", "6")]),
         ("Het was een schandaal. Er werden slechts 30 huizen gebouwd. De partij heeft het plan eindelijk aangenomen.", [("warning", "7")]),
         ("De gemeente zal de middelen aanwenden teneinde de school te bouwen. U dient te betalen.", [("warning", "8")]),
@@ -164,18 +186,23 @@ SELF_TESTS = {
         ("De raad heeft, na een lang overleg met de bewoners van de wijk, het plan goedgekeurd.", [("warning", "19")]),
         ("De uitgaven waren 1.9 miljoen euro.", [("error", "20")]),
         ("Het aandeel is 1.9 in totaal.", [("warning", "20")]),
-        ("Het aandeel is 12%. Het aandeel is 12 %.", [("warning", "20")]),
+        ("Het aandeel is 12%.", [("warning", "20")]),
+        ("Het aandeel is 12 %.", [("warning", "20")]),
         ("Zij zei \"ja\" tegen het plan. Hij schreef «nee» en „misschien”.", [("warning", "20")]),
+        ("Hij zei: “ ja”.", [("warning", "20")]),
         ("De fotos en de autos staan klaar.", [("warning", "20")]),
         ("De foto's staan klaar.", [("warning", "20")]),
+        ("'s Ochtends is het kantoor open.", [("warning", "20")]),
         ("Het rapport over Ijsland is klaar.", [("warning", "20")]),
         # After a closed quote, the writer's own words are checked again.
         ("Zij zei “ja”, maar het plan faalde.\nHij schreef “nee” en “misschien”, en het budget was een schandaal.", [("warning", "6"), ("warning", "7")]),
-        ("Het plan geldt bijv. voor scholen, o.a. in de stad, d.w.z. in het centrum, enz.", [("error", "16")]),
-        ("Het plan kost ca. 5 miljoen euro i.p.v. 4 miljoen, m.b.t. de bouw etc.", [("error", "16")]),
-        ("Het plan is klaar; het geldt vanaf vandaag. Het plan – zegt de minister – is goed.", [("error", "16")]),
+        ("Het plan geldt bijv. voor scholen, o.a. in de stad, d.w.z. in het centrum, enz.", [("warning", "16")]),
+        ("Het plan kost ca. 5 miljoen euro i.p.v. 4 miljoen, m.b.t. de bouw etc.", [("warning", "16")]),
+        ("Het plan is klaar; het geldt vanaf vandaag.", [("error", "16")]),
+        ("Het plan – zegt de minister – is goed.", [("error", "16")]),
         ("Het plan gold 2020-2024.", [("warning", "16")]),
-        ("De wet is op 12 maart 2024 en op 12-03-2024 en 12/03/2024 ingegaan.", [("warning", "18")]),
+        ("De wet is op 12 maart 2024 ingegaan.", [("warning", "18")]),
+        ("De wet is op 12-03-2024 ingegaan.", [("warning", "18")]),
         (" ".join(["woord"] * 30) + ".", [("warning", "13")]),
     ],
 }

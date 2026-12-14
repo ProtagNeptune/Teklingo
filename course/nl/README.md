@@ -1,6 +1,6 @@
 # Leren denken in Helder Nederlands
 
-Deze cursus leert u denken en schrijven in Helder Nederlands. Elke les duurt ongeveer 20 minuten. Doe één les per dag. Volg daarna het dagelijkse oefenen van les 8.
+Deze cursus leert u denken en schrijven in Helder Nederlands. Elke les duurt ongeveer 20 minuten. Doe één les per dag. Oefen daarna dagelijks met les 8.
 
 De regels staan in [Helder Nederlands. De 20 regels](../../rules/HELDER-NEDERLANDS.md). Dezelfde lessen bestaan in het Engels in [Simple English](../en/). Alle edities staan in [README.md](../../README.md#languages).
 
