@@ -1,8 +1,8 @@
 # Aprene à pensa en Prouvençau Clar
 
-Aqueste cours vous ensigno à pensa e à escriéure en Prouvençau Clar (grafìo mistralenco, `oc-provenc-grmistr`). Cado leiçoun duro aperaqui 20 minuto. Fasès uno leiçoun pèr jour. Après, seguissès la pratico quoutidiano de la leiçoun 8.
+Aqueste cours vous ensigno à pensa e à escriéure en Prouvençau Clar (prouvençau roudanen en grafìo mistralenco, `oc-provenc-grmistr`). Cado leiçoun duro aperaqui 20 minuto. Fasès uno leiçoun pèr jour. Après, seguissès la pratico quoutidiano de la leiçoun 8.
 
-Legissès [li 20 règlo dóu Prouvençau Clar](../../rules/PROUVENCAU-CLAR.md). Li mèmi leiçoun soun tambèn dins lou [cours en anglés](../en/) e dins lis àutris edicioun de [README.md](../../README.md#languages). Lou prouvençau en grafìo classico a sa pròprio edicioun dins [README.oc-provenc-grclass.md](../../README.oc-provenc-grclass.md).
+Legissès [li 20 règlo dóu Prouvençau Clar](../../rules/PROUVENCAU-CLAR.md). Li mèmi leiçoun soun tambèn dins lou [cours en anglés](../en/) e dins lis àutris edicioun de [README.md](../../README.md#languages). Lou prouvençau en grafìo classico a sa pròprio edicioun dins lou [cours de grafìo classico](../oc-provenc-grclass/).
 
 | Leiçoun | Sujèt | Règlo |
 |---|---|---|
@@ -17,7 +17,7 @@ Legissès [li 20 règlo dóu Prouvençau Clar](../../rules/PROUVENCAU-CLAR.md). 
 
 ## Coume marcho cado leiçoun
 
-1. Legissès l’idèio e lis esèmple.
+1. Legissès l’idèio e lis eisèmple.
 2. Fasès lis eisercice sus de papié o dins un fichié de tèste. Agachas pas li respounso davans.
 3. Coumparas voste tèste emé li respounso à la fin de la leiçoun. Uno respounso diferènto pòu tambèn èstre bono. Verificas se seguis li règlo.
 

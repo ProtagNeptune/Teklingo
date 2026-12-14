@@ -4,7 +4,7 @@
 
 *Teklingo* es un cours pèr li persouno. *Teknika* es sa coumpetènci (skill) pèr lis agènt d’IA. Tóuti dous emplegon li mèmi 20 règlo pèr pensa e escriéure d’un biais clar e fatuau. La tòco es que cado tèste siegue coumprés à la proumiero leituro.
 
-- **Prouvençau Clar** (prouvençau roudanen en grafìo mistralenco, `oc-provenc-grmistr`). Seguis [L’Ourtougràfi prouvençalo de Jùli Rounjat](https://biblio.cieldoc.com/libre/libr0168.htm), [Lou Tresor dóu Felibrige](https://www.lexilogos.com/provencal/felibrige.php), lou [Counjugatour dóu Counsèu de l’Escri Mistralen](https://www.conseil-ecrit-mistralien.fr/) e li guidon d’escrituro claro de l’Unioun europenco. Lou prouvençau en grafìo classico a sa pròprio edicioun dins [README.oc-provenc-grclass.md](README.oc-provenc-grclass.md).
+- **Prouvençau Clar** (prouvençau roudanen en grafìo mistralenco, `oc-provenc-grmistr`). Seguis [L’Ourtougràfi prouvençalo de Jùli Rounjat](https://biblio.cieldoc.com/libre/libr0168.htm), [Lou Tresor dóu Felibrige](https://www.lexilogos.com/provencal/felibrige.php). Vès tambèn li [tablèu dóu Counsèu de l’Escri Mistralen](https://linguanostra.org/ressources-provencales/conjugaison/) e li guidon d’escrituro claro de l’Unioun europenco. La grafìo classico es dins l’edicioun [«Provençau Clar»](README.oc-provenc-grclass.md).
 - **Simple English** e lis àutris edicioun an li mèmi règlo emé li mèmi noumbre. Tóuti li lengo soun dins [README.md](README.md#languages).
 
 Li règlo, li leiçoun e l’óutis de countròle seguisson li mèmi counvencioun pèr li mot, l’ourtougràfi e la pountuacioun dins cado edicioun. Vès li [fònt](SOURCES.md) e li [fichié de tèrço partido](THIRD-PARTY.md).

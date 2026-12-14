@@ -86,13 +86,13 @@ MESSAGES = (
     "emplegas AAAA-MM-JJ pèr uno dato coumpleto",
 )
 
-RANGE_MESSAGE = "escrivès l’intervale entié, pèr esèmple «de 2020 à 2024»"
+RANGE_MESSAGE = "escrivès l’intervale entié, pèr eisèmple «de 2020 à 2024»"
 ITALIC_NOTE = " (en itali. Leissas l’avis de cousta s’es un titre)"
 
 TYPOGRAPHY = {
     "quotes": "«»",
-    "quote_message": "emplegas li guilhemet «…» pèr li citacioun de proumié nivèu",
-    "quote_space_message": "levas lis espàci dedins li guilhemet",
+    "quote_message": "emplegas li guihéumet «…» pèr li citacioun de proumié nivèu",
+    "quote_space_message": "levas lis espàci dedins li guihéumet",
     "decimal_message": "emplegas la virgulo pèr li decimau",
     "group_message": "pèr li quantita separas li group de tres chifro emé un espàci insecable",
     "group_min_digits": 4,
@@ -100,14 +100,14 @@ TYPOGRAPHY = {
     "percent_message": "verificas l’espàci insecable davans %",
     "spelling": [
         (
-            r"lo|los|dels|als|amb|per|dou|provençau|provencau|\w+cion",
+            r"lo|los|dels|als|amb|per|dou|provençau|provencau|\w+(?:acion|icion|ucion|ccion)",
             "verificas la grafìo mistralenco (lou, li, di, i, emé, pèr, dóu, prouvençau, -cioun)",
         ),
         (r"[^\W\d_]+'[^\W\d_]+", "emplegas l’apoustrofo tipougrafico (’)"),
     ],
     "reference": (
         r"seicioun|article|paragrafo|capìtou|pount|règlo|leiçoun"
-        r"|versioun|anèisse|tablèu|figuro|code|pajo"
+        r"|versioun|anèisse|tablèu|ligno|figuro|code|pajo"
     ),
     "quantity": r"èuro|dòlar|milioun|miliard|plaço|loujamen|persouno|emplec|proujèt",
 }
@@ -126,15 +126,15 @@ SELF_TESTS = {
     "good": [
         "L’assemblado a vouta la lèi lou 2024-03-12. Lou plan touco 40\u00a0000 loujamen. "
         "La part es de 1,9\u00a0%. La chifro es dins lou tablèu 1.2.",
-        "L’oufice douno la chifro dins la seicioun 4.3. Lou code 5000 es à la pajo 1423.",
+        "L’oufice douno la chifro dins la seicioun 4.3. Lou code 5000 es à la pajo 1423. La ligno 4.2 douno lou titre.",
         "Lou tèste dis «La ligno “Estat ‘Tengudo’” es dins lou tablèu». Avès besoun d’un coumte gratui.",
         "Lou raport cito «Pretènd que lou desastre; etc. es verai» e apound «Maugrat lou retard;\n"
         "avèn ajoun la tòco».",
         "Lou plan poudrié cousta mai. Sarié mai car. Aurié besoun d’uno revisioun.",
-        "Lou sac peso 1,5 kg e la distànci es de 10 km. Lou budget es de 5\u00a0000 èuro.",
+        "Lou sac peso 1,5\u00a0kg e la distànci es de 10\u00a0km. Lou budget es de 5\u00a0000 èuro.",
         "En 2024 lou gouvernamen a aprouva lou plan. De 2020 à 2024 li dounado mostron li resultat.",
-        "Tóuti li règlo dóu prouvençau roudanen emplègon li chifro emé la fònt. À, È, É, Ò, Ó, ì, í, ù, ú, ç.",
-        "Dos proumesso tengudo e dous engajamen tengu soun dins la listo d’abriéu.",
+        "Tóuti li règlo dóu prouvençau roudanen emplègon li chifro emé la fònt. À, È, É, Ò, Ó, ì, ù, ç.",
+        "Dos proumesso tengudo e dous engajamen tengu soun dins la listo d’abriéu. Li coumuno s’aissòcion pèr durbi uno biblioutèco.",
     ],
     "bad": [
         (
@@ -161,7 +161,11 @@ SELF_TESTS = {
             [("warning", "20")],
         ),
         (
-            "L'oufice a recebu d'«enfourmacioun».",
+            "L'oufice a recebu lou raport.",
+            [("warning", "20")],
+        ),
+        (
+            "Lou raport parlo d'«electricita».",
             [("warning", "20")],
         ),
         (
@@ -169,7 +173,23 @@ SELF_TESTS = {
             [("warning", "20")],
         ),
         (
-            "Lou raport dis \"oui\" e cito « non » emé 5.000 èuro, 4 000 plaço e 30% de part.",
+            "Lou raport dis \"oui\".",
+            [("warning", "20")],
+        ),
+        (
+            "Lou raport dis « noun ».",
+            [("warning", "20")],
+        ),
+        (
+            "Lou counsèu a douna 5.000 èuro.",
+            [("warning", "20")],
+        ),
+        (
+            "Lou raport endico 4 000 plaço.",
+            [("warning", "20")],
+        ),
+        (
+            "La part es de 30%.",
             [("warning", "20")],
         ),
         (
