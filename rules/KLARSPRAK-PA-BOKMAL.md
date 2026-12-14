@@ -11,15 +11,15 @@ Fakta, tall, datoer og kilder i eksemplene er oppdiktet. Stedsnavnet i regel 12 
 ## Fakta
 
 1. **Oppgi fakta og kilder.** Skriv hvem som gjorde hva, og når. Oppgi kilden til tall og påstander som må kunne kontrolleres. Skriv «ifølge selskapets egne tall» hvis selskapet er den eneste kilden.
-2. **Gi tall som viser omfanget.** Ta med målet eller budsjettet når kilden oppgir det. Skriv «Ifølge årsrapporten brukte etaten 4,2 millioner kroner. Budsjettet var på 5 millioner kroner». Uttrykk som «langt under budsjettet» gir leseren mindre å gå etter.
+2. **Gi tall som viser omfanget.** Ta med målet eller budsjettet når kilden oppgir det. Skriv «Ifølge årsrapporten brukte etaten 4,2 millioner kroner. Budsjettet var på 5 millioner kroner.» Uttrykk som «langt under budsjettet» gir leseren mindre å gå etter.
 3. **Knytt motiver og hensikter til kilden.** Ta med et motiv eller en hensikt bare når kilden oppgir det. Skriv for eksempel «Kommunen sa at den utsatte arbeidet for å redusere kostnadene».
 4. **Sjekk hva kilden bekrefter.** Uttrykk som «etter sigende» og «ifølge rykter» gjør det uklart hvem som står bak en påstand. Formen «skal ha» kan også spre en opplysning uten å oppgi kilden. Bruk en navngitt kilde, eller utelat påstanden. Behold usikkerhet eller vilkår som kilden selv oppgir, for eksempel «Ifølge rapporten kan utgiftene øke».
-5. **Behold alle presiseringer.** Behold ord som «omtrent», «minst», «opptil», «de fleste» og «noen». Ta med tidsrom, sted, vilkår og forbehold. Sjekk hva kilden nekter for. «Ikke alle» betyr at minst én mangler. Kilden kan fortsatt si at noen er med.
+5. **Behold alle presiseringer.** Behold ord som «omtrent», «minst», «opptil», «de fleste» og «noen». Ta med tidsrom, sted, vilkår og forbehold. Sjekk hva «ikke» gjelder. «Ikke alle» betyr at minst én mangler. Kilden kan fortsatt si at noen er med.
 
 ## Ord
 
-6. **Bruk nøytrale verb.** Skriv «sa» eller «opplyste» når du gjengir det noen sa. Vurder om «hevdet», «innrømmet» eller «skrøt» legger til et syn på den som snakker. Skriv «nådde ikke målet» eller «endret standpunkt» når det er det kilden beskriver.
-7. **Gi leseren fakta å vurdere.** Ord som «skandale», «katastrofe» og «endelig» kan legge til en vurdering. Sjekk om «bare» uttrykker en mening om et tall eller avgrenser det. Bruk «rekord» når en kilde knytter det til et tall. Oppgi kilden og tallet.
+6. **Bruk nøytrale verb.** Skriv «sa» eller «opplyste» når du gjengir det noen sa. Unngå verb som «hevdet», «innrømmet» og «skrøt». Skriv «nådde ikke målet» eller «endret standpunkt» når det er det kilden beskriver.
+7. **Gi leseren fakta å vurdere.** Unngå vurderende ord som «skandale», «katastrofe» og «endelig». Sjekk om «bare» uttrykker en mening om et tall eller avgrenser det. Bruk «rekord» når en kilde knytter det til et tall. Oppgi kilden og tallet.
 8. **Bruk vanlige ord.** Bytt «iverksette» med «sette i gang» når betydningen er den samme. Skriv «for å» for «i den hensikt å». Vurder om «det er verdt å merke seg at» tilfører noe.
 9. **Forklar fagord første gang du bruker dem.** Skriv for eksempel «grunnvann (vann under bakken som fyller hulrom i jord og fjell)». La kjente navn stå uten forklaring.
 10. **Bruk ett ord om samme ting.** Kall et mål «målet» gjennom hele teksten. Et bytte til «ambisjonen» kan få leseren til å tro at du mener noe annet.

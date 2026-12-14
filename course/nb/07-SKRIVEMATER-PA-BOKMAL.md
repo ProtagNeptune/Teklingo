@@ -10,7 +10,7 @@ Bøy et adjektiv etter ordet det beskriver. I en tabell kan «Klar» vise til s�
 
 | Det du sjekker | Eksempel |
 |---|---|
-| Anførselstegn tett på teksten og enkle tegn i et sitat | «Protokollen viser statusen ‘Klart’». |
+| Anførselstegn tett på teksten og enkle tegn i et sitat | «Protokollen viser statusen ‘Klart’.» |
 | Komma i desimaltall og mellomrom foran enhet | 6,8 km |
 | Grupper i mengder med fem sifre eller flere | 28 400 kroner |
 | Valgfri deling i mengder med fire sifre | 3400 eller 3 400 kroner |
@@ -24,7 +24,7 @@ Et fast mellomrom holder tallet og tegnet sammen ved linjeskift. Du finner mer o
 ## Oppgaver
 
 1. Rett skrivemåten og statusen i teksten. Ifølge målearket er prøven "Klart". Målearket oppgir 6.8km og 4.6% avvik. Telleren viser 28000 passeringer. <!-- teklingo-lint ignore -->
-2. Bøy statusordet for hvert navn. Saken (åpent), rommet (åpne), rommene (åpen), dørene (under arbeid). <!-- teklingo-lint ignore -->
+2. Bøy statusordet etter hvert ord. Saken (åpent), rommet (åpne), rommene (åpen), dørene (under arbeid). <!-- teklingo-lint ignore -->
 3. Rett apostrofene. Laget's møte er på kafé. Jens's møte er i verkstedet. <!-- teklingo-lint ignore -->
 
 ## Svar

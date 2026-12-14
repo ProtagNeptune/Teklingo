@@ -26,5 +26,5 @@ Del teksten i korte setninger. Hold på kilden, mengden og vilkårene.
 
 ## Svar
 
-1. Kontrollgruppa undersøkte 48 trappetrinn. Ifølge rapporten hadde 6 trinn sprekker. Rapporten oppgir også at 3 trinn var løse.
+1. Kontrollgruppa undersøkte 48 trappetrinn. Gruppa skrev i rapporten at 6 trinn hadde sprekker. Den fant også at 3 trinn var løse.
 2. Ifølge meldingen skal kystlaget flytte turen hvis det blir tåke. Laget ber deltakerne ta med varmt tøy, for eksempel en ullgenser.

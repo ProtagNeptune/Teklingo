@@ -24,11 +24,11 @@ Les teksten høyt. Når et lettere ord faller deg inn, sjekk om det betyr det sa
 1. Etaten vil iverksette en kontroll i den hensikt å avdekke lekkasjer. (Pressemeldingen oppgir at etaten skal sjekke etter lekkasjer.) <!-- teklingo-lint ignore -->
 2. Henvendelsen står som «mottatt» i tabellen og «kommet inn» i brevet. (De to uttrykkene viser til samme status.) <!-- teklingo-lint ignore -->
 3. Det ble en betydelig nedgang i ventetiden. (Driftsrapporten oppgir en nedgang fra 16 til 11 dager.) <!-- teklingo-lint ignore -->
-4. Forklar fagordet for en ny leser. «Ifølge vaktloggen brukte pumpa 18 kWh». <!-- teklingo-lint ignore -->
+4. Forklar fagordet for en ny leser. «Ifølge vaktloggen brukte pumpa 18 kWh.» <!-- teklingo-lint ignore -->
 
 ## Svar
 
-1. Etaten opplyser at den skal sjekke etter lekkasjer.
+1. Ifølge pressemeldingen skal etaten sjekke etter lekkasjer.
 2. Bruk statusen «mottatt» både i tabellen og i brevet.
 3. Ifølge driftsrapporten falt ventetiden fra 16 til 11 dager.
 4. Ifølge vaktloggen brukte pumpa 18 kilowattimer (kWh). En kilowattime er energien en ovn på tusen watt bruker på én time.

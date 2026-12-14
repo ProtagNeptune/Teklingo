@@ -42,7 +42,7 @@ TYPOGRAPHY = {
     "group_message": "bruk fast mellomrom mellom siffergruppene hvis dette er en mengde",
     "group_min_digits": 5,
     "percent_message": "sett fast mellomrom før prosenttegnet",
-    "reference": r"avsnitt|del|figur|kapittel|punkt|seksjon|tabell|kode|saksnummer|varenummer|versjon|§",
+    "reference": r"artikkel|avsnitt|del|figur|kapittel|kl\.|klokka|klokken|kode|leksjon|nr\.|nummer|org\.nr\.|paragraf|postnr\.|postnummer|punkt|regel|saksnummer|seksjon|tabell|varenummer|vedlegg|versjon|§",
     "quantity": r"kr|kroner?|(?:kilo)?watt(?:imer?)?|kWh|(?:kilo)?meter|liter|minutter?|timer?|dager?|tonn|million(?:er)?|milliard(?:er)?|prosent(?:poeng)?",
     "spelling": [
         (r"[^\W\d_]+[’']s", "sjekk genitiven. På bokmål står s vanligvis uten apostrof"),
@@ -68,6 +68,9 @@ SELF_TESTS = {
         "Laget gikk 2,7 km. Måleren viser 2,7 kilometer og 6 kWh.",
         "Ifølge loggen var det 7500 svar i 2025 og 7 500 i 2024.",
         "Ifølge tabell 3.4 mottok laget 12 500 kroner. Se § 4.2 og saksnummer 28400.",
+        "Se regel 5.2, artikkel 8.1, vedlegg 2.1, org.nr. 987654321 og sak nr. 14500.",
+        "Kontoret holder bare åpent fra klokka 08.30 til kl. 15.00 på lørdager.",
+        "Alle skal ha tilgang til rent vann. Notatet sier: «Protokollen viser statusen ‘Klart’.»",
         "Lagets møte var på kafé. Jens’ notat lå på øverste hylle ved den åpne døra.",
         "Du kan sende svaret til dem. De åpnet møtet klokka 9.",
         "Kontoret sendte brevet 2025-11-06.",
