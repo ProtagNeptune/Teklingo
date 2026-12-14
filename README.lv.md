@@ -29,7 +29,7 @@ Katra izdevuma noteikumos, nodarbībās un teksta pārbaudes rīkā ievēro vien
 
 ## Licence
 
-Uz Teklingo attiecas [MIT licence](LICENSE). Projektā izmantoti faili no [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) un [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Uz abiem projektiem attiecas MIT licence. Autortiesību paziņojumi ir mapē [third_party/](third_party/) un failā [LICENSE](LICENSE).
+Uz Teklingo attiecas [MIT licence](LICENSE). Projektā izmantoti faili no [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) un [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Uz abiem projektiem attiecas MIT licence. Autortiesību paziņojumi ir mapē [third_party/](third_party/).
 
 ## Ar autortiesībām aizsargātas grāmatas
 

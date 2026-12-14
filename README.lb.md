@@ -30,7 +30,7 @@ D’Reegelen, d’Lektiounen an de Programm fir Texter ze kontrolléiere benotze
 
 ## Lizenz
 
-Fir Teklingo gëllt d’[MIT-Lizenz](LICENSE). Teklingo benotzt Fichiere vu [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a vu [simple-french](https://github.com/quantumsheep/simple-french). Béid Projete stinn ënner der MIT-Lizenz. Hir Hiweiser zum Urheberrecht stinn am Dossier [third_party/](third_party/) an am Fichier [LICENSE](LICENSE).
+Fir Teklingo gëllt d’[MIT-Lizenz](LICENSE). Teklingo benotzt Fichiere vu [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a vu [simple-french](https://github.com/quantumsheep/simple-french). Béid Projete stinn ënner der MIT-Lizenz. Hir Hiweiser zum Urheberrecht stinn am Dossier [third_party/](third_party/).
 
 ## Bicher ënner Urheberrecht
 

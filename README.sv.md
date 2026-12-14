@@ -30,7 +30,7 @@ Regler, lektioner och kontrollverktyg följer samma konventioner för ord, stavn
 
 ## Licens
 
-Teklingo har [MIT-licensen](LICENSE). Projektet använder filer från [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) och [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). De två projekten har också MIT-licensen. Deras upphovsrättsmeddelanden finns i [third_party/](third_party/) och i [LICENSE](LICENSE).
+Teklingo har [MIT-licensen](LICENSE). Projektet använder filer från [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) och [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). De två projekten har också MIT-licensen. Deras upphovsrättsmeddelanden finns i [third_party/](third_party/).
 
 ## Böcker som är skyddade av upphovsrätt
 

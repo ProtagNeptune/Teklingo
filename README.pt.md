@@ -31,7 +31,7 @@ O Teklingo usa variedades europeias das línguas para dar a conhecer o patrimón
 
 ## Licença
 
-Teklingo está sob a [licença MIT](LICENSE). Reutiliza ficheiros de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), dois projetos também sob a licença MIT. Os avisos de direitos de autor desses projetos estão em [third_party/](third_party/) e em [LICENSE](LICENSE).
+Teklingo está sob a [licença MIT](LICENSE). Reutiliza ficheiros de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), dois projetos também sob a licença MIT. Os avisos de direitos de autor desses projetos estão em [third_party/](third_party/).
 
 ## Livros protegidos por direitos de autor
 

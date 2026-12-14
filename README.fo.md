@@ -25,6 +25,6 @@
 
 ## Loyvi
 
-Teklingo hevur [MIT-loyvi](LICENSE). Verkætlanin brúkar fílur úr [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [simple-french](https://github.com/quantumsheep/simple-french). Báðar verkætlanirnar hava MIT-loyvi. Tú finnur upplýsingar um upphavsrætt í [third_party/](third_party/) og í [LICENSE](LICENSE).
+Teklingo hevur [MIT-loyvi](LICENSE). Verkætlanin brúkar fílur úr [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [simple-french](https://github.com/quantumsheep/simple-french). Báðar verkætlanirnar hava MIT-loyvi. Tú finnur upplýsingar um upphavsrætt í [third_party/](third_party/).
 
 Teklingo goymir og heintar ongantíð avrit av bókum, sum upphavsrætturin verjir. Tað er eisini galdandi, tá ið verkætlanin verður bygd. Verkætlanin leinkjar heldur ikki til slík avrit. Tú finnur bókaheitini í [SOURCES.md](SOURCES.md).

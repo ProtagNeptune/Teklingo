@@ -30,7 +30,7 @@ Reglerne, lektionerne og tjekværktøjet følger samme praksis for ordvalg, stav
 
 ## Licens
 
-Teklingo er udgivet under [MIT-licensen](LICENSE). Teklingo genbruger filer fra [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). De to projekter er også udgivet under MIT-licensen. Deres meddelelser om ophavsret står i [third_party/](third_party/) og i [LICENSE](LICENSE).
+Teklingo er udgivet under [MIT-licensen](LICENSE). Teklingo genbruger filer fra [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). De to projekter er også udgivet under MIT-licensen. Deres meddelelser om ophavsret står i [third_party/](third_party/).
 
 ## Bøger med ophavsret
 

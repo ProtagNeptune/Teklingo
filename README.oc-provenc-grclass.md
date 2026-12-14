@@ -31,7 +31,7 @@ Lei règlas, lei liçons e l’otís de verificacion seguisson lei meteissei con
 
 ## Licéncia
 
-Teklingo es jos [licéncia MIT](LICENSE). Reusa de fichiers d’[AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquelei dos projèctes son tanben sota licéncia MIT. Seis avís de drech d’autor son dins [third_party/](third_party/) e dins [LICENSE](LICENSE).
+Teklingo es jos [licéncia MIT](LICENSE). Reusa de fichiers d’[AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquelei dos projèctes son tanben sota licéncia MIT. Seis avís de drech d’autor son dins [third_party/](third_party/).
 
 ## Libres protegits per lo drech d’autor
 

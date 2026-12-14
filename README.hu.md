@@ -31,7 +31,7 @@ Egy kiadáson belül a szabályok, a leckék és az ellenőrző program ugyanazo
 
 ## Licenc
 
-A Teklingo [MIT-licences](LICENSE). A projekt az [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) és a [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) projekt fájljait használja. Ez a két projekt is MIT-licences. A szerzői jogi közleményük a [third_party/](third_party/) mappában és a [LICENSE](LICENSE) fájlban van.
+A Teklingo [MIT-licences](LICENSE). A projekt az [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) és a [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) projekt fájljait használja. Ez a két projekt is MIT-licences. A szerzői jogi közleményük a [third_party/](third_party/) mappában van.
 
 ## Szerzői jogvédelem alatt álló könyvek
 

@@ -27,7 +27,7 @@ Ir-regoli, il-lezzjonijiet u l-għodda tal-iċċekkjar jużaw l-istess konvenzjo
 
 ## Liċenzja
 
-Teklingo għandu l-[liċenzja MIT](LICENSE). Il-proġetti li minnhom ġejjin il-fajls l-oħra jużaw ukoll il-liċenzja MIT. L-avviżi tad-drittijiet tal-awtur jinsabu f’[LICENSE](LICENSE) u f’[third_party/](third_party/).
+Teklingo għandu l-[liċenzja MIT](LICENSE). Il-proġetti li minnhom ġejjin il-fajls l-oħra jużaw ukoll il-liċenzja MIT. L-avviżi tad-drittijiet tal-awtur jinsabu f’[third_party/](third_party/).
 
 ## Kotba bid-drittijiet tal-awtur
 

@@ -28,7 +28,7 @@
 
 ## Лиценца
 
-Teklingo користи [лиценцу MIT](LICENSE). Користи и датотеке из пројеката [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Оба пројекта имају лиценцу MIT. Њихова обавештења о ауторским правима су у [third_party/](third_party/) и у [LICENSE](LICENSE).
+Teklingo користи [лиценцу MIT](LICENSE). Користи и датотеке из пројеката [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Оба пројекта имају лиценцу MIT. Њихова обавештења о ауторским правима су у [third_party/](third_party/).
 
 ## Књиге под ауторским правом
 

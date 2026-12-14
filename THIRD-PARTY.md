@@ -2,10 +2,10 @@
 
 Teklingo reuses files from two projects under the MIT licence. Each folder keeps its original `LICENSE` file with its copyright notices, as the MIT licence requires. We did not change these files. Our own notes about them are in [README.md](README.md) and in [skills/teknika/SKILL.md](skills/teknika/SKILL.md).
 
-| Folder | Source | Commit | Copyright |
-|---|---|---|---|
-| [third_party/simple-english/](third_party/simple-english/) | [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | `300432a9e4c473229a7049ab61b8ca2522d9214c` | Copyright (c) 2026 AminBlg |
-| [third_party/simple-french/](third_party/simple-french/) | [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) | `f6b679498e8baf75d7d096dead3d6ac68d81ddb2` | Copyright (c) 2026 AminBlg, Copyright (c) 2026 Nathanael Demacon |
+| Folder | Source | Commit | Copyright | Licence |
+|---|---|---|---|---|
+| [third_party/simple-english/](third_party/simple-english/) | [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | `300432a9e4c473229a7049ab61b8ca2522d9214c` | Copyright (c) 2026 AminBlg | [MIT](third_party/simple-english/LICENSE) |
+| [third_party/simple-french/](third_party/simple-french/) | [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) | `f6b679498e8baf75d7d096dead3d6ac68d81ddb2` | Copyright (c) 2026 AminBlg, Copyright (c) 2026 Nathanael Demacon | [MIT](third_party/simple-french/LICENSE) |
 
 Files taken from each project:
 

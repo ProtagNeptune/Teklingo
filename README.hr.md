@@ -31,7 +31,7 @@ Pravila, lekcije i alat za provjeru slijede iste norme za riječi, pravopis i in
 
 ## Licencija
 
-Teklingo je objavljen pod [licencijom MIT](LICENSE). Ponovno rabi datoteke iz projekata [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekta imaju licenciju MIT. Njihove obavijesti o autorskim pravima sačuvane su u mapi [third_party/](third_party/) i u datoteci [LICENSE](LICENSE).
+Teklingo je objavljen pod [licencijom MIT](LICENSE). Ponovno rabi datoteke iz projekata [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekta imaju licenciju MIT. Njihove obavijesti o autorskim pravima sačuvane su u mapi [third_party/](third_party/).
 
 ## Knjige zaštićene autorskim pravom
 
