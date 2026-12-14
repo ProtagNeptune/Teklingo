@@ -4,7 +4,7 @@
 
 *Teklingo* és un curs per a persones. *Teknika* és la seva guia (skill) per a agents d’IA. Comparteixen 20 regles per pensar i escriure en estils planers i basats en fets. L’objectiu és fer que cada text sigui clar des de la primera lectura.
 
-- **Català Planer.** Segueix l’estàndard general de l’Institut d’Estudis Catalans, amb els usos del català central. Es basa en la Guia de comunicació clara de la Generalitat de Catalunya.
+- **Català Planer** (català europeu). Segueix l’estàndard general de l’Institut d’Estudis Catalans, amb els usos del català central. Es basa en la Guia de comunicació clara de la Generalitat de Catalunya.
 - Consulta els [altres estils de Teklingo](README.md#languages).
 
 Cada estil segueix una varietat escrita concreta. Així les regles, les lliçons i l’eina de revisió mantenen els mateixos criteris d’ortografia, lèxic i puntuació. Consulta les [fonts](SOURCES.md) i els [fitxers de tercers](THIRD-PARTY.md).

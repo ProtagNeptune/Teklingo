@@ -4,7 +4,7 @@
 
 Teklingo on kursus. Teknika on sama kursuse põhjal loodud oskus AI-agentidele. Mõlemad kasutavad 20 reeglit, mis aitavad esitada fakte nii, et lugeja saab tekstist aru esimesel lugemisel.
 
-- **Selge eesti keel** lähtub Eestis kasutatavast kirjakeelest ja Eesti Keele Instituudi [selge keele põhimõtetest](https://eki.ee/teatmik/selge-keele-pohimotted-meelespea/).
+- **Selge eesti keel** (Euroopa eesti keel) lähtub Eestis kasutatavast kirjakeelest ja Eesti Keele Instituudi [selge keele põhimõtetest](https://eki.ee/teatmik/selge-keele-pohimotted-meelespea/).
 - **Simple English** ja teised väljaanded kasutavad samu reegleid samade numbritega. Kõik väljaanded on loetletud [keelte tabelis](README.md#languages).
 
 ## Alusta siit

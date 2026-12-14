@@ -7,7 +7,7 @@
 - **Español Claro** (español europeo, basado en la guía de Comunicación Clara del Ayuntamiento de Madrid)
 - Consulte las demás ediciones en la [tabla de idiomas](README.md#languages).
 
-Cada estilo usa una variedad escrita de su idioma. Así, las reglas, las lecciones y el corrector usan las mismas convenciones de vocabulario, ortografía y puntuación. Consulte las [fuentes](SOURCES.md) y los [archivos de terceros](THIRD-PARTY.md).
+Teklingo usa variedades europeas para reflejar el patrimonio lingüístico de Europa. Así, las reglas, las lecciones y el corrector usan las mismas convenciones de vocabulario, ortografía y puntuación. Consulte las [fuentes](SOURCES.md) y los [archivos de terceros](THIRD-PARTY.md).
 
 ## Por dónde empezar
 

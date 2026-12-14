@@ -7,7 +7,7 @@
 - **Italiano Chiaro** (italiano europeo, basato sulla direttiva italiana del 2002 sul linguaggio chiaro nella pubblica amministrazione)
 - Consulta le altre edizioni nella [tabella delle lingue](README.md#languages).
 
-Ogni stile segue una varietà scritta della propria lingua. Le regole, le lezioni e lo strumento di controllo seguono così le stesse convenzioni per le parole, l’ortografia e la punteggiatura. Vedi le [fonti](SOURCES.md) e i [file di terze parti](THIRD-PARTY.md).
+Teklingo usa le varietà europee delle lingue per valorizzare il patrimonio linguistico dell’Europa. Le regole, le lezioni e lo strumento di controllo seguono così le stesse convenzioni per le parole, l’ortografia e la punteggiatura. Vedi le [fonti](SOURCES.md) e i [file di terze parti](THIRD-PARTY.md).
 
 ## Da dove iniziare
 

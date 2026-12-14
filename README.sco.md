@@ -4,7 +4,7 @@
 
 *Teklingo* is a course for folk. *Teknika* is its skill for AI agents. Baith use 20 rules for thinkin an writin in plain words. The rules help ye set oot facts sae folk can get the meanin on the first read.
 
-- **Plain Scots** uses written Modern Scots that draws on Central Scots. It follows advice on clear writin frae the Centre for the Scots Leid’s [Scots Warks guide](https://www.scotslanguage.com/n/181).
+- **Plain Scots** (European Scots) uses written Modern Scots that draws on Central Scots. It follows advice on clear writin frae the Centre for the Scots Leid’s [Scots Warks guide](https://www.scotslanguage.com/n/181).
 - **Simple English** an the ither editions hae the same rules wi the same nummers. [README.md](README.md#languages) lists thaim aw.
 
 ## Stert here

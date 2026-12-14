@@ -7,7 +7,7 @@
 - **Français Simple** (français européen, d’après le guide du français rationalisé du GIFAS)
 - Consultez les autres éditions dans le [tableau des langues](README.md#languages).
 
-Chaque style suit une variété écrite de sa langue. Les règles, les leçons et l’outil de vérification suivent ainsi les mêmes conventions de vocabulaire, d’orthographe et de ponctuation. Voir les [sources](SOURCES.md) et les [fichiers tiers](THIRD-PARTY.md).
+Teklingo met en valeur le patrimoine linguistique de l’Europe en choisissant des variétés européennes. Les règles, les leçons et l’outil de vérification suivent ainsi les mêmes conventions de vocabulaire, d’orthographe et de ponctuation. Voir les [sources](SOURCES.md) et les [fichiers tiers](THIRD-PARTY.md).
 
 ## Par où commencer
 

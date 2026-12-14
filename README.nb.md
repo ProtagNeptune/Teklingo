@@ -4,7 +4,7 @@
 
 Teklingo er et kurs i å finne fakta i en kilde og skrive dem i et klart språk. Teknika er prosjektets ferdighet for KI-agenter. Kurset og ferdigheten bruker de samme 20 reglene.
 
-- **Klarspråk på bokmål** følger norsk bokmålsrettskriving og Språkrådets [skriveråd på bokmål](https://sprakradet.no/klarsprak/om-skriving/generelle-skriverad-bokmal/).
+- **Klarspråk på bokmål** (europeisk norsk, bokmål) følger norsk bokmålsrettskriving og Språkrådets [skriveråd på bokmål](https://sprakradet.no/klarsprak/om-skriving/generelle-skriverad-bokmal/).
 - [De andre utgavene](README.md#languages) bruker de samme regelnumrene. Regel 19 og 20 følger språket i hver utgave.
 
 ## Start her

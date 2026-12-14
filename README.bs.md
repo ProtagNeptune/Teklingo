@@ -4,7 +4,7 @@
 
 *Teklingo* je kurs za ljude. *Teknika* je vještina za agente umjetne inteligencije. Kurs i vještina koriste istih 20 pravila za jasno pisanje koje se oslanja na činjenice.
 
-- **Jasan bosanski** koristi standardni bosanski jezik u Bosni i Hercegovini i latinicu. Za pravopis se oslanja na [Pravopis bosanskoga jezika Senahida Halilovića](https://www.pravopis.ba/). Za jasno pisanje koristi savjete iz materijala [Pisanje akata i jezik u javnoj administraciji](https://ilearn.gov.ba/Training/DownloadTrainingViewDocument/6204#page=89).
+- **Jasan bosanski** (evropski bosanski) koristi standardni bosanski jezik u Bosni i Hercegovini i latinicu. Za pravopis se oslanja na [Pravopis bosanskoga jezika Senahida Halilovića](https://www.pravopis.ba/). Za jasno pisanje koristi savjete iz materijala [Pisanje akata i jezik u javnoj administraciji](https://ilearn.gov.ba/Training/DownloadTrainingViewDocument/6204#page=89).
 - **Simple English** i ostala izdanja imaju ista pravila s istim brojevima. [README.md](README.md#languages) navodi sva izdanja.
 
 ## Odakle početi

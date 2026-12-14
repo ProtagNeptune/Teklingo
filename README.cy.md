@@ -4,7 +4,7 @@
 
 Mae *Teklingo* yn gwrs i bobl. Mae *Teknika* yn rhoi’r un rheolau i asiantau deallusrwydd artiffisial (DA). Diben yr 20 rheol yw helpu’r darllenydd i ddeall y ffeithiau y tro cyntaf.
 
-- **Cymraeg Clir.** Mae’r rhifyn hwn yn defnyddio Cymraeg cyfoes fel y mae’n cael ei hysgrifennu yng Nghymru. Ei brif ffynhonnell yw [Canllaw ysgrifennu Cymraeg Estyn](https://estyn.gov.wales/app/uploads/2024/09/Arweiniad-Ysgrifennu-Cymraeg-Medi-2023.pdf).
+- **Cymraeg Clir** (Cymraeg Ewropeaidd). Mae’r rhifyn hwn yn defnyddio Cymraeg cyfoes fel y mae’n cael ei hysgrifennu yng Nghymru. Ei brif ffynhonnell yw [Canllaw ysgrifennu Cymraeg Estyn](https://estyn.gov.wales/app/uploads/2024/09/Arweiniad-Ysgrifennu-Cymraeg-Medi-2023.pdf).
 - Mae gan **Simple English** a’r rhifynnau eraill yr un rheolau, gyda’r un rhifau. Mae [README.md](README.md#languages) yn eu rhestru i gyd.
 
 ## Dechreuwch yma

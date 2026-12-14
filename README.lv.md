@@ -4,7 +4,7 @@
 
 *Teklingo* ir kurss cilvēkiem. *Teknika* ir šā kursa prasme mākslīgā intelekta aģentiem. Abos izmanto 20 noteikumus, lai domātu un rakstītu skaidri un balstītos uz faktiem. Mērķis ir palīdzēt lasītājam saprast tekstu ar pirmo lasījumu.
 
-- **Skaidra latviešu valoda.** Izdevums lieto Latvijas latviešu literāro valodu. Tas balstās uz Valsts kancelejas [vēstuļu rakstīšanas vadlīnijām](https://www.mk.gov.lv/lv/media/548/download).
+- **Skaidra latviešu valoda** (Eiropas latviešu valoda). Izdevums lieto Latvijas latviešu literāro valodu. Tas balstās uz Valsts kancelejas [vēstuļu rakstīšanas vadlīnijām](https://www.mk.gov.lv/lv/media/548/download).
 - Izdevumā **Simple English** un citos izdevumos ir tie paši noteikumi ar tiem pašiem numuriem. Visus izdevumus uzskaita [README.md](README.md#languages).
 
 Katra izdevuma noteikumos, nodarbībās un teksta pārbaudes rīkā ievēro vienas un tās pašas valodas rakstības principus. Skatiet [avotus](SOURCES.md) un [citu projektu failu izcelsmi](THIRD-PARTY.md).

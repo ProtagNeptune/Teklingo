@@ -4,7 +4,7 @@
 
 *Teklingo* hu kors għan-nies. *Teknika* hi l-ħila tal-kors għall-aġenti tal-intelliġenza artifiċjali. It-tnejn jużaw 20 regola biex jgħinuk taħseb u tikteb b’mod ċar u bbażat fuq il-fatti. L-għan hu li min jaqra jifhem it-test mal-ewwel.
 
-- **Malti Ċar** juża l-Malti standard miktub f’Malta. Jibni fuq il-gwida *Kif tikteb ċar* tal-Kummissjoni Ewropea.
+- **Malti Ċar** (il-Malti Ewropew) juża l-Malti standard miktub f’Malta. Jibni fuq il-gwida *Kif tikteb ċar* tal-Kummissjoni Ewropea.
 - **Simple English** u l-edizzjonijiet l-oħra jużaw l-istess regoli bl-istess numri. Il-lista sħiħa tinsab f’[README.md](README.md#languages).
 
 Ir-regoli, il-lezzjonijiet u l-għodda tal-iċċekkjar jużaw l-istess konvenzjonijiet tal-kitba. Ara l-[lista tas-sorsi](SOURCES.md) u l-[lista tal-fajls minn proġetti oħra](THIRD-PARTY.md).

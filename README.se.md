@@ -4,7 +4,7 @@
 
 *Teklingo* lea kursa olbmuide. *Teknika* lea ráva dahkujierbmái. Goappašagat čuovvuba 20 njuolggadusa mat veahkehit du čállit nu ahte lohkki ádde teavstta vuosttaš lohkamis.
 
-- **Čielga davvisámegiella** čuovvu davvisámegiela oktasaš čállinvuogi mii lea anus Norggas, Ruoŧas ja Suomas. Vuohki vuođđuduvvá Språkrådet rávvagii [Čielga giella](https://sprakradet.no/wp-content/uploads/Cielga-giella_Klarspraksplakaten_nordsamisk.pdf).
+- **Čielga davvisámegiella** (Eurohpá davvisámegiella) čuovvu davvisámegiela oktasaš čállinvuogi mii lea anus Norggas, Ruoŧas ja Suomas. Vuohki vuođđuduvvá Språkrådet rávvagii [Čielga giella](https://sprakradet.no/wp-content/uploads/Cielga-giella_Klarspraksplakaten_nordsamisk.pdf).
 - Simple English ja eará veršuvnnat čuvvot seamma njuolggadusaid seamma nummariiguin. [README.md](README.md#languages) čájeha buot veršuvnnaid.
 
 ## Álgge dás

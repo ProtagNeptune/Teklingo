@@ -4,7 +4,7 @@
 
 *Teklingo* er námskeið fyrir fólk. *Teknika* er leiðarvísir fyrir gervigreindarverkfæri. Námskeiðið og leiðarvísirinn nota sömu 20 reglur. Markmiðið er að lesandinn skilji textann í fyrsta lestri.
 
-- **Skýr íslenska** notar staðlað íslenskt ritmál. Stíllinn styðst við [málfarskafla handbókar um stjórnarfrumvörp](https://www.stjornarradid.is/media/forsaetisraduneyti-media/media/einfaldaraisland/handbok_um_stjornarfrumvorp.pdf#page=19).
+- **Skýr íslenska** (evrópsk íslenska) notar staðlað íslenskt ritmál. Stíllinn styðst við [málfarskafla handbókar um stjórnarfrumvörp](https://www.stjornarradid.is/media/forsaetisraduneyti-media/media/einfaldaraisland/handbok_um_stjornarfrumvorp.pdf#page=19).
 - **Simple English** og hinar útgáfurnar nota sömu reglur með sömu númerum. [README.md](README.md#languages) telur upp allar útgáfurnar.
 
 Reglurnar, kennsluefnið og yfirferðarforritið nota sömu venjur um orð, stafsetningu og greinarmerki. Sjá [heimildir](SOURCES.md) og [skrár úr öðrum verkefnum](THIRD-PARTY.md).
