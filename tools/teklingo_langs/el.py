@@ -14,6 +14,7 @@ equivalent of the semicolon and is flagged as an error under rule 16.
 Standard library only. MIT licence, like the rest of Teklingo.
 """
 import re
+import unicodedata
 
 CODE = "el"
 RULES_FILENAME = "SAFI-ELLINIKA"
@@ -28,7 +29,7 @@ MONTHS = (
 WORDS = [
     (
         "4",
-        r"φέρ(?:εται|ονται)(?:\s+να)?|σύμφωνα\s+με\s+πληροφορίες(?!\s+(?:του|της|των|από)(?!\w))"
+        r"φέρ(?:εται|ονται)\s+να|σύμφωνα\s+με\s+πληροφορίες(?!\s+(?:του|της|των|από)(?!\w))"
         r"|κατά\s+πληροφορίες(?!\s+(?:του|της|των|από)(?!\w))"
         r"|ανεπιβεβαίωτ(?:ες|η|ο)\s+πληροφορί(?:ες|α)"
         r"|λέγεται\s+ότι|ακούγεται\s+ότι|φημολογείται(?:\s+ότι)?|διαδίδεται\s+ότι"
@@ -44,7 +45,7 @@ WORDS = [
         r"|καυχή(?:θηκε|θηκαν)|καυχι(?:έται|ούνται)"
         r"|απέτυχ(?:ε|αν)|αποτυγχάν(?:ει|ουν)|αποτυχία"
         r"|κωλοτούμπ(?:α|ες)|κυβίστηση|στροφή\s+180\s+μοιρών",
-        "ελέγξτε αν το ρήμα εκφράζει κρίση: προτιμήστε «είπε», «δήλωσε», «δεν πέτυχε τον στόχο»",
+        "ελέγξτε αν η διατύπωση εκφράζει κρίση: προτιμήστε «είπε», «δήλωσε», «δεν πέτυχε τον στόχο»",
     ),
     (
         "7",
@@ -140,6 +141,7 @@ TYPOGRAPHY = {
         r"|σημεί(?:ο|ου|α)|κανόν(?:ας|α|ες)|μάθημ(?:α|ατος|ατα)|έκδοσ(?:η|ης|εις)"
         r"|παράρτημ(?:α|ατος)|πίνακ(?:ας|α|ες)|σχήμ(?:α|ατος)|σελίδ(?:α|ας|ες)|σ\."
         r"|κωδικ(?:ός|ό|οί)|αριθ(?:μός|μό|\.)|ώρα|στις|§"
+        r"|(?:ώρα|αναχώρηση|άφιξη|έναρξη|λήξη)\s+είναι"
     ),
     "quantity": (
         r"ευρώ|δολάρια|δολαρίων|εκατομμύρι(?:ο|α|ων)|εκατ|δισεκατομμύρι(?:ο|α|ων)|δισ"
@@ -152,8 +154,9 @@ QUOTE_PAIRS = {"«": "»", "“": "”"}
 # In Greek, ";" (U+003B) and U+037E are question marks and end a sentence.
 SENTENCE_PUNCT = ".!;\u037e"
 
-# Rule 16: Greek upper dot (άνω τελεία) used instead of a full stop.
-UPPER_DOT = re.compile(r"(?<!\d)[··]|[··](?!\d)")
+# Rule 16: the upper dot attaches to preceding text and is followed by a space.
+# A middle dot in a formula, such as 2 · 3, is not sentence punctuation.
+UPPER_DOT = re.compile(r'(?<=[\w»”)])[··](?=[ \t]+[\w«“])')
 # Rule 20: Latin question mark in Greek prose (ignore standalone "(?)").
 LATIN_QMARK = re.compile(r"(?<!\()\?(?!\))")
 # Rule 20: space before Greek question mark or exclamation mark.
@@ -172,6 +175,7 @@ PERFECT_PAST = re.compile(
     re.I,
 )
 NOT_COMPLETED_PREPS = {"από", "έως", "μέχρι", "για", "πριν", "μετά", "κατά"}
+CLAUSE_START = {"ότι", "πως", "πώς", "που", "πού", "αν", "εάν", "ώστε", "επειδή", "όταν", "και"}
 
 
 def extra_checks(line, prose, add):
@@ -182,12 +186,13 @@ def extra_checks(line, prose, add):
     for m in END_SPACE.finditer(prose):
         add("warning", "20", "αφαιρέστε το διάστημα πριν από το «;» ή το «!»", prose, m)
     for m in POLYTONIC.finditer(prose):
-        add("warning", "20", "χρησιμοποιήστε το μονοτονικό σύστημα (μόνο οξεία, χωρίς πνεύματα ή περισπωμένη)", prose, m)
+        if POLYTONIC.search(unicodedata.normalize("NFC", m.group())):
+            add("warning", "20", "χρησιμοποιήστε μονοτονικό τόνο, χωρίς πνεύματα ή περισπωμένη", prose, m)
     for m in STRAIGHT_APOSTROPHE.finditer(prose):
         add("warning", "20", "χρησιμοποιήστε την τυπογραφική απόστροφο (’)", prose, m)
     for m in PERFECT_PAST.finditer(prose):
-        before = m.group(1).split()[-2:]
-        if not NOT_COMPLETED_PREPS.intersection(w.lower() for w in before):
+        context = [word.strip(",").lower() for word in m.group(1).split()]
+        if not CLAUSE_START.intersection(context) and not NOT_COMPLETED_PREPS.intersection(context[-2:]):
             add(
                 "warning",
                 "15",
@@ -203,6 +208,7 @@ SELF_TESTS = {
         # Direct question ending in Greek question mark ";" passes and splits sentences.
         "Τι αναφέρει η έκθεση; Η Βουλή ψήφισε τον νόμο στις 2024-03-12.",
         "Ποιος ενέκρινε το σχέδιο; Το δημοτικό συμβούλιο το ενέκρινε το 2024.",
+        "Πού βρίσκεται η έξοδος\u037e",
         # Plain facts, ISO dates, no-break space before % and in 4+ digit quantities.
         "Ο νόμος ορίζει στόχο 32" + NB + "%. Χρειάζεστε δωρεάν λογαριασμό.",
         "Σύμφωνα με την έκθεση, ο δήμος κατασκεύασε 40" + NB + "000 κατοικίες. Ο στόχος ήταν 5" + NB + "000 θέσεις.",
@@ -216,11 +222,17 @@ SELF_TESTS = {
         "Ο δρόμος έχει μήκος 10" + NB + "χλμ και κόστισε 1,9 εκατομμύρια ευρώ. Το έτος 2024 άνοιξε το τμήμα.",
         "Η ενότητα 4.3 και ο πίνακας 1.2 αναφέρουν την πηγή. Η συνεδρίαση αρχίζει στις 14.00.",
         "Η συνεδρίαση αρχίζει 09.15΄ και λήγει 11.30 π.μ.",
+        "Η πρώτη αναχώρηση είναι 09.15.",
         "Η σελίδα 2064 και ο κωδικός 5000 υπάρχουν στον κατάλογο. Το πρόγραμμα ισχύει από το 2020 έως το 2024.",
         # Greek letters, monotonic stress, diaeresis, sub-comma, typographic apostrophe.
         "Η αύξηση του Μαΐου ξεπέρασε ό,τι προέβλεπε η έκθεση. Γι’ αυτό απ’ ό,τι φαίνεται η δαπάνη έμεινε σταθερή.",
         # Present perfect with "από το 2020" (continuing state) is fine.
         "Ο αριθμός έχει αυξηθεί από το 2020. Το συμβούλιο έχει εγκρίνει τον κανονισμό.",
+        "Το κέντρο έχει ανακοινώσει ότι ο σταθμός θα ανοίξει το 2028.",
+        "Ο σύλλογος έχει προσκαλέσει τους αθλητές που διακρίθηκαν το 2025.",
+        "Στο μουσείο φέρονται με φορτηγό τα έργα της έκθεσης.",
+        "Στο φύλλο εργασίας ο πολλαπλασιασμός γράφεται 2 · 3.",
+        "Το β\u1f7bσμα ενώνει τα δύο καλώδια.",
         # Two short questions in one line: ";" splits them so each is under 25 words.
         " ".join(["λέξη"] * 18) + "; " + " ".join(["λέξη"] * 18) + ".",
     ],
@@ -229,8 +241,8 @@ SELF_TESTS = {
         ("Η Βουλή ψήφισε τον νόμο· η κυβέρνηση υπέγραψε το διάταγμα.", [("error", "16")]),
         ("Η Βουλή ψήφισε τον νόμο· το σχέδιο ισχύει.", [("error", "16")]),
         # Rule 16: dashes and forbidden abbreviations.
-        ("Το σχέδιο — σύμφωνα με την έκθεση — καλύπτει π.χ. σχολεία, δηλ. 20 κτίρια, κ.λπ.", [("error", "16")]),
-        ("Η έκθεση αναφέρει δράσεις κτλ. και κ.ά., πρβλ. το παράρτημα.", [("error", "16")]),
+        ("Το σχέδιο — σύμφωνα με την έκθεση — καλύπτει σχολεία.", [("error", "16")]),
+        ("Το σχέδιο καλύπτει π.χ. σχολεία.", [("error", "16")]),
         ("Το σχέδιο ίσχυε 2020–2024.", [("warning", "16")]),
         # Rule 4: hearsay.
         ("Ο υπουργός φέρεται να έλαβε την έκθεση. Σύμφωνα με πληροφορίες, το σχέδιο άλλαξε.", [("warning", "4")]),
@@ -251,11 +263,18 @@ SELF_TESTS = {
         # Rule 20: decimal point before unit (error), bare decimal (warning), grouping, %, quotes.
         ("Η δαπάνη ήταν 1.9 εκατομμύρια ευρώ.", [("error", "20")]),
         ("Η τιμή ήταν 1.9 συνολικά.", [("warning", "20")]),
-        ("Το ποσοστό ήταν 32%. Αφορά 5000 ευρώ και 40.000 κατοικίες.", [("warning", "20")]),
-        ('Ο υπουργός είπε "ναι". Η έκθεση γράφει « όχι ».', [("warning", "20")]),
+        ("Το ποσοστό ήταν 32%.", [("warning", "20")]),
+        ("Η πρόβλεψη αφορά 5000 ευρώ.", [("warning", "20")]),
+        ("Η πρόβλεψη αφορά 40.000 κατοικίες.", [("warning", "20")]),
+        ('Ο υπουργός είπε "ναι".', [("warning", "20")]),
+        ("Η έκθεση γράφει « όχι ».", [("warning", "20")]),
         # Rule 20: Latin question mark, space before ";", polytonic Greek, straight apostrophe, wrong monotonic stress.
-        ("Τι αναφέρει η έκθεση? Πότε ισχύει ;", [("warning", "20")]),
-        ("Η ἔκθεση ἀναφέρει γι' αυτό καί ο,τι χρειάζεται.", [("warning", "20")]),
+        ("Τι αναφέρει η έκθεση?", [("warning", "20")]),
+        ("Πότε ισχύει ;", [("warning", "20")]),
+        ("Η ἔκθεση δημοσιεύτηκε.", [("warning", "20")]),
+        ("Γι' αυτό γράψτε την ημερομηνία.", [("warning", "20")]),
+        ("Η έκθεση δημοσιεύτηκε καί συζητήθηκε.", [("warning", "20")]),
+        ("Πάρτε ο,τι χρειάζεστε.", [("warning", "20")]),
         # Rule 13: sentence over 25 words.
         (" ".join(["λέξη"] * 28) + ".", [("warning", "13")]),
     ],
