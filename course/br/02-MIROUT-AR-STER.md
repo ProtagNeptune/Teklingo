@@ -51,4 +51,4 @@ Reizhit ar frazennoù. Ar pezh a lavar ar vammenn zo etre krommelloù pa vez ur 
 3. Hervez an danevell, 97 % eus ar vugale etre 6 hag 11 vloaz a yae d’ar skol e 2024.
 4. Hervez ar servij arc’hant e c’hallfe ar raktres koustout betek 2 vilion a euroioù. Mirit «e c’hallfe» ha «betek».
 5. Hervez servij an hentoù ez eus 9 hentad digor diwar 13.
-6. Hervez an danevell wiriañ he deus tizhet ar gumun 2 eus he 5 pal.
+6. Hervez an danevell wiriañ n’he deus ket tizhet ar gumun he holl balioù. Tizhet he deus 2 eus he 5 pal.

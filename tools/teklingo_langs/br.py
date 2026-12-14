@@ -62,6 +62,8 @@ TYPOGRAPHY = {
     "group_min_digits": 4,
     "year_before": r"e|en|eus|abaoe|betek|e-pad|ar\s+bloaz|ar\s+bloavezh",
     "percent_message": "lakait un esaouenn na droc’h ket al linenn dirak %",
+    # «ha» is also "and": in "4.2 ha 4.3" the core would read it as hectares.
+    "not_decimal_after": r"ha(?=\s+\d)",
     "spelling": [
         (
             r"gand|evid|bloawezh",
@@ -123,6 +125,8 @@ SELF_TESTS = {
         ("Ar skrid a lavar « digor ».", [("warning", "20")]),
         ("Ar c’harr a ra 2.5\u00a0km.", [("error", "20")]),
         ("Ar c’harr a ra 2.5.", [("warning", "20")]),
+        ("Gwerzhet e voe 2.5 ha douar.", [("error", "20")]),
+        ("Lennit 4.2 ha 4.3 a-raok ar gentel.", [("warning", "20")]),
         ("Hervez an danevell e oa 20.000 den.", [("warning", "20")]),
         ("Hervez an danevell e oa 5000 den.", [("warning", "20")]),
         ("Hervez an danevell e oa 5 000 den.", [("warning", "20")]),

@@ -10,7 +10,7 @@ Lakait anv an den pe an aozadur a reas an ober er frazenn. Skrivit «Kuzul ar gu
 
 ## Amzer ar verb hag an deiziad
 
-Skrivit en tremened eeun pa gontit un darvoud echu en amzer dremenet. Skrivit «Ar gumun a zigoras ar sal e 2025». Implijit an amzer-vremañ evit stad an traoù hiziv. Skrivit «Ar sal a zo digor d’ar Sadorn». Mirit un amzer all ma rankit ober ganti evit mirout ar ster. «Digoret he deus ar sal» a c’hall merkañ liamm an ober gant ar mare-mañ.
+Skrivit en tremened eeun pa gontit un darvoud echu en amzer dremenet. Skrivit «Ar gumun a zigoras ar sal e 2025». Implijit an amzer-vremañ evit stad an traoù hiziv. Skrivit «Ar sal a zo digor d’ar Sadorn». Mirit un amzer all ma rankit ober ganti evit mirout ar ster. «Digoret he deus ar gumun ar sal» a c’hall merkañ liamm an ober gant ar mare-mañ.
 
 Evit un deiziad klok, skrivit ar bloavezh, ar miz hag an devezh er stumm `YYYY-MM-DD`. Da skouer, 2025-06-02.
 

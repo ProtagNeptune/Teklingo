@@ -22,7 +22,7 @@ Mirit an anvioù dibabet evit ar stadoù. Graet e vez ar c’hemmadurioù a zo r
 ## Skrab, lizherennoù ha sifroù
 
 - Skrivit «c’h» en un tamm ha mirit ar skrab e «d’ar». Ar skrab `ʼ` a c’hall bezañ implijet ivez e «cʼh».
-- Mirit «zh» e «Breizh», «ñ» e «skrivañ» hag an tired war ar bennlizherenn e «KÊR».
+- Mirit «zh» e «Breizh», «ñ» e «skrivañ» hag an tired kognek war ar bennlizherenn e «KÊR».
 - Skrivit `«…»` evit un arroudenn. Skrivit `“…”` evit un eil arroudenn enni. Skrivit «Ar ger “Digor” zo er roll».
 - Lakait ur skej en un niver dekrannel. Skrivit 2,5 km pe 2,5 donenn. Mirit liammet ar sifr hag an unanenn `km` gant un esaouenn na droc’h ket al linenn.
 - Lakait un esaouenn na droc’h ket al linenn etre strolladoù a dri sifr ha dirak %. Skrivit 5 000 den ha 2,5 %. Skrivit ur bloavezh evel 2025 hag un niverenn evel «taolenn 4.2».

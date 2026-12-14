@@ -21,7 +21,7 @@ Skrivit 25 ger d’ar muiañ e pep frazenn. Gallout a rit skrivañ un eil frazen
 
 ## Da soñjal
 
-Kontit gerioù an teir frazenn hirañ en ho tekst. Ma tremen unan 25 ger, klaskit al lec’h ma c’hallit he rannañ. Gwiriit hag-eñ eo bet miret pep munud.
+Kontit gerioù an teir frazenn hirañ en ho testenn. Ma tremen unan 25 ger, klaskit al lec’h ma c’hallit he rannañ. Gwiriit hag-eñ eo bet miret pep munud.
 
 ## Poelladennoù
 
@@ -30,5 +30,5 @@ Kontit gerioù an teir frazenn hirañ en ho tekst. Ma tremen unan 25 ger, klaski
 
 ## Respontoù
 
-1. Ar servij a embannas un danevell d’al Lun. Ar servij a studias 120 hentad. Hervez an danevell e oa 40 hentad serret. Ober a raed labourioù e 15 eus an hentadoù serret.
+1. Ar servij a embannas un danevell d’al Lun. An danevell a denn da 120 hentad. Hervez an danevell e oa 40 hentad serret. E 15 eus an hentadoù serret e oa labourioù war an hent.
 2. Ar maer a ginnigas ar raktres dirak an dud. Div gevredigezh o doa goulennet ar raktres. Unan eus ar palioù eo krouiñ 30 plas er vagouri. Menegit ar palioù all ma ro ar vammenn anezho.

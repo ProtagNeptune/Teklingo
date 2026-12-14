@@ -12,7 +12,7 @@ Savet eo bet fedoù, sifroù, deiziadoù ha mammennoù ar skouerioù evit ar c�
 
 1. **Roit ar fedoù hag o mammenn.** Lavarit piv en deus graet petra ha pegoulz. Menegit mammenn pep sifr ha pep lavarenn a ranker gwiriañ. Skrivit «Hervez an danevell» pe «Ar ministr a lavaras e oa serret ar pont». Ma ne gavit nemet sifroù an embregerezh, skrivit «Hervez sifroù an embregerezh e-unan».
 2. **Roit ar sifroù.** Roit ar sifr hag ar pal ma ro ar vammenn anezhañ. Skrivit «Hervez an danevell e voe dispignet 1,9 milion a euroioù. Ar pal a oa 2 vilion a euroioù».
-3. **Menegit ar mammenn evit un abeg pe ur mennozh.** Lakait an abeg pe ar mennozh er skrid pa vez roet er vammenn. Skrivit «Ar vaodiern a lavaras e oa dale abalamour d’ar glav».
+3. **Na skrivit abeg pe mennozh ebet ma ne vez ket roet gant ar vammenn.** Ma ro ar vammenn unan, menegit piv en deus lavaret anezhañ. Skrivit «Ar ministr a lavaras e oa dale abalamour d’ar glav».
 4. **Gwiriit ar fedoù.** Lezit a-gostez «hervez ar brud» ha «lavaret e vez e». Menegit piv a lavar un dra pe lezit an dra-se a-gostez. Mirit an traoù diasur hag an amplegadoù a ro ar vammenn. Skrivit «Hervez an danevell e c’hallfe ar raktres koustout muioc’h» ma lavar an danevell se.
 5. **Mirit ar munudoù a ra d’ar frazenn bezañ gwir.** Mirit «war-dro», «da nebeutañ», «e 2023» ha «er c’harterioù meneget en danevell». Mirit ivez an niver pe al lodenn a ro ar vammenn. Ma lavar ar vammenn «an darn vrasañ», mirit an hevelep lodenn.
 
@@ -38,7 +38,7 @@ Savet eo bet fedoù, sifroù, deiziadoù ha mammennoù ar skouerioù evit ar c�
 ## Reolennoù ar brezhoneg
 
 19. **Mirit ar c’hemmadurioù er frazenn.** Dibabit stumm an anv hag e gemmadur hervez ar ger a-raok. Skrivit «Kador» evel titl ur rummad ha «ar gador» gant ar ger-mell. E-barzh ur frazenn, skrivit «3 levr» ha «2 donenn». Skrivit «levrioù» pa gomzit eus meur a levr hep reiñ an niver. Mirit «Digor» ha «Serret» er roll stadoù ma talvont evit dorioù pe stalioù.
-20. **Heuilhit ar peurunvan.** Skrivit «c’h» en un tamm ha taolit evezh ouzh an diforc’h etre «ch» ha «c’h». Skrivit «Breizh», «skrivañ» ha «KÊR» gant o sinoù. Implijit ar skrab `’` evel e «d’ar» ha «c’h». Gallout a rit ober gant `ʼ` e «cʼh» ivez. Skrivit arroudennoù etre `«…»` hep esaouenn e-barzh. Implijit `“…”` evit un arroudenn en ur arroudenn all. Lakait ur skej evit an dekranneloù (1,9). Strollit ar sifroù dre dri en niveroù a bevar sifr pe vuioc’h. Skrivit 5 000 gant un esaouenn na droc’h ket al linenn. Mirit sifroù ur bloavezh pe un niverenn a-gevret. Lakait un esaouenn na droc’h ket al linenn etre ar sifr hag an unanenn (2,5 km) ha dirak % (1,9 %).
+20. **Heuilhit ar peurunvan.** Skrivit «c’h» en un tamm ha taolit evezh ouzh an diforc’h etre «ch» ha «c’h». Skrivit «Breizh», «skrivañ» ha «KÊR» gant o sinoù. Implijit ar skrab `’` evel e «d’ar» ha «c’h». Gallout a rit ober gant `ʼ` e «cʼh» ivez. Skrivit arroudennoù etre `«…»` hep esaouenn e-barzh. Implijit `“…”` evit un arroudenn en un arroudenn all. Lakait ur skej evit an dekranneloù (1,9). Strollit ar sifroù dre dri en niveroù a bevar sifr pe vuioc’h. Skrivit 5 000 gant un esaouenn na droc’h ket al linenn. Mirit sifroù ur bloavezh pe un niverenn a-gevret. Lakait un esaouenn na droc’h ket al linenn etre ar sifr hag an unanenn (2,5 km) ha dirak % (1,9 %).
 
 Gwelit [reizhskrivadur Gwalarn](https://www.gwalarn.org/orthographe/) hag an [daveoù](../SOURCES.md) evit ar yezhadur hag ar skritur.
 

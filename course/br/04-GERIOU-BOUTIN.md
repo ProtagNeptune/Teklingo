@@ -25,6 +25,8 @@ Lavarit ho frazenn d’un den nevez war an danvez. Pe c’herioù a gemmit dre g
 
 ## Poelladennoù
 
+Adskrivit ar frazennoù 1 da 3 gant gerioù boutin.
+
 1. Kuzul ar gumun a gemeras an diviz da lakaat ur bus ouzhpenn war an hent gant ar pal da servijout ar c’harter. <!-- teklingo-lint ignore -->
 2. Ar pal eo digoriñ 50 plas. Lakaet eo bet an amkan e 2024. <!-- teklingo-lint ignore -->
 3. Hervez an danevell ez eus bet implijet 420 kWh gant ar stal. (Al lenner ne anavez ket an unanenn.) <!-- teklingo-lint ignore -->
