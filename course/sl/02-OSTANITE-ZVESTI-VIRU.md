@@ -6,7 +6,7 @@ Pravili 4 in 5.
 
 Preprosto ne pomeni krajše za vsako ceno. Dve napaki naredita preprosto besedilo napačno:
 
-- **Dodajanje nepreverjenega.** Besede »domnevno«, »menda«, »govori se, da« ali govorica z »naj bi« bralcu vsilijo nepotrjeno vest. Ali vir potrjuje dejstvo in ga navedete, ali pa trditev izpustite.
+- **Dodajanje nepreverjenega.** Izrazi »domnevno«, »menda«, »govori se, da« in »naj bi« lahko namigujejo na nepotrjeno dejstvo. Če vir trditev potrjuje, ga navedite. Če vira ne morete navesti, trditev izpustite.
 - **Brisanje tistega, kar dela trditev resnično.** Izrazi »približno«, »vsaj«, »leta 2023« ali »na območjih, ki jih nadzira« so kratki. Obenem ločijo resnično poved od napačne. Ohranite jih.
 
 ## Zgledi
@@ -53,8 +53,8 @@ Popravite vsako poved. Besede izmišljenega vira so v oklepaju.
 ## Odgovori
 
 1. Tovarna je zaprla dve od svojih treh linij.
-2. Trditev izpustite, razen če imenovani vir potrjuje dejstvo. Tedaj ga navedite: »Tožilstvo je 2025-03-04 odprlo preiskavo proti direktorju zaradi prikrivanja izgube.« (Izmišljeni zgled.)
+2. Brez vira trditev izpustite. Če tožilstvo sporoči, da je začelo preiskavo, poročajte o preiskavi. Na primer »Tožilstvo je sporočilo, da je 2025-03-04 začelo preiskavo suma prikrivanja izgube.« (Izmišljeni zgled.)
 3. Leta 2024 je v šolo hodilo 97 % otrok, starih od 6 do 11 let.
-4. Povejte, kdo to navaja: »Trideset poslancev je na ustavno sodišče vložilo zahtevo za oceno ustavnosti zakona.« (Izmišljeni zgled.) Lahko pa trditev izpustite. Zahteva za presojo ni odločba: ne pišite, da je zakon protiustaven, dokler sodišče ne odloči.
+4. Brez vira trditev izpustite. Če poslanci trditev navedejo v zahtevi za presojo ustavnosti, jo pripišite njim. Na primer »Poslanci so v zahtevi za presojo ustavnosti navedli, da je zakon protiustaven.« (Izmišljeni zgled.)
 5. Po podatkih statističnega urada se je brezposelnost zmanjšala v 9 od 12 regij. (Beseda »vseh« je razširila trditev vira.)
 6. Po revizijskem poročilu je vlada dosegla 2 od 5 ciljev. (»Ni dosegla vseh« pomeni, da ni dosegla vsaj enega. Ne pomeni »nobenega«.)

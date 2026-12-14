@@ -4,20 +4,20 @@ Pravili 19 in 20.
 
 ## Zamisel
 
-**Ujemanje v ednini, dvojini in množini.** Slovenščina loči ednino (1), dvojino (2) in množino (3 in več). Če je oznaka pridevnik, se ujema s samostalnikom v spolu, številu in sklonu.
+**Ujemanje v ednini, dvojini in množini.** Pri štetju enega uporabite ednino, pri štetju dveh pa dvojino. Pridevnik se ujema s samostalnikom v spolu, številu in sklonu. Preglednica kaže oblike v imenovalniku.
 
-| Število | Ženski spol | Moški spol | Srednji spol | Glagol |
+| Število | Ženski spol | Moški spol | Srednji spol | Povedek |
 |---|---|---|---|---|
-| 1 (ednina) | ena izpolnjena obljuba | en izpolnjen projekt | eno izpolnjeno poročilo | je bila izpolnjena, je bil izpolnjen, je bilo izpolnjeno |
-| 2 (dvojina) | dve izpolnjeni obljubi | dva izpolnjena projekta | dve izpolnjeni poročili | sta bili izpolnjeni, sta bila izpolnjena, sta bili izpolnjeni |
-| 3 in 4 (množina) | tri izpolnjene obljube | štirje izpolnjeni projekti | tri izpolnjena poročila | so bile izpolnjene, so bili izpolnjeni, so bila izpolnjena |
-| 5 in več (rodilnik množine) | pet izpolnjenih obljub | pet izpolnjenih projektov | pet izpolnjenih poročil | je bilo izpolnjenih (srednji spol ednine) |
+| 1 (ednina) | ena oddana vloga | en oddan obrazec | eno oddano poročilo | je bila oddana, je bil oddan, je bilo oddano |
+| 2 (dvojina) | dve oddani vlogi | dva oddana obrazca | dve oddani poročili | sta bili oddani, sta bila oddana, sta bili oddani |
+| 3 in 4 (množina) | tri oddane vloge | štirje oddani obrazci | tri oddana poročila | so bile oddane, so bili oddani, so bila oddana |
+| 5 do 100 (samostalnik v rodilniku množine) | pet oddanih vlog | pet oddanih obrazcev | pet oddanih poročil | je bilo oddanih (srednji spol ednine) |
 
-Pozorni bodite na dvojino srednjega spola: »dve četrtletji«, »dve leti«, »dve mesti«, »obe raziskovanji« (ne »dva četrtletja« ali »oba raziskovanji«). Za številkami od 5 naprej stoji samostalnik v rodilniku množine, glagol pa v tretji osebi ednine srednjega spola: »Pet šol je dobilo podporo«. Pri 101, 102, 103 in 104 se ponovi ujemanje za 1, 2, 3 in 4. Števila 11, 12, 13 in 14 se obnašajo kot 5.
+V imenovalniku dvojine srednjega spola zapišite »dve četrtletji«, »dve leti«, »dve mesti« ali »obe raziskovanji«. Ob števnikih od 5 do 100 v imenovalniku ali tožilniku stoji samostalnik v rodilniku množine. Če je taka zveza osebek, je povedek v ednini srednjega spola. Zapišite »Pet šol je dobilo podporo.« V orodniku pa na primer »s petimi šolami«. Pri 101, 102, 103 in 104 se ponovi ujemanje za 1, 2, 3 in 4.
 
-Nespremenljive oznake, kot je »V teku«, ostanejo enake. Pri stalni oznaki v narekovajih ohranite imenovalnik: »pet obljub s statusom ›Izpolnjeno‹«.
+Nespremenljive oznake, kot je »V teku«, ostanejo enake. Stalno oznako navedite v izvirni obliki, na primer »pet obljub s statusom ›Izpolnjeno‹«.
 
-**Decimalke in kratice.** Za decimalnim številom stoji samostalnik v rodilniku ednine: »0,4 odstotka«, »1,4 odstotne točke«, »2,5 milijona evrov«. Pri sklanjanju kratic pred končnico pišite vezaj: »na SURS-u«, »delež BDP-ja«, »v EU-ju«.
+**Decimalke in kratice.** Za decimalnim številom stoji samostalnik v rodilniku ednine. Zgledi so »0,4 odstotka«, »1,4 odstotne točke« in »2,5 milijona evrov«. Kadar kratici dodate maločrkovno sklonsko končnico, jo pripnite z vezajem. Zapišite »na SURS-u«, »delež BDP-ja« ali »v EU-ju«.
 
 **Slovenski pravopis in tipografija.** Številke in viri v zgledih in vajah so izmišljeni.
 
@@ -29,6 +29,7 @@ Nespremenljive oznake, kot je »V teku«, ostanejo enake. Pri stalni oznaki v na
 | Nedeljivi presledek med tisočicami od petih števk naprej | 40 000 stanovanj, 100 000 evrov |
 | Štiriznamenkasta števila, letnice in oznake brez presledka | 5000 evrov, leto 2024, str. 1452 |
 | Nedeljivi presledek pred % in merskimi enotami | 32 %, 1,5 kg, 7 °C |
+| Simbol za kotne stopinje ob številki | 45° |
 | Vezaj v pridevniški zloženki s številko | 23-odstoten, 5-letni |
 | Pika za vrstilnim števnikom s številko | 4. četrtletje, 21. stoletje |
 | Šumniki č, š, ž in orodnik množine »otroki« | četrtletje, šola, med otroki |
@@ -38,10 +39,10 @@ Nedeljivi presledek (U+00A0) poskrbi, da število in enota ostaneta v isti vrsti
 
 ## Vaje
 
-1. Popravite besedilo. Poročilo navaja, da je "Izpolnjen" status pri dveh obljubah in da je poraba znašala 1.9% BDPja. V prvih dva četrtletja je občina zgradila 40000 stanovanj. <!-- teklingo-lint ignore -->
-2. Uskladite oznake in enote s samostalniki. Dve poročili (izpolnjen), pet projektov (zaključen), štiri šole (v teku), rast za 1,4 (odstotna točka). <!-- teklingo-lint ignore -->
+1. Popravite besedilo. Poročilo navaja, da imata dve obljubi status "Izpolnjeno". Po poročilu je poraba znašala 1.9% BDPja. V prvih dva četrtletja je občina zgradila 40000 stanovanj. <!-- teklingo-lint ignore -->
+2. Uskladite oznake in enote s samostalniki. Dve poročili (oddano), pet projektov (zaključen), štiri prenove (v teku), rast za 1,4 (odstotna točka).
 
 ## Odgovori
 
-1. Poročilo navaja, da sta dve obljubi izpolnjeni in da je poraba znašala 1,9 % BDP-ja. V prvih dveh četrtletjih je občina zgradila 40 000 stanovanj. (Če BDP omenite prvič, ga razložite: bruto domači proizvod. Preverite dvojino, narekovaje, decimalno vejico, nedeljivi presledek pred % in v 40 000 ter vezaj v »BDP-ja«.)
-2. Dve izpolnjeni poročili, pet zaključenih projektov, štiri šole v teku in rast za 1,4 odstotne točke. (Oznaka »v teku« se ne spreminja. Za decimalnim številom 1,4 stoji rodilnik ednine »odstotne točke«.)
+1. Poročilo navaja, da imata dve obljubi status »Izpolnjeno«. Po poročilu je poraba znašala 1,9 % bruto domačega proizvoda (BDP-ja). V prvih dveh četrtletjih je občina zgradila 40 000 stanovanj. (Preverite dvojino, narekovaje, decimalno vejico, nedeljiva presledka in vezaj v »BDP-ja«.)
+2. Dve oddani poročili, pet zaključenih projektov, štiri prenove v teku in rast za 1,4 odstotne točke. (Oznaka »v teku« se ne spreminja. Za decimalnim številom 1,4 stoji rodilnik ednine »odstotne točke«.)

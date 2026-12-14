@@ -19,7 +19,7 @@ Prednost ima točnost. Če omejitve iz vira ne morete prestaviti v drugo poved b
 
 Dejstva, številke in datumi v zgledu in vajah te lekcije so izmišljeni.
 
-> Prej (39 besed): Občinski svet, ki je v svojem programu za leto 2020 obljubil gradnjo nove knjižnice pred koncem mandata, je stavbo odprl leta 2024; vendar je bilo odprtje dve leti pozneje od načrta, strošek pa je dosegel 14 milijonov evrov namesto 9. <!-- teklingo-lint ignore -->
+> Prej (40 besed): Občinski svet, ki je v svojem programu za leto 2020 obljubil gradnjo nove knjižnice pred koncem mandata, je stavbo odprl leta 2024; vendar je bilo odprtje dve leti pozneje od načrta, strošek pa je dosegel 14 milijonov evrov namesto 9. <!-- teklingo-lint ignore -->
 >
 > Potem: Občinski svet je v programu za leto 2020 obljubil gradnjo nove knjižnice pred koncem mandata. Knjižnico je odprl leta 2024. Odprtje je bilo dve leti pozneje od načrta. Knjižnica je stala 14 milijonov evrov. Načrtovani strošek je bil 9 milijonov evrov.
 
@@ -31,10 +31,10 @@ Vsakič preštejte besede svojih treh najdaljših povedi. Po dveh tednih boste b
 
 Vsako besedilo razdelite na kratke povedi.
 
-1. Poročilo, ki ga je v ponedeljek objavil revizijski urad in ki je pregledalo 120 projektov, je ugotovilo, da jih je 40 zamujalo; navedlo je tudi, da jih je 15 stalo več, kot je bilo načrtovano. <!-- teklingo-lint ignore -->
+1. Revizijski urad je v ponedeljek objavil poročilo o pregledu 120 projektov, ki ga je opravil, in v njem navedel, da jih je 40 zamujalo; v poročilu je urad navedel tudi, da jih je 15 stalo več, kot je bilo načrtovano. <!-- teklingo-lint ignore -->
 2. Minister je na novinarski konferenci predstavil načrt — ki ga je zahtevalo več sindikatov — npr. s ciljem 50 000 mest za usposabljanje, itd. <!-- teklingo-lint ignore -->
 
 ## Odgovori
 
 1. Revizijski urad je v ponedeljek objavil poročilo. Pregledal je 120 projektov. Po poročilu je 40 projektov zamujalo. Poročilo je navedlo tudi, da je 15 projektov stalo več od načrta.
-2. Minister je načrt predstavil na novinarski konferenci. Zahtevalo ga je več sindikatov. Eden od ciljev je 50 000 mest za usposabljanje. (Okrajšavi »npr.« in »itd.« sta skrili druge cilje. Če jih vir našteva, navedite vse.)
+2. Minister je načrt predstavil na novinarski konferenci. Zahtevalo ga je več sindikatov. Eden od ciljev načrta je 50 000 mest za usposabljanje. (Druge cilje dodajte, če jih vir navaja.)

@@ -14,7 +14,7 @@ import re
 CODE = "sl"
 RULES_FILENAME = "JASNA-SLOVENSCINA"
 
-MID_SENTENCE = r"(?<=[^\s.!?:]\s)"  # a capital letter that does not start a sentence
+MID_SENTENCE = r"(?<=[^\s.!?:]\s)(?<![.!?][«“”]\s)"
 
 WORDS = [
     # Rule 4: hearsay. "naj bi" is a warning because it can also state an expectation.
@@ -49,13 +49,12 @@ WORDS = [
           r"|bistven\w*|ključn\w*|robustn\w*|celovit\w*"
           r"|vredno\s+je\s+omeniti|treba\s+je\s+poudariti|velja\s+izpostaviti",
      "uporabite vsakdanjo besedo ali krajši izraz"),
-    # Rule 14: bureaucratic passive agent.
-    ("14", r"s\s+strani",
-     "izogibajte se zvezi »s strani« ob trpniku: napišite poved v tvorniku in imenujte vršilca"),
-    # Rule 15: archaic pluperfect and imperfective past of completed-event verbs.
-    ("15", r"(?:je|sta|so)\s+bil[aioe]?\s+(?:spreje|podpisa|objavi|odpr|zgradi|odloči|poveda|določi)l[aioe]?"
-           r"|(?:sprejema|podpisova|objavlja|odpira)l[aioe]?",
-     "preverite glagolski čas in vid: za enkraten zaključen dogodek uporabite dovršni preteklik (je sprejel, je podpisal)"),
+    # Rule 14: a possible passive participle followed by s strani and a complement.
+    ("14", r"\w{3,}[nt][aoei]?(?:\s+za\s+\w+)?\s+s\s+strani(?=\s+\w)",
+     "če zveza »s strani« uvaja vršilca, napišite poved v tvorniku"),
+    # Rule 15: pluperfect. An imperfective past can describe a process or repeated action.
+    ("15", r"(?:je|sta|so)\s+bil[aioe]?\s+(?:spreje|podpisa|objavi|odpr|zgradi|odloči|poveda|določi)l[aioe]?",
+     "preverite predpreteklik in po potrebi uporabite preteklik (je sprejel, je podpisal)"),
     # Rule 17: impersonal bureaucratic formulas and informal "ti" forms.
     # Bare "ti" can be the plural demonstrative ("ti projekti"), so only match before 2sg verbs.
     ("17", r"vlagatelj(?:i)?\s+(?:je|so)\s+dolž(?:an|ni)|uporabnik(?:i)?\s+(?:je|so)\s+dolž(?:an|ni)"
@@ -104,10 +103,11 @@ TYPOGRAPHY = {
     "quote_message": "uporabite slovenska narekovaja »…« (v enem besedilu ohranite eno vrsto)",
     "quote_space_message": "odstranite presledke znotraj narekovajev",
     "decimal_message": "pri decimalnem številu uporabite vejico (1,9)",
-    # EU Style Guide 6.5 and SP 2001 § 257 allow/recommend NBSP from 5 digits;
-    # SP 2001 § 255 and SURS Slogovnik also allow a dot, so dots are warnings only.
+    # This edition groups quantities from five digits. EU 6.5 starts at four.
+    # SP 2001 § 255 and SURS Slogovnik allow dotted groups.
     "group_message": "tisočice od petih števk ločite z nedeljivim presledkom (40 000). Pri decimalnem številu uporabite vejico",
     "group_min_digits": 5,
+    "four_digits_message": "v tej izdaji pišite štiriznamenkaste količine brez ločila (5000)",
     "percent_message": "pred znakom % napišite nedeljivi presledek (32 %)",
     "not_decimal_after": r"ur(?:a|i|ah|o|e)?",
     "spelling": [
@@ -119,7 +119,7 @@ TYPOGRAPHY = {
     "reference": (
         r"poglavj\w*|oddel\w*|točk\w*|člen\w*|čl\.|odstav\w*|odst\.|pravil\w*|lekcij\w*|različic\w*"
         r"|prilog\w*|preglednic\w*|tabel\w*|slik\w*|sl\.|grafikon\w*|str\.|stran\w*|št\.|številk\w*"
-        r"|koda|kodo|ob|do|od|§"
+        r"|oznak\w*|okenc\w*|koda|kodo|ob|do|od|§"
     ),
     "quantity": r"eur|evr\w*|dolar\w*|mio\.?|mld\.?|milijon\w*|milijard\w*|odstot\w*",
 }
@@ -131,15 +131,14 @@ QUOTE_PAIRS = {"»": "«", "„": "“”"}
 CAP_VI = re.compile(
     MID_SENTENCE + r"(?:Vi|Vas|Vam|Vami|Vaš(?:a|e|i|ega|emu|em|ih|im|ima|imi|o|oj)?)(?![\w’'])"
 )
-ISO_DOT = re.compile(r"\b\d{4}-\d{2}-\d{2}\.(?=\s+(?:[a-zčšž]|leta))")
+ISO_DOT = re.compile(r"\b\d{4}-\d{2}-\d{2}\.(?=\s+[a-zčšž])")
 ACRONYM_NO_HYPHEN = re.compile(
     r"(?<![\w-])(?:SURS|BDP|DDV|EU|NATO|NIJZ|ECB|UN|ZDA|OECD|MNZ|MZZ|RS)(?:ja|ju|jem|a|u|om|em)(?![\w-])"
 )
 DECIMAL_PLURAL = re.compile(
     r"(?<![\w.,/-])\d+,\d+\s+(?:odstotkov|odstotke|odstotnih\s+točk|odstotni\s+točki)(?![\w])", re.I
 )
-UNIT_SPACE = re.compile(r"(?<=\d)[ \t\u2009]+(?:km|cm|mm|m|kg|mg|g|l|ha|°C|EUR)(?![\w'’])")
-UNIT_ATTACHED = re.compile(r"(?<=\d)(?:km|cm|mm|kg|mg|°C|EUR)(?![\w'’])")
+UNIT_WITHOUT_NBSP = re.compile(r"(?<=\d)[ \t\u2009]*(?:km|cm|mm|m|kg|mg|g|t|l|ha|°C|EUR)(?![\w'’])")
 ORDINAL_SUFFIX = re.compile(r"(?<![\w.,/-])\d{1,4}[-\u2011](?:ti|ta|to|tega|temu|tem|ga|gi|ge)\b")
 
 
@@ -147,15 +146,13 @@ def extra_checks(line, prose, add):
     for m in CAP_VI.finditer(prose):
         add("warning", "17", "v splošnem besedilu pišite »vi« in »vaš« z malo začetnico", prose, m)
     for m in ISO_DOT.finditer(prose):
-        add("warning", "18", "za datumom ISO LLLL-MM-DD ne pišite pike", prose, m)
+        add("warning", "18", "za datumom ISO uporabite piko, kadar se z datumom konča poved", prose, m)
     for m in ACRONYM_NO_HYPHEN.finditer(prose):
         add("warning", "19", "pri sklanjanju kratic pred končnico pišite vezaj: »SURS-u«, »BDP-ja«, »EU-ja«", prose, m)
     for m in DECIMAL_PLURAL.finditer(prose):
         add("warning", "19", "za decimalnim številom uporabite rodilnik ednine: »0,4 odstotka«, »1,4 odstotne točke«", prose, m)
-    for m in UNIT_SPACE.finditer(prose):
-        add("warning", "20", "med številko in mersko enoto uporabite nedeljivi presledek", prose, m)
-    for m in UNIT_ATTACHED.finditer(prose):
-        add("warning", "20", "med številko in mersko enoto napišite nedeljivi presledek (1,5 kg, 7 °C)", prose, m)
+    for m in UNIT_WITHOUT_NBSP.finditer(prose):
+        add("warning", "20", "med številko in mersko enoto uporabite nedeljivi presledek (1,5 kg, 7 °C)", prose, m)
     for m in ORDINAL_SUFFIX.finditer(prose):
         add("warning", "20", "vrstilni števnik s številko pišite s piko brez končnice: »4. četrtletje«, »21. stoletje«", prose, m)
 
@@ -176,17 +173,21 @@ SELF_TESTS = {
         # Units next to words, money, 4- and 5-digit numbers, times, decimals with genitive singular.
         "Cesta je dolga 12,5" + NB + "km. Vreča tehta 1,5" + NB + "kg. Občina je porabila 40" + NB + "000 evrov in 5000 evrov.",
         "Temperatura je bila 7" + NB + "°C. Primanjkljaj je znašal 60" + NB + "mio." + NB + "EUR ali 0,4 odstotka BDP-ja.",
-        "Seja se začne ob 8.15. Urad je odprt do 12.00. Sestanek traja do 14.00 ure.",
+        "Seja se začne ob 8.15. Urad je odprt do 12.00.",
+        "Od januarja do marca je občina sprejemala vloge za vrtec.",
+        "Vhod je s strani, ki je obrnjena proti reki.",
         "Stopnja se je zvišala za 1,4 odstotne točke. Gre za 23-odstoten delež.",
         # Years, ranges written out, section and table numbers, academic titles.
         "Leta 2024 je občina odprla 2 šoli. Od leta 2020 do leta 2024 se je število učencev povečalo.",
         "Poglejte točko 6.5 in preglednico 1.2. Različica 2.0 je v poglavju 4.3. Člen 5.1 določa rok.",
+        "Otroci so knjigo dobili pri okencu 12501. Vozovnica ima oznako 12501.",
         "Poročilo je pripravila dr. Ana Novak. Podatki SURS-a in EU-ja so na voljo na str. 1452.",
         # Slovenian letters (č, š, ž), dual/singular/plural, typographic apostrophe, "izdaja" (edition).
         "Ta izdaja navaja dve četrtletji, obe raziskovanji in pet zaključenih projektov. Čimprejšnji rok velja za šole.",
         "Med otroki so bile razlike majhne. Poročilo navaja ime D’Orsay. Prijavite se kadar koli.",
         # Capital "Vi" at sentence start is normal capitalisation.
         "Vi imate pravico do vpogleda v podatke. Vaša vloga je bila obdelana 2025-04-10.",
+        "Svet je sporočil: »Proračun je sprejet.« Vaše predloge bomo obravnavali naslednji teden.",
     ],
     "bad": [
         ("Minister je domnevno prejel poročilo.", [("warning", "4")]),
@@ -202,7 +203,7 @@ SELF_TESTS = {
         ("Vlada bo naknadno pričela z implementacijo, v kolikor bo mogoče.", [("warning", "8")]),
         ("Je potrebno sprejeti odločitev o bistvenem vprašanju.", [("warning", "8")]),
         ("Zakon je bil sprejet s strani občinskega sveta.", [("warning", "14")]),
-        ("Vlada je načrt sprejemala leta 2024.", [("warning", "15")]),
+        ("Most je bil odprt za promet s strani občine.", [("warning", "14")]),
         ("Minister je bil sprejel poročilo.", [("warning", "15")]),
         ("Vlagatelj je dolžan oddati obrazec. Potrebno je oddati vlogo.", [("warning", "17")]),
         ("Pošlji svoj obrazec, ker tvoj zahtevek čaka.", [("warning", "17")]),
@@ -226,9 +227,16 @@ SELF_TESTS = {
         ("Vreča tehta 1.5kg.", [("error", "20"), ("warning", "20")]),
         ("Cesta je dolga 12,5 km.", [("warning", "20")]),
         ("Temperatura je bila 7°C.", [("warning", "20")]),
-        ("Občina ima 40.000 prebivalcev in 40 000 dreves.", [("warning", "20")]),
-        ("Med otroci so razlike. Pridite kadarkoli in čimprej.", [("warning", "20")]),
-        ("Poročilo navaja ime D'Orsay v 4-to četrtletje.", [("warning", "20")]),
+        ("Vrv je dolga 7m.", [("warning", "20")]),
+        ("Občina ima 40.000 prebivalcev.", [("warning", "20")]),
+        ("Občina ima 40 000 dreves.", [("warning", "20")]),
+        ("Občina ima 40000 dreves.", [("warning", "20")]),
+        ("Občina ima 5" + NB + "000 dreves.", [("warning", "20")]),
+        ("Med otroci so razlike.", [("warning", "20")]),
+        ("Prijavite se kadarkoli.", [("warning", "20")]),
+        ("Pridite čimprej.", [("warning", "20")]),
+        ("Poročilo navaja ime D'Orsay.", [("warning", "20")]),
+        ("Prihodki so v 4-tem četrtletju narasli.", [("warning", "20")]),
         # In italics (often a title), an error becomes a warning.
         ("Minister *končno; domnevno* bere poročilo.", [("warning", "16"), ("warning", "7"), ("warning", "4")]),
     ],

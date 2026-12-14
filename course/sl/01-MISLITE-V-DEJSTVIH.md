@@ -22,7 +22,7 @@ Dejstva, številke, datumi in viri v zgledih in vajah te lekcije so izmišljeni.
 |---|---|
 | Načrt je bil velik uspeh. | Po podatkih ministrstva je prek načrta leta 2025 našlo delo 12 000 ljudi. |
 | Brezposelnost je zelo visoka. | Po podatkih statističnega urada je bila brezposelnost leta 2025 9,4 %. |
-| Župan je hotel ustreči volivcem. | Župan je leta 2024 znižal občinsko dajatev za 2 %. |
+| Župan je hotel ustreči volivcem. | Po občinskem poročilu je župan leta 2024 znižal občinsko dajatev za 2 %. |
 
 Tretji zgled odstrani nagib (pravilo 3). Vir je povedal, kaj je župan naredil. Ni povedal, zakaj.
 
@@ -41,7 +41,7 @@ Vsako poved preoblikujte v dejstvo. Po potrebi si izmislite verjetno številko i
 
 ## Odgovori
 
-1. Dela v novi bolnišnici so se končala 2025-06-01. Načrtovani rok je bil 2022-01-01. (Oba datuma sta izmišljena. To je 3 leta in 5 mesecev po načrtovanem roku.)
-2. Po podatkih carinskega urada se je izvoz leta 2025 zmanjšal za 18 % (izmišljena vir in številka).
-3. Podjetje je leta 2025 ukinilo 400 delovnih mest (izmišljeno). Izpustite »da bi osrečilo delničarje«: noben vir ne navaja tega nagiba. Če je podjetje navedlo razlog, ga pripišite viru: »Podjetje je povedalo, da z ukinitvijo zmanjšuje stroške.«
-4. Vlada je leta 2025 v šole vložila 2 milijardi evrov (izmišljena številka in leto). Beseda »ogromno« je sodba. Številka omogoči bralcu, da presodi sam.
+1. Po poročilu o gradnji so se dela v novi bolnišnici končala 2025-06-01. Poročilo navaja načrtovani rok 2022-01-01. (Izmišljeni so poročilo in oba datuma. Dela so se končala 3 leta in 5 mesecev po roku.)
+2. Po podatkih carinskega urada se je izvoz leta 2025 zmanjšal za 18 %. (Vir in številka sta izmišljena.)
+3. Podjetje je po lastnih podatkih leta 2025 ukinilo 400 delovnih mest (izmišljeno). Izpustite »da bi osrečilo delničarje«, ker noben vir ne navaja tega razloga. Če je podjetje navedlo razlog, mu ga pripišite. Na primer »Podjetje je povedalo, da je delovna mesta ukinilo, da bi znižalo stroške.«
+4. Po proračunskem poročilu je vlada leta 2025 v šole vložila 2 milijardi evrov (izmišljeni podatki). Beseda »ogromno« je sodba. Številka bralcu omogoči, da presodi sam.

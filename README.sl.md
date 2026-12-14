@@ -5,7 +5,7 @@
 *Teklingo* je tečaj za ljudi. *Teknika* je njegova veščina (skill) za agente UI. Oba uporabljata istih 20 pravil za jasno in dejstveno mišljenje ter pisanje. Cilj je, da bralec vsako besedilo razume ob prvem branju.
 
 - **Jasna slovenščina** (standardna pisna slovenščina). Jasna slovenščina se opira na [Slogovnik](https://stat.si/Slogovnik) Statističnega urada Republike Slovenije, [Slovenski pravopis](https://fran.si/134/slovenski-pravopis) in priročnik [Pišimo jasno](https://op.europa.eu/sl/publication-detail/-/publication/725b7eb0-d92e-11e5-8fea-01aa75ed71a1).
-- **Simple English** in druge izdaje imajo enaka pravila z enakimi številkami. Vse jezike najdete v datoteki [README.md](README.md#languages).
+- [Druge jezikovne izdaje](README.md#languages) uporabljajo enaka pravila z enakimi številkami.
 
 Pravila, lekcije in pregledovalnik v vsaki izdaji sledijo istim dogovorom za besede, pravopis in ločila. Preberite še [vire](SOURCES.md) in seznam [datotek tretjih oseb](THIRD-PARTY.md).
 

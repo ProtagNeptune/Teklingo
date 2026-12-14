@@ -4,9 +4,9 @@ Pravili 6 in 7.
 
 ## Zamisel
 
-Nekateri glagoli in pridevniki že vsebujejo sodbo. »Trdi« nakazuje, da govorec verjetno nima prav. »Je priznal« pomeni, da je naredil nekaj slabega. »Končno« pomeni, da je trajalo predolgo. Nevtralno besedilo uporablja besede, ki poročajo in ne sodijo.
+Nekatere besede lahko dodajo sodbo. Z besedo »trdi« lahko izrazite dvom v besede govorca. »Je priznal« lahko namiguje na krivdo, »končno« pa na to, da je nekaj trajalo predolgo. Nevtralno besedilo poda izjavo ali dejstvo.
 
-| Sodi | Nevtralno |
+| Lahko doda sodbo | Nevtralno |
 |---|---|
 | trdi, zatrjuje <!-- teklingo-lint ignore --> | pravi, navaja, je povedal |
 | je priznal <!-- teklingo-lint ignore --> | je povedal, je potrdil |
