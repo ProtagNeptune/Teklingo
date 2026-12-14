@@ -6,7 +6,7 @@ Regels 14, 15, 17 en 18. De feiten, sifers, datums en boarnen yn dizze les binne
 
 **Aktive sin.** Neam de persoan of groep dy’t wat die. Skriuw bygelyks “De kommisje telde de stimmen.” As de boarne gjin namme jout, kinne jo skriuwe “De stimmen waarden teld.”
 
-**Tiid.** Brûk ornaris de ienfâldige doetiid foar wat op in neamd stuit barde. Skriuw “De ried keurde it plan yn 2024 goed.” Brûk de notiid foar wat no jildt. Skriuw “De regeling jildt foar hierders.” Hâld in oare tiid as it ferskil fan belang is. “De brêge is tichtgien” kin sizze dat de brêge no ticht is.
+**Tiid.** Brûk ornaris de ienfâldige doetiid foar wat op in neamd stuit barde. Skriuw “De ried karde it plan yn 2024 goed.” Brûk de notiid foar wat no jildt. Skriuw “De regeling jildt foar hierders.” Hâld in oare tiid as it ferskil fan belang is. “De brêge is tichtgien” kin sizze dat de brêge no ticht is.
 
 **De lêzer.** Brûk “jo” mei de meartalsfoarm fan it tiidwurd. Skriuw bygelyks “Jo hawwe in pas nedich.” In opdracht kin begjinne mei in tiidwurd. Skriuw bygelyks “Nim jo pas mei.”
 

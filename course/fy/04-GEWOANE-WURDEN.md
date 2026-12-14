@@ -7,8 +7,8 @@ Regels 8, 9, 10, 11 en 12. De feiten, sifers en boarnen yn de oefeningen binne b
 | Besjoch dizze wurden | Skriuw bygelyks |
 |---|---|
 | oangeande de dyk | oer de dyk | <!-- teklingo-lint ignore -->
-| in oanfreechproseduere yn gong sette | begjinne mei de oanfraach | <!-- teklingo-lint ignore -->
-| in tige wichtige taname | in taname fan 18 prosint, as de boarne dat seit | <!-- teklingo-lint ignore -->
+| in oanfraachproseduere yn gong sette | begjinne mei de oanfraach | <!-- teklingo-lint ignore -->
+| in tige wichtige tanimming | in tanimming fan 18 prosint, as de boarne dat seit | <!-- teklingo-lint ignore -->
 
 Lis in fakwurd út as it foar it earst foarkomt. Skriuw bygelyks “grûnwetter (wetter ûnder it grûnoerflak)”.
 
@@ -24,7 +24,7 @@ Lês jo sin lûdop. Hoe soene jo itselde feit útlizze oan immen dy’t it ûnde
 
 1. De ried sil de útfiering fan de maatregels oangeande it plein yn 2027 yn gong sette. <!-- teklingo-lint ignore -->
 2. It doel is 200 plakken. De ried stelde dy doelstelling yn 2025 fêst. Dat stribjen jildt foar 2027. De trije wurden slaan hjir op itselde doel. <!-- teklingo-lint ignore -->
-3. It wetterskip rapportearre in taname fan 0,2 m yn de grûnwetterstân. Skriuw it foar in lêzer dy’t de term foar it earst sjocht. <!-- teklingo-lint ignore -->
+3. It wetterskip rapportearre in tanimming fan 0,2 m yn de grûnwetterstân. Skriuw it foar in lêzer dy’t de term foar it earst sjocht. <!-- teklingo-lint ignore -->
 4. It âlde skerm neamt in oankommen oanfraach “Untfongen”. Yn de befêstiging stiet foar deselde stân “Binnenkommen”. Meitsje it label gelyk. <!-- teklingo-lint ignore -->
 
 ## Antwurden

@@ -25,9 +25,9 @@ Tel de wurden yn jo trije langste sinnen. Kontrolearje by it splitsen oft in sif
 ## Oefeningen
 
 1. It buro, dat 60 diken ûndersocht hie, skreau yn it ferslach fan 2025-09-10 dat by 14 diken it wurk te let klear wie; by 5 diken foelen de kosten heger út as rûsd. <!-- teklingo-lint ignore -->
-2. De wethâlder makke it plan foar it doarp buorkundich — bgl. 40 nije fytsrekken by de hal en mear ferljochting op it plein. <!-- teklingo-lint ignore -->
+2. De wethâlder makke it plan foar it doarp buorkundich — bgl. 40 nije fytserekken by de hal en mear ferljochting op it plein. <!-- teklingo-lint ignore -->
 
 ## Antwurden
 
 1. It buro ûndersocht 60 diken. Neffens syn ferslach fan 2025-09-10 wie it wurk by 14 diken te let klear. Neffens itselde ferslach foelen de kosten by 5 diken heger út as rûsd.
-2. De wethâlder makke it plan foar it doarp buorkundich. It plan omfettet bygelyks 40 nije fytsrekken by de hal. It omfettet ek mear ferljochting op it plein.
+2. De wethâlder makke it plan foar it doarp buorkundich. It plan omfettet bygelyks 40 nije fytserekken by de hal. It omfettet ek mear ferljochting op it plein.

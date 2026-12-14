@@ -8,7 +8,7 @@ Kontrolearje yn de boarne wat jo witte kinne. Lit in geroft sûnder boarne fuort
 
 | De boarne seit | Lit dit stean |
 |---|---|
-| op syn minst 6 hûzen | op syn minst |
+| op syn minst 6 huzen | op syn minst |
 | op syn meast 80 plakken | op syn meast |
 | likernôch 10 prosint | likernôch |
 | 9 fan de 13 doarpen | 9 fan de 13 |
@@ -27,7 +27,7 @@ Lis jo koarte sin neist de boarne. Soe de sin foar mear minsken of plakken jilde
 
 1. De wurkpleats gie ticht. It ferslach seit “It bedriuw sleat twa fan de trije ôfdielingen fan de wurkpleats.” <!-- teklingo-lint ignore -->
 2. De direkteur soe ferliezen ferburgen hawwe. Der stiet gjin boarne by. <!-- teklingo-lint ignore -->
-3. De fergoedingen sakken mei 8 prosint. It ûndersyksburo mjitte yn 2025 in delgong fan likernôch 8 prosint yn 9 fan de 13 doarpen. <!-- teklingo-lint ignore -->
+3. De fergoedingen sakken mei 8 prosint. It ûndersyksburo meat yn 2025 in delgong fan likernôch 8 prosint yn 9 fan de 13 doarpen. <!-- teklingo-lint ignore -->
 4. De ried helle gjin doel. It kontrôlerapport seit dat de ried 2 fan de 5 doelen helle. <!-- teklingo-lint ignore -->
 5. It wurk duorret langer. It bouferslach seit “It wurk kin langer duorje as it yn april friest.” <!-- teklingo-lint ignore -->
 

@@ -33,4 +33,4 @@ Teklingo hat in [MIT-lisinsje](LICENSE). It projekt brûkt bestannen fan [AminBl
 
 ## Boeken mei auteursrjocht
 
-Yn [SOURCES.md](SOURCES.md) steane boeken dy’t jo keapje of liene kinne. Teklingo bewarret en downloadt gjin kopyen fan boeken mei auteursrjocht. Der steane gjin keppelings nei sokke kopyen yn it projekt.
+Yn [SOURCES.md](SOURCES.md) steane boeken dy’t jo keapje of liene kinne. Teklingo bewarret en downloadt gjin kopyen fan boeken mei auteursrjocht. Der steane gjin keppelingen nei sokke kopyen yn it projekt.

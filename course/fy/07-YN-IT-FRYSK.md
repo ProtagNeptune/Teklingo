@@ -18,7 +18,7 @@ Yn in list mei plannen kin “Nij” in los label wêze. Foar in haadwurd kin it
 
 | Kar | Foarbyld |
 |---|---|
-| Aksinten en dieltekens, ek op haadletters | dûns, bêd, âld, ÚTLIS, poëzy |
+| Aksinten en dieltekens (op haadletters yn de regel weilitten) | dûns, bêd, âld, útlis, poëzy, Underwerp |
 | Gewoane gearstalling | wettermjitting |
 | Keppelstreekje as twa lûden opinoar botse | radio-oprop |
 | Bûgde apostrof, mei in spaasje by weilitting oan it wurdbegjin | wêr’t, op ’e dyk |
