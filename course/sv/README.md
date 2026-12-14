@@ -6,7 +6,7 @@ Reglerna finns i [Klar svenska. De 20 reglerna](../../rules/KLAR-SVENSKA.md). Sa
 
 | Lektion | Ämne | Regler |
 |---|---|---|
-| [1](01-TANK-I-FAKTA.md) | Tänk i fakta | 1, 2, 3 |
+| [1](01-TANK-I-FAKTA.md) | Utgå från fakta | 1, 2, 3 |
 | [2](02-HALL-DIG-TILL-KALLAN.md) | Håll dig till källan | 4, 5 |
 | [3](03-NEUTRALA-ORD.md) | Neutrala ord | 6, 7 |
 | [4](04-VARDAGLIGA-ORD.md) | Vardagliga ord | 8, 9, 10, 11, 12 |
