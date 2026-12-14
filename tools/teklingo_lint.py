@@ -774,6 +774,7 @@ def lint_text(text, lang, *, legal=False):
 
 
 RULE_FILENAMES = {
+    "en": "SIMPLE-ENGLISH",
     "fr": "FRANCAIS",
     "es": "ESPANOL-CLARO",
     "pt": "PORTUGUES-CLARO",
@@ -796,7 +797,7 @@ def guess_lang(path):
         if p.name.endswith(f".{lang}.md") or filename_matches:
             return lang
     for part in reversed(p.parts[:-1]):  # the nearest folder: es/course/en is English
-        if part in RULE_FILENAMES or part == "en":
+        if part in RULE_FILENAMES:
             return part
     return "en"
 
@@ -939,6 +940,7 @@ def self_test():
     assert [x[1:3] for x in lint_text("Scrivi, cfr. ad es. questo piano, ecc.", "it")] == [
         ("error", "16"), ("error", "16"), ("error", "16")
     ]
+    assert guess_lang(Path("fr") / "README.en.md") == "en"
     assert guess_lang(Path("es") / "course" / "en" / "01.md") == "en"
     # Second council round, Italian.
     for text in ["Il piano sarebbe questo. Sarebbe giusto aspettare. Avrebbe diritto a un riesame.",
