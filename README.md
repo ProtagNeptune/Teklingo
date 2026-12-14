@@ -19,6 +19,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 | Language | Style | Variety and main source | Rules | Course | README |
 |---|---|---|---|---|---|
 | Catalan | Català Planer | Standard Catalan (IEC), based on the Generalitat de Catalunya’s guide to clear communication | [rules](rules/CATALA-PLANER.md) | [course](course/ca/) | [README](README.ca.md) |
+| Czech | Srozumitelná čeština | Czech (Czechia), based on the Czech government’s content rules for gov.cz | [rules](rules/SROZUMITELNA-CESTINA.md) | [course](course/cs/) | [README](README.cs.md) |
 | Danish | Dansk Klarsprog | Danish (Denmark), based on the Danish Ombudsman’s handbook of plain language | [rules](rules/DANSK-KLARSPROG.md) | [course](course/da/) | [README](README.da.md) |
 | Dutch | Helder Nederlands | Dutch (Netherlands), based on the Dutch government’s *Direct Duidelijk* guides | [rules](rules/HELDER-NEDERLANDS.md) | [course](course/nl/) | [README](README.nl.md) |
 | English | Simple English | European English, based on ASD-STE100 with British spelling | [rules](rules/SIMPLE-ENGLISH.md) | [course](course/en/) | [README](README.md) |
@@ -33,6 +34,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 | Portuguese | Português Claro | European Portuguese, based on LabX’s guide to plain language | [rules](rules/PORTUGUES-CLARO.md) | [course](course/pt/) | [README](README.pt.md) |
 | Spanish | Español Claro | European Spanish, based on Madrid’s *Comunicación Clara* guide | [rules](rules/ESPANOL-CLARO.md) | [course](course/es/) | [README](README.es.md) |
 | Swedish | Klar svenska | Swedish (Sweden), based on the Swedish government agencies’ writing rules | [rules](rules/KLAR-SVENSKA.md) | [course](course/sv/) | [README](README.sv.md) |
+| Ukrainian | Проста українська | Standard Ukrainian (Ukraine), based on Ukrainian public-sector guidance on *проста мова* and the official orthography | [rules](rules/PROSTA-UKRAINSKA.md) | [course](course/uk/) | [README](README.uk.md) |
 
 ## Repository layout
 
