@@ -13,7 +13,7 @@ Lei chifras, lei datas e lei fònts de la liçon son inventadas.
 | pretendre (quand suggerís un dobte) | dire, declarar | <!-- teklingo-lint ignore -->
 | avoar | dire, confirmar | <!-- teklingo-lint ignore -->
 | se vantar | dire | <!-- teklingo-lint ignore -->
-| fracassar | pas aténher l’objectiu | <!-- teklingo-lint ignore -->
+| mau capitar | pas aténher l’objectiu | <!-- teklingo-lint ignore -->
 | faire vira-vòuta | cambiar de posicion | <!-- teklingo-lint ignore -->
 | un escàndol | lei fachs, amb datas e chifras | <!-- teklingo-lint ignore -->
 | sonque 3 % | 3 % (e l’objectiu, se la fònt l’indica) | <!-- teklingo-lint ignore -->
@@ -27,14 +27,14 @@ Legissètz vòstra frasa coma s’èra sus vos. Vos semblariá justa, e mai se l
 
 Reescrivètz cada frasa amb de mots neutres.
 
-1. Lo ministre a avoat que lo budgèt èra faus. <!-- teklingo-lint ignore -->
+1. Lo ministre a avoat que lo budget èra faus. <!-- teklingo-lint ignore -->
 2. Lo partit a enfin publicat son programa, amb de mes de retard. <!-- teklingo-lint ignore -->
 3. Sonque 30 000 lotjaments son estats bastits, un desastre per lo govèrn. <!-- teklingo-lint ignore -->
 4. L’entrepresa s’es vantada de beneficis recòrd. <!-- teklingo-lint ignore -->
 
 ## Respònsas
 
-1. Lo ministre a dich que lo budgèt conteniá una error.
+1. Lo ministre a dich que lo budget èra faus.
 2. Lo partit a publicat son programa lo 2025-04-10. L’aviá anonciat per lo 2025-01-15.
 3. Segon lo rapòrt, 30 000 lotjaments son estats bastits. Lo rapòrt indica que l’objectiu èra de 100 000 lotjaments. Gardatz la votz passiva se la fònt ditz pas quau leis a bastits.
 4. L’entrepresa a declarat que son benefici de 2025 èra un recòrd. Segon lei donadas de l’entrepresa, lo benefici èra de 2,1 miliards d’èuros. Gardatz «recòrd» quand la fònt l’aplica a una chifra. Donatz la chifra e la fònt.

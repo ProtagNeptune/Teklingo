@@ -4,7 +4,7 @@
 
 *Teklingo* es un cors per lei personas. *Teknika* es sa competéncia (skill) per leis agents d’IA. Partejan lei meteissei 20 règlas per pensar e escriure dins un estil clar e basat sus lei fachs. L’objectiu es de rendre cada tèxte comprensible a la premiera lectura.
 
-- **Provençau Clar** (provençau generau en grafia classica, `oc-provenc-grclass`). Seguís lei nòrmas de [Lo Congrès permanent de la lenga occitana](https://www.locongres.org/fr/competences/normes) e lei [Preconizacions del Conselh de la Lenga Occitana](https://clo-occitan.com/preconizacions-del-clo/). La grafia mistralenca a sa pròpria edicion dins [README.oc-provenc-grmistr.md](README.oc-provenc-grmistr.md).
+- **Provençau Clar** (provençau generau en grafia classica, `oc-provenc-grclass`). Seguís lei nòrmas de [Lo Congrès permanent de la lenga occitana](https://www.locongres.org/fr/competences/normes) e lei [Preconizacions del Conselh de la Lenga Occitana](https://clo-occitan.com/preconizacions-del-clo/). La grafia mistralenca es dins l’edicion [«Prouvençau Clar»](README.oc-provenc-grmistr.md).
 - **Simple English** e leis autreis edicions an lei meteissei règlas amb lei meteis numèros. Totei lei lengas son listadas dins [README.md](README.md#languages).
 
 Lei règlas, lei liçons e l’otís de verificacion seguisson lei meteissei convencions de mots, d’ortografia e de ponctuacion dins cada edicion. Consultatz lei [fònts](SOURCES.md) e lei [fichiers de tèrç](THIRD-PARTY.md).

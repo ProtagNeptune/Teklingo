@@ -6,7 +6,7 @@ Règlas 8, 9, 10, 11 e 12.
 
 Usatz lei mots que la màger part dei gents coneisson. Un mot rar o long rend pas un tèxte mai seriós. Lo rend mai lent de legir.
 
-Lei fachs, lei fònts, lei chifras e lei datas deis exemples e deis exercicis son inventats. Lei noms dau darrier ponch son reiaus.
+Lei fachs, lei fònts, lei chifras e lei datas deis exemples e deis exercicis son inventats. Lei noms de païses e d’organizacions dins la règla 12 son reiaus.
 
 | En plaça de | Escrivètz |
 |---|---|
@@ -21,10 +21,10 @@ Lei fachs, lei fònts, lei chifras e lei datas deis exemples e deis exercicis so
 
 Quatre autreis abituds.
 
-- **Explicatz cada tèrme tecnic un còp,** la premiera vegada. Podètz escriure «lo PIB (la valor de tot çò qu’un país produtz en un an)».
+- **Explicatz cada tèrme tecnic un còp,** la premiera vegada. Podètz escriure «lo PIB (la valor dei bens e servicis produchs dins un país en un an)».
 - **Un mot, un sens.** S’usatz «objectiu», gardatz «objectiu» fins a la fin. Lei legeires pensan qu’un mot novèu designa una causa diferenta.
 - **Fixatz vòstreis etiquetas un còp.** Se vòstrei tèxtes usan d’etiquetas (estats, categorias, nivèus), causissètz cada etiqueta un còp. Usatz-la dau meteis biais dins cada tèxte.
-- **Usatz lo nom establit en provençau** per lei païses, leis organizacions e lei partits. Per exemple, «Reiaume Unit» e «Organizacion dau Tractat de l’Atlantic Nòrd (OTAN)». Tradusètz jamai lei noms dei personas.
+- **Usatz lo nom establit en provençau** per lei païses, leis organizacions e lei partits. Per exemple, «Reiaume Unit» e «Organizacion dau Tractat de l’Atlantic Nòrd (OTAN)». Tradusètz jamai lei noms dei personas. Gardatz lei títols dei documents coma son publicats. Apondètz una traduccion entre parentèsis se fau. Gardatz lo nom originau se manca un nom en provençau.
 
 ## Per soscar
 
@@ -32,10 +32,10 @@ Explicatz vòstra frasa a votz auta a una persona de 14 ans. Lei mots que cambia
 
 ## Exercicis
 
-1. Lo govèrn iniciarà posteriorament l’execucion dau programa. <!-- teklingo-lint ignore -->
+1. Segon lo comunicat, lo govèrn iniciarà posteriorament l’execucion dau programa. <!-- teklingo-lint ignore -->
 2. L’objectiu es de reduire leis emissions. La tòca es estada fixada en 2020. La fita es de 55 %. <!-- teklingo-lint ignore -->
-3. La mesura a facilitat una reduccion significativa dei delais d’espèra. <!-- teklingo-lint ignore -->
-4. Reescrivètz per un public larg. «La banca centrala a auçat son taus director de 25 ponchs de basa.» <!-- teklingo-lint ignore -->
+3. Segon lo ministèri, la mesura a facilitat una reduccion significativa dei delais d’espèra. Lo ministèri indica que son passats de 40 a 25 jorns. <!-- teklingo-lint ignore -->
+4. Reescrivètz per un public larg. «Segon son comunicat, la banca centrala a auçat son taus director de 25 ponchs de basa.» <!-- teklingo-lint ignore -->
 
 ## Respònsas
 

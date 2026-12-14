@@ -4,7 +4,7 @@ Totei lei règlas.
 
 ## Practica quotidiana (15 minutas)
 
-1. **Legissètz (5 minutas).** Legissètz un tèxte cort escrich en provençau clar. Trobaretz de fònts gratuitas dins [SOURCES.md](../../SOURCES.md).
+1. **Legissètz (5 minutas).** Legissètz un tèxte cort escrich en provençau clar. Podètz legir un tèxte de l’[IEO-CREO Provença](https://ieo-creo-provence.org/prov/missions-3/). Trobaretz d’autrei fònts dins [SOURCES.md](../../SOURCES.md).
 2. **Reescrivètz (5 minutas).** Prenètz un paragrafe dificil d’un article, d’un rapòrt oficiau o d’un corrieu de trabalh. Reescrivètz-lo en Provençau Clar.
 3. **Verificatz (5 minutas).** Usatz la lista de contraròtle d’aquesta liçon. Puei lançatz aquesta comanda.
 

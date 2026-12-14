@@ -4,9 +4,9 @@ Règlas 4 e 5.
 
 ## L’idèa
 
-Simple vòu pas dire mai cort a tot prètz. Doas errors pòdon faire venir faus un tèxte simple.
+Simple vòu pas dire mai cort a tot prètz. Doas errors pòdon rendre faus un tèxte simple.
 
-- **Apondre çò qu’es pas establit.** Lo condicionau de novèla non confirmada, coma «Lo ministre auriá recebut lo rapòrt», met un bruch dins la tèsta dau legeire. Atribuissètz lo fach a la fònt que lo confirma. Se ges de fònt confirma lo fach, atribuissètz l’afirmacion a quau l’a facha o tiratz-la.
+- **Apondre çò qu’es pas establit.** Lo condicionau de novèla non confirmada, coma «Lo ministre auriá recebut lo rapòrt», presenta una rumor au legeire. Atribuissètz lo fach a la fònt que lo confirma. Se ges de fònt confirma lo fach, atribuissètz l’afirmacion a quau l’a facha o tiratz-la.
 - **Tirar çò que rend la frasa veraia.** Gardatz «a pauc près», «au mens», «en 2023» o «dins lei regions que contraròtla». Aquelei precisions fan la diferéncia entre una frasa veraia e una frasa faussa.
 
 ## Exemples
@@ -53,8 +53,8 @@ Corregissètz cada frasa. Lei paraulas de la fònt son entre parentèsis.
 ## Respònsas
 
 1. Segon la fònt de l’exercici, l’usina a tampat doas de sei tres linhas de produccion.
-2. Tiratz-o, levat s’una fònt nommada establís un fach. Podètz escriure «Lo 2025-03-04, lo parquet a dubèrt una enquista sus lo director per verificar s’a escondut de pèrdas.»
+2. Tiratz-o, levat s’una fònt identificada establís un fach. Podètz escriure «Lo 2025-03-04, lo parquet a dubèrt una enquista sus lo director per verificar s’a escondut de pèrdas.»
 3. Segon la fònt de l’exercici, en 2024, 97 % deis enfants de 6 a 11 ans anavan a l’escòla.
-4. Indicatz quau o ditz, s’una fònt l’indica. Podètz escriure «Segon lo comunicat, un grop de deputats a demandat un examen de la lèi.» Esperatz la decision avans d’escriure que la lèi es contrària a la Constitucion.
+4. Indicatz quau o ditz, s’una fònt l’indica. Podètz escriure «Segon lo comunicat, un grop de deputats a demandat un examen de la lèi.» Esperatz la decision abans d’escriure que la lèi es contrària a la Constitucion.
 5. Segon l’oficina d’estatistica, lo caumatge a baissat dins 9 regions sus 13. «Totei» agrandissiá l’afirmacion mai que la fònt.
 6. Segon lo rapòrt de contraròtle, lo govèrn a atengut 2 de sei 5 objectius. «A pas atengut totei» vòu pas dire «n’a atengut ges».

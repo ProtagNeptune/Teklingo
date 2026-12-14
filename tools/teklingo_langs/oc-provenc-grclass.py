@@ -32,7 +32,7 @@ WORDS = [
         r"pretend(?:re|ent|ut|uda|uts|udas)?|pretengu(?:èt|èron|t|da|ts|das)"
         r"|avo(?:ar|a|an|at|ada|ats|adas|èt|èron)"
         r"|se\s+vant(?:ar|a|an|èt|èron)|s['’]es\s+vantat|se\s+son\s+vantats"
-        r"|fracass(?:ar|a|an|at|ada|ats|adas|èt|èron)"
+        r"|mau\s+capit(?:ar|a|an|at|ada|ats|adas|èt|èron)"
         r"|vira-vòut(?:a|as)|fach\s+falhida|faguèt\s+falhida",
         "verificatz se lo vèrbe exprimís un jutjament",
     ),
@@ -58,7 +58,7 @@ WORDS = [
         "15",
         r"(?:adopt|aprov|public|publiqu|sign|anunci|declar|present|tamp|comenc|començ"
         r"|cre|vot|cambi|mand|don|pass|arrib|baiss|mont|revis|demand|mostr)(?:èt|èron)"
-        r"|(?:bastig|redug|decidig|establig|complig|escrig|dubrig|dobrig|veng|preng"
+        r"|(?:bastig|redug|decidig|establig|complig|escrig|dubrig|durbig|dobrig|veng|preng"
         r"|fag|dig|fog|ag|pog|volg|sab|receb)(?:uèt|uèron|èt|èron)",
         "preterit literari: verificatz se lo passat compausat garda lo sens",
     ),
@@ -129,7 +129,7 @@ TYPOGRAPHY = {
     "reference": (
         r"seccion(?:s)?|article(?:s)?|paragraf(?:e|es)|capítol(?:s)?|ponch(?:s)?|punt(?:s)?"
         r"|règl(?:a|as)|liçon(?:s)?|version(?:s)?|annèx(?:a|as|e|es)"
-        r"|taul(?:a|as)|tablèu(?:s)?|figur(?:a|as)|còdi(?:s)?|pagin(?:a|as)"
+        r"|taul(?:a|as)|tablèu(?:s)?|linh(?:a|as)|figur(?:a|as)|còdi(?:s)?|pagin(?:a|as)"
     ),
     "quantity": r"èuros?|euros?|dòlars?|milions?|miliards?|plaç(?:a|as)|lotjaments?|person(?:a|as)|pòstes?",
 }
@@ -152,20 +152,20 @@ SELF_TESTS = {
     "good": [
         # Plain facts, ISO date, thousands with NBSP, decimal comma, NBSP before %.
         "L’assemblada a aprovat la lèi lo 2024-03-12. Lo plan pertòca 40" + NB + "000 lotjaments. "
-        "La part es de 1,9" + NB + "%. La fònt es a la taula 1.2.",
+        "La part es de 1,9" + NB + "%. La fònt es a la taula 1.2. La linha 4.2 dona lo còdi 5000.",
         # Section/table references, years, codes, nested quotes, polite address.
         "La seccion 4.3 dona lei chifras de l’annada 2024. Lo còdi 5000 es a la pagina 1423. "
         "Lo tèxte ditz «La linha “Estat ‘Tenguda’” es dins lo tablèu». Vos fau un còmpte gratuit.",
         # Quotations: no word check inside quotes, including wrapped quotes.
-        "Lo rapòrt cita «Avèm fracassat; etc.» e apond «Maugrat lo retard;\navèm atengut l’objectiu».",
+        "Lo rapòrt cita «Avèm mau capitat; etc.» e apond «Maugrat lo retard;\navèm atengut l’objectiu».",
         # Valid uncertainty stated by a source (rule 4 / rule 5).
         "Segon la comuna, lo plan poiriá costar mai. Auriá besonh de mai de temps. Seriá mai car.",
         # Units next to words and quantities with NBSP.
-        "Lo sac pesa 1,5" + NB + "kg de pan e la rota fa 10" + NB + "km de long. Lo budgèt es de 5" + NB + "000 èuros.",
+        "Lo sac pesa 1,5" + NB + "kg de pan e la rota fa 10" + NB + "km de long. Lo budget es de 5" + NB + "000 èuros.",
         # Years with prepositions, classical Provençal letters, diacritics and apostrophes.
         "En 2024 lo govèrn a adoptat lo plan. Dempuei 2020 fins a 2024 totei lei donadas son publicas. "
         "ÇÒ que ditz l’oficina d’estatistica de Provença pertòca leis usatgiers a Ais e a Marselha.",
-        "Reünion aürós e Soïssa mòstran l’usatge dau trèma. Perqué? Es una fònt verificada.",
+        "La lista dona lei noms de Soïssa e de La Reünion. Perqué? Lo tablèu dona leis originas dei personas.",
     ],
     "bad": [
         (
@@ -192,11 +192,31 @@ SELF_TESTS = {
             [("error", "20")],
         ),
         (
-            "L'oficina a mandat aquelei chifras ambé tótei lei donadas à-z-Ais.",
+            "L'oficina a publicat lo rapòrt.",
             [("warning", "20")],
         ),
         (
-            "Lo prouvençau dau pòple se parla lo dimenche.",
+            "Lo rapòrt parla d'«electricitat».",
+            [("warning", "20")],
+        ),
+        (
+            "Lo rapòrt es accessible à-z-Ais.",
+            [("warning", "20")],
+        ),
+        (
+            "Lo rapòrt indica tótei leis ans.",
+            [("warning", "20")],
+        ),
+        (
+            "Lo rapòrt compara la chifra ambé una autra.",
+            [("warning", "20")],
+        ),
+        (
+            "Lo prouvençau es ensenhat dins l’escòla.",
+            [("warning", "20")],
+        ),
+        (
+            "La festa dau pòple es diluns.",
             [("warning", "20")],
         ),
         (
@@ -226,8 +246,20 @@ SELF_TESTS = {
             ],
         ),
         (
-            "Lo rapòrt ditz « òc » e indica 5.000 èuros e 30% dau totau.",
+            "Lo rapòrt ditz « òc ».",
             [("warning", "20")],
+        ),
+        (
+            "Lo govèrn dona 5.000 èuros.",
+            [("warning", "20")],
+        ),
+        (
+            "A la fin de l’an, la part es de 30% dau totau.",
+            [("warning", "20")],
+        ),
+        (
+            "Lo consèu durbiguèt lo pònt.",
+            [("warning", "15")],
         ),
         (
             " ".join(["mot"] * 28) + ".",

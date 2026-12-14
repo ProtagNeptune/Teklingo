@@ -21,7 +21,7 @@ L’exactitud passa premier. Podètz passar lei 25 mots se metre una precision d
 
 Lei fachs, lei datas, lei chifras e lei fònts de la liçon son inventats.
 
-> **Abans (44 mots).** Lo consèu, qu’aviá promés dins son programa de 2020 de bastir una bibliotèca abans la fin dau mandat, a dubèrt lo bastiment en 2024; pasmens, la dubertura s’es facha amb dos ans de retard e lo còst a atengut 14 milions d’èuros en plaça de 9. <!-- teklingo-lint ignore -->
+> **Abans.** Lo consèu, qu’aviá promés dins son programa de 2020 de bastir una bibliotèca abans la fin dau mandat, a dubèrt lo bastiment en 2024; pasmens, la dubertura s’es facha amb dos ans de retard e lo còst a atengut 14 milions d’èuros en plaça de 9. <!-- teklingo-lint ignore -->
 >
 > **Après.** Dins son programa de 2020, lo consèu a promés de bastir una bibliotèca abans la fin dau mandat. Lo consèu a dubèrt la bibliotèca en 2024. Segon lo rapòrt dei trabalhs, la dubertura a agut dos ans de retard. Lo rapòrt indica que la bibliotèca a costat 14 milions d’èuros. Lo còst previst èra de 9 milions d’èuros, segon lo meteis rapòrt.
 
@@ -34,7 +34,7 @@ Cada còp qu’escrivètz, comptatz lei mots de vòstrei tres frasas mai longas.
 Copatz cada tèxte en frasas cortas.
 
 1. Lo rapòrt, publicat diluns per l’oficina de contraròtle, qu’a examinat 120 projèctes, a trobat que 40 èran en retard; lo rapòrt indica tanben que 15 an costat mai que çò previst. <!-- teklingo-lint ignore -->
-2. Lo ministre a anonciat lo plan — que plusors sindicats avián demandat — en conferéncia de premsa, p. ex. amb un objectiu de 50 000 plaças de formacion, etc. <!-- teklingo-lint ignore -->
+2. En conferéncia de premsa, lo ministre a anonciat lo plan — plusors sindicats l’avián demandat, segon eu — amb un objectiu de 50 000 plaças de formacion, etc. <!-- teklingo-lint ignore -->
 
 ## Respònsas
 
