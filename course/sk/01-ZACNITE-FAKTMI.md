@@ -43,5 +43,5 @@ Prepíšte každú vetu tak, aby opisovala fakt. Ak potrebujete doplniť zdroj a
 
 1. Podľa správy o prácach sa oprava mosta skončila 2025-08-15. Správa uvádza ako plánovaný termín 2025-06-15. Rozdiel sú dva mesiace.
 2. Podľa colného úradu klesol vývoz nábytku v roku 2025 o 14 %.
-3. Podľa vlastných údajov firma v roku 2025 zrušila 80 pracovných miest. Dôvod doplňte len vtedy, ak ho uvádza zdroj. Môžete napísať „Firma uviedla, že tým chcela znížiť výdavky“.
+3. Podľa vlastných údajov firma v roku 2025 zrušila 80 pracovných miest. Dôvod doplňte len vtedy, ak ho uvádza zdroj. Môžete napísať „Firma uviedla, že tým chcela znížiť výdavky.“
 4. Podľa výkazu výdavkov mesto v roku 2025 zaplatilo za obnovu školských kuchýň 620 000 eur.

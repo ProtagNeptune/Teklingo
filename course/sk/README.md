@@ -23,4 +23,4 @@ Prečítajte si [20 pravidiel Zrozumiteľnej slovenčiny](../../rules/ZROZUMITEL
 
 ## Ako začať od faktov
 
-Pri čítaní zdroja si položte päť otázok. Kto čo urobil? Kedy? Koľko? Podľa koho? Potom hľadajte bežné slová, ktoré zachovajú význam. Pri cvičení si tieto otázky osvojíte aj pri prvom návrhu textu.
+Pri čítaní zdroja si položte päť otázok. Kto? Čo urobil? Kedy? Koľko? Podľa koho? Potom hľadajte bežné slová, ktoré zachovajú význam. Pri cvičení si tieto otázky osvojíte aj pri prvom návrhu textu.

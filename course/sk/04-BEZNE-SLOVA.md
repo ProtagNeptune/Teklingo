@@ -17,7 +17,7 @@ Udalosti, čísla, dátumy a zdroje v príkladoch sú vymyslené. Názov štátu
 | disponuje účtom | má účet | <!-- teklingo-lint ignore -->
 | výrazný nárast | rast o 14 %, ak toto číslo uvádza zdroj | <!-- teklingo-lint ignore -->
 
-**Odborné výrazy.** Pri prvom použití vysvetlite pojem v niekoľkých slovách. Môžete napísať „Doba splatnosti je čas, do ktorého treba zaplatiť.“
+**Odborné výrazy.** Pri prvom použití vysvetlite pojem v niekoľkých slovách. Môžete napísať „Lehota splatnosti je čas, do ktorého treba zaplatiť.“
 
 **Rovnaký názov pre rovnakú vec.** Ak v prvom odseku píšete „žiadosť“, používajte toto slovo aj ďalej. Čitateľ môže pod slovom „podanie“ chápať iný dokument.
 
@@ -38,7 +38,7 @@ Vysvetlite svoju vetu nahlas človeku, ktorý tému nepozná. Skúste zapísať 
 
 ## Odpovede
 
-1. Vláda uviedla, že program začne neskôr. Ak zdroj uvádza termín, doplňte ho.
+1. Vláda uviedla, že potom spustí program. Ak zdroj uvádza termín, doplňte ho.
 2. Podľa plánu je cieľom znížiť emisie o 30 %. Plán uvádza, že tento cieľ vznikol v roku 2022.
 3. Ministerstvo uviedlo, že opatrenie pomohlo skrátiť čakanie z 36 na 24 dní. Slovo „pomohlo“ zachováva údaj zdroja o vplyve opatrenia.
 4. Centrálna banka uviedla, že zvýšila hlavnú úrokovú sadzbu o 0,25 percentuálneho bodu. Taký rozdiel je napríklad medzi 3 % a 3,25 %.

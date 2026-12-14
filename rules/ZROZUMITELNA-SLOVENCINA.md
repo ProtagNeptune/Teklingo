@@ -13,7 +13,7 @@ Pravidlá používajte pri písaní vlastného textu. Citát zachovajte slovo za
 1. **Uveďte fakt a jeho zdroj.** Napíšte, kto čo urobil a kedy. Ku každému číslu a k tvrdeniam, ktoré treba overiť, uveďte zdroj. Ak máte iba údaje od osoby alebo organizácie, ktorej sa tvrdenie týka, povedzte to. Napíšte napríklad „podľa vlastných údajov firmy“.
 2. **Hodnotenie nahraďte číslom.** Napíšte „Podľa správy dosiahli výdavky 1,9 % rozpočtu. Plán počítal s 2 %.“ Výraz „hlboko pod plánom“ rozdiel nevyčísli.
 3. **Dôvod alebo zámer prevezmite zo zdroja.** Uveďte, kto ho vyslovil. Napríklad „Starostka povedala, že obec odložila opravu pre nedostatok peňazí.“
-4. **Píšte overené fakty.** Vynechajte slová „vraj“, „údajne“ a spojenie „hovorí sa, že“. Ak zdroj potvrdzuje fakt, uveďte zdroj. Ostatné tvrdenia pripíšte tomu, kto ich vyslovil, alebo ich vynechajte. Neistotu a podmienky, ktoré uvádza zdroj, zachovajte. Môžete napísať „Podľa správy môže oprava stáť viac“.
+4. **Píšte overené fakty.** Vynechajte slová „vraj“, „údajne“ a spojenie „hovorí sa, že“. Ak zdroj potvrdzuje fakt, uveďte zdroj. Ostatné tvrdenia pripíšte tomu, kto ich vyslovil, alebo ich vynechajte. Neistotu a podmienky, ktoré uvádza zdroj, zachovajte. Môžete napísať „Podľa správy môže oprava stáť viac.“
 5. **Zachovajte spresnenia.** Ak zdroj uvádza „približne“, „najmenej“, „v roku 2024“ alebo „v niektorých obciach“, ponechajte tento rozsah, aj keď je veta dlhšia.
 
 ## Slová
@@ -29,8 +29,8 @@ Pravidlá používajte pri písaní vlastného textu. Citát zachovajte slovo za
 ## Vety
 
 13. **Píšte jeden fakt v jednej vete.** Veta má najviac 25 slov. Ak sa dá, použite menej slov. Dlhšiu vetu môžete použiť, ak by rozdelenie zmenilo zmysel spresnenia z pravidla 5.
-14. **Používajte činný rod a uveďte, kto konal.** Napíšte „Zastupiteľstvo schválilo rozpočet 2025-11-18“. Trpný rod použite, ak zdroj neuvádza, kto konal.
-15. **Čas a slovesný vid prispôsobte deju.** Pri ukončenej udalosti s dátumom použite minulý čas a spravidla dokonavé sloveso, napríklad „Obec otvorila most 2025-05-20“. Priebeh alebo opakovanie vyjadrite nedokonavým slovesom, napríklad „Obec v máji opravovala most“. Pre súčasný stav použite prítomný čas.
+14. **Používajte činný rod a uveďte, kto konal.** Napíšte „Zastupiteľstvo schválilo rozpočet 2025-11-18.“ Trpný rod použite, ak zdroj neuvádza, kto konal.
+15. **Čas a slovesný vid prispôsobte deju.** Pri ukončenej udalosti s dátumom použite minulý čas a spravidla dokonavé sloveso, napríklad „Obec otvorila most 2025-05-20.“ Priebeh alebo opakovanie vyjadrite nedokonavým slovesom, napríklad „Obec v máji opravovala most.“ Pre súčasný stav použite prítomný čas.
 16. **Interpunkcia a skratky.** Vynechajte bodkočiarku a pomlčku vo vetách. Rozsah vyjadrite slovami, napríklad „od roku 2020 do roku 2024“. Napíšte „napríklad“, „to znamená“ alebo „a tak ďalej“ namiesto skratiek `napr.`, `t. j.`, `tzn.` a `atď.`.
 17. **Obráťte sa priamo na človeka, ktorý číta.** Vo verejnom texte vykajte. Napíšte napríklad „Potrebujete účet“ alebo „Pošlite žiadosť“. Zámeno môžete vynechať. Ak ho použijete vnútri vety, píšte „vy“ a „váš“ s malým písmenom.
 18. **Úplný dátum píšte vo formáte ISO.** Použite poradie RRRR-MM-DD, napríklad 2026-12-12.

@@ -33,10 +33,10 @@ Pri každej vete si všimnite, kto konal. Potom vyhľadajte sloveso. Hovorí, ž
 ## Cvičenia
 
 1. Kontrolná komisia uviedla, že pri sčítaní urobila chyby. Návrh vety znie „Pri sčítaní došlo k chybám.“ <!-- teklingo-lint ignore -->
-2. Podľa záznamu obec dokončila opravu 20. mája 2025. Návrh znie „Obec opravovala most 20. mája 2025.“ <!-- teklingo-lint ignore -->
+2. Podľa záznamu obec dokončila opravu mosta 20. mája 2025. Návrh znie „Obec opravovala most 20. mája 2025.“ <!-- teklingo-lint ignore -->
 3. Prepíšte pokyn ako vetu pre čitateľa. Žiadatelia sú povinní poslať podpísaný formulár. <!-- teklingo-lint ignore -->
 4. Podľa oznámenia bola zmluva podpísaná dvoma obcami dňa 12/03/2024. V oznámení nasleduje po dni mesiac. <!-- teklingo-lint ignore -->
-5. Správa vraví, že obec most opravovala počas celého apríla. Návrh znie „Obec v apríli opravila most.“ <!-- teklingo-lint ignore -->
+5. Správa uvádza, že obec most opravovala počas celého apríla. Návrh znie „Obec v apríli opravila most.“ <!-- teklingo-lint ignore -->
 
 ## Odpovede
 
