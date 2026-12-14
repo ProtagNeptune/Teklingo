@@ -43,6 +43,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 | Spanish | Español Claro | European Spanish, based on Madrid’s *Comunicación Clara* guide | [rules](rules/ESPANOL-CLARO.md) | [course](course/es/) | [README](README.es.md) |
 | Swedish | Klar svenska | Swedish (Sweden), based on the Swedish government agencies’ writing rules | [rules](rules/KLAR-SVENSKA.md) | [course](course/sv/) | [README](README.sv.md) |
 | Ukrainian | Проста українська | Standard Ukrainian (Ukraine), based on Ukrainian public-sector guidance on *проста мова* and the official orthography | [rules](rules/PROSTA-UKRAINSKA.md) | [course](course/uk/) | [README](README.uk.md) |
+| Welsh | Cymraeg Clir | Contemporary written Welsh (Wales), based on the Welsh Government’s style guide and Estyn’s guide to writing Welsh | [rules](rules/CYMRAEG-CLIR.md) | [course](course/cy/) | [README](README.cy.md) |
 
 ## Repository layout
 
