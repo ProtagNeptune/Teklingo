@@ -19,6 +19,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 | Language | Style | Variety and main source | Rules | Course | README |
 |---|---|---|---|---|---|
 | Breton | Brezhoneg Sklaer | Breton in Peurunvan spelling, based on the Gwalarn spelling guide and the Office public de la langue bretonne | [rules](rules/BREZHONEG-SKLAER.md) | [course](course/br/) | [README](README.br.md) |
+| Bulgarian | Ясен български | Standard Bulgarian in Cyrillic, based on the Ministry of Education’s spelling and punctuation guide (BERON) | [rules](rules/YASEN-BALGARSKI.md) | [course](course/bg/) | [README](README.bg.md) |
 | Catalan | Català Planer | Standard Catalan (IEC), based on the Generalitat de Catalunya’s guide to clear communication | [rules](rules/CATALA-PLANER.md) | [course](course/ca/) | [README](README.ca.md) |
 | Croatian | Jasan hrvatski | Standard Croatian in Latin script, based on a Croatian ministry’s guide to clear communication and the *Hrvatski pravopis* | [rules](rules/JASAN-HRVATSKI.md) | [course](course/hr/) | [README](README.hr.md) |
 | Czech | Srozumitelná čeština | Czech (Czechia), based on the Czech government’s content rules for gov.cz | [rules](rules/SROZUMITELNA-CESTINA.md) | [course](course/cs/) | [README](README.cs.md) |
