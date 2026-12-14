@@ -357,7 +357,7 @@ Simple English Wikipedia and Vikidia (an encyclopedia for children, in French) a
 
 ### Law
 
-The [Teknika legal add-on](skills/teknika-addon/SKILL.md) cites the laws and court decisions behind its rules, one section for each edition. Each section links to the official text and gives the date of the check. The laws are public texts. Their own terms of reuse apply.
+The [Teknika legal add-on](skills/teknika-addon/SKILL.md) cites the laws and court decisions behind its rules, one section for each edition. Each section records the date of the check and identifies gaps, older versions and indirect sources. Follow the links to check the law and the publisher’s terms of reuse.
 
 ## Books to buy or borrow
 
