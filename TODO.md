@@ -5,8 +5,8 @@ Add 42 editions across 40 languages to the six already available. Norwegian gets
 ## One pull request
 
 - [x] Save the lint results for the six existing editions before changing shared code.
-- [ ] Add and verify the editions in batches on the same PR branch. In the PR description, list the editions in each batch, the checks run and any review still due.
-- [ ] Run the council on the batches and on the complete PR. List the commit and each reviewer's decision for each round. Fix the findings, rerun the affected checks and request a fresh review of the changes.
+- [x] Add and verify the editions in batches on the same PR branch. In the PR description, list the editions in each batch, the checks run and any review still due.
+- [x] Run the council on the batches and on the complete PR. List the commit and each reviewer's decision for each round. Fix the findings, rerun the affected checks and request a fresh review of the changes.
 - [ ] Finish when all 42 editions meet the checklist below and the full checks pass. All three council reviewers (ChatGPT, Claude and Gemini) must approve the same final commit.
 
 ## Languages
