@@ -26,11 +26,11 @@ Na 20 riaghailtean.
 - [ ] Tha na faclan cumanta agus tha mìneachadh air gach teirm ùr.
 - [ ] Tha aon fhacal agam airson gach rud agus aon bhileag agam airson gach staid.
 - [ ] Tha na h-ainmean stèidhichte sa Ghàidhlig ann. Tha ainmean dhaoine, tiotalan agus faclan a thog mi às an tùs mar a nochd iad ann.
-- [ ] Tha aon fhìrinn anns gach seantans. Tha 25 facal no nas lugha ann, mur eil feum agam air barrachd airson a’ chiall a chumail.
-- [ ] Tha mi a’ cleachdadh puingeachadh sìmplidh agus a’ sgrìobhadh nan abairtean slàn.
+- [ ] Tha aon fhìrinn anns gach seantans. Tha 25 facal no nas lugha ann, mura h-eil feum agam air barrachd airson a’ chiall a chumail.
+- [ ] Tha mi a’ cleachdadh puingeachadh sìmplidh agus a’ sgrìobhadh nan abairtean gu h-iomlan.
 - [ ] Tha mi ag ainmeachadh cò rinn an gnìomh ma tha fios againn bhon tùs.
 - [ ] Tha an tràth a’ freagairt air an àm agus air an t-seòrsa gnìomh.
-- [ ] Tha mi a’ cleachdadh “sibh” agus cinn-latha slàn ann an cruth ISO.
+- [ ] Tha mi a’ cleachdadh “sibh”. Tha gach ceann-latha slàn ann an cruth ISO.
 - [ ] Tha cruth nam bileagan, an litreachadh, na comharran-labhairt agus na figearan a rèir riaghailtean 19 agus 20.
 
 ## Ìrean cleachdaidh

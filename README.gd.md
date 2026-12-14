@@ -2,7 +2,7 @@
 
 # Teklingo. Smaoinichibh air na fìrinnean agus sgrìobhaibh gu soilleir
 
-Tha *Teklingo* na chùrsa do dhaoine. Tha *Teknika* na sgil do dh’àidseantan inntleachd fuadain (AI). Tha 20 riaghailt aig an dà chuid airson fìrinnean a chur an cèill ann am faclan cumanta.
+Tha *Teklingo* na chùrsa do dhaoine. Tha *Teknika* na sgil do dh’àidseantan inntleachd fhuadain (AI). Tha 20 riaghailt aig an dà chuid airson fìrinnean a chur an cèill ann am faclan cumanta.
 
 - **Gàidhlig Shìmplidh.** Tha an deasachadh seo a’ cleachdadh Gàidhlig sgrìobhte na h-Alba a rèir [Gnàthachas Litreachaidh na Gàidhlig](https://www.sqa.org.uk/sqa/45356.html).
 - Tha na h-aon riaghailtean leis na h-aon àireamhan ann an Simple English agus anns na deasachaidhean eile. Gheibh sibh liosta dhiubh uile air [README.md](README.md#languages).

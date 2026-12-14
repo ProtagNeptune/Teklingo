@@ -6,7 +6,7 @@ Chruthaich sinn na h-eisimpleirean, na figearan agus na tùsan san leasan seo.
 
 ## Bileagan ann an clàr agus ann an seantans
 
-Cumaibh aon chruth nuair a sheasas bileag leatha fhèin. Ann an seantans, faodaidh toiseach a’ bhuadhair atharrachadh a rèir an ainmear. Canar sèimheachadh ri atharrachadh mar f gu fh.
+Cumaibh aon chruth nuair a sheasas bileag leatha fhèin. Ann an seantans, faodaidh toiseach a’ bhuadhair atharrachadh a rèir an ainmeir. Canar sèimheachadh ri atharrachadh mar f gu fh.
 
 | Far a bheil am facal | Eisimpleir |
 |---|---|
@@ -28,7 +28,7 @@ Tha “A’ feitheamh” freagarrach mar bhileag airson iarrtas air nach eil co-
 | Puing dheicheach | 1.9 |
 | Cromag eadar buidhnean de thrì figearan | 5,000 |
 | Beàrn eadar figear agus aonad | 2.5 km |
-| Comharra ceudad ri taobh an fhigear | 1.9% |
+| Comharra ceudad ri taobh an fhigeir | 1.9% |
 
 Sgrìobhaibh bliadhna mar 2025 gun chromag. Cumaibh àireamhan earrainnean mar 4.3 agus àireamhan chlàran mar 2.1 san riochd a tha san tùs.
 

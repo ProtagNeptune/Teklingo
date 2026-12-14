@@ -12,13 +12,13 @@ WORDS = [
     ("4", r"thathar ag ràdh|a rèir (?:fathannan|na sgeòil)",
      "ainmichibh an tùs ma ghabhas an aithris a dhearbhadh"),
     ("6", r"dh[’']aidich|rinn (?:e|i|iad|a[’'] chompanaidh) bòst",
-     "thoiribh sùil a bheil an gnìomhair a’ cur beachd ris"),
+     "thoiribh sùil feuch a bheil an gnìomhair a’ cur beachd ris"),
     ("7", r"sgainneal|tàmailteach|mu dheireadh thall|dìreach(?=\s+\d)",
-     "thoiribh sùil a bheil am facal a’ toirt breith. Thoiribh am figear no an fhìrinn"),
+     "thoiribh sùil feuch a bheil am facal a’ toirt breith. Thoiribh am figear no an fhìrinn"),
     ("8", r"is fhiach a thoirt fa-near|dèanaibh feum de|cuiribh air chois",
-     "thoiribh sùil an gabh an aon rud a ràdh ann am faclan nas cumanta"),
+     "thoiribh sùil feuch an gabh an aon rud a ràdh ann am faclan nas cumanta"),
     ("17", r"thu|thusa|leat|dhut|agad",
-     "thoiribh sùil air an dòigh anns a bheil sibh a’ bruidhinn ris an leughadair. Cleachdaibh sibh don phoball"),
+     "thoiribh sùil air an dòigh anns a bheil sibh a’ bruidhinn ris an leughadair. Cleachdaibh ‘sibh’ ann an teacsa don phoball"),
     ("19", r"cathair\s+falamh",
      "thoiribh sùil air an t-sèimheachadh. Sgrìobhaibh ‘cathair fhalamh’"),
 ]
@@ -32,7 +32,7 @@ MONTHS = (
 )
 DATES = [
     r"\b\d{1,2}([/.-])\d{1,2}\1\d{4}\b",
-    r"\b\d{1,2}(?:d|na|mh)?\s+(?:(?:dhen|den|de|an|am|a[’'])\s+)?(?:" + MONTHS + r")\s+\d{4}\b",
+    r"\b\d{1,2}(?:d|na|ra|mh)?\s+(?:latha\s+)?(?:(?:dhen|den|de|an|am|a[’'])\s+)?(?:t-)?(?:" + MONTHS + r")\s+\d{4}\b",
 ]
 
 MESSAGES = (
@@ -151,6 +151,7 @@ SELF_TESTS = {
         ("Tha feum air fios, i.e. ainm, seòladh, etc.", [("error", "16")]),
         ("Dhùin an talla air 12/03/2024.", [("warning", "18")]),
         ("Dhùin an talla air 12 dhen Mhàrt 2024.", [("warning", "18")]),
+        ("Dhùin an talla air an 23mh latha den t-Sultain 2024.", [("warning", "18")]),
         ('Thuirt an neach-obrach, "Tha an talla fosgailte."', [("warning", "20")]),
         ("Thuirt an neach-obrach, “ Tha an talla fosgailte. ”", [("warning", "20")]),
         ("Dh’ fhosgail a’ chomhairle an talla.", [("warning", "20")]),

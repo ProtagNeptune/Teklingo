@@ -18,9 +18,9 @@ Chruthaich sinn na tachartasan, na figearan, na cinn-latha agus na tùsan anns n
 
 ## Faclan
 
-6. **Cleachdaibh gnìomhairean a bheir cunntas air na thachair.** Tha “thuirt” agus “dh’innis” feumail. Thoiribh sùil air “dh’aidich” agus “rinn e bòst” ma chuireas iad beachd ris. Ma chaill buidheann targaid, sgrìobhaibh “Cha do ràinig iad an targaid”. Ma dh’atharraich am beachd, sgrìobhaibh “Dh’atharraich iad am beachd”.
+6. **Cleachdaibh gnìomhairean a bheir cunntas air na thachair.** Tha “thuirt” agus “dh’innis” feumail. Cleachdaibh iad an àite “dh’aidich” agus “rinn e bòst”. Bidh na faclan sin a’ cur beachd ris. Ma chaill buidheann targaid, sgrìobhaibh “Cha do ràinig iad an targaid”. Ma dh’atharraich am beachd, sgrìobhaibh “Dh’atharraich iad am beachd”.
 7. **Fàgaibh a-mach faclan a bheir breith.** Thoiribh an fhìrinn an àite “sgainneal”, “tàmailteach” agus “mu dheireadh thall”. Ma chuireas “dìreach” beachd ri figear, thoiribh am figear leis fhèin. Thoiribh sùil air “a dh’aindeoin” ma tha e a’ cur droch rùn às leth cuideigin. Ma chanas tùs gur e “clàr ùr” a th’ ann, ainmichibh an tùs agus thoiribh am figear.
-8. **Cleachdaibh faclan cumanta.** Sgrìobhaibh “cleachdaibh” an àite “dèanaibh feum de” nuair a tha an aon chiall aca. Cleachdaibh “tòisichibh” airson “cuiribh air chois” nuair a tha sibh a’ bruidhinn air toiseach obair. Fàgaibh a-mach lìonadh mar “is fhiach a thoirt fa-near gu bheil”. Thoiribh figear ma tha facal mar “mòr” a’ falach an fhigear.
+8. **Cleachdaibh faclan cumanta.** Sgrìobhaibh “cleachdaibh” an àite “dèanaibh feum de” nuair a tha an aon chiall aca. Cleachdaibh “tòisichibh” airson “cuiribh air chois” nuair a tha sibh a’ bruidhinn air toiseach obair. Fàgaibh a-mach lìonadh mar “is fhiach a thoirt fa-near gu bheil”. Thoiribh figear ma tha facal mar “mòr” a’ falach an fhigeir.
 9. **Mìnichibh facal teicnigeach a’ chiad turas.** Sgrìobhaibh, mar eisimpleir, “Tha atmhorachd a’ ciallachadh gu bheil prìsean, san fharsaingeachd, ag èirigh.” Fàgaibh ainmean cumanta gun mhìneachadh.
 10. **Cleachdaibh an aon fhacal airson an aon rud.** Ma thaghas sibh “targaid”, cumaibh ris. Ma dh’atharraicheas am facal, dh’fhaodadh an leughadair smaoineachadh gu bheil sibh a’ bruidhinn air rud eile.
 11. **Taghaibh bileagan agus cumaibh riutha.** Ma tha bileagan aig an teacsa airson staid no ìre, taghaibh aon bhileag airson gach staid no ìre. Cleachdaibh na h-aon bhileagan anns gach teacsa. Tha riaghailt 19 a’ sealltainn mar a chuireas sibh bileag ann an abairt.
@@ -31,9 +31,9 @@ Chruthaich sinn na tachartasan, na figearan, na cinn-latha agus na tùsan anns n
 13. **Cuiribh aon fhìrinn anns gach seantans.** Cumaibh ri 25 facal aig a’ char as motha. Ma dh’atharraicheas a’ chiall nuair a sgaras sibh am fiosrachadh, faodaidh sibh seantans nas fhaide a chleachdadh.
 14. **Ainmichibh cò rinn an gnìomh.** Sgrìobhaibh “Dh’fhosgail a’ chomhairle an drochaid.” Mura h-eil an tùs ag innse cò rinn an gnìomh, sgrìobhaibh “Chaidh an drochaid fhosgladh.”
 15. **Taghaibh an tràth a fhreagras air na thachair.** Cleachdaibh an tràth caithte airson gnìomh a thachair, mar “Dhùin a’ chomhairle an sgoil.” Cleachdaibh an tràth làthaireach airson staid làithreach, mar “Tha an sgoil dùinte.” Airson gnìomh a tha a’ dol air adhart, sgrìobhaibh “Tha a’ chomhairle ag ullachadh plana.” Cumaibh tràth no cruth eile ma tha feum air gus ciall an tùis a chumail.
-16. **Cleachdaibh puingeachadh sìmplidh.** Seachnaibh leth-choloin agus sgrìoban fada eadar pàirtean de sheantans. Sgrìobhaibh dà sheantans, no ceanglaibh iad le facal cumanta. Sgrìobhaibh “mar eisimpleir”, “is e sin” agus “agus mar sin air adhart” ann an làn fhaclan.
+16. **Cleachdaibh puingeachadh sìmplidh.** Seachnaibh leth-choloin agus sgrìoban fada eadar pàirtean de sheantans. Sgrìobhaibh dà sheantans, no ceanglaibh iad le facal cumanta. Na cleachdaibh giorrachaidhean mar “m.e.” no “msaa”. Sgrìobhaibh “mar eisimpleir”, “is e sin” agus “agus mar sin air adhart” gu h-iomlan.
 17. **Bruidhinnibh ris an leughadair.** Cleachdaibh “sibh” agus na cruthan a thèid leis ann an teacsa don phoball. Sgrìobhaibh “Feumaidh sibh cunntas an-asgaidh.” Airson stiùireadh, sgrìobhaibh “Cuiribh an fhoirm thugainn.”
-18. **Sgrìobhaibh cinn-latha slàn ann an cruth ISO.** Sgrìobhaibh ceithir figearan airson na bliadhna, dà fhigear airson a’ mhìos agus dà fhigear airson an latha. Mar eisimpleir, sgrìobhaibh 2026-12-12.
+18. **Sgrìobhaibh ceann-latha slàn ann an cruth ISO.** Sgrìobhaibh ceithir figearan airson na bliadhna, dà fhigear airson a’ mhìosa agus dà fhigear airson an latha. Mar eisimpleir, sgrìobhaibh 2026-12-12.
 
 ## Gnàthasan na Gàidhlig
 

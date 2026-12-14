@@ -12,12 +12,12 @@ Tha “thuirt” ag innse gun do bhruidhinn cuideigin. Ma sgrìobhas sibh “dh�
 |---|---|
 | Dh’aidich am ministear gun robh mearachd ann. | Thuirt am ministear gun robh mearachd ann. | <!-- teklingo-lint ignore -->
 | Rinn a’ chompanaidh bòst mun phrothaid. | Dh’innis a’ chompanaidh dè a’ phrothaid a rinn i. | <!-- teklingo-lint ignore -->
-| Chaidh leis a’ phlana gu h-uabhasach dona. | Cha do ràinig am plana an targaid. | <!-- teklingo-lint ignore -->
+| Chaidh gu h-uabhasach dona leis a’ phlana. | Cha do ràinig am plana an targaid. | <!-- teklingo-lint ignore -->
 | Mu dheireadh thall, dh’fhoillsich a’ chomhairle an clàr. | Dh’fhoillsich a’ chomhairle an clàr air 2025-04-10. | <!-- teklingo-lint ignore -->
 
 ## Feuchaibh fhèin
 
-Leughaibh an teacsa mar gum b’ e sibh fhèin an neach air a bheil e a’ bruidhinn. Dè na faclan a chuireas beachd ris? Thoiribh sùil a bheil an tùs a’ toirt figear no fìrinn nan àite.
+Leughaibh an teacsa mar gum b’ e sibh fhèin an neach air a bheil e a’ bruidhinn. Dè na faclan a chuireas beachd ris? Thoiribh sùil feuch a bheil an tùs a’ toirt figear no fìrinn nan àite.
 
 ## Eacarsaichean
 
