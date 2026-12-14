@@ -4,7 +4,7 @@
 
 *Teklingo* a ginnig kentelioù d’an dud. *Teknika* zo ur benveg evit ar meziantoù a ra gant an naouegezh artifisiel (IA). Ganto ez eus 20 reolenn evit skrivañ ar fedoù gant gerioù boutin. Ar pal eo ma vo komprenet an destenn d’ar c’hentañ lennadenn.
 
-- **Brezhoneg Sklaer.** Brezhoneg skrivet er peurunvan. An embannadur a heuilh [reizhskrivadur Gwalarn](https://www.gwalarn.org/orthographe/) hag [alioù Ofis Publik ar Brezhoneg](https://www.brezhoneg.bzh/177-divizou-hag-erbedadennou-ar-chuzul-skiantel.htm). Evit skrivañ sklaer e kemer harp war [sturier Ofis Embann an Unaniezh europat](https://op.europa.eu/en/web/webguide/plain-language-and-easy-to-read).
+- **Brezhoneg Sklaer** (brezhoneg Europa). Brezhoneg skrivet er peurunvan. An embannadur a heuilh [reizhskrivadur Gwalarn](https://www.gwalarn.org/orthographe/) hag [alioù Ofis Publik ar Brezhoneg](https://www.brezhoneg.bzh/177-divizou-hag-erbedadennou-ar-chuzul-skiantel.htm). Evit skrivañ sklaer e kemer harp war [sturier Ofis Embann an Unaniezh europat](https://op.europa.eu/en/web/webguide/plain-language-and-easy-to-read).
 - **Simple English** hag an embannadurioù all o deus ar memes reolennoù gant ar memes niverennoù. Roll an holl embannadurioù zo e [README.md](README.md#languages).
 
 ## Evit kregiñ

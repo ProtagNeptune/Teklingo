@@ -4,7 +4,7 @@
 
 *Teklingo* is in kursus foar minsken. *Teknika* is de byhearrende feardichheid foar AI-aginten. Beide brûke 20 regels om oer feiten nei te tinken en te skriuwen. It doel is dat in lêzer de tekst yn ien kear begrypt.
 
-- **Dúdlik Frysk** brûkt it skreaune Frysk sa’t jo dat yn Fryslân op skoalle leare. De stavering folget de [Foarkarswurdlist fan de Fryske Akademy](https://www.fryske-akademy.nl/kennis-en-mienskip/taalhelp/).
+- **Dúdlik Frysk** (Europeesk Frysk) brûkt it skreaune Frysk sa’t jo dat yn Fryslân op skoalle leare. De stavering folget de [Foarkarswurdlist fan de Fryske Akademy](https://www.fryske-akademy.nl/kennis-en-mienskip/taalhelp/).
 - **Simple English** en de oare edysjes hawwe deselde regels mei deselde nûmers. Yn [README.md](README.md#languages) steane alle edysjes.
 
 Lês oer de [boarnen](SOURCES.md) en de [bestannen út oare projekten](THIRD-PARTY.md).

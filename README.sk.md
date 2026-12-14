@@ -4,7 +4,7 @@
 
 *Teklingo* je kurz pre ľudí. *Teknika* je návod pre agentov umelej inteligencie. Oba používajú 20 pravidiel, ktoré vám pomôžu usporiadať fakty a napísať text zrozumiteľný pri prvom čítaní.
 
-- **Zrozumiteľná slovenčina** používa spisovnú slovenčinu na Slovensku. Vychádza z príručky Európskej komisie *Ako písať zrozumiteľne*.
+- **Zrozumiteľná slovenčina** (európska slovenčina) používa spisovnú slovenčinu na Slovensku. Vychádza z príručky Európskej komisie *Ako písať zrozumiteľne*.
 - **Simple English** a ostatné vydania majú rovnaké pravidlá s rovnakými číslami. Všetky vydania sú v [README.md](README.md#languages).
 
 V každom vydaní sa pravidlá, lekcie a nástroj na kontrolu textu riadia rovnakými jazykovými zvyklosťami. Podrobnosti nájdete v [zozname zdrojov](SOURCES.md) a v [zozname súborov z iných projektov](THIRD-PARTY.md).

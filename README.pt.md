@@ -7,7 +7,7 @@
 - **Português Claro** (português europeu, com base no manual de simplificação da linguagem do LabX)
 - Consulte as outras edições na [tabela de línguas](README.md#languages).
 
-Cada estilo segue uma variedade escrita da sua língua. Assim, as regras, as lições e a ferramenta de verificação seguem as mesmas convenções de vocabulário, ortografia e pontuação. Consulte as [fontes](SOURCES.md) e os [ficheiros de terceiros](THIRD-PARTY.md).
+O Teklingo usa variedades europeias das línguas para dar a conhecer o património linguístico da Europa. Assim, as regras, as lições e a ferramenta de verificação seguem as mesmas convenções de vocabulário, ortografia e pontuação. Consulte as [fontes](SOURCES.md) e os [ficheiros de terceiros](THIRD-PARTY.md).
 
 ## Por onde começar
 

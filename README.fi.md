@@ -4,7 +4,7 @@
 
 *Teklingo* on kurssi ihmisille. *Teknika* opettaa kurssin säännöt tekoälyagenteille. Molemmat käyttävät samoja 20 sääntöä, jotta ajattelu ja kirjoittaminen olisivat selkeitä ja asiallisia. Tavoite on, että jokainen teksti ymmärretään ensimmäisellä lukukerralla.
 
-- **Selkeä suomi** (Suomessa käytetty suomen yleiskieli). Selkeä suomi perustuu selkeään virkakieleen ja Kotimaisten kielten keskuksen [Hyvän virkakielen ohjeisiin](https://kielitoimistonohjepankki.fi/virkakieli/). Hallintolain 9 §:n mukaan viranomaisen on käytettävä ”asiallista, selkeää ja ymmärrettävää kieltä”.
+- **Selkeä suomi** (eurooppalainen suomi). Tässä versiossa käytetään Suomen yleiskieltä. Selkeä suomi perustuu selkeään virkakieleen ja Kotimaisten kielten keskuksen [Hyvän virkakielen ohjeisiin](https://kielitoimistonohjepankki.fi/virkakieli/). Hallintolain 9 §:n mukaan viranomaisen on käytettävä ”asiallista, selkeää ja ymmärrettävää kieltä”.
 - Muissa kieliversioissa säännöillä on samat numerot. Katso [kielitaulukko](README.md#languages).
 
 Säännöt, oppitunnit ja tarkistustyökalu noudattavat jokaisessa kieliversiossa samoja sanoja, oikeinkirjoitusta ja välimerkkejä koskevia käytäntöjä. Lue [lähteistä](SOURCES.md) ja [muiden projektien tiedostoista](THIRD-PARTY.md).

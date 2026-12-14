@@ -4,7 +4,7 @@
 
 *Teklingo* je tečaj za ljude. *Teknika* je njegova vještina (skill) za agente umjetne inteligencije. Dijele 20 pravila za jasno i činjenično razmišljanje i pisanje. Cilj je da svaki tekst bude razumljiv već pri prvom čitanju.
 
-- **Jasan hrvatski** (hrvatski standardni jezik na latinici). Temelji se na ministarskoj uputi za jasno komuniciranje, vodiču Europske komisije *Pišimo jasno* i *Hrvatskomu pravopisu* Instituta za hrvatski jezik.
+- **Jasan hrvatski** (europski hrvatski). Ovo izdanje koristi hrvatski standardni jezik na latinici. Temelji se na ministarskoj uputi za jasno komuniciranje, vodiču Europske komisije *Pišimo jasno* i *Hrvatskomu pravopisu* Instituta za hrvatski jezik.
 - Popis svih izdanja nalazi se u odjeljku [Languages](README.md#languages).
 
 Pravila, lekcije i alat za provjeru slijede iste norme za riječi, pravopis i interpunkciju u svakome izdanju. Pogledajte [izvore](SOURCES.md) i [datoteke trećih strana](THIRD-PARTY.md).

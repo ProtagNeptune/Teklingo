@@ -4,7 +4,7 @@
 
 *Teklingo* er eitt skeið. *Teknika* er ein vegleiðing til forrit við eftirgjørdum viti. Tey brúka somu 20 reglur til at skriva greitt um tað, sum keldurnar vísa.
 
-- **Greitt føroyskt** brúkar føroyskt standardmál í skrift. Útgávan byggir á [greiðmál](https://www.malrad.fo/news/368/greidmalsdagur-2026) og [stavsetingarreglurnar hjá Málráðnum](https://malrad.fo/folkanovn-og-stadarnovn-godkend-folkanovn-stavsetingarreglur).
+- **Greitt føroyskt** (evropeiskt føroyskt) brúkar føroyskt standardmál í skrift. Útgávan byggir á [greiðmál](https://www.malrad.fo/news/368/greidmalsdagur-2026) og [stavsetingarreglurnar hjá Málráðnum](https://malrad.fo/folkanovn-og-stadarnovn-godkend-folkanovn-stavsetingarreglur).
 - **Simple English** og hinar útgávurnar hava somu reglur við somu numrum. Yvirlitið yvir útgávurnar er í [README.md](README.md#languages).
 
 ## Byrja her

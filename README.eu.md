@@ -4,7 +4,7 @@
 
 *Teklingo* pertsonentzako ikastaroa da. *Teknika* adimen artifizialeko agenteentzako trebetasuna da. Biek 20 arau erabiltzen dituzte gertakarietan oinarrituta pentsatzeko eta idazteko. Helburua testua lehen irakurraldian ulertzea da.
 
-- **Euskara Argia** euskara batuan idazteko estiloa da. IVAPen [hizkera argirako aholkuak](https://www.ivap.euskadi.eus/contenidos/blog_post/euskarareneguna_1/eu_def/Hizkera-Argia-Euskaraz-1-.pdf) ditu oinarri.
+- **Euskara Argia** (Europako euskara) euskara batuan idazteko estiloa da. IVAPen [hizkera argirako aholkuak](https://www.ivap.euskadi.eus/contenidos/blog_post/euskarareneguna_1/eu_def/Hizkera-Argia-Euskaraz-1-.pdf) ditu oinarri.
 - **Simple English** eta gainerako edizioek arau berak dituzte, zenbaki berekin. [README.md](README.md#languages) fitxategiak edizio guztiak zerrendatzen ditu.
 
 Edizio bakoitzean, arauek, ikasgaiek eta egiaztatzeko tresnak idazteko irizpide berak erabiltzen dituzte. Ikusi [iturriak](SOURCES.md) eta [beste proiektuetako fitxategien jatorria](THIRD-PARTY.md).

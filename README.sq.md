@@ -4,7 +4,7 @@
 
 *Teklingo* është një kurs për njerëzit. *Teknika* është aftësia (skill) e tij për agjentët e IA-së. Të dy përdorin të njëjtat 20 rregulla për të menduar dhe për të shkruar në mënyrë të qartë e faktike. Synimi është që çdo tekst të kuptohet që në leximin e parë.
 
-- **Shqipe e qartë** (gjuha standarde shqipe). Ky stil mbështetet në udhëzuesin e komunikimit të Drejtorisë së Ndihmës Juridike Falas dhe në drejtshkrimin standard të shqipes.
+- **Shqipe e qartë** (shqipja europiane). Ky botim përdor shqipen standarde. Ky stil mbështetet në udhëzuesin e komunikimit të Drejtorisë së Ndihmës Juridike Falas dhe në drejtshkrimin standard të shqipes.
 - [Botimet në gjuhë të tjera](README.md#languages) kanë të njëjtat rregulla me të njëjtët numra.
 
 Rregullat, mësimet dhe mjeti i kontrollit ndjekin të njëjtat konvencione për fjalët, drejtshkrimin dhe pikësimin në çdo botim. Shihni [burimet](SOURCES.md) dhe [skedarët e palëve të treta](THIRD-PARTY.md).

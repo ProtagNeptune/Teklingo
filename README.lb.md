@@ -4,7 +4,7 @@
 
 *Teklingo* ass e Cours fir Mënschen. *Teknika* ass d’Uleedung fir KI-Agenten. Béid benotzen déi selwecht 20 Reegelen. D’Zil ass, datt een en Text beim éischte Liese versteet.
 
-- **Kloert Lëtzebuergesch** geet vum geschriwwene Standardlëtzebuergesch aus. Fir d’Wierder an d’Sätz orientéiert sech de Cours um Guide iwwer d’Liicht Sprooch vum Zenter fir d’Lëtzebuerger Sprooch.
+- **Kloert Lëtzebuergesch** (europäescht Lëtzebuergesch) geet vum geschriwwene Standardlëtzebuergesch aus. Fir d’Wierder an d’Sätz orientéiert sech de Cours um Guide iwwer d’Liicht Sprooch vum Zenter fir d’Lëtzebuerger Sprooch.
 - **Simple English** an déi aner Editiounen hunn déi selwecht Reegele mat deene selwechten Nummeren. An der [README.md](README.md#languages) fannt Dir d’Lëscht vun allen Editiounen.
 
 D’Reegelen, d’Lektiounen an de Programm fir Texter ze kontrolléiere benotzen an all Editioun déi selwecht Schreifweis. Kuckt och d’[Quellen](SOURCES.md) an d’[Fichiere vun anere Projeten](THIRD-PARTY.md).

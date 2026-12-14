@@ -4,7 +4,7 @@
 
 *Teklingo* to kurs dla ludzi. *Teknika* to jego umiejętność (skill) dla agentów AI. Kurs i umiejętność mają 20 wspólnych zasad myślenia i pisania jasnym stylem opartym na faktach. Chodzi o to, aby każdy tekst był zrozumiały po pierwszej lekturze.
 
-- **Prosta polszczyzna** korzysta ze standardowej polszczyzny używanej w Polsce. Opiera się na [zasadach prostego języka Ministerstwa Cyfryzacji](https://www.gov.pl/web/cyfryzacja/prosty-jezyk).
+- **Prosta polszczyzna** (polszczyzna europejska) korzysta ze standardowej polszczyzny używanej w Polsce. Opiera się na [zasadach prostego języka Ministerstwa Cyfryzacji](https://www.gov.pl/web/cyfryzacja/prosty-jezyk).
 - Pozostałe wersje znajdziesz na [liście języków](README.md#languages).
 
 Zobacz [źródła](SOURCES.md) i [pliki stron trzecich](THIRD-PARTY.md).

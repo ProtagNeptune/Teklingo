@@ -4,7 +4,7 @@
 
 *Teklingo* est cursus pro hominibus. *Teknika* est ars (skill) pro instrumentis intellegentiae artificialis. In utroque eaedem 20 regulae valent. Docent te plane et ex factis cogitare et scribere. Propositum est ut lector quemque textum semel legat et intellegat.
 
-- **Latina Plana** (Latina classica pro lectoribus qui elementa grammaticae didicerunt). Latina Plana praeceptis Quintiliani de perspicuitate (Institutio oratoria, liber 8, caput 2) et indice mille verborum Latinorum a Dickinson College Commentaries edito nititur.
+- **Latina Plana** (lingua Latina Europaea). Hic cursus lingua Latina classica utitur. Scriptus est lectoribus qui elementa grammaticae didicerunt. Latina Plana praeceptis Quintiliani de perspicuitate (Institutio oratoria, liber 8, caput 2) et indice mille verborum Latinorum a Dickinson College Commentaries edito nititur.
 - [README.md](README.md#languages) omnes editiones enumerat. Eaedem regulae in omnibus editionibus eosdem numeros habent.
 
 Regulae, lectiones et instrumentum quod textus inspicit eandem formam verborum, orthographiae et interpunctionis in quaque editione sequuntur. Vide [fontes](SOURCES.md) et [documenta ex aliis inceptis](THIRD-PARTY.md).

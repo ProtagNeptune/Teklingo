@@ -4,7 +4,7 @@
 
 *Teklingo* é un curso para persoas. *Teknika* é a súa competencia (skill) para axentes de IA. Comparten 20 regras para pensar e escribir con claridade e rigor factual. O obxectivo é que cada texto se entenda nunha soa lectura.
 
-- **Galego Claro** segue as normas do galego estándar da Real Academia Galega e do Instituto da Lingua Galega. Baséase nos manuais de linguaxe administrativa da Xunta de Galicia e no seu [Decálogo de escritura clara](https://ficheiros-web.xunta.gal/manual-acollida/decalogo-escritura-clara.pdf).
+- **Galego Claro** (galego europeo) segue as normas do galego estándar da Real Academia Galega e do Instituto da Lingua Galega. Baséase nos manuais de linguaxe administrativa da Xunta de Galicia e no seu [Decálogo de escritura clara](https://ficheiros-web.xunta.gal/manual-acollida/decalogo-escritura-clara.pdf).
 - Consulte as outras edicións na [táboa de linguas](README.md#languages). Todas comparten a numeración das regras.
 
 En cada edición, as regras, as leccións e a ferramenta de control seguen as mesmas convencións de léxico, ortografía e puntuación. Consulte as [fontes](SOURCES.md) e os [ficheiros de terceiros](THIRD-PARTY.md).

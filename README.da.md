@@ -4,7 +4,7 @@
 
 *Teklingo* er et kursus for mennesker. *Teknika* er en færdighed (skill) for AI-agenter. De har 20 fælles regler for at tænke og skrive klart og faktuelt. Målet er, at læseren forstår teksten første gang.
 
-- **Dansk Klarsprog** bruger standarddansk i Danmark og bygger på Folketingets Ombudsmands *Håndbog i klarsprog* og Digitaliseringsstyrelsens skrivevejledning for borger.dk.
+- **Dansk Klarsprog** (europæisk dansk) bruger standarddansk i Danmark og bygger på Folketingets Ombudsmands *Håndbog i klarsprog* og Digitaliseringsstyrelsens skrivevejledning for borger.dk.
 - [Alle sprogudgaver](README.md#languages)
 
 Reglerne, lektionerne og tjekværktøjet følger samme praksis for ordvalg, stavning og tegnsætning. Se også [kilderne](SOURCES.md) og [filerne fra tredjepart](THIRD-PARTY.md).

@@ -4,7 +4,7 @@
 
 *Teklingo* è in curs per persunas. *Teknika* è ina cumpetenza per agents d’intelligenza artifiziala (IA). Tuts dus dovran 20 reglas per scriver texts clers che sa basan sin fatgs.
 
-- **Rumantsch Simpel** dovra il rumantsch grischun. El sa basa sin las [directivas da la Chanzlia federala](https://www.bk.admin.ch/rm/meds-dagid-per-la-redacziun-e-per-la-translaziun-da-texts) per scriver texts uffizials.
+- **Rumantsch Simpel** (rumantsch europeic) dovra il rumantsch grischun. El sa basa sin las [directivas da la Chanzlia federala](https://www.bk.admin.ch/rm/meds-dagid-per-la-redacziun-e-per-la-translaziun-da-texts) per scriver texts uffizials.
 - **Simple English** e las autras ediziuns han las medemas reglas cun ils medems numers. [README.md](README.md#languages) cuntegna la glista da las ediziuns.
 
 ## Cumenzai qua

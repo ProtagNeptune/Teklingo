@@ -4,7 +4,7 @@
 
 Teklingo yra kursas žmonėms. Teknika yra šio kurso įgūdis dirbtinio intelekto agentams. Kursas ir įgūdis remiasi 20 taisyklių, kurios padeda atrinkti faktus ir juos perteikti aiškiai.
 
-- **Aiški lietuvių kalba** remiasi bendrine lietuvių kalba. Pagrindinis šaltinis yra Europos Komisijos vadovas [Rašykime aiškiai ir glaustai](https://op.europa.eu/en/publication-detail/-/publication/725b7eb0-d92e-11e5-8fea-01aa75ed71a1/language-lt).
+- **Aiški lietuvių kalba** (Europos lietuvių kalba) remiasi bendrine lietuvių kalba. Pagrindinis šaltinis yra Europos Komisijos vadovas [Rašykime aiškiai ir glaustai](https://op.europa.eu/en/publication-detail/-/publication/725b7eb0-d92e-11e5-8fea-01aa75ed71a1/language-lt).
 - **Simple English** ir kitos versijos turi tas pačias taisykles su tais pačiais numeriais. Visas versijas rasite [README.md](README.md#languages).
 
 ## Nuo ko pradėti

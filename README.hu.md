@@ -4,7 +4,7 @@
 
 A *Teklingo* egy tanfolyam. A *Teknika* egy készség (skill) AI-ügynököknek. Mindkettő ugyanazt a 20 szabályt használja a világos, tényszerű gondolkodáshoz és íráshoz. A cél az, hogy minden szöveg első olvasásra érthető legyen.
 
-- **Közérthető magyar** (a magyar nyelv, ahogy Magyarországon írják). A Közérthető magyar a közérthető fogalmazás gyakorlatára épül, főként a budapesti Főpolgármesteri Hivatal kézikönyvére (2025). A helyesírása a Magyar Tudományos Akadémia szabályzatát (AkH. 12. kiadás) követi.
+- **Közérthető magyar** (európai magyar). A kiadás a magyarországi írott nyelvet követi. A Közérthető magyar a közérthető fogalmazás gyakorlatára épül, főként a budapesti Főpolgármesteri Hivatal kézikönyvére (2025). A helyesírása a Magyar Tudományos Akadémia szabályzatát (AkH. 12. kiadás) követi.
 - A [nyelvek táblázata](README.md#languages) felsorolja a többi kiadást.
 
 Egy kiadáson belül a szabályok, a leckék és az ellenőrző program ugyanazokat a szó-, helyesírási és írásjelszabályokat követik. Olvasson a [forrásokról](SOURCES.md) és a [más projektekből átvett fájlokról](THIRD-PARTY.md).

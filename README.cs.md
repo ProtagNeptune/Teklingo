@@ -4,7 +4,7 @@
 
 *Teklingo* je kurz pro lidi. *Teknika* je návod pro agenty umělé inteligence. Kurz i návod používají 20 stejných pravidel pro práci s fakty a pro psaní. Cílem je, aby lidé text pochopili při prvním čtení.
 
-- **Srozumitelná čeština** používá spisovnou češtinu pro širokou veřejnost v Česku. Vychází z [pravidel pro tvorbu obsahu na gov.cz](https://designsystem.gov.cz/pravidla/pravidla-pro-tvorbu-obsahu).
+- **Srozumitelná čeština** (evropská čeština) používá spisovnou češtinu pro širokou veřejnost v Česku. Vychází z [pravidel pro tvorbu obsahu na gov.cz](https://designsystem.gov.cz/pravidla/pravidla-pro-tvorbu-obsahu).
 - **Simple English** a ostatní vydání mají stejná pravidla se stejnými čísly. Všechna vydání uvádí [přehled jazyků](README.md#languages).
 
 ## Kde začít

@@ -4,10 +4,10 @@
 
 *Teklingo* ist ein Kurs für Menschen. *Teknika* ist seine Erweiterung (Skill) für KI-Agenten. Beide nutzen dieselben 20 Regeln, um klar und sachlich zu denken und zu schreiben. Ziel ist es, dass jeder Text beim ersten Lesen verständlich ist.
 
-- **Einfaches Deutsch** (europäisches Deutsch, nach den Grundsätzen der Einfachen Sprache)
+- **Einfaches Deutsch** (europäisches Deutsch, nach den Grundsätzen der Einfachen Sprache in Deutschland)
 - Die [Sprachübersicht](README.md#languages) führt die anderen Ausgaben auf.
 
-Jede Ausgabe verwendet eine geschriebene Form ihrer Sprache. So gelten in den Regeln, in den Lektionen und bei der automatischen Prüfung dieselben Vorgaben für Wortwahl, Rechtschreibung und Zeichensetzung. Siehe [Quellen](SOURCES.md) und [Dateien aus anderen Projekten](THIRD-PARTY.md).
+Teklingo verwendet europäische Sprachvarianten, um das sprachliche Erbe Europas zu vermitteln. So gelten in den Regeln, in den Lektionen und bei der automatischen Prüfung dieselben Vorgaben für Wortwahl, Rechtschreibung und Zeichensetzung. Siehe [Quellen](SOURCES.md) und [Dateien aus anderen Projekten](THIRD-PARTY.md).
 
 ## So fangen Sie an
 

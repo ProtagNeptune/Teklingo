@@ -4,7 +4,7 @@
 
 *Teklingo* is een cursus voor mensen. *Teknika* is de vaardigheid (skill) van Teklingo voor AI-agenten. Ze delen 20 regels om te denken en te schrijven in heldere, feitelijke stijlen. Het doel is dat elke tekst bij de eerste keer lezen duidelijk is.
 
-- **Helder Nederlands** (Nederlands zoals het in Nederland wordt geschreven, gebaseerd op de richtlijnen van Direct Duidelijk in de Toolkit Taal van de overheid)
+- **Helder Nederlands** (Europees Nederlands). Deze editie gebruikt de spelling en woordkeuze van Nederland. Ze volgt de richtlijnen van Direct Duidelijk in de Toolkit Taal van de overheid.
 - [Alle edities van Teklingo](README.md#languages)
 
 De regels, de lessen en het controleprogramma volgen dezelfde afspraken voor woorden, spelling en leestekens. Zie ook de [bronnen](SOURCES.md) en de [bestanden van derden](THIRD-PARTY.md).
