@@ -33,6 +33,6 @@ Spočítejte slova ve třech nejdelších větách svého textu. U každé zkust
 
 1. Oddělení kontroly prověřilo 80 zakázek. Zprávu vydalo 2025-09-02. Podle zprávy se 12 zakázek zpozdilo. Zpráva také uvádí, že 5 zakázek stálo víc, než počítal rozpočet.
 2. Podle zápisu rada schválila úpravy zastávek. Zápis uvádí, že o úpravy požádali obyvatelé. Podle zápisu rada do plánu zařadila například 6 laviček a 4 přístřešky.
-3. Podle oznámení dílna přijme až 30 účastníků, jen pokud škola poskytne druhou místnost. Podmínka zůstává u počtu účastníků.
+3. Podle oznámení dílna přijme až 30 účastníků, jen pokud škola poskytne druhou místnost. (Podmínka zůstává ve stejné větě s počtem účastníků.)
 
 [Předchozí lekce](04-BEZNA-SLOVA.md) · [Přehled lekcí](README.md) · [Další lekce](06-KDO-CO-UDELAL-A-KDY.md)

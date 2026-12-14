@@ -54,7 +54,7 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "scrieți intervalul în cuvinte, de pildă „din 2020 până în 2024”"
 ITALIC_NOTE = " (în cursive. Păstrați forma dacă este un titlu)"
-SENTENCE_MESSAGE = "{count} de cuvinte: împărțiți propoziția, dacă exactitatea permite"  # rule 13
+SENTENCE_MESSAGE = "număr de cuvinte: {count}. Împărțiți propoziția, dacă exactitatea permite"  # rule 13
 SUMMARY_MESSAGE = "Erori: {errors}. Avertismente: {warnings}. Un număr nu este un verdict."
 
 # DOOM³ §1.2.3 prefers a full stop between groups of three digits, from four digits: 5.000.

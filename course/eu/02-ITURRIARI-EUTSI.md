@@ -14,7 +14,7 @@ Ikasgai honetako gertakariak, zenbakiak, datak eta iturriak asmatuak dira.
 |---|---|
 | Iturria | Ministerioak esan zuen ministroak txostena maiatzean jaso zuela. |
 | Gutxi gorabeherako kopurua eta lekua | Estatistika-bulegoaren arabera, prezioak % 10 inguru igo ziren hiriguneetan. |
-| Aukera | Txostenaren arabera, lanek gehiago balio dezakete. |
+| Aukera | Txostenaren arabera, lanak garestitu daitezke. |
 | Baldintza | Txostenaren arabera, laguntzak luza daitezke udalak dirua onartzen badu. |
 
 ## Baieztapenaren neurria
@@ -39,7 +39,7 @@ Zuzendu esaldiak. Parentesi artekoa iturriak dioena da, iturririk badago.
 1. Fabrika itxi zuten. (Fabrikaren oharrak dio fabrikak hiru ekoizpen-lerroetatik bi itxi zituela.) <!-- teklingo-lint ignore -->
 2. Zuzendariak galerak ezkutatu omen zituen. <!-- teklingo-lint ignore -->
 3. Orain haur guztiak doaz eskolara. (Inkestaren arabera, 2024an, 6 eta 11 urte arteko haurren % 97 joan zen eskolara.) <!-- teklingo-lint ignore -->
-4. Lanek gehiago balioko dute. (Txostenak dio lanek gehiago balio dezaketela hornigaiak garestitzen badira.) <!-- teklingo-lint ignore -->
+4. Lanak garestiagoak izango dira. (Txostenak dio lanak garestiagoak izan daitezkeela hornigaiak garestitzen badira.) <!-- teklingo-lint ignore -->
 5. Langabezia eskualde guztietan jaitsi zen. (Estatistika-bulegoak dio 13 eskualdeetatik 9tan jaitsi zela.) <!-- teklingo-lint ignore -->
 6. Udalak ez zuen helbururik bete. (Kontrol-txostenak dio udalak ez zituela bost helburuak bete. Bi bete zituen.) <!-- teklingo-lint ignore -->
 
@@ -48,6 +48,6 @@ Zuzendu esaldiak. Parentesi artekoa iturriak dioena da, iturririk badago.
 1. Fabrikaren oharraren arabera, fabrikak hiru ekoizpen-lerroetatik bi itxi zituen.
 2. Kendu esaldia iturririk ezean. Iturri batek ikerketa baten berri ematen badu, eman ikerketaren berri. Adibidez, «Fiskaltzak esan zuen zuzendariak galerak ezkutatu ote zituen ikertzen ari zela».
 3. Inkestaren arabera, 2024an, 6 eta 11 urte arteko haurren % 97 joan zen eskolara.
-4. Txostenaren arabera, lanek gehiago balio dezakete hornigaiak garestitzen badira.
+4. Txostenaren arabera, lanak garestiagoak izan daitezke hornigaiak garestitzen badira.
 5. Estatistika-bulegoaren arabera, langabezia 13 eskualdeetatik 9tan jaitsi zen.
 6. Kontrol-txostenaren arabera, udalak bost helburuetatik bi bete zituen.

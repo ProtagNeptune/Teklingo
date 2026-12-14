@@ -29,10 +29,10 @@ Zenbatu zure hiru esaldirik luzeenetako hitzak. Bilatu esaldi bakoitzean bere ka
 
 Zatitu testu bakoitza.
 
-1. Kontrol-bulegoak astelehenean argitaratu zuen 120 proiektu aztertu ondoko txostena, eta bertan azaldu zuen 40 proiektu atzeratu zirela; gainera, 15 proiektuk aurreikusitakoa baino gehiago balio izan zutela adierazi zuen. <!-- teklingo-lint ignore -->
+1. Kontrol-bulegoak astelehenean argitaratu zuen 120 proiektu aztertu ondoko txostena, eta bertan azaldu zuen 40 proiektu atzeratu zirela; gainera, 15 proiektu aurreikusitakoa baino garestiagoak izan zirela adierazi zuen. <!-- teklingo-lint ignore -->
 2. Ministroak prentsaurrekoan iragarri zuen plana — haren esanetan, hainbat sindikatuk eskatua — eta helburuetako bat aipatu zuen, adib. 20 000 prestakuntza-plaza eskaintzea. <!-- teklingo-lint ignore -->
 
 ## Erantzunak
 
-1. Kontrol-bulegoak 120 proiektu aztertu zituen. Bulegoak astelehenean argitaratu zuen txostena. Txostenaren arabera, 40 proiektu atzeratu ziren. Txostenaren arabera, 15 proiektuk aurreikusitakoa baino gehiago balio izan zuten.
+1. Kontrol-bulegoak 120 proiektu aztertu zituen. Bulegoak astelehenean argitaratu zuen txostena. Txostenaren arabera, 40 proiektu atzeratu ziren. Txostenaren arabera, 15 proiektu aurreikusitakoa baino garestiagoak izan ziren.
 2. Ministroak plana iragarri zuen prentsaurrekoan. Ministroak esan zuen hainbat sindikatuk plana eskatu zutela. Ministroak esan zuen planaren helburuetako bat 20 000 prestakuntza-plaza eskaintzea dela.

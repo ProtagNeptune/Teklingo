@@ -29,12 +29,12 @@ Consultați [dicționarul Academiei Române](https://doom.lingv.ro/studiu_introd
 
 Faptele, cifrele, datele și sursele din exerciții sunt inventate.
 
-1. Corectați acordul, ghilimelele, diacriticele și cifrele din notă. Potrivit situației cererilor, biroul are 5 000 de cereri "aprobat". Acestea reprezintă 12.5% dintre cereri. Biroul de control întreabă cînd s'a închis ghişeul ? <!-- teklingo-lint ignore -->
+1. Corectați acordul, ghilimelele, diacriticele și cifrele din notă. Potrivit situației cererilor, biroul are 5 000 de cereri "aprobat". Acestea reprezintă 12.5% dintre cereri. Cînd s'a închis ghişeul ? <!-- teklingo-lint ignore -->
 2. Acordați etichetele cu substantivele. Două cereri (aprobat), un dosar (respinsă), două dosare (în lucru), copia unei cereri (respinsă). <!-- teklingo-lint ignore -->
 3. Verificați spațiul înainte de unitate și cifrele care țin loc de nume. Raportul din 2.024 arată că traseul din tabelul 1.2 are 3,5km. <!-- teklingo-lint ignore -->
 
 ## Răspunsuri
 
-1. Potrivit situației cererilor, biroul are 5.000 de cereri aprobate. Acestea reprezintă 12,5 % dintre cereri. Biroul de control întreabă: „Când s-a închis ghișeul?” Puteți folosi ghilimelele pentru o etichetă care apare într-un formular. De pildă, „Aprobate” dacă aceasta este forma afișată.
+1. Potrivit situației cererilor, biroul are 5.000 de cereri aprobate. Acestea reprezintă 12,5 % dintre cereri. Când s-a închis ghișeul? (Puteți folosi ghilimelele pentru o etichetă exactă dintr-un formular, de pildă „Aprobate”, dacă aceasta este forma afișată.)
 2. Două cereri aprobate, un dosar respins, două dosare în lucru și copia unei cereri respinse.
-3. Raportul din 2024 arată că traseul din tabelul 1.2 are 3,5 km. Punctul rămâne în numărul tabelului.
+3. Raportul din 2024 arată că traseul din tabelul 1.2 are 3,5 km. (Punctul rămâne în numărul tabelului.)

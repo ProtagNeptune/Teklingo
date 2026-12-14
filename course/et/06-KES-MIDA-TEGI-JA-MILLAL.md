@@ -28,6 +28,6 @@ Leia igast lausest tegija. Kui teda lauses pole, vaata, kas allikas teda nimetab
 ## Vastused
 
 1. Aruande järgi tegi valimiskomisjon loendamisel vigu.
-2. Allika järgi avati sild liikluseks 2025-05-20. Kuna avaja pole teada, jääb lause umbisikuliseks.
+2. Allika järgi avati sild liikluseks 2025-05-20. (Kuna avaja pole teada, jääb lause umbisikuliseks.)
 3. Esita vorm.
 4. Protokolli järgi kinnitas volikogu kava 2024-03-12.

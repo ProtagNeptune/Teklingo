@@ -43,7 +43,7 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "napišite raspon riječima, kao u „od 2020. do 2024. godine“"
 ITALIC_NOTE = " (zanemarite upozorenje ako je izraz dio naslova)"
-SENTENCE_MESSAGE = "Broj riječi: {count}. Podijelite rečenicu, osim ako to traži tačnost"  # rule 13
+SENTENCE_MESSAGE = "Broj riječi: {count}. Podijelite rečenicu, osim ako tačnost traži drugačije"  # rule 13
 SUMMARY_MESSAGE = "Greške: {errors}. Upozorenja: {warnings}. Broj nije presuda."
 
 GROUP_MESSAGE = "ako je riječ o količini, odvojite hiljade tačkom (25.000)"
@@ -92,7 +92,7 @@ def extra_checks(line, prose, add):
     for match in ATTACHED_UNIT.finditer(prose):
         add("warning", "20", "provjerite razmak između broja i oznake jedinice", prose, match)
     for match in FORMAL_ADDRESS.finditer(prose):
-        add("warning", "17", "u uputi za javnost pišite oblike zamjenice „vi“ malim slovom", prose, match)
+        add("warning", "17", "u uputi za javnost pišite oblike zamjenice „vi“ malim slovom (u dopisu jednoj osobi veliko slovo je dopušteno)", prose, match)
 
 
 SELF_TESTS = {

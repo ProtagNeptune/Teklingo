@@ -33,5 +33,5 @@ Rescrieți fiecare propoziție cu cuvinte neutre. Folosiți datele din paranteze
 
 1. Potrivit notei ministerului, ministra a spus că bugetul conținea o eroare.
 2. Potrivit raportului de lucrări, consiliul a deschis piața la 2025-08-03. Termenul din raport era 2025-05-03.
-3. Potrivit raportului de control, s-au reparat 18 școli. Ținta din raport era de 30 de școli. Sursa nu spune cine le-a reparat.
+3. Potrivit raportului de control, s-au reparat 18 școli. Ținta din raport era de 30 de școli. (Sursa nu spune cine le-a reparat.)
 4. Compania a spus că profitul a ajuns la 2,1 milioane de lei în 2025. Potrivit companiei, a fost cel mai mare profit al său până atunci.

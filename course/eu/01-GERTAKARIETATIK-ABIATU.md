@@ -43,5 +43,5 @@ Idatzi esaldiak berriro, emandako iturriak erabilita.
 
 1. Lanen txostenaren arabera, zubiko lanak 2025-06-01ean bukatu ziren. Txostenaren arabera, lanak 2025-02-01ean bukatzekoak ziren.
 2. Aduana-bulegoaren arabera, esportazioak % 18 jaitsi ziren 2025ean.
-3. Enpresak esan zuen 2025ean 400 lanpostu kendu zituela. Akziodunei buruzko asmoa kentzeko, nahikoa da iturriak jasotakoa ematea.
+3. Enpresak esan zuen 2025ean 400 lanpostu kendu zituela. (Akziodunei buruzko asmoa kentzeko, nahikoa da iturriak jasotakoa ematea.)
 4. Udalaren kontuen arabera, udalak 2 milioi euro jarri zituen eskoletarako 2025ean.

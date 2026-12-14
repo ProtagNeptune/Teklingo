@@ -20,7 +20,7 @@ V této lekci jsou fakta, čísla, data i zdroje vymyšlené.
 
 „Všechny“, „většina“, „některé“ a „žádné“ říkají, jak velké části skupiny se údaj týká. U čísel si všimněte slov jako „nejméně“, „nejvýše“, „asi“ a „až“. „Až 800 lidí“ určuje horní hranici. „Nejméně 800 lidí“ určuje dolní hranici.
 
-Věta „Rada nesplnila všechny cíle“ říká, že nejméně jeden cíl zůstal nesplněný. Z věty samotné nevíte, kolik cílů rada splnila.
+Pokud zdroj uvádí „Rada nesplnila všechny cíle“, nepřepisujte to jako „Rada nesplnila žádný cíl“. Ve vlastním textu je jednoznačnější „Ne všechny cíle rada splnila“, pokud zdroj neuvádí přesný počet.
 
 ## K zamyšlení
 

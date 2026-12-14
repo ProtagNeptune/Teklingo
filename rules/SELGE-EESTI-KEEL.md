@@ -48,4 +48,4 @@ Näidete sündmused, arvud, kuupäevad ja allikad on välja mõeldud. Reegli 12 
 >
 > **Väljamõeldud allikas.** Kontrolliaruande järgi ehitas vallavalitsus tähtajaks 24 500 meetrit teed. Tähtaeg oli 2025-11-30. Aruande järgi oli eesmärk ehitada 30 000 meetrit teed. Vallavanema sõnul algas ehitus kavandatust hiljem, sest materjalid saabusid hiljem.
 >
-> **Pärast.** Kontrolliaruande järgi ehitas vallavalitsus 2025-11-30 tähtajaks 24 500 meetrit teed. Aruande järgi oli eesmärk ehitada 30 000 meetrit teed. Vallavanema sõnul lükkas materjalide hiline saabumine ehituse alguse edasi.
+> **Pärast.** Kontrolliaruande järgi ehitas vallavalitsus tähtajaks 2025-11-30 valmis 24 500 meetrit teed. Aruande järgi oli eesmärk ehitada 30 000 meetrit teed. Vallavanema sõnul lükkas materjalide hiline saabumine ehituse alguse edasi.

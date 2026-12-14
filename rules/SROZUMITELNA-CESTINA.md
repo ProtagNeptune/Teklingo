@@ -14,14 +14,14 @@ Fakta, čísla, data a zdroje v příkladech jsou vymyšlené. Názvy v pravidle
 
 1. **Uvádějte fakta a jejich zdroje.** Napište, kdo co udělal a kdy. U každého čísla a tvrzení, které není obecně známé, uveďte zdroj. Můžete napsat „Podle zprávy o stavbě…“ nebo „Starostka řekla, že…“. Pokud máte údaje jen od firmy, napište „podle údajů samotné firmy“.
 2. **Uvádějte čísla.** Pokud zdroj uvádí výsledek i cíl, napište oba údaje. „Podle zprávy dosáhly výdaje 1,9 milionu korun. Plán počítal se 2 miliony korun.“ Vynechte hodnocení jako „Výdaje zůstaly hluboko pod plánem“.
-3. **Důvody a záměry uvádějte se zdrojem.** Důvod nebo záměr uveďte, pokud ho zdroj uvádí. Napište, kdo ho popsal. „Starostka řekla, že se práce zdržely kvůli dodávkám materiálu.“
+3. **Důvody a záměry uvádějte se zdrojem.** Důvod nebo záměr uveďte jen tehdy, pokud ho zdroj uvádí. Napište, kdo ho popsal. „Starostka řekla, že se práce zdržely kvůli dodávkám materiálu.“
 4. **Pište, co lze ověřit.** Výrazy „prý“, „údajně“ a „říká se, že“ samy o sobě zdroj neuvádějí. Vyhněte se i podmiňovacímu způsobu, pokud jen naznačuje neověřenou zprávu. Přiřaďte tvrzení ke zdroji, který je uvádí, nebo je vynechte. Pokud zdroj uvádí možnost nebo podmínku, zachovejte ji. „Podle zprávy může stavba stát víc.“
-5. **Zachovejte upřesnění ze zdroje.** Ponechte výrazy jako „asi“, „nejméně“, „v roce 2023“ a „v obcích, kde platí vyhláška“. Zachovejte i rozsah záporu. „Rada nesplnila všechny cíle“ připouští, že některé splnila.
+5. **Zachovejte upřesnění ze zdroje.** Ponechte výrazy jako „asi“, „nejméně“, „v roce 2023“ a „v obcích, kde platí vyhláška“. Zachovejte i rozsah záporu. Z věty „Rada nesplnila všechny cíle“ nelze vyvodit, že nesplnila žádný. Přesný počet splněných cílů neznáme.
 
 ## Slova
 
 6. **Používejte neutrální slovesa.** Pište „řekl“, „uvedl“ nebo „sdělil“, pokud to význam dovoluje. Zvažte, zda slova „tvrdil“, „přiznal“ nebo „chlubil se“ nepřidávají soud o tom, kdo mluví. Pište „nedosáhl cíle“ místo „selhal“ a „změnil postoj“ místo „otočil o 180 stupňů“.
-7. **Vynechte slova, která hodnotí.** Výrazy jako „lež“, „zrada“, „skandál“, „katastrofa“, „ostuda“ nebo „takzvaný“ mohou čtenáři podsouvat soud. Totéž platí pro slova „konečně“, „masivní“ a „dramatický“. U čísla si dejte pozor na „pouhých“, „jen“ a „pouze“. Zvažte i „navzdory“, když naznačuje zlý úmysl. Slovo „rekord“ ponechte, pokud ho zdroj používá k číslu. Uveďte číslo nebo fakt.
+7. **Vynechte slova, která hodnotí.** Výrazy jako „lež“, „zrada“, „skandál“, „katastrofa“, „ostuda“ nebo „takzvaný“ mohou čtenáři podsouvat soud. Totéž platí pro slova „konečně“, „masivní“ a „dramatický“. U čísla si dejte pozor na „pouhých“, „jen“ a „pouze“. Zvažte i „navzdory“, když naznačuje zlý úmysl. Slovo „rekord“ ponechte jen tehdy, pokud ho zdroj používá k číslu. Uveďte číslo nebo fakt.
 8. **Používejte běžná slova.** Napište „použít“ místo „aplikovat“, když popisujete práci s nástrojem. Pište „asi“ místo „přibližně“ a „později“ místo „následně“, pokud mají stejný význam. Místo „provést kontrolu“ napište „zkontrolovat“. Vynechte fráze jako „je třeba zdůraznit, že“ a slova jako „zásadní“, pokud nic neupřesňují.
 9. **Vysvětlete odborný termín při prvním použití.** Stačí pár slov. „Retenční nádrž (nádrž, která zadržuje dešťovou vodu).“ Obecně známé názvy nechte bez vysvětlení.
 10. **Používejte stejné slovo pro stejnou věc.** Pokud píšete o cíli, držte se slova „cíl“. Když výraz změníte na „záměr“ nebo „metu“, čtenář v něm může hledat nový význam.
@@ -31,10 +31,10 @@ Fakta, čísla, data a zdroje v příkladech jsou vymyšlené. Názvy v pravidle
 ## Věty
 
 13. **Pište jeden fakt v jedné větě.** Věta má nejvýše 25 slov. Když to jde, napište ji kratší. Hranici můžete překročit, pokud by oddělení upřesnění změnilo smysl věty (pravidlo 5).
-14. **Pište v činném rodě a uvádějte, kdo jednal.** Například „Rada schválila plán 2024-03-12.“ Trpný rod použijte, pokud zdroj neříká, kdo jednal.
+14. **Pište v činném rodě a uvádějte, kdo jednal.** Například „Rada schválila plán 2024-03-12.“ Trpný rod použijte jen tehdy, pokud zdroj neříká, kdo jednal.
 15. **Zvolte čas a vid podle děje.** Pro ukončený děj v minulosti obvykle použijte minulý čas dokonavého slovesa. „Rada schválila plán.“ Pro průběh nebo opakování použijte nedokonavé sloveso. „Rada plán projednávala celý týden.“ Pro stav nebo pravidlo, které platí teď, použijte přítomný čas. „Plán obsahuje limit.“ Zachovejte čas a vid, které vyžaduje smysl zdroje.
 16. **Pište bez středníků a větných pomlček.** Rozdělte větu nebo použijte spojku. Rozsah v souvislém textu vypište, třeba „od roku 2020 do roku 2024“. Zkratky jako `např.`, `tj.`, `tzn.`, `mj.`, `atd.`, `apod.`, `atp.` a `tzv.` vypište. Běžné značky jednotek a zkratky ve vlastních názvech můžete zachovat.
-17. **Obracejte se přímo na čtenáře.** Ve veřejném návodu vykejte a pište „vy“, „vám“ a „váš“ s malým písmenem uprostřed věty. Můžete napsat „Pošlete žádost“ nebo „Budete potřebovat doklad“. V osobním dopise adresátovi zachovejte zdvořilostní velké písmeno podle [jazykové příručky](https://prirucka.ujc.cas.cz/?id=850).
+17. **Obracejte se přímo na čtenáře.** Ve veřejném návodu vykejte a pište „vy“, „vám“ a „váš“ s malým písmenem uprostřed věty. Můžete napsat „Pošlete žádost“ nebo „Budete potřebovat doklad“. V dopise adresátovi zachovejte zdvořilostní velké písmeno podle [jazykové příručky](https://prirucka.ujc.cas.cz/?id=850).
 18. **Úplná data pište ve formátu ISO.** Použijte pořadí rok, měsíc a den s formátem RRRR-MM-DD. Například 2026-12-12. Pište obě číslice dne i měsíce.
 
 ## Jen v češtině

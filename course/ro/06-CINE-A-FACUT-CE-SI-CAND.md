@@ -6,7 +6,7 @@ Regulile 14, 15, 17 și 18.
 
 Faptele, cifrele, datele și sursele din această lecție sunt inventate.
 
-**Diateza activă.** Spuneți cine a acționat și ce a făcut. De pildă, „Consiliul a aprobat bugetul”. Folosiți o formă pasivă ca „Bugetul a fost aprobat” dacă sursa nu spune cine l-a aprobat.
+**Diateza activă.** Spuneți cine a acționat și ce a făcut. De pildă, „Consiliul a aprobat bugetul”. Folosiți o formă pasivă ca „Bugetul a fost aprobat” numai dacă sursa nu spune cine l-a aprobat.
 
 **Timpul verbului.** Pentru o acțiune încheiată, folosiți de obicei perfectul compus. De pildă, „Consiliul a aprobat bugetul în 2024”. Folosiți prezentul pentru ce este valabil acum. De pildă, „Bugetul prevede bani pentru reparații”. Imperfectul poate descrie ce se petrecea la un moment din trecut. De pildă, „În 2024, echipa încă lucra la pod”.
 
@@ -30,4 +30,4 @@ Arătați în fiecare propoziție persoana sau organizația care acționează. D
 1. Potrivit raportului, echipa de control a găsit erori la numărarea buletinelor de vot.
 2. Potrivit raportului de lucrări, primarul a semnat contractul în 2024.
 3. Trebuie să trimiteți formularul.
-4. Potrivit raportului de lucrări, tunelul a fost deschis la 2025-03-07. Păstrați forma pasivă fiindcă raportul nu arată cine l-a deschis.
+4. Potrivit raportului de lucrări, tunelul a fost deschis la 2025-03-07. (Păstrați forma pasivă fiindcă raportul nu arată cine l-a deschis.)

@@ -4,7 +4,7 @@ Všechna pravidla.
 
 ## Práce na 15 minut
 
-1. **Čtěte 5 minut.** Vyberte krátký text z [přehledu zdrojů](../../SOURCES.md). Zkuste třeba [návod k výpisu bodového hodnocení řidiče](https://obcan.gov.cz/cs/napoveda/clanky-a-navody/vypis-bodoveho-hodnoceni-ridice). Najděte podmínku služby a první krok.
+1. **Čtěte 5 minut.** Vyberte krátký text z [přehledu zdrojů](../../SOURCES.md). Zkuste třeba [návod k výpisu bodového hodnocení řidiče](https://obcan.portal.gov.cz/cs/napoveda/clanky-a-navody/vypis-bodoveho-hodnoceni-ridice). Najděte podmínku služby a první krok.
 2. **Přepisujte 5 minut.** Vyberte odstavec z pracovního návodu, článku nebo zprávy. Přepište ho tak, aby mu rozuměl čtenář bez znalosti tématu.
 3. **Kontrolujte 5 minut.** Projděte seznam níže. Z kořenové složky projektu můžete spustit tento příkaz a zadat cestu ke svému souboru.
 
@@ -20,7 +20,7 @@ Jednou týdně zkuste přepsat stejný odstavec také v [Simple English](../en/)
 
 - [ ] Uvádím, kdo co udělal, kdy a v jakém rozsahu, pokud to zdroj říká.
 - [ ] U čísel a tvrzení, která potřebují zdroj, uvádím, odkud pocházejí.
-- [ ] Důvody a záměry uvádím se zdrojem.
+- [ ] Důvody a záměry uvádím jen tehdy, pokud je uvádí zdroj, a píšu, kdo je vyslovil.
 - [ ] Vynechávám pověsti bez zdroje. Zachovávám možnosti, podmínky, rozsah tvrzení i zápor.
 - [ ] Uvádím čísla a fakta a vybírám neutrální slova.
 - [ ] Používám běžná slova. Odborné termíny vysvětluji při prvním použití.

@@ -34,4 +34,4 @@ Kasuta numbrirühmade vahel tühikut, mis hoiab arvu ühel real (U+00A0). Neljak
 
 1. Aruande pealkiri on „Raja remont“. Aruande järgi remontis vald 2,4 km kõnniteed. Aruande järgi kasvas töö hind 2,4%. Eelarve oli aruande järgi 24 500 €.
 2. Amet sai ühe puuduliku taotluse. Veel kaks taotlust on puudulikud. Kinnitatud taotlusi oli kolm.
-3. Saatsid teate Riin Mõrevile ja protokolli Blacke’ile. Andsid koopia KOV-ile. Lubatud on ka „KOVile“.
+3. Saatsid teate Riin Mõrevile ja protokolli Blacke’ile. Andsid koopia KOV-ile. (Lubatud on ka „KOVile“.)

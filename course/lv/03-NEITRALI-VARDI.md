@@ -35,5 +35,5 @@ Pārrakstiet apgalvojumus ar neitrāliem vārdiem. Izmantojiet doto avotu ziņas
 
 1. Nodaļas vadītāja teica, ka rēķinā bija kļūda.
 2. Pēc paziņojumu reģistra datiem, dome publicēja karti 2025-04-10. Reģistrs rāda, ka dome bija solījusi karti publicēt 2025-01-15.
-3. Darbu pārskatā norādīts, ka iestādīti 300 koku. Pārskatā norādītais mērķis bija iestādīt 500 koku. Saglabājiet ciešamo kārtu, jo pārskats nenosauc darbu veicēju.
-4. Pēc paša uzņēmuma datiem, peļņa 2025. gadā sasniedza 2,1 miljonu eiro. Uzņēmums šo summu raksturoja kā savu peļņas rekordu. Ziņu par rekordu var saglabāt, ja norādāt skaitli un avotu.
+3. Darbu pārskatā norādīts, ka iestādīti 300 koku. Pārskatā norādītais mērķis bija iestādīt 500 koku. (Saglabājiet ciešamo kārtu, jo pārskats nenosauc darbu veicēju.)
+4. Pēc paša uzņēmuma datiem, peļņa 2025. gadā sasniedza 2,1 miljonu eiro. Uzņēmums šo summu raksturoja kā savu peļņas rekordu. (Ziņu par rekordu var saglabāt, ja norādāt skaitli un avotu.)

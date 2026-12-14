@@ -8,7 +8,7 @@ Izostavite glasinu bez izvora. Kad izvor iznosi tvrdnju ili procjenu, navedite k
 
 | Šta kaže izvor | Šta možete napisati |
 |---|---|
-| Služba navodi da bi radovi mogli trajati duže ako kiša potraje. | Prema procjeni službe, radovi mogu trajati duže ako kiša potraje. |
+| Služba navodi da bi radovi mogli trajati duže ako kiša potraje. | Prema navodima službe, radovi bi mogli trajati duže ako kiša potraje. |
 | Ured bilježi rast cijena od oko 8% u gradovima. | Prema podacima ureda, cijene u gradovima porasle su za oko 8%. |
 | Prema zapisniku, radovi kasne na većini lokacija. | Prema zapisniku, radovi kasne na većini lokacija. |
 

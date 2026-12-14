@@ -34,11 +34,11 @@ Faceți aceste propoziții ușor de înțeles. Păstrați sursele și cifrele.
 1. Guvernul a anunțat că va demara programul în 2027. <!-- teklingo-lint ignore -->
 2. Planul dă o țintă pentru reducerea consumului de apă. Obiectivul datează din 2024. Pragul este de 15 %. <!-- teklingo-lint ignore -->
 3. Potrivit raportului primăriei, măsura a dus la o reducere semnificativă a timpului de așteptare, de la 20 la 14 zile. <!-- teklingo-lint ignore -->
-4. Banca centrală a anunțat că a mărit dobânda principală cu 25 de puncte de bază. Explicați unitatea în cuvinte obișnuite. <!-- teklingo-lint ignore -->
+4. Banca centrală a anunțat că a mărit dobânda de politică monetară cu 25 de puncte de bază. Explicați unitatea în cuvinte obișnuite. <!-- teklingo-lint ignore -->
 
 ## Răspunsuri
 
 1. Guvernul a anunțat că va începe programul în 2027.
 2. Potrivit planului, ținta este o scădere de 15 % a consumului de apă. Planul arată că ținta a fost stabilită în 2024.
 3. Potrivit raportului primăriei, măsura a redus timpul de așteptare de la 20 la 14 zile.
-4. Banca centrală a anunțat că a mărit dobânda principală cu 0,25 puncte procentuale. O creștere de la 2 % la 2,25 % ar avea această mărime.
+4. Banca centrală a anunțat că a mărit dobânda de politică monetară cu 0,25 puncte procentuale. O creștere de la 2 % la 2,25 % ar avea această mărime.

@@ -6,7 +6,7 @@ Ova lekcija obuhvata sva pravila.
 
 1. **Čitajte pet minuta.** Nađite kratak tekst na bosanskom u [popisu izvora](../../SOURCES.md).
 2. **Pišite pet minuta.** Prepišite jedan odlomak iz izvještaja, upute ili poruke. Sačuvajte svaki podatak, njegov izvor i granice tvrdnje.
-3. **Provjeravajte pet minuta.** Prođite kroz popis ispod. Zatim pokrenite alat iz glavne mape projekta.
+3. **Provjeravajte pet minuta.** Prođite kroz listu za provjeru ispod. Zatim pokrenite alat iz glavnog foldera projekta.
 
    ```sh
    python3 tools/teklingo_lint.py --lang bs moj-tekst.md
@@ -16,7 +16,7 @@ Ova lekcija obuhvata sva pravila.
 
 4. **Jednom sedmično** napišite isti odlomak prema [pravilima na engleskom](../en/). Uporedite činjenice u dvije verzije.
 
-## Popis za provjeru
+## Lista za provjeru
 
 - [ ] Jasno je ko je šta uradio i kada. Brojke i tvrdnje imaju izvor gdje je potreban.
 - [ ] Razlozi i namjere imaju imenovan izvor. Tvrdnje bez izvora izostavljene su.
@@ -35,7 +35,7 @@ Ova lekcija obuhvata sva pravila.
 
 | Korak | Šta možete uraditi |
 |---|---|
-| 1. Prepoznajte | Označite odstupanja uz pomoć popisa za provjeru. |
+| 1. Prepoznajte | Označite odstupanja uz pomoć liste za provjeru. |
 | 2. Prepišite | Prepišite kratak odlomak i provjerite ga za deset minuta. |
 | 3. Provjerite | Uz svaku tvrdnju u tekstu pokažite odgovarajuće mjesto u izvoru. |
 | 4. Uporedite | Napišite dvije jasne verzije složenog teksta i sačuvajte iste činjenice u obje. |

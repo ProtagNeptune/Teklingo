@@ -28,6 +28,6 @@ Aurkitu ekintzaren egilea esaldian. Agertzen ez bada, bilatu iturrian. Eman egil
 ## Erantzunak
 
 1. Hauteskunde-batzordeak esan zuen zenbaketan akatsak egin zituela.
-2. Lanen txostenaren arabera, zubia 2025-05-20an ireki zuten trafikorako. Egilea zehaztu gabe eman dezakezu gertakaria, txostenak izenik ematen ez duelako.
+2. Lanen txostenaren arabera, zubia 2025-05-20an ireki zuten trafikorako. (Egilea zehaztu gabe eman dezakezu gertakaria, txostenak izenik ematen ez duelako.)
 3. Inprimakia bidali behar duzu.
-4. Oharraren arabera, bi herrialdeek 2024-03-12an sinatu zuten akordioa. Jatorrizko dataren hurrenkera egiaztatu ondoren, bihurtu data ISO formatura.
+4. Oharraren arabera, bi herrialdeek 2024-03-12an sinatu zuten akordioa. (Jatorrizko dataren hurrenkera egiaztatu ondoren, bihurtu data ISO formatura.)

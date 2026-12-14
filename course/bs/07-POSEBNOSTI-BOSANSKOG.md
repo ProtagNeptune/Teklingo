@@ -23,13 +23,13 @@ Uz „pet“ koristite genitiv množine. Padež zavisi od uloge izraza u rečeni
 ## Zadaci
 
 1. Ured je primio dva prijave i pet zahtjev. <!-- teklingo-lint ignore -->
-2. Provjera je označena kao „završen“. <!-- teklingo-lint ignore -->
+2. U izvještaju piše da je provjera završen. <!-- teklingo-lint ignore -->
 3. Pakovanje teži 2.4kg. Prema izvještaju, otpad čini 2,4 % sadržaja. <!-- teklingo-lint ignore -->
 4. U izvještaju je oznaka " u toku ". Prema izvještaju, služba je pregledala 45 000 stranica u 2025. godini. <!-- teklingo-lint ignore -->
 
 ## Odgovori
 
 1. Ured je primio dvije prijave i pet zahtjeva.
-2. Provjera je označena kao „završena“.
+2. U izvještaju piše da je provjera završena.
 3. Pakovanje teži 2,4 kg. Prema izvještaju, otpad čini 2,4% sadržaja.
 4. U izvještaju je oznaka „u toku“. Prema izvještaju, služba je pregledala 45.000 stranica u 2025. godini.

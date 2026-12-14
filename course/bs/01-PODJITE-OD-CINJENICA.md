@@ -30,4 +30,4 @@ Prepišite svaku rečenicu. Kad dodate izmišljeni broj ili izvor, tako ga ozna�
 
 1. Prema izvještaju službe, ambulanta je otvorena 2025-08-15. Planirani datum otvaranja bio je 2025-05-15. (Izvor i datumi su izmišljeni.)
 2. Prema podacima trgovaca, prodaja bicikala je pala za 12% u 2025. godini. (Izvor i broj su izmišljeni.)
-3. Uprava je saopćila da poslovnica od 2025-04-01 radi do 16 sati. U istom saopćenju piše da je dotad radila do 18 sati. (Saopćenje, datum i sati su izmišljeni.) Razlog iz zadatka izostavite jer ga izvor ne navodi.
+3. Uprava je saopćila da poslovnica od 2025-04-01 radi do 16 sati. U istom saopćenju piše da je dotad radila do 18 sati. (Saopćenje, datum i sati su izmišljeni. Razlog iz zadatka izostavite jer ga izvor ne navodi.)

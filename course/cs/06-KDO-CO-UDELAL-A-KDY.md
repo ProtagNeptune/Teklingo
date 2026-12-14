@@ -23,7 +23,7 @@ Minulý čas říká, že děj patří do minulosti. Slovesný vid pomáhá urč
 
 ## Jak oslovit čtenáře
 
-Ve veřejném návodu pište přímo člověku, který ho čte. „Pošlete nám potvrzení“ říká, co má čtenář udělat. Zájmeno „vy“ můžete vynechat. V návodu pište „vy“, „vám“ a „váš“ uprostřed věty s malým písmenem. V osobním dopise adresátovi mají tyto tvary velké počáteční písmeno.
+Ve veřejném návodu pište přímo člověku, který ho čte. „Pošlete nám potvrzení“ říká, co má čtenář udělat. Zájmeno „vy“ můžete vynechat. V návodu pište „vy“, „vám“ a „váš“ uprostřed věty s malým písmenem. V dopise adresátovi mají tyto tvary velké počáteční písmeno.
 
 ## Jak zapsat datum
 
@@ -44,7 +44,7 @@ Najděte ve větě, kdo jednal. Pokud tato informace chybí, podívejte se, zda 
 
 1. Podle zápisu volební komise zapsala při sčítání chybnou hodnotu.
 2. Podle výkazu opravář opravoval čerpadlo celé dopoledne.
-3. Musíte poslat formulář. Tvar „musíte“ vyjadřuje povinnost.
-4. Podle zprávy byla lávka otevřena 2025-04-07. Trpný rod ponechte, protože zdroj neuvádí, kdo lávku otevřel.
+3. Musíte poslat formulář. (Tvar „musíte“ vyjadřuje povinnost.)
+4. Podle zprávy byla lávka otevřena 2025-04-07. (Trpný rod ponechte, protože zdroj neuvádí, kdo lávku otevřel.)
 
 [Předchozí lekce](05-KRATKE-VETY.md) · [Přehled lekcí](README.md) · [Další lekce](07-JEN-V-CESTINE.md)

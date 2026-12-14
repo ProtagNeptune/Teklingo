@@ -32,8 +32,8 @@ Ja atstāstāt tabulas saturu, lociet vārdus atbilstoši teikumam. Ja citējat 
 | Gadu un kodu ciparus raksta kopā | 2025. gadā, kods 06420 |
 | Saistītā atstarpe pirms mērvienības vai procentu zīmes | 2,4 km un 1,9 % |
 | Punkts aiz kārtas skaitļa | 3. tabulā un 1.2. iedaļā |
-| Garumzīmes un mīkstinājuma zīmes arī lielajos burtos | Ā, Ē, Ī, Ū, Ģ, Ķ, Ļ, Ņ |
-| Apostrofs paliek avota citātā, ja tas tur ir | Piezīmē ir vārdi “Uz etiķetes rakstīts l’eau”. |
+| Garumzīmes un citas diakritiskās zīmes arī lielajos burtos | Ā, Č, Ē, Ģ, Ī, Ķ, Ļ, Ņ, Š, Ū, Ž |
+| Apostrofs paliek personvārdā un avota citātā | Vārdā O’Rins un citātā “l’eau” apostrofs paliek. |
 
 Saistīto atstarpi (U+00A0) lietojiet, lai skaitļa daļas, mērvienība un procentu zīme paliktu vienā rindā. Arī zemās atvērējpēdiņas lieto latviešu valodā. Vienā tekstā izvēlieties vienu pēdiņu veidu.
 
@@ -45,6 +45,6 @@ Saistīto atstarpi (U+00A0) lietojiet, lai skaitļa daļas, mērvienība un proc
 
 ## Atbildes
 
-1. Kāds ir rezultāts? Pārskatā rakstīts, ka dome pabeidza pārbaudi. Piedāvātais pārbaudes statuss ir “Pabeigta”. Pārskatā norādīts 1,9 % kāpums. Tajā norādīti 12 500 pārbaudīti ieraksti.
+1. Kāds ir rezultāts? Pārskatā rakstīts, ka dome pabeidza pārbaudi. Piedāvātais pārbaudes statuss ir “Pabeigta”. Pārskatā norādīts 1,9 % kāpums un 12 500 pārbaudītu ierakstu.
 2. Divas pabeigtas pārbaudes. Ziņas par pabeigtām pārbaudēm. Trešajam iesniegumam ir statuss “Izskatīšanā”.
 3. Saskaņā ar pārvaldes ziņojumu garums ir 2,4 km. Garums dots 3. tabulā.

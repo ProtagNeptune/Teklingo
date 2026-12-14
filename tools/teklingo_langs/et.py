@@ -54,7 +54,7 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "kirjuta vahemik sõnadega, näiteks „2020. aastast 2024. aastani“"
 ITALIC_NOTE = " (kaldkirjas sõnastus võib olla pealkiri)"
-SENTENCE_MESSAGE = "{count} sõna: jaga lause kaheks, kui täpsus seda lubab"  # rule 13
+SENTENCE_MESSAGE = "{count} sõna: jaga lause lühemateks lauseteks, kui täpsus seda lubab"  # rule 13
 SUMMARY_MESSAGE = "Vead: {errors}. Hoiatused: {warnings}. Loendus ei ole otsus."
 
 TYPOGRAPHY = {

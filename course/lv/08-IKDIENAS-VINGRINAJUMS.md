@@ -19,7 +19,7 @@ Visi noteikumi.
 ## Pārbaudes saraksts
 
 - [ ] Norādīju, kas ko darīja, kad un cik. Norādīju avotu pārbaudāmajiem apgalvojumiem un skaitļiem.
-- [ ] Motīvu vai nodomu minēju, ja avots to norāda. Nosaucu, kas to izteica.
+- [ ] Motīvu vai nodomu minēju tikai tad, ja avots to norāda. Nosaucu, kas to izteica.
 - [ ] Katru apgalvojumu var pārbaudīt avotā vai saistīt ar cilvēku vai iestādi, kas to izteica.
 - [ ] Saglabāju avota nosacījumus, nenoteiktību, noliegumu un precizējumus.
 - [ ] Lietoju neitrālus vārdus un vērtējuma vietā norādīju faktu vai skaitli.

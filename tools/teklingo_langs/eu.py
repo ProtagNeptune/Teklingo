@@ -49,7 +49,7 @@ WORDS = [
     ),
 ]
 
-ABBREVIATIONS = r"[aA]dib\.|[eE]tab\.|[eE]\.\s*[aA]\."
+ABBREVIATIONS = r"[aA]dib\.|[hH]\.\s*[dD]\.|[eE]tab\.|[eE]\.\s*[aA]\."
 
 MONTHS = "urtarril|otsail|martxo|apiril|maiatz|ekain|uztail|abuztu|irail|urri|azaro|abendu"
 DATE_ENDING = r"(?:[a-z]+)?\b"
@@ -68,7 +68,7 @@ MESSAGES = (
 RANGE_MESSAGE = "begiratu tartea hitzez argiago geratzen den. Adibidez, «2020tik 2024ra»"
 ITALIC_NOTE = " (letra etzanez. Izenburua bada, utzi bere horretan)"
 SENTENCE_MESSAGE = "{count} hitz. Banatu esaldia, zehaztasunak bestela eskatzen ez badu"  # rule 13
-SUMMARY_MESSAGE = "Akatsak: {errors}. Oharrak: {warnings}. Zenbaketa bat ez da epaia."
+SUMMARY_MESSAGE = "Akatsak: {errors}. Abisuak: {warnings}. Zenbaketa bat ez da epaia."
 
 PERCENT_PLACEMENT = "testu arruntean, jarri % aurretik zuriune banaezinarekin (% 32)"
 PERCENT_SPACE = "jarri zuriune banaezina % ikurraren ondoren (% 32)"

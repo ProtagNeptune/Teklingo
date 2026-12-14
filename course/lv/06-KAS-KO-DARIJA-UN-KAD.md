@@ -19,7 +19,7 @@ Pilnam datumam lietojiet ISO formātu. Vispirms rakstiet gadu, tad divus ciparus
 
 ## Kā uzrunāt lasītāju
 
-Plašai auditorijai lietojiet pieklājīgo “jūs”. Piemēram, “Lai pieteiktos, jums vajag kontu”. Darbības vārds norādē var izteikt uzrunu viens pats. Piemēram, “Aizpildiet veidlapu”. Vēstulē konkrētam cilvēkam lietojiet “Jūs”. Auditorijai, ar kuru jau sazināties uz “tu”, saglabājiet ierasto uzrunu.
+Plašai auditorijai lietojiet pieklājīgo “jūs”. Piemēram, “Lai pieteiktos, jums vajag kontu”. Darbības vārds norādē var izteikt uzrunu viens pats. Piemēram, “Aizpildiet veidlapu”. Vēstulē konkrētam cilvēkam lietojiet “Jūs”. Auditorijai, ar kuru jau esat uz “tu”, saglabājiet ierasto uzrunu.
 
 ## Pārdomām
 
@@ -35,6 +35,6 @@ Atrodiet teikumā darītāju. Ja darītāja trūkst, pārbaudiet, vai to nosauc 
 ## Atbildes
 
 1. Vēlēšanu komisija ziņoja, ka tā pieļāva kļūdas balsu skaitīšanā.
-2. Saskaņā ar darbu pārskatu gājēju tilts tika atvērts 2025-05-20. Saglabājiet ciešamo kārtu, jo pārskats darītāju nenosauc.
+2. Saskaņā ar darbu pārskatu gājēju tilts tika atvērts 2025-05-20. (Saglabājiet ciešamo kārtu, jo pārskats darītāju nenosauc.)
 3. Lai saņemtu atbildi, norādiet savu adresi.
-4. Abas pašvaldības paziņoja, ka parakstīja līgumu 2024-03-12. Ja nav skaidrs, kā avots raksta datumus, pārbaudiet datumu pirms pārrakstīšanas.
+4. Abas pašvaldības paziņoja, ka parakstīja līgumu 2024-03-12. (Ja nav skaidrs, kā avots raksta datumus, pārbaudiet datumu pirms pārrakstīšanas.)

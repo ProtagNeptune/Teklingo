@@ -40,7 +40,7 @@ Labojiet katru teikumu pēc norādītā avota. Ja avota nav, izlemiet, ko darīt
 2. Runā, ka uzņēmuma vadītāja slēpa zaudējumus. <!-- teklingo-lint ignore -->
 3. Tagad visi bērni iet skolā. Aptauja rāda, ka 2024. gadā skolā gāja 96 % bērnu no 7 līdz 12 gadiem. <!-- teklingo-lint ignore -->
 4. Lēmums esot pretrunā ar likumu. Tiesa paziņoja, ka ir saņēmusi lūgumu pārbaudīt lēmumu. <!-- teklingo-lint ignore -->
-5. Pasažieru skaits auga visos maršrutos. Uzņēmuma uzskaite rāda, ka skaits auga 9 no 13 maršrutiem. <!-- teklingo-lint ignore -->
+5. Pasažieru skaits auga visos maršrutos. Uzņēmuma uzskaite rāda, ka skaits auga deviņos no 13 maršrutiem. <!-- teklingo-lint ignore -->
 6. Dome nesasniedza nevienu mērķi. Pārskats rāda, ka no pieciem mērķiem dome sasniedza divus. <!-- teklingo-lint ignore -->
 
 ## Atbildes
@@ -48,6 +48,6 @@ Labojiet katru teikumu pēc norādītā avota. Ja avota nav, izlemiet, ko darīt
 1. Uzņēmums ziņoja, ka ražotne apturēja divas no trim ražošanas līnijām.
 2. Izlaidiet apgalvojumu. Ja atrodat avotu, nosauciet to un rakstiet to, ko tas ļauj secināt.
 3. Pēc aptaujas datiem, 2024. gadā skolā gāja 96 % bērnu no 7 līdz 12 gadiem.
-4. Tiesa paziņoja, ka ir saņēmusi lūgumu pārbaudīt lēmumu. Par pārbaudes rezultātu rakstiet, kad avots to norāda.
-5. Pēc uzņēmuma uzskaites datiem, pasažieru skaits auga 9 no 13 maršrutiem.
+4. Tiesa paziņoja, ka ir saņēmusi lūgumu pārbaudīt lēmumu. (Par pārbaudes rezultātu rakstiet, kad avots to norāda.)
+5. Pēc uzņēmuma uzskaites datiem, pasažieru skaits auga deviņos no 13 maršrutiem.
 6. Pārskats rāda, ka dome sasniedza divus no pieciem mērķiem.

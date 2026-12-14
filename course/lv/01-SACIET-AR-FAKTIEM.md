@@ -43,5 +43,5 @@ Pārrakstiet apgalvojumus, izmantojot dotos avotus.
 
 1. Pēc darbu pārskata datiem, sporta zāli pabeidza 2025-05-01. Pārskatā norādītais plānotais datums bija 2025-03-01.
 2. Pēc uzņēmuma uzskaites datiem, ūdens patēriņš 2025. gadā bija par 8 % mazāks nekā 2024. gadā.
-3. Uzņēmums paziņoja, ka slēdza divas darbnīcas. Motīvu izlaidiet, jo paziņojumā tā nav.
+3. Uzņēmums paziņoja, ka slēdza divas darbnīcas. (Motīvu izlaidiet, jo paziņojumā tā nav.)
 4. Pēc domes pārskata datiem, 2025. gadā dome skolu remontam iztērēja 120 000 eiro.

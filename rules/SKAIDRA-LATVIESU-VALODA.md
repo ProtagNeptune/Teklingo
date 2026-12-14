@@ -12,14 +12,14 @@ Piemēru notikumi, personvārdi, avoti, datumi un skaitļi ir izdomāti. 12. not
 
 1. **Norādiet faktu un avotu.** Rakstiet, kas ko darīja un kad. Norādiet avotu katram skaitlim un katram apgalvojumam, kas jāpārbauda. Ja ir pieejami vienīgi paša uzņēmuma dati, pasakiet to. Varat rakstīt “pēc paša uzņēmuma datiem”.
 2. **Dodiet skaitli, nevis vērtējumu.** Pēc gada pārskata datiem, izdevumi sasniedza 1,9 miljonus eiro. Mērķis bija 2 miljoni eiro. Abi skaitļi palīdz novērtēt rezultātu. Teikums “Izdevumi krietni atpalika no mērķa” dod vērtējumu skaitļu vietā.
-3. **Norādiet motīvu vai nodomu, ja to norāda avots.** Pasakiet, kas to minēja. Piemēram, “Ministre teica, ka darbu kavēja naudas trūkums”.
+3. **Norādiet motīvu vai nodomu tikai tad, ja to norāda avots.** Pasakiet, kas to minēja. Piemēram, “Ministre teica, ka darbu kavēja naudas trūkums”.
 4. **Pārbaudiet, ko avots apstiprina.** Vārdi “it kā” un “runā, ka” var likt lasītājam pieņemt baumas par faktu. Norādiet apgalvojuma avotu vai izlaidiet apgalvojumu. Atstāstījuma izteiksme, piemēram, “esot saņēmis”, viena pati avotu nenosauc. Ja avots min iespēju vai nosacījumu, saglabājiet to. Piemēram, “Ziņojumā norādīts, ka izmaksas var pieaugt”.
 5. **Saglabājiet avota precizējumus.** Tādi vārdi kā “aptuveni”, “vismaz”, “2025. gadā” un “dažos novados” nosaka apgalvojuma robežas. Saglabājiet tos arī garākā teikumā.
 
 ## Vārdi
 
 6. **Lietojiet neitrālus darbības vārdus.** Rakstiet “teica”, “norādīja” vai “paziņoja”. Izvairieties no “apgalvoja”, “atzinās” un “dižojās”, ja tie pievieno vērtējumu. Varat rakstīt “nesasniedza mērķi” un “mainīja nostāju”.
-7. **Atstājiet vērtējumu lasītājam.** Tādi vārdi kā “skandāls”, “apkaunojošs” un “beidzot” pauž vērtējumu. Pārbaudiet arī “tikai”, ja tas vērtē skaitli, un “par spīti”, ja tas piedēvē sliktu nodomu. Miniet rekordu, ja avots skaitli sauc par rekordu. Dodiet skaitli un avotu.
+7. **Atstājiet vērtējumu lasītājam.** Tādi vārdi kā “skandāls”, “apkaunojošs” un “beidzot” pauž vērtējumu. Pārbaudiet arī “tikai”, ja tas vērtē skaitli, un “par spīti”, ja tas piedēvē sliktu nodomu. Miniet rekordu tikai tad, ja avots skaitli sauc par rekordu. Dodiet skaitli un avotu.
 8. **Lietojiet ikdienas vārdus.** Aizstājiet “ar mērķi” ar “lai” un “gadījumā, ja” ar “ja”, ja nozīme saglabājas. Vārdu savienojumu “veikt mērījumus” var aizstāt ar “mērīt”. Izlaidiet ievadfrāzes, kas neko nepaskaidro, piemēram, “jāatzīmē, ka”.
 9. **Paskaidrojiet terminu pirmajā lietojumā.** Īsu skaidrojumu var likt iekavās. Piemēram, “nokrišņi (lietus, sniegs vai cita veida ūdens, kas krīt no atmosfēras)”. Plaši zināmus nosaukumus var atstāt bez skaidrojuma.
 10. **Vienai lietai lietojiet vienu vārdu.** Ja sākat ar “mērķis”, sauciet to par mērķi visā tekstā. Vārds “uzdevums” var lasītājam likt domāt par citu lietu.
@@ -29,7 +29,7 @@ Piemēru notikumi, personvārdi, avoti, datumi un skaitļi ir izdomāti. 12. not
 ## Teikumi
 
 13. **Viens fakts vienā teikumā.** Rakstiet līdz 25 vārdiem teikumā. Ja varat, rakstiet īsāk. Ja, atdalot precizējumu, mainās doma, saglabājiet garāku teikumu (5. noteikums).
-14. **Nosauciet darītāju un lietojiet darāmo kārtu.** Piemēram, “Dome pieņēma saistošos noteikumus 2025-03-12”. Lietojiet ciešamo kārtu, ja avots darītāju nenosauc.
+14. **Nosauciet darītāju un lietojiet darāmo kārtu.** Piemēram, “Dome pieņēma saistošos noteikumus 2025-03-12”. Lietojiet ciešamo kārtu tikai tad, ja avots darītāju nenosauc.
 15. **Izvēlieties laiku pēc nozīmes.** Pabeigtam notikumam ar zināmu laiku parasti lietojiet vienkāršo pagātni. Piemēram, “Dome pieņēma plānu 2025-03-12”. Pašreizējam stāvoklim lietojiet tagadni. Piemēram, “Plāns ir spēkā”. Saglabājiet salikto laiku, ja avotā svarīgs ir rezultāts tagad vai darbību secība. Nākotnes darbībai saglabājiet nākotni.
 16. **Izvērsiet saīsinājumus un sadaliet teikumus.** Izvairieties no semikola un domuzīmes teikuma daļu atdalīšanai. Intervālu rakstiet ar “no” un “līdz”. Rakstiet vārdus pilnā formā, piemēram, “piemēram”, “tas ir”, “un citi” un “un tamlīdzīgi”. Šajā izdevumā izvairieties no `piem.`, `t. i.`, `u. c.`, `u. tml.` un `utt.`.
 17. **Uzrunājiet lasītāju tieši.** Plašai auditorijai lietojiet pieklājīgo “jūs”, piemēram, “Lai pieteiktos, jums vajag bezmaksas kontu”. Norādē vietniekvārdu var izlaist. Piemēram, “Iesniedziet veidlapu”. Vēstulē konkrētam cilvēkam lietojiet “Jūs”. “Tu” der, ja saziņā ar šo auditoriju tā jau ir ierasts. Vienā tekstā saglabājiet izvēlēto uzrunu.
