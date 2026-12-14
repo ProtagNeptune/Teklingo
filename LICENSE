@@ -19,18 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-
-The files in third_party/simple-english/ come from AminBlg/SimpleEnglish and
-are under its own MIT licence (third_party/simple-english/LICENSE):
-
-  Copyright (c) 2026 AminBlg
-
-The files in third_party/simple-french/ come from quantumsheep/simple-french
-and are under its own MIT licence (third_party/simple-french/LICENSE):
-
-  Copyright (c) 2026 AminBlg
-  Copyright (c) 2026 Nathanael Demacon
-
-See THIRD-PARTY.md for the exact source of each file.
