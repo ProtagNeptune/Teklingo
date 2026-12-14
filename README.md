@@ -19,6 +19,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 | Language | Style | Variety and main source | Rules | Course | README |
 |---|---|---|---|---|---|
 | Basque | Euskara Argia | Standard Basque (euskara batua), based on the Basque Institute of Public Administration’s advice on clear language | [rules](rules/EUSKARA-ARGIA.md) | [course](course/eu/) | [README](README.eu.md) |
+| Bosnian | Jasan bosanski | Standard Bosnian (Bosnia and Herzegovina) in Latin script, based on Halilović’s *Pravopis bosanskoga jezika* | [rules](rules/JASAN-BOSANSKI.md) | [course](course/bs/) | [README](README.bs.md) |
 | Breton | Brezhoneg Sklaer | Breton in Peurunvan spelling, based on the Gwalarn spelling guide and the Office public de la langue bretonne | [rules](rules/BREZHONEG-SKLAER.md) | [course](course/br/) | [README](README.br.md) |
 | Bulgarian | Ясен български | Standard Bulgarian in Cyrillic, based on the Ministry of Education’s spelling and punctuation guide (BERON) | [rules](rules/YASEN-BALGARSKI.md) | [course](course/bg/) | [README](README.bg.md) |
 | Catalan | Català Planer | Standard Catalan (IEC), based on the Generalitat de Catalunya’s guide to clear communication | [rules](rules/CATALA-PLANER.md) | [course](course/ca/) | [README](README.ca.md) |
