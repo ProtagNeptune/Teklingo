@@ -46,7 +46,7 @@ DATES = [
 
 MESSAGES = (
     "lakait ur pik e-lec’h ar pik-skej",
-    "implijit ur pik pe ur ger e-lec’h an tired",
+    "implijit ur pik pe ur ger e-lec’h ar varrennig",
     "skrivit an droienn en he fezh",
     "implijit ar stumm YYYY-MM-DD evit un deiziad klok",
 )

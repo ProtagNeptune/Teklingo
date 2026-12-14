@@ -25,11 +25,11 @@ Tennit ar varnadenn ha mirit ar fed.
 1. Ar rener a anzavas e oa ur fazi er gont. <!-- teklingo-lint ignore -->
 2. A-benn ar fin e voe embannet ar roll. (Hervez an danevell, embannet e voe d’an 2025-04-10. Raktreset e oa bezañ embannet d’an 2025-03-15.) <!-- teklingo-lint ignore -->
 3. Ur skandal eo. Ne voe kempennet nemet 60 ti. (Hervez an danevell e voe kempennet 60 ti. Ar pal a oa kempenn 80 ti.) <!-- teklingo-lint ignore -->
-4. En em veuliñ a reas ar rener gant e sifr nevez. (An embregerezh a lavaras e werzhas 8 000 marc’h-houarn e 2025. Hennezh a oa he sifr uhelañ abaoe he digoradur.) <!-- teklingo-lint ignore -->
+4. En em veuliñ a reas ar rener gant e sifr nevez. (An embregerezh a lavaras e werzhas 8 000 marc’h-houarn e 2025. E sifr uhelañ e oa abaoe e zigoradur.) <!-- teklingo-lint ignore -->
 
 ## Respontoù
 
 1. Ar rener a lavaras e oa ur fazi er gont.
 2. Hervez an danevell e voe embannet ar roll d’an 2025-04-10. Raktreset e oa bezañ embannet d’an 2025-03-15.
 3. Hervez an danevell e voe kempennet 60 ti. Ar pal a oa kempenn 80 ti.
-4. An embregerezh a lavaras e werzhas 8 000 marc’h-houarn e 2025. Hervezi e oa an niver uhelañ abaoe he digoradur.
+4. An embregerezh a lavaras e werzhas 8 000 marc’h-houarn e 2025. Hervez an embregerezh e oa an niver uhelañ abaoe e zigoradur.

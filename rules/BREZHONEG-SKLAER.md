@@ -31,7 +31,7 @@ Savet eo bet fedoù, sifroù, deiziadoù ha mammennoù ar skouerioù evit ar c�
 13. **Ur fed dre frazenn.** Skrivit 25 ger d’ar muiañ e pep frazenn. Skrivit nebeutoc’h ma c’hallit. Gallout a rit tremen 25 ger ma cheñch ar ster pa lakait ur munud en ur frazenn all (reolenn 5).
 14. **Menegit piv a reas an ober.** Implijit an doare ober. Skrivit «Kuzul ar gumun a sinas an emglev». Implijit an doare gouzañv ma ne lavar ket ar vammenn piv a reas an ober.
 15. **Dibabit amzer ar verb hervez ar fed.** Implijit an tremened eeun evit un darvoud echu a lakait en amzer dremenet. Skrivit «Kuzul ar gumun a sinas an emglev d’an 2025-03-12». Implijit an amzer-vremañ evit ar pezh zo gwir bremañ. Skrivit «An emglev a dalvez evit an div gumun». Mirit un amzer all ma’z eus ezhomm anezhi evit mirout ar ster. Mirit an tremened kevrennek pa verk liamm an ober gant ar mare-mañ.
-16. **Grit gant sinoù eeun ha gerioù klok.** Lezit ar pik-skej hag an tiredoù a zisparti rannoù ur frazenn a-gostez. Skrivit un eil frazenn pe implijit «da skouer» ha «da lavaret eo». Skrivit «hag all» e-lec’h `h.a.`. Roit ar roll klok pa ro ar vammenn anezhañ.
+16. **Grit gant sinoù eeun ha gerioù klok.** Lezit ar pik-skej hag ar barrennigoù a zisparti rannoù ur frazenn a-gostez. Skrivit un eil frazenn pe implijit «da skouer» ha «da lavaret eo». Skrivit «hag all» e-lec’h `h.a.`. Roit ar roll klok pa ro ar vammenn anezhañ.
 17. **Komzit ouzh al lenner gant «c’hwi».** Implijit stummoù an eil gour liester er c’hemennadennoù d’al lenner. Skrivit «Kasit ho koulenn» pe «Ezhomm hoc’h eus eus ur gont». Gallout a rit ober hep skrivañ «c’hwi» pa ziskouez ar verb piv a rank ober.
 18. **Skrivit an deiziadoù klok er stumm ISO.** Implijit ar stumm `YYYY-MM-DD`. Da skouer, 2026-12-12.
 

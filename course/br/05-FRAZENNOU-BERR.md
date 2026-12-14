@@ -11,7 +11,7 @@ Skrivit 25 ger d’ar muiañ e pep frazenn. Gallout a rit skrivañ un eil frazen
 1. Kavout a rit pep fed en ur glask ar verboù.
 2. Skrivit ur frazenn evit pep fed.
 3. Lakait ar fedoù en urzh an amzer pe lakait ar fed pouezusañ da gentañ.
-4. Erlec’hiit ar pik-skej pe an tired gant ur pik. Implijit «rak» pe «met» ma sikour ar ger da gompren al liamm.
+4. Erlec’hiit ar pik-skej pe ar varrennig gant ur pik. Implijit «rak» pe «met» ma sikour ar ger da gompren al liamm.
 
 ## Skouer
 
