@@ -17,9 +17,9 @@ Ma dh’atharraicheas a’ chiall nuair a sgaras sibh dà phàirt, cumaibh còmh
 
 ## Eisimpleir
 
-> Roimhe. A rèir aithisg na comhairle, dh’fhosgail a’ chomhairle an leabharlann ann an 2025, dà bhliadhna an dèidh a’ chinn-latha a bha san amharc; chosg i £6 millean air ged a bha £4 millean san amharc. <!-- teklingo-lint ignore -->
+> Roimhe. A rèir aithisg na comhairle, dh’fhosgail a’ chomhairle an leabharlann ann an 2025, dà bhliadhna an dèidh a’ chinn-latha a bha san amharc; chosg i £6 millean oirre ged a bha £4 millean san amharc. <!-- teklingo-lint ignore -->
 >
-> Às dèidh. A rèir aithisg na comhairle, dh’fhosgail a’ chomhairle an leabharlann ann an 2025. Tha an aithisg ag innse gun do dh’fhosgail i e dà bhliadhna an dèidh a’ chinn-latha a bha san amharc. A rèir na h-aithisg, chosg a’ chomhairle £6 millean air. Bha cosgais de £4 millean san amharc, a rèir na h-aithisg.
+> Às dèidh. A rèir aithisg na comhairle, dh’fhosgail a’ chomhairle an leabharlann ann an 2025. Tha an aithisg ag innse gun do dh’fhosgail a’ chomhairle i dà bhliadhna an dèidh a’ chinn-latha a bha san amharc. A rèir na h-aithisg, chosg a’ chomhairle £6 millean oirre. Bha cosgais de £4 millean san amharc, a rèir na h-aithisg.
 
 ## Feuchaibh fhèin
 

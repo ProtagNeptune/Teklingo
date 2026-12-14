@@ -44,10 +44,10 @@ Il-fatti, iċ-ċifri, id-dati u s-sorsi fl-eżempji huma vvintati. L-ismijiet fi
 
     - Ikteb l-artiklu magħqud b’sing, bħal “l-uffiċċju” u “il-bieb”. Sib il-forma li taqbel mal-bidu tal-kelma u ma’ dak li jiġi qabilha. Qabbel “rajt it-triq” ma’ “sibna t-triq”. Xi prepożizzjonijiet jingħaqdu mal-artiklu, bħal f’“fil-bieb” u “fit-triq”.
     - Uża l-apostrofu mgħawweġ f’“ta’”, “f’kamra” u “m’għandux”. Żomm l-ittri ċ, ġ, għ, ħ u ż, anki meta tikteb b’ittri kbar.
-    - Għal kliem mill-Ingliż, agħżel kelma Maltija magħrufa jekk twassal l-istess tifsira. Ikteb bil-Malti l-kliem li daħal fil-grammatika Maltija, bħal “ipparkja”. Żomm il-kitba Ingliża għal kliem kompost li għadu ma daħalx fil-grammatika Maltija, bħal “windscreen”. Fejn il-Kunsill jaċċetta żewġ forom, bħal “skrin” u “screen”, agħżel waħda u żommha.
+    - Għal kliem mill-Ingliż, agħżel kelma Maltija magħrufa jekk twassal l-istess tifsira. Ikteb bil-Malti l-kliem li daħal fil-grammatika Maltija, bħal “ipparkja”. Żomm il-kitba Ingliża għal kliem kompost minn żewġ kelmiet jew aktar, bħal “windscreen”. Fejn il-Kunsill jaċċetta żewġ forom, bħal “skrin” u “screen”, agħżel waħda u żommha.
     - Uża virgoletti doppji mgħawġin għall-kwotazzjoni u singli għal kwotazzjoni fiha. Ħalli l-virgoletti jmissu mal-kliem. Żomm il-punteġġatura tal-kwotazzjoni fil-virgoletti. Agħlaq mistoqsija diretta b’`?` u esklamazzjoni b’`!`. Tħallix spazju qabel dawn is-sinjali.
-    - Uża punt deċimali bħal f’1.9. Aqsam il-kwantitajiet minn erba’ ċifri fi gruppi ta’ tlieta. Uża spazju li ma jinqatax fit-tmiem tal-linja, bħal f’5 000 u 40 000. Żomm magħqudin iċ-ċifri tas-snin u tan-numri li jidentifikaw xi ħaġa, bħal fis-sena 2024 u l-kodiċi 5000.
-    - Uża spazju li ma jinqatax qabel %, bħal f’1.9 %. Ħalli spazju bejn iċ-ċifra u l-unità tal-kejl, bħal f’2.5 km.
+    - Uża punt deċimali bħal f’1.9. Aqsam il-kwantitajiet minn erba’ ċifri fi gruppi ta’ tlieta. Uża spazju fiss (spazju li ma jinqatax fit-tmiem tal-linja), bħal f’5 000 u 40 000. Żomm magħqudin iċ-ċifri tas-snin u tan-numri li jidentifikaw xi ħaġa, bħal fis-sena 2024 u l-kodiċi 5000.
+    - Uża spazju fiss qabel %, bħal f’1.9 %. Ħalli spazju bejn iċ-ċifra u l-unità tal-kejl, bħal f’2.5 km.
 
 L-ortografija ssegwi r-regoli tal-Kunsill Nazzjonali tal-Ilsien Malti. It-tipografija ssegwi l-konvenzjonijiet tal-Unjoni Ewropea għall-pubblikazzjonijiet ġenerali bil-Malti. Ara l-[lista tas-sorsi](../SOURCES.md).
 

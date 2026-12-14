@@ -46,8 +46,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "write the range in full, like “frae 2020 tae 2024”"
 ITALIC_NOTE = " (in italics. Leave the words as thay are if it is a title.)"
-SENTENCE_MESSAGE = "{count} words: brak the sentence in twa, unless accuracy needs it"  # rule 13
-SUMMARY_MESSAGE = "Errors: {errors}. Warnins: {warnings}. A coont isnae a verdict."
+SENTENCE_MESSAGE = "{count} words: split the sentence, unless accuracy needs it"  # rule 13
+SUMMARY_MESSAGE = "Errors: {errors}. Warnins: {warnings}. A count isnae a verdict."
 
 REFERENCE = r"chapter|code|figure|lesson|line|page|pairt|point|rule|section|table|version"
 UNITS = r"km|cm|mm|kg|mg|ml|kWh"
@@ -104,8 +104,8 @@ SELF_TESTS = {
         "The chair said “I supposedly admittit that it wis a scandal; etc.”",
         "The board wrote “It supposedly\nfailed at lang last; etc.” The report is ready.",
         "The report says the path micht shut if the burn rises. The cost could rise by aboot 2.5%.",
-        "The path is 2.4 km lang. The bag weighs 1.8 kg. The log shows 1.5 litres.",
-        "The meter shows 1,740.5 kWh. The ticket log counts 5,200 visits an gies a total o £15,600.",
+        "The path is 2.4 km lang. The bag weighs 1.8 kg. The log shaws 1.5 litres.",
+        "The meter shaws 1,740.5 kWh. The ticket log counts 5,200 visits an gies a total o £15,600.",
         "In 2025 the cooncil opened the gate. The log gies the date as 2025-02-11.",
         "See section 3.2, table 2.1, figure 1400 an code 5000.",
         "Ye’ll find the warden’s map at the café. Thae hooses are aw open. Bring yer copy wi ye.",

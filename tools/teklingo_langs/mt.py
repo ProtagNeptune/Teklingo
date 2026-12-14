@@ -49,7 +49,7 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "ikteb il-medda bil-kliem, bħal “mill-2020 sal-2024”"
 ITALIC_NOTE = " (jekk dan hu titlu, żommu kif ġie ppubblikat)"
-SENTENCE_MESSAGE = "{count} kelma: aqsam is-sentenza, sakemm il-preċiżjoni ma titlobx mod ieħor"  # rule 13
+SENTENCE_MESSAGE = "Għadd ta’ kliem: {count}. Aqsam is-sentenza, sakemm il-preċiżjoni ma titlobx mod ieħor"  # rule 13
 SUMMARY_MESSAGE = "Żbalji: {errors}. Twissijiet: {warnings}. Għadd mhuwiex verdett."
 
 SYMBOL = r"km/h|km|cm|mm|m|kg|mg|g|ha|ml|l|°C"
@@ -57,7 +57,7 @@ UNIT_WORD = (r"kilometr[ui]|metr[ui]|kilogramm[ai]|litr[ui]|tunnellat[ai]|"
              r"ewro|miljun[i]?|biljun[i]?|fil-mija|punti? perċentwali")
 QUANTITY_WORD = r"djar|dar|post(?:ijiet)?|persun[ai]|talb(?:a|iet)|proġett(?:i)?|tunnellat[ai]"
 REFERENCE = r"taqsima|sezzjoni|kapitolu|artikolu|tabella|paragrafu|regola|lezzjoni|figura|paġna|kodiċi|verżjoni|sena|numru|nru\.?"
-GROUP_MESSAGE = "ifred il-gruppi ta’ tliet ċifri bi spazju li ma jinqatax (5 000)"
+GROUP_MESSAGE = "ifred il-gruppi ta’ tliet ċifri bi spazju fiss (5 000)"
 DECIMAL_MESSAGE = "jekk dan hu deċimali, uża punt (1.9). Għall-eluf uża spazju (5 000)"
 TYPOGRAPHY = {
     "quotes": "“”",
@@ -66,7 +66,7 @@ TYPOGRAPHY = {
     "decimal_point": True,
     "decimal_message": DECIMAL_MESSAGE,
     "group_message": GROUP_MESSAGE,
-    "percent_message": "uża spazju li ma jinqatax qabel is-sinjal % (1.9 %)",
+    "percent_message": "uża spazju fiss qabel is-sinjal % (1.9 %)",
     "reference": REFERENCE,
     "quantity": UNIT_WORD,
     "spelling": [
@@ -92,7 +92,7 @@ ATTACHED_UNIT = re.compile(
     r"(?<![\w.,/:-])\d+(?:[.,]\d+)*(?:" + SYMBOL + r")(?![\w’'-])"
 )
 # Any straight apostrophe after a letter (ta', f'kamra, jista'), and before "il" ('il ġewwa).
-STRAIGHT_APOSTROPHE = re.compile(r"(?<=\w)'|(?<!\w)'(?=il(?!\w))", re.I)
+STRAIGHT_APOSTROPHE = re.compile(r"(?<=\w)'|(?<!\w)'(?=i?l(?!\w))", re.I)
 SPACE_BEFORE_MARK = re.compile(r"(?<=\S)[ \t\u00a0\u2009\u202f]+[?!]")
 
 

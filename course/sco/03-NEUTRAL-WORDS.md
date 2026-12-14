@@ -10,7 +10,7 @@ The examples, figures, dates an soorces in this lesson are made up.
 
 | Judgement | Neutral words |
 |---|---|
-| admittit, bragged | said | <!-- teklingo-lint ignore -->
+| admittit, braggit | said | <!-- teklingo-lint ignore -->
 | failed | didnae meet the target | <!-- teklingo-lint ignore -->
 | made a U-turn | chynged its position | <!-- teklingo-lint ignore -->
 | a scandal | the facts wi dates an figures | <!-- teklingo-lint ignore -->
@@ -28,7 +28,7 @@ Rewrite ilka example wi neutral words. Keep the facts in the soorce.
 1. The chair admittit that the roll had an error. The minutes say that the chair said there wis an error. <!-- teklingo-lint ignore -->
 2. The board at lang last sent the letters. Its log says it sent thaim on 2025-05-01. The date it had gien oot wis 2025-04-04. <!-- teklingo-lint ignore -->
 3. It wis a scandal that only 900 grants were paid. The review says that 900 grants were paid an gies a target o 1,200 grants. <!-- teklingo-lint ignore -->
-4. The shop bragged o a record year. The shop’s ain figures say that sales reached a record o £4.2 million in 2025. <!-- teklingo-lint ignore -->
+4. The shop braggit o a record year. The shop’s ain figures say that sales reached a record o £4.2 million in 2025. <!-- teklingo-lint ignore -->
 
 ## Answers
 

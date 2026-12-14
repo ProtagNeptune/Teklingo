@@ -41,6 +41,8 @@ Rewrite ilka sentence as a fact. Mak up a soorce or figure if ye need ane. Say t
 
 ## Answers
 
+The dates, figures an soorces in thir answers are made up.
+
 1. Accordin tae the work log, the playgrund opened on 2025-07-14. The log gies 2025-06-02 as the planned date.
 2. Accordin tae the bus company’s ain figures, the price o a day ticket rose by 6% in 2025.
 3. The shop said that it cut its hours frae 48 tae 42 a week in 2025. Gie the shop’s reason if it gied ane.

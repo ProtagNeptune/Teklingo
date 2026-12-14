@@ -16,7 +16,7 @@ Ann an seantans cumanta, thig an gnìomhair ron neach no ron bhuidhinn a rinn an
 
 ## An leughadair agus cinn-latha
 
-Cleachdaibh “sibh” ann an teacsa don phoball. Sgrìobhaibh “Feumaidh sibh an fhoirm a chur thugainn.” Ma bheir sibh stiùireadh dìreach, sgrìobhaibh “Cuiribh an fhoirm thugainn.”
+Cleachdaibh “sibh” ann an teacsa don phoball. Sgrìobhaibh “Feumaidh sibh am foirm a chur thugainn.” Ma bheir sibh stiùireadh dìreach, sgrìobhaibh “Cuiribh am foirm thugainn.”
 
 Sgrìobhaibh ceann-latha slàn mar 2025-05-20. Thig a’ bhliadhna an toiseach agus an uair sin am mìos agus an latha.
 

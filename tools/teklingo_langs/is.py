@@ -20,12 +20,15 @@ WORDS = [
     (
         "4",
         r"hermt er að|sagt er að|sögusagnir herma|að sögn ónafngreindra heimildarmanna"
-        r"|munu? hafa(?!\s+(?:samband|samráð|áhrif|eftirlit|umsjón|forgang|í huga))",
+        r"|ku\s+(?:vera|hafa)"
+        r"|munu?\s+hafa\s+(?:(?:ekki|líka|einnig|þegar|aldrei|oft|lengi|enn)\s+)?"
+        r"(?!(?:samband|samráð|áhrif|eftirlit|umsjón|forgang|umboð|leyfi|tækifæri|aðgang|rétt|kostnað|þörf|gagn|áhuga|í huga)(?!\w))"
+        r"\w+(?:ið|t|ð|st)",
         "Athugaðu hvort þetta sé orðrómur. Nefndu hver segir frá eða slepptu fullyrðingunni.",
     ),
     (
         "6",
-        r"fullyrt(?:i|ir|irðu|u)|fullyrðir|viðurkenndi(?:r|rðu)?|viðurkennir"
+        r"fullyrt(?:i|ir|irðu|u)|fullyrðir|viðurkenn(?:di(?:r|rðu)?|ir)(?!\s+(?:sjálfstæði|móttöku)\b)"
         r"|montaði(?:r|rðu)? sig|montuðu sig|montar sig|mistókst gjörsamlega"
         r"|kúvent(?:i|ir|irðu|u)|kúvendir",
         "Athugaðu hvort sögnin feli í sér mat. Lýstu því sem gerðist.",
@@ -75,7 +78,7 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "Skrifaðu tímabilið með orðum, til dæmis „frá 2020 til 2024“."
 ITALIC_NOTE = " (Ef þetta er heiti rits skaltu halda rithætti heimildarinnar.)"
-SENTENCE_MESSAGE = "Setningin er {count} orð. Skiptu henni, nema nákvæmnin krefjist hennar."  # rule 13
+SENTENCE_MESSAGE = "Setningin er {count} orð. Skiptu henni, nema nákvæmni krefjist þess."  # rule 13
 SUMMARY_MESSAGE = "Villur: {errors}. Viðvaranir: {warnings}. Talning er ekki dómur."
 GROUP_MESSAGE = "Aðgreindu þriggja stafa hópa í magni með punkti, til dæmis 5.000."
 
@@ -139,7 +142,7 @@ SELF_TESTS = {
         'Í köflum 2.1 og 2.2 er sama talan. Opið er frá 8.30 til 16.00.',
         "Bæjarráðið samþykkti áætlunina 2024-03-12. Nú gildir hún um 5.000 erindi.",
         "Samkvæmt skýrslu gæti verkið kostað meira. Nefndin segir að kostnaður geti aukist ef verkið tefst.",
-        "Kafli 4.3 og tafla 1.2 sýna mælinguna. Í töflu 2.4 er sama tala. Húsið opnar kl. 8.30.",
+        "Kafli 4.3 og tafla 1.2 sýna mælinguna. Í töflu 2.4 er sama tala. Opnað er kl. 8.30.",
         "Árið 2024 var vegurinn 1,9 km. Skammturinn vegur 2,5 kg og hitinn mælist 4 °C. Hlutfallið er 2,4%.",
         "Kóði 5000 á við. Á milli stöðva eru 3,5 km. Einingin er metrar.",
         "Í köflum 2.1 og töflum 3.4 er fjallað um gjöldin. Sími 5451000 og kt. 5501692829 eiga við.",

@@ -23,7 +23,7 @@ Point tae the words that tell ye wha did the thing. If ye cannae find thaim, loo
 1. Mistakes were made in the count. The minutes say that the countin team said it made the mistakes. <!-- teklingo-lint ignore -->
 2. The brig haes been opened tae traffic. The work log records the openin on 11 Februar 2025. It disnae say wha opened the brig. <!-- teklingo-lint ignore -->
 3. Applicants are required tae sign the form afore thay send it. <!-- teklingo-lint ignore -->
-4. The agreement wis signed by the twa cooncils on 03/04/2025. The notice puts the day first. <!-- teklingo-lint ignore -->
+4. The agreement wis signed by the twa cooncils on 03/04/2025. The notice pits the day first. <!-- teklingo-lint ignore -->
 
 ## Answers
 

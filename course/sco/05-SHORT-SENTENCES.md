@@ -27,10 +27,10 @@ Count the words in yer three langest sentences. If a sentence is ower 25 words, 
 
 ## Exercises
 
-1. The roads office, whilk checked 80 briggs, said in its April report that 12 needed repairs; the report said five needed new railins. <!-- teklingo-lint ignore -->
+1. The roads office, whilk checked 80 brigs, said in its April report that 12 needed repairs; the report said five needed new railins. <!-- teklingo-lint ignore -->
 2. The chair announced the plan on 2025-06-04 — efter three tenants’ groups had speirt for it — an gied twa targets, i.e. 3,500 repairs an a wait o up tae 10 days. <!-- teklingo-lint ignore -->
 
 ## Answers
 
-1. The roads office checked 80 briggs. Accordin tae its April report, 12 o the briggs needed repairs. The report says five o the briggs needed new railins.
+1. The roads office checked 80 brigs. Accordin tae its April report, 12 o the brigs needed repairs. The report says five o the brigs needed new railins.
 2. Three tenants’ groups had speirt for the plan. The chair announced it on 2025-06-04. The chair gied a target o 3,500 repairs. The chair gied a target o a wait o up tae 10 days anaw.

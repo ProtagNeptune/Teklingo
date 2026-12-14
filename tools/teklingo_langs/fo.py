@@ -21,7 +21,7 @@ WORDS = [
      "Kanna, hvør sigur tað. Nevn kelduna ella tak setningin burtur."),
     ("6", r"viðurkenn(?:a|ir|di|du)|viðurkent|reyp(?:a|ar|aði|aðu|að)|miseydn(?:ast|aðist|að)",
      "Kanna, um sagnorðið leggur eina meting aftrat. Skriva til dømis “segði” ella “rakk ikki málinum”."),
-    ("7", r"skomm(?:in|ina|ini)?|endiliga|bert(?=\s+(?:umleið\s+)?\d)",
+    ("7", r"gøl(?:a|an|u|una|uni|unnar|ur|urnar|um|unum)|skomm(?:in|ina|ini)?|endiliga|bert(?=\s+(?:umleið\s+)?\d)",
      "Kanna, um orðið leggur eina meting aftrat. Gev talið ella sig, hvat hendi."),
     ("8", r"við\s+tí\s+endamáli\s+at|vert\s+er\s+at\s+nevna|framsend(?:a|ir|i|u|t|ur)?",
      "Kanna, um tú kanst brúka færri orð ella eitt vanligari orð."),
@@ -48,20 +48,20 @@ MESSAGES = (
 RANGE_MESSAGE = "Skriva “frá 2020 til 2024” um tíðarskeiðið."
 ITALIC_NOTE = " (í skákskrift. Leiðbeiningin er fyri tín egna tekst)"
 SENTENCE_MESSAGE = "Setningurin hevur {count} orð. Být hann sundur, um neyvleikin loyvir tí."  # rule 13
-SUMMARY_MESSAGE = "Feilir: {errors}. Ávaringar: {warnings}. Eitt tal er ikki ein dómur."
+SUMMARY_MESSAGE = "Villur: {errors}. Ávaringar: {warnings}. Eitt tal er ikki ein dómur."
 
 TYPOGRAPHY = {
     "semicolon_level": "warning",  # Málráðið permits it. Teklingo prefers two sentences.
     "quotes": "“”",
     "quote_message": "Brúka gásareyguni “…” í hesum sniðinum.",
-    "quote_space_message": "Tak gloppið innan fyri gásareyguni burtur.",
+    "quote_space_message": "Tak millumrúmið innan fyri gásareyguni burtur.",
     "decimal_message": "Brúka komma í desimaltølum. Skriva 1,9.",
     "group_message": "Být nøgdina í bólkar við trimum siffrum. Skriva til dømis 40.000.",
     # Málráðið accepts both a dot and a space between groups of digits.
     "group_separator": ".",
     "group_min_digits": 4,
     "year_before": r"ár|árið|í|frá|til|síðan|síðani|undan|eftir",
-    "percent_message": "Kanna, at gloppið framman fyri % heldur tali og prosenttekni á somu linju. Skriva 1,9 %.",
+    "percent_message": "Kanna, at millumrúmið framman fyri % heldur tali og prosenttekni á somu linju. Skriva 1,9 %.",
     "spelling": [
         (r"trýggir|trýggjar", "Brúka í í bendingunum “tríggir” og “tríggjar”."),
     ],
@@ -87,11 +87,11 @@ SPACE_BEFORE_END_MARK = re.compile(r"(?<=[\w)”])[^\S\n]+(?=[?!])")
 
 def extra_checks(line, prose, add):
     for match in UNIT_WITHOUT_SPACE.finditer(prose):
-        add("warning", "20", "Set glopp millum talið og mátið. Skriva til dømis 3,5 km.", prose, match)
+        add("warning", "20", "Set millumrúm millum talið og mátið. Skriva til dømis 3,5 km.", prose, match)
     for match in STRAIGHT_APOSTROPHE.finditer(prose):
         add("warning", "20", "Brúka burturfalsmerkið ’, tá ið tú setur eina ending á.", prose, match)
     for match in SPACE_BEFORE_END_MARK.finditer(prose):
-        add("warning", "20", "Tak gloppið framman fyri spurnarteknið ella rópiteknið burtur.", prose, match)
+        add("warning", "20", "Tak millumrúmið framman fyri spurnarteknið ella rópiteknið burtur.", prose, match)
 
 
 SELF_TESTS = {
@@ -109,7 +109,7 @@ SELF_TESTS = {
         "Á skránni er eitt sms-boð um 1970-árini. Vit hava tvey kort og tvær tekningar.",
         "Ráðharrin segði “Tað sigst, at tað var ein skomm, og at nevndin miseydnaðist”.",
         "Frágreiðingin sigur “Tað frættist,\nat nevndin endiliga kom”. Eg havi lisið hana.",
-        "Høllin kostar 1,9 milliónir krónur. Tað er kalt, og í 2025 var 1,5 km av vegnum opið.",
+        "Høllin kostar 1,9 milliónir krónur. Tað er kalt, og í 2025 var 1,5 km av vegnum opin.",
     ],
     "bad": [
         ("Tað sigst, at brúgvin er opin.", [("warning", "4")]),

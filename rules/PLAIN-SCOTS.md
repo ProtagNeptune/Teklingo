@@ -20,7 +20,7 @@ The facts, dates, figures an soorces in the examples are made up. The names in r
 
 ## Words
 
-6. **Use neutral verbs.** Use “said” or “stated”. “Admittit” an “bragged” can add a judgement. Write “didnae meet the target” or “chynged its position” whan that is whit happened.
+6. **Use neutral verbs.** Use “said” or “stated”. “Admittit” an “braggit” can add a judgement. Write “didnae meet the target” or “chynged its position” whan that is whit happened.
 7. **Leave oot words that judge.** “Scandal”, “shamefu”, “at lang last” an “ocht but a success” add a view. “Only” can judge a figure. “In spite o” can suggest bad faith. Use “record” if the soorce uses it for a figure. Gie the figure or the fact.
 8. **Use everyday words.** Chynge “utilise” tae “use”, “commence” tae “stert” an “approximately” tae “aboot”. Leave oot words like “crucial” an “it is worth notin that” if thay add naething. Use ae verb if it can dae the job o a string o nouns.
 9. **Explain a technical term the first time ye use it.** Gie a short meanin. Ye can write “a flood plain (laich grund that a river can flood)”. Names that yer readers ken can stand on thair ain.
@@ -33,14 +33,14 @@ The facts, dates, figures an soorces in the examples are made up. The names in r
 13. **Ae fact in ilka sentence.** Write up tae 25 words in a sentence. Use fewer if ye can. A langer sentence is fine if a split wad chynge the meanin.
 14. **Name wha did it an use the active voice.** Ye can write “The cooncil passed the plan on 2025-02-11.” Use the passive if the soorce disnae say wha did it.
 15. **Verb tenses.** Use the simple past for an event that is by. Ye can write “The library shut in 2024.” Use the present for whit is true noo. Ye can write “The library haes twa study rooms.” Keep anither tense if the meanin needs it.
-16. **Punctuation an short forms.** Leave oot semicolons an dashes used as punctuation. Write the words in full in place o `e.g.`, `i.e.` an `etc.`. Use “for example”, “that is” or “an sae on” if ye need them. Ye can split a sentence at a full stop.
+16. **Punctuation an short forms.** Leave oot semicolons an dashes used as punctuation. Write the words in full in place o `e.g.`, `i.e.` an `etc.`. Use “for example”, “that is” or “an sae on” if ye need thaim. Ye can split a sentence at a full stop.
 17. **Write tae the reader as “ye”.** Use “yer” for whit belangs tae the reader. Ye can write “Ye need yer ticket.” In an instruction, ye can stert wi the verb. Ye can write “Bring yer ticket.”
 18. **Use ISO dates.** For a full date, write the year, month an day in YYYY-MM-DD format. Ye can write 2025-02-11.
 
 ## Grammar an writin in Scots
 
 19. **Match the words beside a label tae the noun.** Use “this” an “that” wi ae thing in this edition. Use “thir” an “thae” wi mair than ane. Write “this path” an “thir paths”, or “that gate” an “thae gates”. Use the noun’s Scots plural, as in “ae hoose” an “twa hooses”. The label “Open” stays the same for ae path or twa paths.
-20. **Keep spellin an punctuation consistent.** Check Scots spellins in a dictionar. Pick ane for yer text if there is mair than ae form. Keep Scots forms like “wi”, “o” an “aw” as thay are. Use the curved apostrophe in a shortened form like “ye’ll” an for belangin, as in “the library’s door”. Use double quotes wi nae spaces inside, as in “Open”. Use single quotes inside double quotes if a quote needs anither quote. End a direct question wi a question merk. Put a point in a decimal, as in 1.8 km. In quantities, group digits in threes wi commas frae 1,000 up. Leave years an identifiers as thay are, as in 2024, code 5000 an table 2.1. Leave a space afore a unit like kg or km. Write % next tae the figure, as in 1.8%.
+20. **Keep spellin an punctuation consistent.** Check Scots spellins in a dictionar. Pick ane for yer text if there is mair than ae form. Keep Scots forms like “wi”, “o” an “aw” as thay are. Use the curved apostrophe in a shortened form like “ye’ll” an for belangin, as in “the library’s door”. Use double quotes wi nae spaces inside, as in “Open”. Use single quotes inside double quotes if a quote needs anither quote. End a direct question wi a question merk. Pit a point in a decimal, as in 1.8 km. In quantities, group digits in threes wi commas frae 1,000 up. Leave years an identifiers as thay are, as in 2024, code 5000 an table 2.1. Leave a space afore a unit like kg or km. Write % next tae the figure, as in 1.8%.
 
 The [Open University’s Scots grammar](https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=147479&printable=1&section=2) explains verb forms, pronouns an plurals. The nummer an quote forms draw on the [Scottish Government’s style guide](https://servicemanual.gov.scot/style-guide). The unit spaces follow the [Scotland’s Environment Web guide](https://www.environment.gov.scot/media/1383/scotlands-environment-web-style-guide.pdf#page=6).
 

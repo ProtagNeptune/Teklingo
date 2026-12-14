@@ -17,7 +17,7 @@ Atvik, tölur, dagsetningar og heimildir í kaflanum eru tilbúin.
 
 > **Fyrir.** Bókasafnið, sem bæjarstjórnin lofaði í áætlun sinni árið 2020 að reisa fyrir lok kjörtímabilsins, opnaði árið 2024; samkvæmt skýrslunni seinkaði opnuninni um tvö ár og safnið kostaði 14 milljónir króna í stað þeirra 9 milljóna sem gert var ráð fyrir. <!-- teklingo-lint ignore -->
 >
-> **Eftir.** Í áætlun sinni árið 2020 lofaði bæjarstjórnin að reisa bókasafn fyrir lok kjörtímabilsins. Safnið opnaði árið 2024. Samkvæmt skýrslu um verkið seinkaði opnuninni um tvö ár. Safnið kostaði 14 milljónir króna samkvæmt skýrslunni. Í skýrslunni kemur fram að gert var ráð fyrir 9 milljónum króna.
+> **Eftir.** Í áætlun sinni árið 2020 lofaði bæjarstjórnin að reisa bókasafn fyrir lok kjörtímabilsins. Safnið var opnað árið 2024. Samkvæmt skýrslu um verkið seinkaði opnuninni um tvö ár. Safnið kostaði 14 milljónir króna samkvæmt skýrslunni. Í skýrslunni kemur fram að gert var ráð fyrir 9 milljónum króna.
 
 ## Prófaðu
 

@@ -22,9 +22,9 @@ Regoli 19 u 20.
 | Virgoletti singli għal kwotazzjoni ġewwa oħra | Il-kumitat qal “Ir-rapport isejjaħ it-talba ‘Lesta’.” |
 | Mistoqsija jew esklamazzjoni bla spazju qabel is-sinjal | Fejn hu r-rapport? Ieqaf! |
 | Punt deċimali | 1.9 |
-| Spazju li ma jinqatax bejn gruppi ta’ tliet ċifri | 5 000 u 40 000 |
+| Spazju fiss bejn gruppi ta’ tliet ċifri | 5 000 u 40 000 |
 | Is-snin u n-numri li jidentifikaw xi ħaġa jibqgħu magħqudin | is-sena 2024, il-kodiċi 5000 |
-| Spazju li ma jinqatax qabel is-sinjal % | 1.9 % |
+| Spazju fiss qabel is-sinjal % | 1.9 % |
 | Spazju qabel simbolu ta’ unità tal-kejl | 2.5 km |
 
 Uża l-ispazju U+00A0 biex iżżomm gruppi ta’ ċifri u s-sinjal % fuq l-istess linja. Fil-pubblikazzjonijiet ġenerali bil-Malti, il-gwida tal-Unjoni Ewropea tuża punt deċimali. Il-Ġurnal Uffiċjali juża virgola deċimali. Żomm iċ-ċifri kif inhuma meta tikkwota. Ara l-[lista tas-sorsi](../../SOURCES.md).

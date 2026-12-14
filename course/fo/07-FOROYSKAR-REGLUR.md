@@ -22,18 +22,18 @@ Eftir “við” broytist fallið. Skriva “við tveimum bátum”, “við tve
 
 | Brúka | Dømi |
 |---|---|
-| Gásareygu uttan glopp innan fyri tey | Frágreiðingin brúkar heitið “Í gildi”. |
+| Gásareygu uttan millumrúm innan fyri tey | Frágreiðingin brúkar heitið “Í gildi”. |
 | Spurnartekn og rópitekn beint eftir orðinum | Er salurin opin? Kom inn! |
 | Komma í desimaltølum | 2,7 |
 | Punktum millum bólkar av trimum siffrum í nøgdum | 8.000 eintøk, 75.000 krónur |
 | Samlað árstal ella eyðkennisnummar | árið 2025, nummar 8000 |
-| Glopp, sum heldur tali og tekni á somu linju | 2,7 %, 2,7 km |
+| Millumrúm, sum heldur tali og tekni á somu linju | 2,7 %, 2,7 km |
 | Føroyskir bókstavir, eisini við stórum | Í GILDI, NÝTT, ÚTGÁVA |
 | Burturfalsmerki fyri ending á talstavi ella stytting | 7’ari, sms’ið |
 | Vanligt hvørsfall uttan burturfalsmerki | skúlans bókasavn |
 | Bindistrika í einum samansettum orði við einum tali ella eini stytting | 1970-árini, sms-boð |
 
-Glopp millum bólkar av siffrum er eisini eitt føroyskt snið. Brúka sama snið gjøgnum tekstin. Tú finnur keldurnar í [SOURCES.md](../../SOURCES.md).
+Millumrúm millum bólkar av siffrum er eisini eitt føroyskt snið. Brúka sama snið gjøgnum tekstin. Tú finnur keldurnar í [SOURCES.md](../../SOURCES.md).
 
 ## Venjingar
 

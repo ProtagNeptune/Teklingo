@@ -10,13 +10,13 @@ RULES_FILENAME = "GAIDHLIG-SHIMPLIDH"
 
 LEGAL_REVIEW = (
     ("fo chasaid", "ciontach de", "chaidh a dhìteadh"),
-    "Thoir sùil air an tùs, an fhreagairt agus ìre na cùise.",
+    "Thoiribh sùil air an tùs, an fhreagairt agus ìre na cùise.",
 )
 
 WORDS = [
     ("4", r"thathar ag ràdh|a rèir (?:fathannan|na sgeòil)",
      "ainmichibh an tùs ma ghabhas an aithris a dhearbhadh"),
-    ("6", r"dh[’']aidich|rinn (?:e|i|iad|a[’'] chompanaidh) bòst",
+    ("6", r"dh[’']aidich|rinn\s+(?:[^\W\d_][^\s.!?;,]*\s+){1,4}bòst",
      "thoiribh sùil feuch a bheil an gnìomhair a’ cur beachd ris"),
     ("7", r"sgainneal|tàmailteach|mu dheireadh thall|dìreach(?=\s+\d)",
      "thoiribh sùil feuch a bheil am facal a’ toirt breith. Thoiribh am figear no an fhìrinn"),
@@ -48,7 +48,7 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "sgrìobhaibh an dà chrìoch ann am faclan, mar ‘bho 2020 gu 2024’"
 ITALIC_NOTE = " (ma tha e na thiotal, cumaibh an cruth a dh’fhoillsich am foillsichear)"
-SENTENCE_MESSAGE = "{count} facal. Roinnibh an seantans, mur eil cruinneas ga iarraidh"  # rule 13
+SENTENCE_MESSAGE = "{count} facal. Roinnibh an seantans, mura h-eil cruinneas ga iarraidh"  # rule 13
 SUMMARY_MESSAGE = "Mearachdan: {errors}. Rabhaidhean: {warnings}. Chan e breith a th’ ann an cunntas."
 
 REFERENCES = r"earrann|earrannan|clàr|clàran|caibideil|caibideilean|riaghailt|leasan|figear|dreach|duilleag|còd|àireamh"
@@ -78,9 +78,9 @@ QUOTE_PAIRS = {"“": "”", "«": "»"}
 
 APOSTROPHES = [
     (r"(?<![\w-])(?:[abdm]|dh)'(?=[^\W\d_])|(?<![\w-])[abdm]'(?=\s+[^\W\d_])|(?<!\w)['‘]s(?=\s)",
-     "cleachdaibh an asgair chrom (’)"),
+     "cleachdaibh an t-asgair crom (’)"),
     (r"(?<![\w-])[abdm]’(?=[^\W\d_])|(?<!\w)’s(?=[^\W\d_])",
-     "cuiribh beàrn às dèidh na h-asgaire"),
+     "cuiribh beàrn às dèidh an asgair"),
     (r"(?<![\w-])dh[’']\s+(?=[^\W\d_])",
      "ceanglaibh dh’ ris an fhacal a leanas, mar ann an ‘dh’fhosgail’"),
 ]
@@ -128,7 +128,7 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
-        "Dh’fhosgail a’ chomhairle an talla air 2025-03-12. Feumaidh sibh an fhoirm a chur thugainn.",
+        "Dh’fhosgail a’ chomhairle an talla air 2025-03-12. Feumaidh sibh am foirm a chur thugainn.",
         "A rèir na h-aithisg, dh’fhaodadh a’ chosgais èirigh. Tha i ag ràdh gum faodadh dàil a bhith air an obair.",
         "Chum an oifis clàr de 5,000 neach. Dh’èirich prìsean 1.9%. Bha a’ chosgais aig £1,500.50.",
         "Tha an t-slighe 2.5 km a dh’fhaid. Tha 2.5 cilemeatair romhainn. Tha cuideam de 0.125 kg ann.",
@@ -147,7 +147,7 @@ SELF_TESTS = {
         ("Rinn a’ chompanaidh bòst mun phrothaid.", [("warning", "6")]),
         ("B’ e sgainneal a bh’ ann.", [("warning", "7")]),
         ("Is fhiach a thoirt fa-near gu bheil an talla fosgailte.", [("warning", "8")]),
-        ("Feumaidh thu an fhoirm a chur thugainn.", [("warning", "17")]),
+        ("Feumaidh thu am foirm a chur thugainn.", [("warning", "17")]),
         ("Tha cathair falamh san talla.", [("warning", "19")]),
         ("Dhùin an talla; tha an doras glaiste.", [("error", "16")]),
         ("Dhùin an talla — air Diluain.", [("error", "16")]),
