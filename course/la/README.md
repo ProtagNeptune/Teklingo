@@ -1,12 +1,12 @@
-# Disce Latina Plana cogitare
+# Disce plane et ex factis cogitare
 
-Hic cursus te docet Latina Plana cogitare et scribere. Quaeque lectio circiter 20 minuta postulat. Unam lectionem cotidie fac. Deinde exercitationem cotidianam lectionis 8 sequere.
+Hic cursus te docet ex factis cogitare et Latina Plana scribere. Quaeque lectio circiter 20 minuta postulat. Unam lectionem cotidie fac. Deinde exercitationem cotidianam lectionis 8 sequere.
 
 Regulae sunt in [rules/LATINA-PLANA.md](../../rules/LATINA-PLANA.md). Idem cursus etiam [Anglice](../en/) legi potest. [README.md](../../README.md#languages) omnes editiones enumerat.
 
 | Lectio | Res | Regulae |
 |---|---|---|
-| [1](01-COGITA-FACTA.md) | Facta cogita | 1, 2, 3 |
+| [1](01-COGITA-FACTA.md) | A factis incipe | 1, 2, 3 |
 | [2](02-FONTI-FIDELIS.md) | Fonti fidelis mane | 4, 5 |
 | [3](03-VERBA-NEUTRA.md) | Verba neutra | 6, 7 |
 | [4](04-VERBA-COMMUNIA.md) | Verba communia | 8, 9, 10, 11, 12 |
@@ -21,6 +21,6 @@ Regulae sunt in [rules/LATINA-PLANA.md](../../rules/LATINA-PLANA.md). Idem cursu
 2. Exercitationes in charta aut in documento scribe. Noli responsa prius legere.
 3. Textum tuum cum responsis confer. Responsum tuum aliis verbis scriptum etiam rectum esse potest. Id cum regulis confer, non cum verbis responsi.
 
-## Quid est Latina Plana cogitare
+## Quomodo ex factis cogites
 
-Qui ornate scribit, primum opinionem cogitat (“res male cessit”), deinde verba quaerit. Qui Latina Plana cogitat, a factis incipit: quis, quid fecit, quando, quantum, quo auctore. Verba ultima veniunt, et simplicissima sunt quae haec facta ferunt. Post paucas hebdomades prima cogitatio tua hanc formam habet.
+Si ab opinione incipis (“res male cessit”), verba postea quaeris. In Latina Plana primum quaeris quis quid fecerit et quando. Deinde quaeris quem numerum fons det. Postremo facta verbis communibus scribis.

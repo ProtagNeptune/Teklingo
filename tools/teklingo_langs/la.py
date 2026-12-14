@@ -1,7 +1,7 @@
 """Latina Plana (Classical Latin for readers with basic grammar): the linter module.
 
-The rules are in rules/LATINA-PLANA.md. No government writes Latin today, so
-the style is Teklingo's own. It follows Quintilian, Institutio oratoria 8.2
+The rules are in rules/LATINA-PLANA.md. This style follows
+Quintilian, Institutio oratoria 8.2
 (clarity), the Dickinson College Commentaries core vocabulary (common words)
 and Allen and Greenough's grammar on the Dickinson site (spelling, tenses).
 
@@ -32,7 +32,7 @@ WORDS = [
     ("7", r"mendaci(?:um|a|i|o|is|orum)|mentit(?:us|a|um|i|ae)|proditio(?:nem|nis|ne)?|prodidit|scelus|sceler(?:is|e|a|um|ibus)"
           r"|flagiti(?:um|a|i|o|is|orum)|clades|clade[ms]?|cladi(?:bus|um)?|turpi(?:s|ter|bus|um)?|turpe[ms]?|turpia"
           r"|tandem|ingen(?:s|tem|tis|ti|te|tes|tia|tium|tibus)|immens(?:us|a|um|i|ae|o|am|os|as|is)"
-          r"|(?:tantum|solum|modo|tantummodo)(?=\s+(?:circiter\s+|fere\s+)?\d)|quamquam|maxim(?:us|a|um|i|ae|o|am)\s+umquam"
+          r"|(?:tantum|solum|modo|tantummodo)(?=\s+(?:circiter\s+|fere\s+)?\d)|maxim(?:us|a|um|i|ae|o|am)\s+umquam"
           r"|numquam\s+antea|scandal\w*",
      "verbum fortasse iudicat: numerum aut factum da"),
     ("8", r"quapropter|quocirca|quamobrem|nihilominus|quandoquidem|utpote|proinde"
@@ -57,9 +57,9 @@ DATES = [
     r"\b\d{1,2}\.?\s+(?:mensis\s+)?(?:" + MONTHS + r")\s+(?:anni\s+|anno\s+)?\d{4}\b",
     # The Roman calendar: Kalendis Martiis, a. d. XII Kal. Iun., Idibus Martiis.
     r"\b(?:a\.\s*d\.\s*[IVXL]+\s+)?(?:Kal(?:endis|endas|endae|\.)?|Non(?:is|as|ae|\.)|Id(?:ibus|us|\.))\s+(?:" + MONTHS + r")(?!\w)",
-    r"\bpridie\s+(?:Kal|Non|Id)\w*\.?",
+    r"\bpridie\s+(?:Kalendas|Nonas|Idus|Kal\.|Non\.|Id\.)(?!\w)",
     # A year in Roman numerals: anno MMXXIV.
-    r"\b(?:anno|annus|anni|annum)\s+M{1,3}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})\b",
+    r"\b(?:anno|annus|anni|annum)\s+(?=[MDCLXVI]+\b)M{0,3}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})\b",
 ]
 
 MESSAGES = (
@@ -95,7 +95,8 @@ QUOTE_PAIRS = {"“": "”"}
 
 REFERENCE_BEFORE = re.compile(r"(?<!\w)(?:" + REFERENCE + r")\s+$", re.I)
 DOTTED = re.compile(r"(?<![\w.,/-])[-−]?\d+\.\d+(?!\d|[.,/-]\d)")
-GROUPED_WRONG = re.compile(r"(?<![\w.,/-])\d{1,3}(?:[.,]\d{3})+(?![\w.,/-]?\d)")
+# A single comma can introduce three decimal places (12,375 km).
+GROUPED_WRONG = re.compile(r"(?<![\w.,/-])\d{1,3}(?:(?:\.\d{3})+|(?:,\d{3}){2,})(?![\w.,/-]?\d)")
 LONG_NUMBER = re.compile(r"(?<![\w.,/-])\d{5,}(?![\w.,/-]?\d)")
 SPACE_GROUP = re.compile(r"(?<![\w.,/-])\d{1,3}(?:[  ]\d{3})+(?!\w|[./-]\d)")
 FOUR_SPACED = re.compile(r"(?<![\w.,/-])\d[    ]\d{3}(?![\w.,/-]?\d|[    ]\d)")
@@ -107,8 +108,8 @@ U_CONSONANT = re.compile(r"(?<![\w'’-])(?:[uU](?=[aeiou])|[uU]u(?=[aeiou]))\w*
 U_NOT_CONSONANT = re.compile(r"(?:tuu|suu|uu[mns]?$|^uu?s$)", re.I)
 MACRON = re.compile(r"\w*[āēīōūȳĀĒĪŌŪȲ]\w*")
 LATE_SPELLING = re.compile(r"(?<![\w-])(?:quum|coen(?:a|ae|am|is))(?![\w-])", re.I)
-# A capital J at the start of a common Latin word (Jam, Jus). Names such as Jacob keep their spelling.
-CAPITAL_J = re.compile(r"(?<![\w'’-])J(?:am|us|ure|uris|udex|udices|udici\w*|ulius|ulii|ulia|anuari\w*|uni[iu]s?|uli[iu]s?|uven\w*|ussit|ubet|ussu)(?![\w'’])")
+# Capitalized Latin words such as Jam and Jus. Names such as Julia keep their spelling.
+CAPITAL_J = re.compile(r"(?<![\w'’-])J(?:am|us|ure|uris|udex|udices|udici\w*|anuari\w*|uven\w*|ussit|ubet|ussu)(?![\w'’])")
 
 
 def extra_checks(line, prose, add):
@@ -146,8 +147,8 @@ NB = " "
 SELF_TESTS = {
     "good": [
         # Plain facts, ISO dates, a no-break space before % and in groups.
-        "Senatus legem die 2024-03-12 probavit. Lex propositum 32" + NB + "% statuit. Libellum mittere debes.",
-        "Ut relatio scribit, civitas 40" + NB + "000 domos aedificavit. Propositum erat 100" + NB + "000 domuum.",
+        "Senatus legem die 2024-03-12 probavit. Lex propositum de energia ponit. Libellum mittere debes.",
+        "Ut in relatione scriptum est, civitas 40" + NB + "000 domos aedificavit.",
         # A quote: no word check inside it, also when it wraps onto the next line.
         "Minister dixit: “Dicitur consilium cladem fuisse, et tandem\nid probavimus, e.g. heri.” Relatio id scribit.",
         "Relatio consilium “scelus” appellat.",
@@ -159,7 +160,9 @@ SELF_TESTS = {
         # Latin letters: i for the consonant, v for the consonant, u for the vowel.
         "Iam Iulius vivit. Civis novus suum librum et tuum habet. Unio Europaea eius opus probavit.",
         "Fluvius magnus est. Aevum longum fuit. Iuvenes cotidie veniunt. Cuius est? Huius est.",
-        "Societas Jacobum Smith nominavit. Fons est Vatican News.",
+        "Societas Julia Carter nominavit. Fons est Vatican News.",
+        "Quamquam pluvia cadebat, via aperta mansit. Via 12,375 km longa est.",
+        "Pridie idem fecit. Perfectum tempus praeteritum etiam sine anno indicat.",
         "Minister “tu” scribit. Relatio 3" + NB + "% dicit et usque ad 5000 operarios.",
     ],
     "bad": [
@@ -173,13 +176,24 @@ SELF_TESTS = {
         ("Civitas multa fecit, e.g. scholas, vias etc.", [("error", "16")]),
         ("Lex ab anno 2020–2024 valuit.", [("warning", "16")]),
         ("Lex die 12 mensis Martii anno 2024 lata est. Pons Kalendis Iuniis apertus est.", [("warning", "18")]),
-        ("Pons a. d. XII Kal. Iun. apertus est. Lex anno MMXXIV lata est. Foedus 12/03/2024 signatum est.", [("warning", "18")]),
+        ("Pons a. d. XII Kal. Iun. apertus est.", [("warning", "18")]),
+        ("Pons pridie Kalendas Iunias apertus est.", [("warning", "18")]),
+        ("Lex anno DCCC lata est.", [("warning", "18")]),
+        ("Foedus 12/03/2024 signatum est.", [("warning", "18")]),
         ("Via 1.5 km longa est. Pretia 1.9" + NB + "% creverunt.", [("warning", "20")]),
-        ("Civitas 40000 domos et 40.000 libros et 40 000 currus habet. Sunt 5" + NB + "000 homines.", [("warning", "20")]),
+        ("Civitas 40000 domos habet.", [("warning", "20")]),
+        ("Civitas 40.000 libros habet.", [("warning", "20")]),
+        ("Civitas 1,000,000 libros habet.", [("warning", "20")]),
+        ("Civitas 40 000 currus habet.", [("warning", "20")]),
+        ("Sunt 5" + NB + "000 homines.", [("warning", "20")]),
         ("Pretia 25% creverunt. Pretia 25 % creverunt.", [("warning", "20")]),
-        ("Jam ejus major pars uenit. Ciuis nouus uiuit.", [("warning", "20")]),
+        ("Ejus major pars venit.", [("warning", "20")]),
+        ("Ciuis nouus uiuit.", [("warning", "20")]),
         ("Jus civile valet.", [("warning", "20")]),
-        ("Rōma magna est. Quum venit, coenam edit.", [("warning", "20")]),
+        ("Rōma magna est.", [("warning", "20")]),
+        ("Quum venit, cenam edit.", [("warning", "20")]),
+        ("Coenam edit.", [("warning", "20")]),
+        ("Minister dixit “ nihil ”.", [("warning", "20")]),
         ('Minister dixit "nihil". Relatio «nihil» scribit. Lex „nihil“ dicit.', [("warning", "20")]),
     ],
 }

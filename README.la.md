@@ -2,10 +2,10 @@
 
 # Teklingo. Disce plane et ex factis cogitare
 
-*Teklingo* est cursus pro hominibus. *Teknika* est ars eius (skill) pro instrumentis intellegentiae artificialis. Ambo eisdem 20 regulis utuntur ut plane et ex factis cogites et scribas. Propositum est ut lector quemque textum semel legat et intellegat.
+*Teklingo* est cursus pro hominibus. *Teknika* est ars (skill) pro instrumentis intellegentiae artificialis. In utroque eaedem 20 regulae valent. Docent te plane et ex factis cogitare et scribere. Propositum est ut lector quemque textum semel legat et intellegat.
 
-- **Latina Plana** (Latina classica pro lectoribus qui grammaticam primam didicerunt). Latina Plana praeceptis Quintiliani de perspicuitate (Institutio oratoria, liber 8, caput 2) et indice mille verborum Latinorum Dickinson College Commentaries nititur.
-- **Simple English** et ceterae editiones easdem regulas eisdem numeris habent. [README.md](README.md#languages) omnes enumerat.
+- **Latina Plana** (Latina classica pro lectoribus qui elementa grammaticae didicerunt). Latina Plana praeceptis Quintiliani de perspicuitate (Institutio oratoria, liber 8, caput 2) et indice mille verborum Latinorum a Dickinson College Commentaries edito nititur.
+- [README.md](README.md#languages) omnes editiones enumerat. Eaedem regulae in omnibus editionibus eosdem numeros habent.
 
 Regulae, lectiones et instrumentum quod textus inspicit eandem formam verborum, orthographiae et interpunctionis in quaque editione sequuntur. Vide [fontes](SOURCES.md) et [documenta ex aliis inceptis](THIRD-PARTY.md).
 
@@ -14,7 +14,7 @@ Regulae, lectiones et instrumentum quod textus inspicit eandem formam verborum, 
 - **Pro hominibus.** [Cursum Latinae Planae](course/la/) incipe. Unam lectionem cotidie fac. Lectiones 1 ad 7 exercitationes et responsa habent. Lectio 8 exercitationem cotidianam et indicem rerum inspiciendarum dat.
 - **Regulae.** Lege [viginti regulas Latinae Planae](rules/LATINA-PLANA.md). Regulae 19 et 20 ad linguam Latinam pertinent.
 - **Anglice.** Idem cursus Anglice est in [course/en/](course/en/).
-- **Pro instrumentis intellegentiae artificialis.** Teknika adhibe, artem in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Explicat quomodo instrumentum textus scribat, inspiciat et doceat. Teknika exemplar huius incepti in tuo computatro postulat, quia regulas et cursum legit.
+- **Pro instrumentis intellegentiae artificialis.** Utere [Teknika](skills/teknika/SKILL.md) ut instrumentum te in scribendo adiuvet, textum inspiciat aut cursus praecepta doceat. Teknika exemplar huius incepti in tuo computatro postulat, quia regulas et cursum legit.
 
 ## Quid hoc inceptum continet
 
@@ -22,7 +22,7 @@ Regulae, lectiones et instrumentum quod textus inspicit eandem formam verborum, 
 - [rules/](rules/). Viginti regulae in quaque lingua.
 - [skills/](skills/). Teknika, ars pro instrumentis intellegentiae artificialis.
 - [third_party/](third_party/). Documenta ex duobus inceptis sub licentia MIT. Licentiae eorum in hoc loco sunt.
-- [tools/](tools/). Instrumentum Teklingo quod textum inspicit, et instrumentum quod indices factorum Teknika inspicit.
+- [tools/](tools/). Instrumentum quod textum inspicit et instrumentum quod indices factorum comparat.
 - [LICENSE](LICENSE). Licentia MIT huius incepti.
 - [README.la.md](README.la.md). Hoc documentum.
 - [SOURCES.md](SOURCES.md). Fontes gratuiti et libri quos emere aut mutuari potes.

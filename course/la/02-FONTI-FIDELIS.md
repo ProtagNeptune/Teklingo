@@ -4,10 +4,10 @@ Regulae 4 et 5.
 
 ## Ratio
 
-Textus planus non semper brevior est. Duo errores textum planum falsum faciunt.
+Textus planus non semper brevior est. Haec duo vitia sensum mutant.
 
 - **Addere quod non est confirmatum.** “Dicitur”, “fertur” et “ut aiunt” rumorem in animum lectoris ponunt. Si fons factum confirmat, id fonti tribue. Si nullus fons id confirmat, omitte.
-- **Delere quod sententiam veram facit.** “Circiter”, “saltem”, “anno 2023” et “in regionibus quas tenet” brevia sunt. Sed haec verba sententiam veram a falsa distinguunt. Serva ea.
+- **Delere quod sententiam veram facit.** “Circiter”, “saltem”, “anno 2023” et “in regionibus quas tenet” circumscribunt quid fons confirmet. Serva ea.
 
 ## Exempla
 
@@ -17,13 +17,13 @@ Res, dies, numeri et fontes huius lectionis ficti sunt.
 |---|---|
 | Minister relationem mense Maio accepisse dicitur. (Fons: nuntius ministerii) | Ministerium nuntiavit ministrum relationem mense Maio accepisse. | <!-- teklingo-lint ignore -->
 | Pretia 10 % creverunt. (Fons, officium statisticum: “circiter 10 % in urbibus”) | Ut officium statisticum scribit, pretia in urbibus circiter 10 % creverunt. | <!-- teklingo-lint ignore -->
-| Exercitus regionem septentrionalem tenet. (Fons, relatio custodum: “maiorem partem regionis septentrionalis”) | Exercitus maiorem partem regionis septentrionalis tenet, ut relatio custodum scribit. | <!-- teklingo-lint ignore -->
+| Exercitus regionem septentrionalem tenet. (Fons: relatio custodum “maiorem partem regionis septentrionalis” dicit.) | Ut in relatione custodum scriptum est, exercitus maiorem partem regionis septentrionalis tenet. | <!-- teklingo-lint ignore -->
 
 ## Quantum: omnes, plerique, nonnulli
 
 Verba ut “omnes”, “plerique”, “nonnulli” et “nulli” dicunt quantam partem rei sententia complectatur. Numeri sua verba habent: “saltem”, “non plus quam”, “circiter”, “usque ad”. Si unum ex his verbis mutas, sententiam mutas.
 
-| Fons dicit | Sententiam mutat | Serva |
+| Fons dicit | Lectio sensum mutat | Serva |
 |---|---|---|
 | maiorem partem regionis | regionem | maiorem partem regionis |
 | nonnullas regiones | regiones | nonnullas regiones |
@@ -31,9 +31,9 @@ Verba ut “omnes”, “plerique”, “nonnulli” et “nulli” dicunt quant
 | usque ad 5000 operarios | 5000 operarios | usque ad 5000 operarios |
 | circiter 10 % | 10 % | circiter 10 % |
 
-Numerum fontis serva. Noli eum maiorem facere (“nonnulli” in “plerique”, “plerique” in “omnes”). Noli eum minorem facere (“omnes” in “nonnulli”). “Nulli” non est minor numerus quam “nonnulli”, sed contrarium dicit. Numquam “nulli” scribe cum fons aliquos numerat.
+Verba fontis serva. Si fons “nonnulli” dicit, noli “plerique” aut “omnes” scribere. Si “omnes” dicit, noli “nonnulli” scribere. Cum “nulli” scribis, negas id quod dicis ad quemquam ex eo numero pertinere.
 
-Negatio id solum negat quod negat. “Civitas non omnia proposita attigit” significat civitatem saltem unum propositum non attigisse. Non significat eam nullum propositum attigisse.
+“Civitas non omnia proposita attigit” significat civitatem saltem unum propositum non attigisse. Ex ea sententia nescis quot proposita attigerit.
 
 ## Cogita
 
@@ -45,16 +45,16 @@ Quamque sententiam corrige. Verba fontis inter parentheses sunt. Fontes huius le
 
 1. Societas officinas suas clausit. (Fons: “Societas duas ex tribus officinis suis clausit.”) <!-- teklingo-lint ignore -->
 2. Praefectus societatis damna celavisse fertur. <!-- teklingo-lint ignore -->
-3. Omnes pueri nunc in scholam eunt. (Fons: “Anno 2024, 97 % puerorum qui 6 ad 11 annos nati erant in scholam ibant.”) <!-- teklingo-lint ignore -->
+3. Omnes pueri nunc in scholam eunt. (Fons: “Anno 2024, 97 % puerorum a 6 ad 11 annos natorum in scholam ibant.”) <!-- teklingo-lint ignore -->
 4. Lex legi fundamentali contraria esse dicitur. <!-- teklingo-lint ignore -->
 5. Inopia operis in omnibus regionibus minor facta est. (Fons, officium statisticum: “Inopia operis in 9 ex 13 regionibus minor facta est.”) <!-- teklingo-lint ignore -->
-6. Civitas nullum propositum attigit. (Fons, relatio officii rationum: “Civitas non omnia 5 proposita sua attigit. Duo attigit.”) <!-- teklingo-lint ignore -->
+6. Civitas nullum propositum attigit. (Fons: relatio officii rationum. “Civitas non omnia 5 proposita sua attigit. Ex iis 2 attigit.”) <!-- teklingo-lint ignore -->
 
 ## Responsa
 
 1. Societas duas ex tribus officinis suis clausit.
-2. Omitte, nisi fons nominatus factum confirmat. Tum id fonti tribue: “Die 2025-03-04 accusator publicus coepit quaerere num praefectus societatis damna celaverit.” (exemplum fictum)
-3. Anno 2024, 97 % puerorum qui 6 ad 11 annos nati erant in scholam ibant.
-4. Nomina quis id dicat: “Sexaginta senatores iudicium supremum rogaverunt ut legem examinaret.” (exemplum fictum) Aut omitte. Rogatio non est sententia iudicii. Noli scribere legem legi fundamentali contrariam esse antequam iudicium decrevit.
-5. Ut officium statisticum scribit, inopia operis in 9 ex 13 regionibus minor facta est. (“Omnibus” plus dicit quam fons.)
+2. Omitte, nisi fons nominatus factum confirmat. Si fons rem adhuc investigari dicit, id scribe. Exempli gratia, ministerium iustitiae nuntiavit accusatorem die 2025-03-04 quaerere coepisse num praefectus societatis damna celavisset. Hic fons fictus est.
+3. Ut in fonte scriptum est, anno 2024 97 % puerorum a 6 ad 11 annos natorum in scholam ibant.
+4. Si fons indicat quis hoc dixerit, eum nomina. Exempli gratia, scribe “60 senatores dixerunt legem legi fundamentali contrariam esse.” Hic fons fictus est. Sine fonte sententiam omitte.
+5. Ut officium statisticum scribit, inopia operis in 9 ex 13 regionibus minor facta est. (“Omnibus” plus dicit quam officium statisticum rettulit.)
 6. Ut relatio officii rationum scribit, civitas 2 ex 5 propositis suis attigit. (“Non omnia attigit” significat civitatem saltem unum propositum non attigisse. Non significat “nullum”.)

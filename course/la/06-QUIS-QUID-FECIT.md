@@ -11,10 +11,10 @@ Res, dies, numeri et fontes huius lectionis ficti sunt.
 **Tria tempora fere omnia faciunt.**
 
 - Perfectum pro rebus gestis: “Civitas consilium anno 2024 probavit.”
-- Praesens pro eo quod nunc verum est: “Lex propositum 32 % statuit.”
-- Imperfectum pro statu rei in tempore praeterito: “Anno 2025, 9,4 % civium opus non habebant.”
+- Praesens pro eo quod nunc verum est. “Lex propositum de energia ponit.”
+- Imperfectum pro statu qui tunc manebat. “Anno 2025, 9,4 % civium opus non habebant.”
 
-Noli praesens historicum scribere: “Senatus legem anno 2024 probat.” Rem praeteritam quasi praesentem narrat, et lector tempus non certe cognoscit. Perfectum scribe: “Senatus legem anno 2024 probavit.” Grammatica Allen et Greenough [praesens historicum](https://dcc.dickinson.edu/grammar/latin/present-tense) (§469) et [perfectum](https://dcc.dickinson.edu/grammar/latin/perfect-tense) (§473) explicat.
+Noli praesens historicum scribere, ut “Senatus legem anno 2024 probat”. Perfectum tempus praeteritum etiam sine anno indicat. Scribe “Senatus legem anno 2024 probavit.” Grammatica Allen et Greenough [praesens historicum](https://dcc.dickinson.edu/grammar/latin/present-tense) (§469) et [perfectum](https://dcc.dickinson.edu/grammar/latin/perfect-tense) (§473) explicat.
 
 **“Tu”.** Cum ad lectorem scribis, eum “tu” appella: “Libellum mittere debes.” Noli scribere “Petentes libellum mittere debent.”
 
@@ -22,18 +22,18 @@ Noli praesens historicum scribere: “Senatus legem anno 2024 probat.” Rem pra
 
 ## Cogita
 
-In quaque sententia auctorem digito monstra. Si eum invenire non potes, sententia eum celat.
+In quaque sententia auctorem quaere. Si eum invenire non potes, inspice num fons eum nominet.
 
 ## Exercitationes
 
-1. Errores in numerando suffragia facti sunt. <!-- teklingo-lint ignore -->
+1. Errores in suffragiis numerandis facti sunt. <!-- teklingo-lint ignore -->
 2. Pons a. d. XII Kal. Iun. MMXXV apertus est. <!-- teklingo-lint ignore -->
 3. Petentes libellum mittere debent. <!-- teklingo-lint ignore -->
 4. Foedus die 12/03/2024 a duabus civitatibus signatum est. <!-- teklingo-lint ignore -->
 
 ## Responsa
 
-1. Auctorem nomina si fons eum nominat: “Custodes comitiorum errores in numerando suffragia fecerunt.” Si nullus fons dicit quis erraverit, vocem passivam serva.
+1. Si fons auctorem nominat, eum scribe. Exempli gratia, scribe “Custodes comitiorum errores in suffragiis numerandis fecerunt.” Si nullus fons dicit quis erraverit, vocem passivam serva.
 2. Pons die 2025-05-21 apertus est. Sententia non dicit quis pontem aperuerit, itaque vox passiva manet. Si fons auctorem nominat, eum nomina.
 3. Libellum mittere debes.
-4. Fontem prius inspice. In multis terris Europae `12/03/2024` diem 12 mensis Martii significat. In aliis terris diem 3 mensis Decembris significat. Si fons diem primum scribit, scribe: “Duae civitates foedus die 2024-03-12 signaverunt.”
+4. Fontem prius inspice. Si `12/03/2024` diem 12 mensis Martii significat, scribe “Duae civitates foedus die 2024-03-12 signaverunt.” Si diem 3 mensis Decembris significat, scribe “Duae civitates foedus die 2024-12-03 signaverunt.”
