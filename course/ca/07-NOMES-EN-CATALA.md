@@ -4,7 +4,7 @@ Regles 19 i 20.
 
 ## La idea
 
-**La concordança de les etiquetes.** Si l’etiqueta és un adjectiu, segueix el gènere i el nombre del nom a què es refereix. Pots escriure «una promesa complerta», «dues promeses complertes» o «un compromís complert». L’etiqueta «En curs» resta igual en singular i en plural.
+**La concordança de les etiquetes.** Si l’etiqueta és un adjectiu, segueix el gènere i el nombre del nom a què es refereix. Pots escriure «una promesa complerta», «dues promeses complertes» o «un compromís complert». L’etiqueta «En curs» resta igual en singular i en plural. Si cites el nom exacte d’un estat, mantén-lo entre cometes sense canviar-lo.
 
 **L’ortografia i la tipografia catalanes.** Les xifres i les fonts dels exemples i dels exercicis són inventades.
 

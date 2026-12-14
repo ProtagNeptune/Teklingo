@@ -22,12 +22,12 @@ Všetky pravidlá.
 - [ ] Sú dôvody a zámery uvedené iba vtedy, keď ich pomenoval zdroj?
 - [ ] Má každé tvrdenie oporu v zdroji alebo je pripísané tomu, kto ho vyslovil?
 - [ ] Zostali v texte podmienky, neistota, rozsah aj zápor zo zdroja?
-- [ ] Použil som neutrálne slová a uviedol čísla namiesto hodnotenia?
+- [ ] Sú v texte neutrálne slová a čísla namiesto hodnotenia?
 - [ ] Sú slová bežné a odborné výrazy vysvetlené pri prvom použití?
 - [ ] Má každá vec a každý stav stále označenie?
-- [ ] Použil som ustálené slovenské názvy a zachoval mená ľudí aj názvy dokumentov?
+- [ ] Sú v texte ustálené slovenské názvy a zachované mená ľudí aj názvy dokumentov?
 - [ ] Má každá veta jeden fakt a najviac 25 slov, pokiaľ význam nevyžaduje viac?
-- [ ] Použil som činný rod tam, kde zdroj uvádza, kto konal?
+- [ ] Je vo vetách činný rod tam, kde zdroj uvádza, kto konal?
 - [ ] Vyjadruje minulý čas a slovesný vid to, čo zdroj hovorí o deji? Je súčasný stav v prítomnom čase?
 - [ ] Sú vo vetách plné výrazy namiesto skratiek a bodky alebo spojky namiesto bodkočiarok a pomlčiek?
 - [ ] Prihováram sa čitateľovi priamo a vykám mu?

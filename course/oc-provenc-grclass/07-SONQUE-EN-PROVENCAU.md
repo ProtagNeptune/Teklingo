@@ -1,4 +1,4 @@
-# Liçon 7. Sonque en provençau
+# Leiçon 7. Solament en provençau
 
 Règlas 19 e 20.
 
@@ -10,18 +10,18 @@ Règlas 19 e 20.
 
 | Règla | Exemple |
 |---|---|
-| Signe de demanda o d’exclamacion a la fin, sens espaci abans | Quau es lo resultat? La convocacion es dubèrta! |
+| Signe de demanda o d’exclamacion a la fin, sens espaci avans | Quau es lo resultat? La convocacion es dubèrta! |
 | Guilhemets `«…»` sens espacis dedins | «Lo plan es prèst.» |
 | Guilhemets `“…”` dedins `«…»` e `‘…’` au tresen nivèu | «Lo rapòrt ditz “La linha ‘Tenguda’ es dins lo tablèu”.» |
 | Virgula per lei decimaus | 1,9 |
 | Espaci insecable entre grops de tres chifras, a partir de quatre chifras | 5 000 pòstes, 40 000 lotjaments |
 | Chifras deis ans e deis identificadors unidas | an 2024, còdi 5000 |
-| Espaci insecable abans % e abans leis unitats | 32 %, 2,5 km |
+| Espaci insecable avans % e avans leis unitats | 32 %, 2,5 km |
 | Accents, trèma e cedilha tanben sus lei majusculas | È, Ò, ÇÒ, PROVENÇAU, Reünion |
 | Pluraus en `-ei`/`-eis` e «amb» | aquelei chifras, totei lei donadas, bònei respònsas, amb un rapòrt |
 | Apostròf tipografic (`’`) sens espacis e grafia classica | l’oficina, d’abriu, a Ais, provençau, èuro |
 
-Usatz un espaci insecable (`U+00A0`) dins lei nombres e abans %. Ansin lei partidas dau nombre restan sus la meteissa linha. Lei referéncias d’ortografia son lei [Preconizacions del Conselh de la Lenga Occitana](https://clo-occitan.com/preconizacions-del-clo/), lei [nòrmas de Lo Congrès](https://www.locongres.org/fr/competences/normes) e [SOURCES.md](../../SOURCES.md).
+Usatz un espaci insecable (`U+00A0`) dins lei nombres e avans %. Ansin lei partidas dau nombre restan sus la meteissa linha. Lei referéncias d’ortografia son lei [Preconizacions del Conselh de la Lenga Occitana](https://clo-occitan.com/preconizacions-del-clo/), lei [nòrmas de Lo Congrès](https://www.locongres.org/fr/competences/normes) e [SOURCES.md](../../SOURCES.md).
 
 ## Exercicis
 
@@ -30,5 +30,5 @@ Usatz un espaci insecable (`U+00A0`) dins lei nombres e abans %. Ansin lei parti
 
 ## Respònsas
 
-1. Quau es lo resultat de l’estudi? Segon lo rapòrt sus l’an 2024, la promessa figura coma «Tenguda». Lo rapòrt indica que la despensa es estada de 1,9 % dau produch interior brut (PIB). Lo PIB mesura la valor dei bens e servicis produchs dins un país en un an. Lo meteis rapòrt indica 5 000 novèus lotjaments a Ais. Verificatz lo signe d’interrogacion, la concordància de «Tenguda», lei guilhemets e leis apostròfs. Verificatz tanben la grafia classica («a Ais»), la virgula decimala e leis espacis dins lei chifras e abans %.
+1. Quau es lo resultat de l’estudi? Segon lo rapòrt sus l’an 2024, la promessa figura coma «Tenguda». Lo rapòrt indica que la despensa es estada de 1,9 % dau produch interior brut (PIB). Lo PIB mesura la valor dei bens e servicis produchs dins un país en un an. Lo meteis rapòrt indica 5 000 novèus lotjaments a Ais. Verificatz lo signe d’interrogacion, la concordància de «Tenguda», lei guilhemets e leis apostròfs. Verificatz tanben la grafia classica («a Ais»), la virgula decimala e leis espacis dins lei chifras e avans %.
 2. Tres promessas tengudas, un engatjament abandonat e doas promessas en cors. L’etiqueta «en cors» resta pariera.

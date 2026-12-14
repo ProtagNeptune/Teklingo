@@ -68,8 +68,8 @@ TYPOGRAPHY = {
     "quote_message": "vartokite lietuviškas kabutes „…“",
     "quote_space_message": "tarp kabučių ir jomis išskirto teksto tarpo nereikia",
     "decimal_message": "dešimtainę dalį skirkite kableliu, pavyzdžiui, 2,75",
-    "group_message": "skaitmenis grupuokite po tris su nepertraukiamuoju tarpu, pavyzdžiui, 24\u00a0000",
-    "percent_message": "prieš % rašykite nepertraukiamąjį tarpą",
+    "group_message": "skaitmenis grupuokite po tris su jungiamuoju tarpu, pavyzdžiui, 24\u00a0000",
+    "percent_message": "prieš % rašykite jungiamąjį tarpą",
     "spelling": [
         (r"[^\W\d_]+'[^\W\d_]+", "kai reikia apostrofo, vartokite ženklą (’)"),
     ],
@@ -94,7 +94,7 @@ PLURAL_ONLY_NOUN = re.compile(r"\b(?:du metus|tris metus|du metai|trys metai|dvi
 
 def extra_checks(line, prose, add):
     for match in UNIT_SPACE.finditer(prose):
-        add("warning", "20", "tarp skaičiaus ir vieneto žymens rinkitės nepertraukiamąjį tarpą", prose, match)
+        add("warning", "20", "tarp skaičiaus ir vieneto žymens rinkitės jungiamąjį tarpą", prose, match)
     for match in PLURAL_AFTER_NUMBER.finditer(prose):
         last_two = int(match["number"][-2:])
         if last_two % 10 == 0 or 11 <= last_two <= 19:

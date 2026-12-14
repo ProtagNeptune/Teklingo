@@ -6,7 +6,7 @@ RULES_FILENAME = "PROUVENCAU-CLAR"
 
 LEGAL_REVIEW = (
     ("acusa de", "acusado de", "coundana", "coundanado"),
-    "Verificas la fònt, la respounso e l’estat de l’afaire.",
+    "Verificas la font, la responso e l’estat de l’afaire.",
 )
 
 WORDS = [
@@ -21,7 +21,7 @@ WORDS = [
         r"|anouncia(?:do)?|declara(?:do)?|establi(?:do)?|suprema(?:do)?|baissa(?:do)?|mounta(?:do)?)"
         r"|segound\s+d['’]ùnis?\s+enfourmacioun|segound\s+de\s+brut"
         r"|se\s+dis\s+que|parèis\s+que|presumadamen|supousadamen",
-        "verificas lou fa e endicas la fònt",
+        "verificas lou fa e endicas la font",
     ),
     (
         "6",
@@ -34,7 +34,7 @@ WORDS = [
     ),
     (
         "7",
-        r"messòrg[oa]|mentido|traïsoun|escandale|escàndou|desastre"
+        r"mess[oò]rg[oa]|mentido|traïsoun|escandale|escàndou|desastre"
         r"|vergougnous(?:o|amen)?|pretendu(?:do)?|soi-disant|enfin"
         r"|soulamen(?=\s+(?:(?:lou|la|li|lis|un|uno|de|d['’])\s+)?\d)"
         r"|maugrat|massiéu|massivo|espetaclous(?:o)?|espetaculàri",
@@ -85,15 +85,15 @@ DATES = [
 ]
 
 MESSAGES = (
-    "remplaças lou pount-virgulo pèr un pount",
+    "ramplaças lou pount-virgulo pèr un pount",
     "tiret emplega coume pountuacioun",
-    "escrivès l’espresioun entiero",
+    "escrivès l’espressioun entiero",
     "emplegas AAAA-MM-JJ pèr uno dato coumpleto",
 )
 
 RANGE_MESSAGE = "escrivès l’intervale entié, pèr eisèmple «de 2020 à 2024»"
 ITALIC_NOTE = " (en itali. Leissas l’avis de cousta s’es un titre)"
-SENTENCE_MESSAGE = "{count} mot: coupas la fraso, levat se l’esatitudo lou demando"  # rule 13
+SENTENCE_MESSAGE = "{count} mot: coupas la fraso, franc se l’eisatitudo lou demando"  # rule 13
 SUMMARY_MESSAGE = "Errour: {errors}. Avis: {warnings}. Un comte es pas un jujamen."
 
 TYPOGRAPHY = {
@@ -117,7 +117,7 @@ TYPOGRAPHY = {
         r"|versioun|anèisse|tablèu|ligno|figuro|code|pajo"
     ),
     "list_join": r"e|o",  # a reference word covers a list: 2.1 e 2.2
-    "quantity": r"èuro|dòlar|milioun|miliard|plaço|loujamen|persouno|emplec|proujèt",
+    "quantity": r"éuro|dòlar|milioun|miliard|plaço|loujamen|persouno|emplé|proujèt",
 }
 
 QUOTE_PAIRS = {"«": "»", "“": "”"}
@@ -135,13 +135,13 @@ SELF_TESTS = {
         "L’assemblado a vouta la lèi lou 2024-03-12. Lou plan touco 40\u00a0000 loujamen. "
         "La part es de 1,9\u00a0%. La chifro es dins lou tablèu 1.2.",
         "L’oufice douno la chifro dins la seicioun 4.3. Lou code 5000 es à la pajo 1423. La ligno 4.2 douno lou titre.",
-        "Lou tèste dis «La ligno “Estat ‘Tengudo’” es dins lou tablèu». Avès besoun d’un coumte gratui.",
+        "Lou tèste dis «La ligno “Estat ‘Tengudo’” es dins lou tablèu». Avès besoun d’un comte gratuit.",
         "Lou raport cito «Pretènd que lou desastre; etc. es verai» e apound «Maugrat lou retard;\n"
-        "avèn ajoun la tòco».",
+        "avèn ajoun la toco».",
         "Lou plan poudrié cousta mai. Sarié mai car. Aurié besoun d’uno revisioun.",
-        "Lou sac peso 1,5\u00a0kg e la distànci es de 10\u00a0km. Lou budget es de 5\u00a0000 èuro.",
+        "Lou sac peso 1,5\u00a0kg e la distànci es de 10\u00a0km. Lou budget es de 5\u00a0000 éuro.",
         "En 2024 lou gouvernamen a aprouva lou plan. De 2020 à 2024 li dounado mostron li resultat.",
-        "Tóuti li règlo dóu prouvençau roudanen emplègon li chifro emé la fònt. À, È, É, Ò, Ó, ì, ù, ç.",
+        "Tóuti li règlo dóu prouvençau roudanen emplègon li chifro emé la font. À, È, É, Ò, Ó, ì, ù, ç.",
         "Dos proumesso tengudo e dous engajamen tengu soun dins la listo d’abriéu. Li coumuno s’aissòcion pèr durbi uno biblioutèco.",
     ],
     "bad": [
@@ -189,7 +189,7 @@ SELF_TESTS = {
             [("warning", "20")],
         ),
         (
-            "Lou counsèu a douna 5.000 èuro.",
+            "Lou counsèu a douna 5.000 éuro.",
             [("warning", "20")],
         ),
         (

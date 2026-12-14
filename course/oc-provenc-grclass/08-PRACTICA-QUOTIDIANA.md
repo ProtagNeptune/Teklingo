@@ -1,12 +1,12 @@
-# Liçon 8. Practica quotidiana e mestresa
+# Leiçon 8. Practica quotidiana e mestria
 
 Totei lei règlas.
 
 ## Practica quotidiana (15 minutas)
 
 1. **Legissètz (5 minutas).** Legissètz un tèxte cort escrich en provençau clar. Podètz legir un tèxte de l’[IEO-CREO Provença](https://ieo-creo-provence.org/prov/missions-3/). Trobaretz d’autrei fònts dins [SOURCES.md](../../SOURCES.md).
-2. **Reescrivètz (5 minutas).** Prenètz un paragrafe dificil d’un article, d’un rapòrt oficiau o d’un corrieu de trabalh. Reescrivètz-lo en Provençau Clar.
-3. **Verificatz (5 minutas).** Usatz la lista de contraròtle d’aquesta liçon. Puei lançatz aquesta comanda.
+2. **Reescrivètz (5 minutas).** Prenètz un paragrafe dificil d’un article, d’un rapòrt oficiau o d’un corrier de trabalh. Reescrivètz-lo en Provençau Clar.
+3. **Verificatz (5 minutas).** Usatz la lista de contraròtle d’aquesta leiçon. Puei lançatz aquesta comanda.
 
    ```sh
    python3 tools/teklingo_lint.py --lang oc-provenc-grclass mon-texte.md
@@ -38,7 +38,7 @@ Totei lei règlas.
 |---|---|
 | 1. Començaire | Trobar lei problèmas d’un tèxte amb la lista de contraròtle. |
 | 2. Redactor | Reescriure un paragrafe que passa la lista en 10 minutas. |
-| 3. Pensaire | Escriure un premier borrolhon que passa la lista amb una o doas correccions. |
+| 3. Pensaire | Escriure un premier brolhon que passa la lista amb una o doas correccions. |
 | 4. Mèstre | Reescriure un tèxte oficiau dificil, gardar cada precision e expausar lei meteis fachs en Provençau Clar e dins una autra lenga dau cors. |
 
 Per assajar lo nivèu 4, donatz vòstra version e l’originau a una autra persona. Podètz tanben lei donar a un agent d’IA qu’usa la [competéncia Teknika](../../skills/teknika/). Demandatz una lista dei fachs per cada tèxte. Lei doas listas devon èstre parieras.

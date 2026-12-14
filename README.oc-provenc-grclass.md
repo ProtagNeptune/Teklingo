@@ -5,13 +5,13 @@
 *Teklingo* es un cors per lei personas. *Teknika* es sa competéncia (skill) per leis agents d’IA. Partejan lei meteissei 20 règlas per pensar e escriure dins un estil clar e basat sus lei fachs. L’objectiu es de rendre cada tèxte comprensible a la premiera lectura.
 
 - **Provençau Clar** (provençau generau en grafia classica, `oc-provenc-grclass`). Seguís lei nòrmas de [Lo Congrès permanent de la lenga occitana](https://www.locongres.org/fr/competences/normes) e lei [Preconizacions del Conselh de la Lenga Occitana](https://clo-occitan.com/preconizacions-del-clo/). La grafia mistralenca es dins l’edicion [«Prouvençau Clar»](README.oc-provenc-grmistr.md).
-- **Simple English** e leis autreis edicions an lei meteissei règlas amb lei meteis numèros. Totei lei lengas son listadas dins [README.md](README.md#languages).
+- **Simple English** e leis autreis edicions an lei meteissei règlas amb lei meteis numeròs. Totei lei lengas son listadas dins [README.md](README.md#languages).
 
 Lei règlas, lei liçons e l’otís de verificacion seguisson lei meteissei convencions de mots, d’ortografia e de ponctuacion dins cada edicion. Consultatz lei [fònts](SOURCES.md) e lei [fichiers de tèrç](THIRD-PARTY.md).
 
 ## Per començar
 
-- **Per lei personas.** Començatz lo [cors de Provençau Clar](course/oc-provenc-grclass/). Fasètz una liçon per jorn. Lei liçons 1 a 7 an d’exercicis e de respònsas. La liçon 8 prepausa una practica quotidiana e una lista de contraròtle.
+- **Per lei personas.** Començatz lo [cors de Provençau Clar](course/oc-provenc-grclass/). Fasètz una leiçon per jorn. Lei liçons 1 a 7 an d’exercicis e de respònsas. La leiçon 8 prepausa una practica quotidiana e una lista de contraròtle.
 - **Règlas.** Legissètz lei [20 règlas dau Provençau Clar](rules/PROVENCAU-CLAR.md). Lei règlas 19 e 20 pertòcan lo provençau.
 - **En anglés.** Lo meteis cors existís en anglés dins [course/en/](course/en/).
 - **Per leis agents d’IA.** Cargatz Teknika, la competéncia dins [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Explica coma escriure, verificar lei tèxtes e ensenhar leis estils. Teknika a besonh d’una còpia locala dau depaus perqué legís lei règlas e lo cors.
@@ -31,7 +31,7 @@ Lei règlas, lei liçons e l’otís de verificacion seguisson lei meteissei con
 
 ## Licéncia
 
-Teklingo es jos [licéncia MIT](LICENSE). Reusa de fichiers d’[AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquelei dos projèctes son tanben jos licéncia MIT. Seis avís de drech d’autor son dins [third_party/](third_party/) e dins [LICENSE](LICENSE).
+Teklingo es jos [licéncia MIT](LICENSE). Reusa de fichiers d’[AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquelei dos projèctes son tanben sota licéncia MIT. Seis avís de drech d’autor son dins [third_party/](third_party/) e dins [LICENSE](LICENSE).
 
 ## Libres protegits per lo drech d’autor
 

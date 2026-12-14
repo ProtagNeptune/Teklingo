@@ -12,7 +12,7 @@ Pravidlá používajte pri písaní vlastného textu. Citát zachovajte slovo za
 
 1. **Uveďte fakt a jeho zdroj.** Napíšte, kto čo urobil a kedy. Ku každému číslu a k tvrdeniam, ktoré treba overiť, uveďte zdroj. Ak máte iba údaje od osoby alebo organizácie, ktorej sa tvrdenie týka, povedzte to. Napíšte napríklad „podľa vlastných údajov firmy“.
 2. **Hodnotenie nahraďte číslom.** Napíšte „Podľa správy dosiahli výdavky 1,9 % rozpočtu. Plán počítal s 2 %.“ Výraz „hlboko pod plánom“ rozdiel nevyčísli.
-3. **Dôvod alebo zámer prevezmite zo zdroja.** Uveďte, kto ho vyslovil. Napríklad „Starostka povedala, že obec odložila opravu pre nedostatok peňazí.“
+3. **Dôvod alebo zámer uveďte, len ak ho uvádza zdroj.** Uveďte, kto ho vyslovil. Napríklad „Starostka povedala, že obec odložila opravu pre nedostatok peňazí.“
 4. **Píšte overené fakty.** Vynechajte slová „vraj“, „údajne“ a spojenie „hovorí sa, že“. Ak zdroj potvrdzuje fakt, uveďte zdroj. Ostatné tvrdenia pripíšte tomu, kto ich vyslovil, alebo ich vynechajte. Neistotu a podmienky, ktoré uvádza zdroj, zachovajte. Môžete napísať „Podľa správy môže oprava stáť viac.“
 5. **Zachovajte spresnenia.** Ak zdroj uvádza „približne“, „najmenej“, „v roku 2024“ alebo „v niektorých obciach“, ponechajte tento rozsah, aj keď je veta dlhšia.
 

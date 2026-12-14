@@ -39,7 +39,7 @@ Sudėtiniame skaičiuje atkreipkite dėmesį į paskutinį ištartą žodį. Pav
 | Lietuviškos raidės | ą, č, ę, ė, į, š, ų, ū, ž |
 | Apostrofas ir galūnė prie išgalvotos pavardės Lerave (gale e netariama) | Lerave’o prašymas |
 
-Tarp skaičiaus grupių ir prieš mato vieneto, valiutos ar procento ženklą rinkitės nepertraukiamąjį tarpą (U+00A0). Jis išlaiko abi dalis toje pačioje eilutėje. Jei prie originalaus asmenvardžio reikia pridėti galūnę po apostrofo, vartokite ženklą (’). Citatoje išlaikykite šaltinio rašybą. Rašybos šaltiniai išvardyti [SOURCES.md](../../SOURCES.md).
+Tarp skaičiaus grupių ir prieš mato vieneto, valiutos ar procento ženklą rinkitės jungiamąjį tarpą (U+00A0). Jis išlaiko abi dalis toje pačioje eilutėje. Jei prie originalaus asmenvardžio reikia pridėti galūnę po apostrofo, vartokite ženklą (’). Citatoje išlaikykite šaltinio rašybą. Rašybos šaltiniai išvardyti [SOURCES.md](../../SOURCES.md).
 
 ## Užduotys
 

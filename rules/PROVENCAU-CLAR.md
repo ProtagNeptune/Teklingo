@@ -2,11 +2,11 @@
 
 Lo Provençau Clar es un estil que presenta lei fachs amb de mots corrents. Quau legís pòt comprendre lo tèxte d’una sola lectura, sens conéisser lo subjècte ni aver l’occitan coma premiera lenga. Cada frasa expausa un fach que podètz verificar dins una fònt.
 
-Aquestei règlas seguisson lo provençau generau en grafia classica (`oc-provenc-grclass`). S’apiegan sus lei nòrmas de [Lo Congrès permanent de la lenga occitana](https://www.locongres.org/fr/competences/normes) e lei [Preconizacions del Conselh de la Lenga Occitana](https://clo-occitan.com/preconizacions-del-clo/). An lei meteis numèros que [Simple English](SIMPLE-ENGLISH.md) e leis autreis edicions listadas dins [README.md](../README.md#languages). Lei règlas 19 e 20 càmbian d’una lenga a l’autra. La grafia mistralenca a sa pròpria edicion dins lei [règlas de «Prouvençau Clar»](PROUVENCAU-CLAR.md).
+Aquestei règlas seguisson lo provençau generau en grafia classica (`oc-provenc-grclass`). S’apiegan sus lei nòrmas de [Lo Congrès permanent de la lenga occitana](https://www.locongres.org/fr/competences/normes) e lei [Preconizacions del Conselh de la Lenga Occitana](https://clo-occitan.com/preconizacions-del-clo/). An lei meteis numeròs que [Simple English](SIMPLE-ENGLISH.md) e leis autreis edicions listadas dins [README.md](../README.md#languages). Lei règlas 19 e 20 càmbian d’una lenga a l’autra. La grafia mistralenca a sa pròpria edicion dins lei [règlas de «Prouvençau Clar»](PROUVENCAU-CLAR.md).
 
 Aplicatz lei règlas au tèxte qu’escrivètz. Gardatz lei citacions mot per mot. Gardatz lei noms dei personas, lei títols e lei noms deis editors coma aparéisson dins la fònt.
 
-Lei fachs, lei chifras, lei datas e lei fònts deis exemples son inventats. Lei noms de la règla 12 son reiaus.
+Lei fachs, lei chifras, lei datas e lei fònts deis exemples son inventats. Lei noms de la règla 12 son reaus.
 
 ## Lei fachs
 
@@ -19,12 +19,12 @@ Lei fachs, lei chifras, lei datas e lei fònts deis exemples son inventats. Lei 
 ## Lei mots
 
 6. **Vèrbes neutres.** Usatz «dire», «declarar» o «indicar». Evitatz «pretendre» se met en dobte lei paraulas de quau parla. Evitatz «avoar» e «se vantar» s’apondon un jutjament. Escrivètz «a pas atengut l’objectiu» en plaça de «a mau capitat». Cambiatz «a fach vira-vòuta» en «a cambiat de posicion».
-7. **Mots que jutjan.** Evitatz «messòrga», «traïson», «escàndol», «desastre», «vergonhós», «pretendut», «enfin», «massís» e «espectacular». Evitatz «solament» e «sonque» quand jutjan una chifra. Evitatz «maugrat» quand suggerís la marrida fe. Usatz «recòrd» se la fònt l’aplica a una chifra. Donatz la chifra o lo fach.
+7. **Mots que jutjan.** Evitatz «messòrga», «traïson», «escàndol», «desastre», «vergonhós», «pretendut», «enfin», «massís» e «espectaclós». Evitatz «solament» e «solament» quand jutjan una chifra. Evitatz «maugrat» quand suggerís la marrida fe. Usatz «recòrd» se la fònt l’aplica a una chifra. Donatz la chifra o lo fach.
 8. **Mots corrents.** Cambiatz «utilizar» en «usar», «iniciar» en «començar» e «aproximativament» en «a pauc près». Cambiatz «a fin de» en «per» e «posteriorament» en «après» o «mai tard». Tiratz lei mots vueges coma «significatiu», «robust», «cruciau» e «fau notar que». Evitatz lei cadenas de noms derivats de vèrbes, coma «procedir a l’execucion de la revision».
 9. **Tèrmes tecnics.** Explicatz cada tèrme en quauquei mots lo premier còp que l’usatz. Podètz escriure «una contribucion determinada a nivèu nacionau (lo plan climatic d’un país segon l’Acòrd de París)». Lei noms ja coneguts pòdon restar sens explicacion.
 10. **Un mot, un sens.** S’usatz «objectiu», gardatz aqueu mot dins tot lo tèxte. Evitatz de l’alternar amb «tòca», «fita» e «but» per la meteissa causa.
 11. **Etiquetas fixas.** Causissètz una etiqueta per cada estat, categoria o nivèu. Usatz la meteissa etiqueta dins totei lei tèxtes.
-12. **Noms establits en provençau.** Per lei païses, leis organizacions e lei partits, usatz lo nom establit en provençau. Per exemple, «Reiaume Unit» e «Organizacion dau Tractat de l’Atlantic Nòrd (OTAN)». Gardatz lei noms dei personas sens lei traduire. Gardatz lei títols dei documents coma son estats publicats. Apondètz una traduccion entre parentèsis se fau. Se manca un nom en provençau, gardatz l’originau.
+12. **Noms establits en provençau.** Per lei païses, leis organizacions e lei partits, usatz lo nom establit en provençau. Per exemple, «Reiaume Unit» e «Organizacion dau Tractat de l’Atlantic Nòrd (OTAN)». Gardatz lei noms dei personas sens lei tradurre. Gardatz lei títols dei documents coma son estats publicats. Apondètz una traduccion entre parentèsis se fau. Se manca un nom en provençau, gardatz l’originau.
 
 ## Lei frasas
 
@@ -35,18 +35,18 @@ Lei fachs, lei chifras, lei datas e lei fònts deis exemples son inventats. Lei 
 17. **Adreçatz-vos au legeire amb «vos».** Quand vos adreçatz au legeire, usatz la segonda persona dau plurau. Podètz escriure «Vos fau un còmpte gratuit.» o «Mandatz lo formulari.» Evitatz lo tutejament e lei formulas impersonalas coma «lei demandaires devon» o «es demandat ais usatgiers de».
 18. **Datas ISO.** Usatz lo format AAAA-MM-JJ quand una data dèu èstre exacta. Per exemple, 2026-12-12.
 
-## Sonque en provençau
+## Solament en provençau
 
 19. **Concordància deis etiquetas e pluraus provençaus.** S’una etiqueta varia, fasètz-la concordar en genre e en nombre amb lo nom que qualifica. Escrivètz una promessa «Tenguda», doas promessas «Tengudas» e un engatjament «Tengut». Leis etiquetas invariablas, coma «En cors», restan parieras. En provençau generau, lei determinants pluraus prenon `-ei` davant consonanta e `-eis` davant vocala o `h` muda («lei règlas», «leis exemples», «aquelei chifras», «aqueleis annadas»).
-20. **Ortografia e tipografia provençalas en grafia classica.** Seguissètz la grafia classica dau provençau generau segon Lo Congrès e lei Preconizacions dau CLO. Gardatz leis accents (`à è ò`, `á é ó í ú`), lo trèma (`ï ü`) e la cedilha (`ç`), tanben sus lei majusculas («À», «È», «Ò», «ÇÒ», «PROVENÇAU»). Escrivètz «aquelei», «totei» e «d’unei» sens accent agut. Gardatz l’accent grèu quand marca una vocala larga («bèlei», «bònei»). Escrivètz «amb» sens accent, «èuro», «fònt», «còmpte» e lei formas en `-iá`, `-iás`, `-ián` amb accent agut («aviá», «poiriá»). Evitatz lei formas de la grafia mistralenca («prouvençau», «à-z-Ais») dins un tèxte en grafia classica. Per la tipografia d’aqueste cors, tampatz lei demandas dirèctas amb «?» e leis exclamacions amb «!», sens espaci abans. Usatz de guilhemets `«…»` sens espacis dedins. A son interior, usatz `“…”` e, au tresen nivèu, `‘…’`. Usatz la virgula per lei decimaus (1,9). Dins lei quantitats de quatre chifras o mai, separatz lei grops de tres chifras amb un espaci insecable (5 000, 40 000). Laissatz unidas lei chifras deis ans e dei numèros identificadors (en 2024, còdi 5000). Metètz un espaci insecable abans % (1,9 %) e abans leis unitats (2,5 km). Usatz l’apostròf tipografic (`’`) sens espacis («l’oficina», «d’abriu»).
+20. **Ortografia e tipografia provençalas en grafia classica.** Seguissètz la grafia classica dau provençau generau segon Lo Congrès e lei Preconizacions dau CLO. Gardatz leis accents (`à è ò`, `á é ó í ú`), lo trèma (`ï ü`) e la cedilha (`ç`), tanben sus lei majusculas («À», «È», «Ò», «ÇÒ», «PROVENÇAU»). Escrivètz «aquelei», «totei» e «d’unei» sens accent agut. Gardatz l’accent grèu quand marca una vocala larga («bèlei», «bònei»). Escrivètz «amb» sens accent, «èuro», «fònt», «còmpte» e lei formas en `-iá`, `-iás`, `-ián` amb accent agut («aviá», «poiriá»). Evitatz lei formas de la grafia mistralenca («prouvençau», «à-z-Ais») dins un tèxte en grafia classica. Per la tipografia d’aqueste cors, sarratz lei demandas dirèctas amb «?» e leis exclamacions amb «!», sens espaci avans. Usatz de guilhemets `«…»` sens espacis dedins. A son interior, usatz `“…”` e, au tresen nivèu, `‘…’`. Usatz la virgula per lei decimaus (1,9). Dins lei quantitats de quatre chifras o mai, separatz lei grops de tres chifras amb un espaci insecable (5 000, 40 000). Laissatz unidas lei chifras deis ans e dei numeròs identificadors (en 2024, còdi 5000). Metètz un espaci insecable avans % (1,9 %) e avans leis unitats (2,5 km). Usatz l’apostròf tipografic (`’`) sens espacis («l’oficina», «d’abriu»).
 
 Lo provençau usa de contraccions obligatòrias coma «dau», «dei», «deis», «au», «ai» e «ais», qu’unisson una preposicion e un article. Usa tanben l’apostròf dins «l’oficina» o «d’èuros». Aquelei formas fan partida de l’ortografia provençala.
 
 Lei convencions d’ortografia seguisson lei [Preconizacions del Conselh de la Lenga Occitana](https://clo-occitan.com/preconizacions-del-clo/) e lei nòrmas de [Lo Congrès](https://www.locongres.org/fr/competences/normes). Trobaretz totei lei referéncias de lenga e de tipografia dins [SOURCES.md](../SOURCES.md).
 
-## Abans e après
+## Avans e après
 
-> **Abans.** Lo govèrn a mau capitat a tenir sa promessa principala, pretendent que la pandemia l’aviá renduda impossibla; sonque 40 000 lotjaments son estats bastits. <!-- teklingo-lint ignore -->
+> **Avans.** Lo govèrn a mau capitat a tenir sa promessa principala, pretendent que la pandemia l’aviá renduda impossibla; solament 40 000 lotjaments son estats bastits. <!-- teklingo-lint ignore -->
 >
 > **Fònt inventada.** Un rapòrt de contraròtle indica que lo govèrn a bastit 40 000 lotjaments au mai tard lo 2022-12-31, la data limita. Lo rapòrt indica que l’objectiu èra de 100 000 lotjaments. Lo ministre dau Lotjament a dich que la pandemia a retardat lei trabalhs.
 >

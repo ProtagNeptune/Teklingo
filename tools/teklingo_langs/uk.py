@@ -39,7 +39,7 @@ WORDS = [
 WORDS = [(rule, rf"(?<!['’])(?:{pattern})", message) for rule, pattern, message in WORDS]
 
 # Keep conventional short forms for quantities, units and document references.
-ABBREVIATIONS = r"[нН]апр\.|[іІйЙ]\s+т\.\s*(?:д|ін)\.|[іІйЙ]\s+под\."
+ABBREVIATIONS = r"[нН]апр\.|[іІйЙ]\s+т\.\s*(?:д|ін)\.|[іІйЙ]\s+под\.|[тТ]а\s+ін\."
 
 MONTHS = (
     "січня|лютого|березня|квітня|травня|червня|липня|серпня|"

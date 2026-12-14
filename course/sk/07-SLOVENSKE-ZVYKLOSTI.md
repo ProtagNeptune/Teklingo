@@ -9,9 +9,9 @@ Keď je označenie súčasťou vety, prispôsobte tvar slov rodu, číslu a pád
 | Použitie | Príklad |
 |---|---|
 | Iný rod | schválená žiadosť, schválený návrh |
-| Jeden kus | jedna schválená žiadosť |
-| Dva až štyri kusy v základnom tvare | dve schválené žiadosti, štyri schválené žiadosti |
-| Päť kusov v základnom tvare | päť schválených žiadostí |
+| Počet 1 | jedna schválená žiadosť |
+| Počet 2 až 4 (nominatív) | dve schválené žiadosti, štyri schválené žiadosti |
+| Počet 5 a viac (nominatív) | päť schválených žiadostí |
 | Pád po predložke „o“ | o dvoch schválených žiadostiach, o piatich schválených žiadostiach |
 
 V poli „Stav“ zvoľte stály názov. Ak názov citujete, ostáva v pôvodnom tvare. Môžete napísať „Dve žiadosti majú stav ‚Schválená‘.“ Spojenie „v posudzovaní“ má rovnaký tvar pri jednej žiadosti aj pri viacerých. Tvary slov pri počtoch opisuje [Morfológia slovenského jazyka](https://www.juls.savba.sk/ediela/msj/pdf100/MSJ_300_399_LQ.pdf#page=18).

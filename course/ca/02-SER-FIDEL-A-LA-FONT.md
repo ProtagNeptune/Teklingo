@@ -17,7 +17,7 @@ Els fets, les dates, les xifres i les fonts d’aquesta lliçó són inventats.
 |---|---|
 | El ministre hauria rebut l’informe al maig. (Ho indica un comunicat del ministeri.) | El ministeri va dir que el ministre va rebre l’informe al maig. | <!-- teklingo-lint ignore -->
 | Els preus van pujar un 10 %. (L’oficina d’estadística indica «cap a un 10 % a les zones urbanes».) | Segons l’oficina d’estadística, els preus van pujar cap a un 10 % a les zones urbanes. | <!-- teklingo-lint ignore -->
-| L’exèrcit controla el nord. (Un informe de seguiment indica «gran part del nord».) | Segons un informe de seguiment, l’exèrcit controla gran part del nord. | <!-- teklingo-lint ignore -->
+| L’exèrcit controla el nord. (Un informe de seguiment indica «la major part del nord».) | Segons un informe de seguiment, l’exèrcit controla la major part del nord. | <!-- teklingo-lint ignore -->
 
 ## Quant? Tots, la major part, alguns
 
@@ -25,7 +25,7 @@ Paraules com «tots», «la major part», «alguns» i «cap» indiquen a quina 
 
 | Què diu la font | Què canvia el sentit | Què cal mantenir |
 |---|---|---|
-| gran part del nord | el nord | gran part del nord |
+| la major part del nord | el nord | la major part del nord |
 | algunes regions | les regions | algunes regions |
 | almenys 3 morts | 3 morts | almenys 3 morts |
 | fins a 5 000 llocs de treball | 5 000 llocs de treball | fins a 5 000 llocs de treball |

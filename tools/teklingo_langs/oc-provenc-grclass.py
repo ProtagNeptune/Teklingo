@@ -100,7 +100,7 @@ MESSAGES = (
 RANGE_MESSAGE = "escrivètz l’interval en entier, per exemple «de 2020 a 2024»"
 ITALIC_NOTE = " (en italica. Ignoratz l’avís s’es un títol)"
 SENTENCE_MESSAGE = "{count} mots: talhatz la frasa, levat se la precision o demanda"  # rule 13
-SUMMARY_MESSAGE = "Errors: {errors}. Avertiments: {warnings}. Un compte es pas un verdicte."
+SUMMARY_MESSAGE = "Errors: {errors}. Avertiments: {warnings}. Un comptatge es pas un verdicte."
 
 TYPOGRAPHY = {
     "quotes": "«»",
@@ -110,7 +110,7 @@ TYPOGRAPHY = {
     "group_message": "dins lei quantitats separatz lei grops de tres chifras amb un espaci insecable",
     "group_min_digits": 4,
     "year_before": r"en|dins|de|d['’]|dau|au|dempuei|fins\s+a|fins\s+en|l['’]an|an|annada",
-    "percent_message": "verificatz l’espaci insecable abans %",
+    "percent_message": "verificatz l’espaci insecable avans %",
     "spelling": [
         (
             r"aquéleis?|tóteis?|d['’]úneis?",
@@ -237,7 +237,7 @@ SELF_TESTS = {
             ],
         ),
         (
-            "Lei demandaires devon mandar lo tèxte — amb 5000 plaças — abans lo 12/03/2024, v. a. d. etc.",
+            "Lei demandaires devon mandar lo tèxte — amb 5000 plaças — avans lo 12/03/2024, v. a. d. etc.",
             [
                 ("warning", "17"),
                 ("error", "16"),
@@ -246,7 +246,7 @@ SELF_TESTS = {
             ],
         ),
         (
-            "Lo govèrn a bastit sonque 30" + NB + "000 lotjaments, cfr. 2020–2024.",
+            "Lo govèrn a bastit solament 30" + NB + "000 lotjaments, cfr. 2020–2024.",
             [
                 ("warning", "7"),
                 ("error", "16"),
@@ -266,7 +266,7 @@ SELF_TESTS = {
             [("warning", "20")],
         ),
         (
-            "Lo consèu durbiguèt lo pònt.",
+            "Lo conseu durbiguèt lo pònt.",
             [("warning", "15")],
         ),
         (

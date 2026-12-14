@@ -7,7 +7,7 @@ Legissès [li 20 règlo dóu Prouvençau Clar](../../rules/PROUVENCAU-CLAR.md). 
 | Leiçoun | Sujèt | Règlo |
 |---|---|---|
 | [1](01-PENSA-EME-LI-FA.md) | Pensa emé li fa | 1, 2, 3 |
-| [2](02-RESTA-FIDEL-A-LA-FONT.md) | Resta fidèu à la fònt | 4, 5 |
+| [2](02-RESTA-FIDEL-A-LA-FONT.md) | Resta fidèu à la font | 4, 5 |
 | [3](03-LI-MOT-NEUTRE.md) | Li mot nèutre | 6, 7 |
 | [4](04-LI-MOT-COURENT.md) | Li mot courènt | 8, 9, 10, 11, 12 |
 | [5](05-LI-FRASO-COURTO.md) | Li fraso courto | 13, 16 |
@@ -18,9 +18,9 @@ Legissès [li 20 règlo dóu Prouvençau Clar](../../rules/PROUVENCAU-CLAR.md). 
 ## Coume marcho cado leiçoun
 
 1. Legissès l’idèio e lis eisèmple.
-2. Fasès lis eisercice sus de papié o dins un fichié de tèste. Agachas pas li respounso davans.
-3. Coumparas voste tèste emé li respounso à la fin de la leiçoun. Uno respounso diferènto pòu tambèn èstre bono. Verificas se seguis li règlo.
+2. Fasès lis eisercice sus de papié o dins un fichié de tèste. Agachas pas li responso davans.
+3. Coumparas voste tèste emé li responso à la fin de la leiçoun. Uno responso diferènto pòu tambèn èstre bono. Verificas se seguis li règlo.
 
 ## Ço que vòu dire pensa en Prouvençau Clar
 
-Partès di fa. Quau a fa de-que? Quand? Quant? Segound quau? Cercas après li mot li mai simple qu’esprimon aquéli fa. Emé la pratico, aquéli questioun vous ajudon à parti di dounado de la fònt.
+Partès di fa. Quau a fa de-que? Quand? Quant? Segound quau? Cercas après li mot li mai simple qu’esprimon aquéli fa. Emé la pratico, aquéli questioun vous ajudon à parti di dounado de la font.
