@@ -6,7 +6,7 @@ RULES_FILENAME = "PROUVENCAU-CLAR"
 
 LEGAL_REVIEW = (
     ("acusa de", "acusado de", "coundana", "coundanado"),
-    "Verificas la font, la responso e l’estat de l’afaire.",
+    "Verificas la fònt, la respounso e l’estat de l’afaire.",
 )
 
 WORDS = [
@@ -93,8 +93,8 @@ MESSAGES = (
 
 RANGE_MESSAGE = "escrivès l’intervale entié, pèr eisèmple «de 2020 à 2024»"
 ITALIC_NOTE = " (en itali. Leissas l’avis de cousta s’es un titre)"
-SENTENCE_MESSAGE = "{count} mot: coupas la frase, franc se la precisioun lou demando"  # rule 13
-SUMMARY_MESSAGE = "Errour: {errors}. Averti: {warnings}. Un comte es pas un verdite."
+SENTENCE_MESSAGE = "{count} mot: coupas la fraso, levat se l’esatitudo lou demando"  # rule 13
+SUMMARY_MESSAGE = "Errour: {errors}. Avis: {warnings}. Un comte es pas un jujamen."
 
 TYPOGRAPHY = {
     "quotes": "«»",

@@ -11,7 +11,7 @@ Res, numeri et fontes exemplorum et exercitationum ficti sunt.
 | Obscurum | Planum |
 |---|---|
 | Longam consul in senatu de pace habuit orationem. | Consul in senatu orationem longam de pace habuit. | <!-- teklingo-lint ignore -->
-| Consul dixit Marcum Titum vicisse. | Consul dixit Marcum vicisse. Ita scribe si fons Marcum victorem nominat. | <!-- teklingo-lint ignore -->
+| Consul dixit Marcum Titum vicisse. | Ut consul dixit, Marcus Titum vicit. (Ita scribe si fons Marcum victorem nominat.) | <!-- teklingo-lint ignore -->
 | Urbe capta, militibus dimissis, consul domum rediit. | Urbs capta est. Milites dimissi sunt. Post haec consul domum rediit. | <!-- teklingo-lint ignore -->
 
 In secunda sententia obscura lector nescit uter vicerit. Fontem inspice ut scias quem consul victorem nominaverit. In tertia sententia serva vocem passivam, quia fons non dicit quis urbem ceperit aut milites dimiserit. Unum tantum ablativum absolutum in una sententia pone. Sic lector pauciores res inter se conectere debet.

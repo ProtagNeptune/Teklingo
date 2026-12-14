@@ -43,7 +43,7 @@ Quand acourchissès uno fraso, demandas-vous: «La versioun courto es encaro ver
 
 Courregissès cado fraso. Li mot de la fònt soun entre parentèsi. Li fònt d’aquesto leiçoun soun enventado.
 
-1. Segound la fònt de l’eisercice, l’usino a sarra. (Fònt: «L’usino a sarra dos de si tres ligno de prouducioun».) <!-- teklingo-lint ignore -->
+1. L’usino a sarra. (Fònt: «L’usino a sarra dos de si tres ligno de prouducioun».) <!-- teklingo-lint ignore -->
 2. Lou direitour aurié escoundu li pèrdo. <!-- teklingo-lint ignore -->
 3. Tóuti lis enfant van vuei à l’escolo. (Fònt: «En 2024, 97 % dis enfant de 6 à 11 an anavon à l’escolo».) <!-- teklingo-lint ignore -->
 4. Se dis que la lèi es pas counstituciounalo. <!-- teklingo-lint ignore -->
