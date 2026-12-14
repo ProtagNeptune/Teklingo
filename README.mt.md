@@ -15,6 +15,7 @@ Ir-regoli, il-lezzjonijiet u l-għodda tal-iċċekkjar jużaw l-istess konvenzjo
 - Aqra l-[20 regola tal-Malti Ċar](rules/MALTI-CAR.md). Ir-regoli 19 u 20 jittrattaw il-kitba bil-Malti.
 - Sib l-istess lezzjonijiet fil-[kors bl-Ingliż](course/en/).
 - Għall-aġenti tal-intelliġenza artifiċjali, uża [Teknika](skills/teknika/SKILL.md). Il-ħila tiggwida lill-aġent biex jikteb, jiċċekkja u jgħallem l-istil. Teknika teħtieġ kopja lokali tal-proġett biex taqra r-regoli u l-lezzjonijiet.
+- **Teknika** · [Gwida legali għall-kitba dwar persuni u għaqdiet imsemmija b’isimhom](skills/teknika-addon/SKILL.md).
 
 ## Il-fajls tal-proġett
 

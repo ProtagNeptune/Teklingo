@@ -15,6 +15,7 @@ De regels, de lessen en het controleprogramma volgen dezelfde afspraken voor woo
 - **Regels.** Lees de [20 regels van Helder Nederlands](rules/HELDER-NEDERLANDS.md). De regels 19 en 20 gaan over het Nederlands.
 - **In het Engels.** Dezelfde cursus staat in het Engels in [course/en/](course/en/).
 - **Voor AI-agenten.** Laad Teknika, de vaardigheid in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Teknika legt uit hoe een agent teksten schrijft, controleert en de stijlen onderwijst. Teknika heeft een lokale kopie van de repository nodig, want Teknika leest de regels en de cursus.
+- **Teknika** · [Juridische richtlijnen voor teksten over personen en organisaties die bij naam worden genoemd](skills/teknika-addon/SKILL.md).
 
 ## Opbouw van de repository
 

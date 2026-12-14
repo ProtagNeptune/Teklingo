@@ -15,6 +15,7 @@ Säännöt, oppitunnit ja tarkistustyökalu noudattavat jokaisessa kieliversioss
 - **Säännöt.** Lue [Selkeän suomen 20 sääntöä](rules/SELKEA-SUOMI.md). Säännöt 19 ja 20 koskevat suomea.
 - **Englanniksi.** Sama kurssi on englanniksi kansiossa [course/en/](course/en/).
 - **Tekoälyagenteille.** Lataa [Teknika-taito](skills/teknika/SKILL.md). Se neuvoo agenttia kirjoittamaan ja tarkistamaan tekstejä sekä opettamaan sääntöjä. Teknika tarvitsee paikallisen kopion repositoriosta, koska se lukee säännöt ja kurssin.
+- **Teknika** · [Oikeudellisia ohjeita nimeltä mainituista ihmisistä ja yhteisöistä kirjoittamiseen](skills/teknika-addon/SKILL.md).
 
 ## Repositorion sisältö
 

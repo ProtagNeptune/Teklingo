@@ -13,6 +13,7 @@
 - Pročitajte [20 pravila](rules/JASAN-BOSANSKI.md). Pravila 19 i 20 pokrivaju jezičke pojedinosti bosanskog izdanja.
 - Iste lekcije možete čitati i na engleskom u [kursu Simple English](course/en/).
 - Za agente umjetne inteligencije učitajte [vještinu Teknika](skills/teknika/SKILL.md). Teknika čita pravila i lekcije iz lokalne kopije projekta.
+- **Teknika** · [Pravne smjernice za pisanje o imenovanim osobama i organizacijama](skills/teknika-addon/SKILL.md).
 
 ## Sadržaj projekta
 

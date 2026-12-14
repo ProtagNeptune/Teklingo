@@ -14,6 +14,7 @@ Cada estil segueix una varietat escrita concreta. Així les regles, les lliçons
 - **Per a persones.** Comença el [curs de Català Planer](course/ca/). Fes una lliçó al dia. Les lliçons 1 a 7 tenen exercicis i respostes. La lliçó 8 ofereix una pràctica quotidiana i una llista de control.
 - **Regles.** Llegeix les [20 regles del Català Planer](rules/CATALA-PLANER.md). Les regles 19 i 20 són pròpies del català.
 - **Per a agents d’IA.** Carrega Teknika, la guia de [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Explica com escriure, revisar textos i ensenyar aquests estils. Teknika necessita una còpia local del repositori perquè llegeix les regles i el curs.
+- **Teknika** · [Orientacions jurídiques per escriure sobre persones i entitats identificables](skills/teknika-addon/SKILL.md).
 
 ## Estructura del repositori
 

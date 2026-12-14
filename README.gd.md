@@ -13,6 +13,7 @@ Tha *Teklingo* na chùrsa do dhaoine. Tha *Teknika* na sgil do dh’àidseantan 
 - **Riaghailtean.** Leughaibh [na 20 riaghailtean aig Gàidhlig Shìmplidh](rules/GAIDHLIG-SHIMPLIDH.md).
 - **Beurla.** Gheibh sibh na h-aon leasanan ann an [cùrsa Simple English](course/en/).
 - **Àidseantan AI.** Cleachdaibh [sgil Teknika](skills/teknika/SKILL.md) airson teacsa a sgrìobhadh, sùil a thoirt air agus an cùrsa a theagasg. Feumaidh an sgil lethbhreac ionadail den stòras gus na faidhlichean a leughadh.
+- **Teknika** · [Stiùireadh laghail air sgrìobhadh mu dhaoine is bhuidhnean ainmichte](skills/teknika-addon/SKILL.md).
 
 ## Faidhlichean
 

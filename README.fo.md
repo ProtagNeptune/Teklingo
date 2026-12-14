@@ -13,6 +13,7 @@
 - Les [tær 20 reglurnar](rules/GREITT-FOROYSKT.md). Reglurnar 19 og 20 snúgva seg um føroyskt.
 - Tak sama skeið á enskum í [Simple English](course/en/).
 - Gev einum forriti við eftirgjørdum viti [Teknika-vegleiðingina](skills/teknika/SKILL.md). Forritið skal hava atgongd til reglurnar og skeiðið.
+- **Teknika** · [Løgfrøðilig ráð um at skriva um navngivin fólk og feløg](skills/teknika-addon/SKILL.md).
 
 ## Fílur og keldur
 

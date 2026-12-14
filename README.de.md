@@ -13,6 +13,7 @@ Jede Ausgabe verwendet eine geschriebene Form ihrer Sprache. So gelten in den Re
 
 - **Für Lernende.** Beginnen Sie den [Kurs in Einfachem Deutsch](course/de/). Bearbeiten Sie eine Lektion pro Tag. Die Lektionen 1 bis 7 enthalten Übungen und Lösungen. Lektion 8 enthält eine Übung für jeden Tag und eine Checkliste.
 - **Für KI-Agenten.** Laden Sie Teknika, die Erweiterung in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Teknika erklärt, wie Sie in den Stilen schreiben, Texte prüfen und die Stile vermitteln. Die Erweiterung braucht eine lokale Kopie des Repositoriums, weil sie die Regeln und den Kurs liest.
+- **Teknika** · [Rechtliche Hinweise für Texte über namentlich genannte Personen und Organisationen](skills/teknika-addon/SKILL.md).
 - **Regeln.** Lesen Sie die [20 Regeln für Einfaches Deutsch](rules/EINFACHES-DEUTSCH.md). Die Regeln 19 und 20 gelten für Deutsch.
 
 ## Aufbau des Repositoriums

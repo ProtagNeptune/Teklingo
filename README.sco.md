@@ -13,6 +13,7 @@
 - **Rules.** Read the [20 rules for Plain Scots](rules/PLAIN-SCOTS.md). Rules 19 an 20 deal wi Scots grammar an writin.
 - **In English.** The [Simple English course](course/en/) haes the same lessons.
 - **For AI agents.** Load the [Teknika skill](skills/teknika/SKILL.md) tae write, check or teach the styles. It reads the rules an the lessons frae a local copy o this repository.
+- **Teknika** · [Legal guidance for writin aboot fowk an organisations ye name](skills/teknika-addon/SKILL.md).
 
 ## Whit is in the repository
 

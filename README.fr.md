@@ -13,7 +13,7 @@ Chaque style suit une variété écrite de sa langue. Les règles, les leçons e
 
 - **Pour les apprenants.** Commencez le [cours de Français Simple](course/fr/). Faites une leçon par jour. Les leçons 1 à 7 ont des exercices et leurs réponses. La leçon 8 donne un entraînement quotidien et une liste de contrôle.
 - **Vous êtes un agent d'IA :** chargez Teknika, la compétence de [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Elle explique comment écrire, vérifier et enseigner les styles. Elle a besoin d'une copie locale du dépôt, car elle lit les règles et le cours.
-- **Votre texte doit tenir en droit :** chargez aussi le module juridique de [skills/teknika-addon/SKILL.md](skills/teknika-addon/SKILL.md). Il ajoute des règles pour les faits sur des personnes ou des organismes nommés, avec le droit du lieu de chaque édition. Ce n’est pas un conseil juridique.
+- **Si votre texte cite des personnes ou des organismes**, chargez aussi le [module juridique de Teknika](skills/teknika-addon/SKILL.md). Vérifiez quel droit s’applique à votre publication.
 - **Règles.** Lisez les [20 règles du Français Simple](rules/FRANCAIS-SIMPLE.md). Les règles 19 et 20 sont propres au français.
 
 ## Organisation du dépôt

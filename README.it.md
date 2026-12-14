@@ -13,6 +13,7 @@ Ogni stile segue una varietà scritta della propria lingua. Le regole, le lezion
 
 - **Per le persone.** Inizia il [corso di Italiano Chiaro](course/it/). Fai una lezione al giorno. Le lezioni da 1 a 7 contengono esercizi e risposte. La lezione 8 propone una pratica quotidiana e una lista di controllo.
 - **Per gli agenti di IA.** Carica Teknika, la competenza in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ti spiega come scrivere, verificare i testi e insegnare gli stili. Teknika ha bisogno di una copia locale del repository perché legge le regole e il corso.
+- **Teknika** · [Indicazioni giuridiche per scrivere di persone ed enti identificabili](skills/teknika-addon/SKILL.md).
 - **Regole.** Consulta le [20 regole dell’Italiano Chiaro](rules/ITALIANO-CHIARO.md). Le regole 19 e 20 riguardano l’italiano.
 
 ## Struttura del repository

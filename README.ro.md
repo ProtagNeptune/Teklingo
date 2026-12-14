@@ -13,6 +13,7 @@
 - Citiți [cele 20 de reguli pentru Română Clară](rules/ROMANA-CLARA.md). Regulile 19 și 20 arată cum scriem în română.
 - Puteți urma același [curs în engleză](course/en/).
 - Pentru agenții de inteligență artificială, încărcați ghidul [Teknika](skills/teknika/SKILL.md). Ghidul arată cum se scriu și se verifică textele și cum se predă cursul. Teknika citește regulile și lecțiile dintr-o copie locală a proiectului.
+- **Teknika** · [Îndrumări juridice pentru texte despre persoane și organizații numite explicit](skills/teknika-addon/SKILL.md).
 
 ## Fișierele proiectului
 

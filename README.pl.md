@@ -15,6 +15,7 @@ Zobacz [źródła](SOURCES.md) i [pliki stron trzecich](THIRD-PARTY.md).
 - **Zasady.** Przeczytaj [20 zasad Prostej Polszczyzny](rules/PROSTA-POLSZCZYZNA.md). Zasady 19 i 20 dotyczą tylko polszczyzny.
 - **Kurs po angielsku.** Te same lekcje są w [kursie Simple English](course/en/).
 - **Dla agentów AI.** Wczytaj Teknikę, umiejętność z pliku [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Teknika mówi, jak pisać i sprawdzać teksty w tych stylach oraz jak ich uczyć. Potrzebuje lokalnej kopii repozytorium, bo czyta zasady i kurs.
+- **Teknika** · [Wskazówki prawne dotyczące pisania o konkretnych osobach i organizacjach](skills/teknika-addon/SKILL.md).
 
 ## Układ repozytorium
 

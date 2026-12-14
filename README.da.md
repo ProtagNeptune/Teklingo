@@ -14,6 +14,7 @@ Reglerne, lektionerne og tjekværktøjet følger samme praksis for ordvalg, stav
 - **For mennesker.** Begynd på [kurset i Dansk Klarsprog](course/da/). Tag én lektion om dagen. Lektion 1 til 7 har øvelser og svar. Lektion 8 giver en daglig øvelse og en tjekliste.
 - **Regler.** Læs [de 20 regler for Dansk Klarsprog](rules/DANSK-KLARSPROG.md). Regel 19 og 20 handler om dansk.
 - **For AI-agenter.** Indlæs Teknika, færdigheden i [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Den forklarer, hvordan agenten skriver, tjekker og underviser i stilarterne. Teknika har brug for en lokal kopi af repositoriet, fordi den læser reglerne og kurset.
+- **Teknika** · [Juridisk vejledning om at skrive om navngivne personer og organisationer](skills/teknika-addon/SKILL.md).
 
 ## Repositoriets opbygning
 

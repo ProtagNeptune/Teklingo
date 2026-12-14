@@ -15,6 +15,7 @@ Pravila, lekcije i alat za provjeru slijede iste norme za riječi, pravopis i in
 - **Pravila.** Pročitajte [20 pravila za Jasan hrvatski](rules/JASAN-HRVATSKI.md). Pravila 19 i 20 odnose se na hrvatski.
 - **Na engleskome.** Isti je tečaj dostupan na engleskome u mapi [course/en/](course/en/).
 - **Za agente umjetne inteligencije.** Učitajte vještinu Teknika iz datoteke [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ona objašnjava kako pisati, provjeravati tekstove i podučavati stilove. Teknika treba lokalnu kopiju repozitorija jer čita pravila i tečaj.
+- **Teknika** · [Pravne smjernice za pisanje o imenovanim osobama i organizacijama](skills/teknika-addon/SKILL.md).
 
 ## Struktura repozitorija
 

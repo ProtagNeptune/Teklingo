@@ -13,6 +13,7 @@
 - **Ar reolennoù.** Lennit [20 reolenn Brezhoneg Sklaer](rules/BREZHONEG-SKLAER.md). Ar reolennoù 19 ha 20 a denn d’ar brezhoneg.
 - **E saozneg.** Kavout a rit ar memes [kentelioù e saozneg](course/en/).
 - **Evit ar meziantoù IA.** Kargit Teknika diwar [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Teknika a ziskouez d’ar meziant penaos skrivañ, gwiriañ ha kelenn. Ret eo d’ar meziant kaout ur skouerenn lec’hel eus ar raktres evit lenn ar reolennoù hag ar c’hentelioù.
+- **Teknika** · [Alioù war ar gwir evit skrivañ diwar-benn tud pe aozadurioù anvet](skills/teknika-addon/SKILL.md).
 
 ## Pelec’h kavout an teulioù
 

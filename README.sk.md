@@ -15,6 +15,7 @@ V každom vydaní sa pravidlá, lekcie a nástroj na kontrolu textu riadia rovna
 - **Pravidlá.** Prečítajte si [20 pravidiel Zrozumiteľnej slovenčiny](rules/ZROZUMITELNA-SLOVENCINA.md). Pravidlá 19 a 20 opisujú slovenské zvyklosti.
 - **Anglický kurz.** Rovnaké lekcie nájdete v [kurze Simple English](course/en/).
 - **Pre agentov umelej inteligencie.** Načítajte [návod Teknika](skills/teknika/SKILL.md). Opisuje, ako písať a kontrolovať texty a ako vyučovať jednotlivé vydania. Teknika číta pravidlá a lekcie z miestnej kópie projektu.
+- **Teknika** · [Právne usmernenia na písanie o konkrétnych ľuďoch a organizáciách](skills/teknika-addon/SKILL.md).
 
 ## Súbory projektu
 

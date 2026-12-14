@@ -13,6 +13,7 @@
 - **Reglas.** Legiai las [20 reglas da Rumantsch Simpel](rules/RUMANTSCH-SIMPEL.md). Las reglas 19 e 20 tractan la grammatica, l’ortografia e la tipografia.
 - **Curs englais.** Il medem curs è disponibel en [Simple English](course/en/).
 - **Agents d’IA.** Chargiai la [cumpetenza Teknika](skills/teknika/SKILL.md). Ella mussa co scriver, controllar ed instruir cun las reglas. L’agent dovra ina copia locala dal repository per leger las reglas ed il curs.
+- **Teknika** · [Infurmaziuns giuridicas per scriver davart persunas ed organisaziuns numnadas](skills/teknika-addon/SKILL.md).
 
 ## Cuntegn dal repository
 

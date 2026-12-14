@@ -14,6 +14,7 @@ Regler, lektioner och kontrollverktyg följer samma konventioner för ord, stavn
 - **För människor.** Börja [kursen i Klar svenska](course/sv/). Gör en lektion om dagen. Lektion 1 till 7 har övningar och svar. Lektion 8 ger en daglig övning och en checklista.
 - **Regler.** Läs [de 20 reglerna för Klar svenska](rules/KLAR-SVENSKA.md). Regel 19 och 20 gäller svenska.
 - **För AI-agenter.** Ladda Teknika från [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Instruktionerna förklarar hur agenten skriver, kontrollerar och lär ut stilarna. Teknika behöver en lokal kopia av repot för att läsa reglerna och kursen.
+- **Teknika** · [Juridiska råd om att skriva om namngivna personer och organisationer](skills/teknika-addon/SKILL.md).
 
 ## Repots innehåll
 

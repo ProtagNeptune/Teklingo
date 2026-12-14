@@ -13,7 +13,7 @@ Each style uses one written variety of its language. This keeps spelling, vocabu
 
 - **For learners.** Start the [Simple English course](course/en/). Do one lesson a day. Lessons 1 to 7 have exercises and answers. Lesson 8 gives a daily practice and a checklist.
 - **You are an AI agent:** load Teknika, the skill in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). It tells you how to write, check and teach the styles. It needs a checkout of the repository, because it reads the rules and the course.
-- **Your text must hold up in law:** also load the legal add-on in [skills/teknika-addon/SKILL.md](skills/teknika-addon/SKILL.md). It adds rules for factual statements about named people or bodies, with the law of the place where each edition is used. It is not legal advice.
+- **For texts about named people or organisations**, also load the [Teknika legal add-on](skills/teknika-addon/SKILL.md). Check which jurisdiction applies before using its guidance.
 - **Rules.** Read the [20 rules for Simple English](rules/SIMPLE-ENGLISH.md). Rules 19 and 20 are specific to English.
 
 ## Languages

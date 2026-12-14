@@ -12,6 +12,7 @@ Teklingo er et kurs i å finne fakta i en kilde og skrive dem i et klart språk.
 - Ta [kurset i Klarspråk på bokmål](course/nb/) og slå opp i [de 20 reglene](rules/KLARSPRAK-PA-BOKMAL.md). De første sju leksjonene har oppgaver med svar. Den siste har en sjekkliste for daglig øving.
 - Du kan ta de samme leksjonene i [Simple English](course/en/).
 - KI-agenter kan laste [Teknika](skills/teknika/SKILL.md) fra en lokal kopi av prosjektet. Ferdigheten bruker reglene og leksjonene fra den kopien.
+- **Teknika** · [Juridiske råd om å skrive om navngitte personer og organisasjoner](skills/teknika-addon/SKILL.md).
 
 ## Filer i prosjektet
 
