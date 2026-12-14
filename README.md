@@ -48,6 +48,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 | Romanian | Română Clară | Standard Romanian (Romania), based on the European Commission’s guide to clear writing in Romanian | [rules](rules/ROMANA-CLARA.md) | [course](course/ro/) | [README](README.ro.md) |
 | Serbian | Јасан српски | Standard Serbian (Serbia) in Cyrillic, with key examples in Latin script, based on a Serbian guide to public-service communication | [rules](rules/JASAN-SRPSKI.md) | [course](course/sr/) | [README](README.sr.md) |
 | Slovak | Zrozumiteľná slovenčina | Standard Slovak, based on the European Commission’s guide to clear writing in Slovak | [rules](rules/ZROZUMITELNA-SLOVENCINA.md) | [course](course/sk/) | [README](README.sk.md) |
+| Slovenian | Jasna slovenščina | Standard Slovenian, based on the Statistical Office of Slovenia’s style guide (*Slogovnik*) | [rules](rules/JASNA-SLOVENSCINA.md) | [course](course/sl/) | [README](README.sl.md) |
 | Spanish | Español Claro | European Spanish, based on Madrid’s *Comunicación Clara* guide | [rules](rules/ESPANOL-CLARO.md) | [course](course/es/) | [README](README.es.md) |
 | Swedish | Klar svenska | Swedish (Sweden), based on the Swedish government agencies’ writing rules | [rules](rules/KLAR-SVENSKA.md) | [course](course/sv/) | [README](README.sv.md) |
 | Ukrainian | Проста українська | Standard Ukrainian (Ukraine), based on Ukrainian public-sector guidance on *проста мова* and the official orthography | [rules](rules/PROSTA-UKRAINSKA.md) | [course](course/uk/) | [README](README.uk.md) |
