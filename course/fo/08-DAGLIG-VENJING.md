@@ -20,13 +20,13 @@ Allar reglurnar.
 
 - [ ] Hvør gjørdi hvat og nær? Hvussu nógv? Sambært hvørjum? Eg havi svarað tí, sum keldan gevur svar upp á.
 - [ ] Keldan nevnir hvørja orsøk og hvørja ætlan, sum eg taki við.
-- [ ] Eg nevni, hvør hevur sett hvønn pástand fram. Eg havi tikið leys tíðindi burtur.
+- [ ] Eg nevni, hvør hevur sett hvønn pástand fram. Eg havi tikið pástandir burtur, sum eingin kelda stendur aftan fyri.
 - [ ] Eg havi varðveitt orð um óvissu, stað, tíð og nøgd.
 - [ ] Eg brúki saklig orð og gevi talið, um keldan gevur tað.
 - [ ] Eg brúki vanlig orð og greiði frá fakorðum fyrstu ferð.
 - [ ] Eg brúki somu orð og somu heiti um tað sama. Eg varðveiti stavsetingina á fólkanøvnum.
 - [ ] Eg skrivi eina sannroynd í hvørjum setningi. Eg brúki í mesta lagi 25 orð, um merkingin loyvir tí.
-- [ ] Eg skrivi orðini út og sleppi semikoloni og tankastriku í teknsetingini.
+- [ ] Eg skrivi styttingarnar út. Eg brúki ikki semikolon og tankastriku sum teknseting.
 - [ ] Eg sigi, hvør gjørdi tað, um keldan sigur tað. Eg brúki vanliga tátíð um tað, sum er hent, og nútíð um tað, sum er galdandi nú.
 - [ ] Eg brúki “tú”, tá ið eg skrivi til ein lesara. Eg brúki ISO til fullar dagfestingar.
 - [ ] Talorð og heiti fylgja kyni, tali og falli. Føroysk stavseting og teknseting fylgja reglu 20.

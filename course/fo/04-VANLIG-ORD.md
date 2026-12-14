@@ -27,6 +27,8 @@ Greið einum 14 ára gomlum frá tí, sum ein setningur sigur. Legg til merkis, 
 
 ## Venjingar
 
+Skriva setningarnar 1 til 3 við vanligum orðum. Brúka sama orð um tað sama.
+
 1. Sambært tíðindaskrivinum fer kommunan at seta í verk eina kanning av bíðitíðini. <!-- teklingo-lint ignore -->
 2. Nevndin setti sær eitt endamál í 2025. Málið er at minka um bíðitíðina. Ætlanin er, at bíðitíðin skal minka 20 %. <!-- teklingo-lint ignore -->
 3. Ráðið boðaði frá fyri almenninginum við tí endamáli at fáa viðmerkingar. <!-- teklingo-lint ignore -->

@@ -4,7 +4,7 @@ Reglur 4 og 5.
 
 ## Avmarkingar og óvissa
 
-Stytt ein tekst við at varðveita tað, sum ger hann sannan. Orð sum “umleið” og “í minsta lagi” kunnu broyta, hvat setningurin sigur. Tað kunnu orð um tíð og stað eisini.
+Tá ið tú styttir ein tekst, skalt tú varðveita tað, sum ger hann sannan. Orð sum “umleið” og “í minsta lagi” kunnu broyta, hvat setningurin sigur. Tað kunnu orð um tíð og stað eisini.
 
 Set eina útsøgn í samband við kelduna. Um eingin kelda er, lat útsøgnina liggja. Varðveit óvissu, sum keldan sjálv nevnir.
 
@@ -20,7 +20,7 @@ Dømini, tølini, dagfestingarnar og keldurnar eru uppspunnin.
 
 Orð sum “øll”, “flestu”, “summi” og “eingin” siga, hvussu stóran part av einum bólki talan er um. Orð sum “upp í” lýsa eitt mark. “Upp í 5.000” merkir, at talið kann vera 5.000 ella lægri.
 
-| Keldan sigur | Brot, sum broytir merkingina |
+| Keldan sigur | Stytting, sum broytir merkingina |
 |---|---|
 | flestu vegirnir | allir vegirnir | <!-- teklingo-lint ignore -->
 | í summum bygdum | í øllum bygdum | <!-- teklingo-lint ignore -->
@@ -50,6 +50,6 @@ Rætta setningarnar eftir keldunum í klombrum. Tá ið eingin kelda er nevnd, s
 1. Virkið segði, at tað steðgaði tveimum av trimum framleiðslulinjum.
 2. Lat pástandin liggja. Um ein kelda sigur, at málið verður kannað, skalt tú nevna kelduna og lýsa kanningina. Ein kanning staðfestir í sjálvum sær onga gerð.
 3. Sambært uppgerðini gingu 97 % av børnum í aldrinum 6 til 11 ár í skúla í 2025.
-4. Lat pástandin liggja, til tú kanst nevna, hvør setti hann fram, ella hvør tók avgerðina. Um keldan lýsir eina áheitan á rættin, skalt tú skriva, hvør heitti á rættin.
+4. Lat pástandin liggja, til tú kanst nevna, hvør setti hann fram. Um ein kelda sigur, at ein dómstólur hevur tikið avgerð í málinum, skalt tú nevna dómstólin og avgerðina.
 5. Sambært hagtalsskrivstovuni minkaði arbeiðsloysið í 9 av 13 økjum.
 6. Sambært frágreiðingini rakk nevndin tveimum av sínum fimm málum.

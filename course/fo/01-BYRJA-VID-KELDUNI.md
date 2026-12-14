@@ -39,6 +39,8 @@ Skriva setningarnar av nýggjum við tølum og keldum. Um einki tal ella eingin 
 
 ## Svar
 
+Tølini, dagfestingarnar og keldurnar í svarunum eru uppspunnin.
+
 1. Sambært arbeiðsfrágreiðingini varð høllin liðug 2025-06-01. Frágreiðingin sigur, at ætlaði dagurin var 2025-02-01.
 2. Sambært tolluppgerðini minkaði útflutningurin 18 % í 2025.
 3. Sambært tølunum hjá fyritøkuni sjálvari tók hon 80 størv av í 2025. Um fyritøkan hevur sagt, hví hon gjørdi tað, skalt tú nevna hana sum keldu til ta frágreiðingina.

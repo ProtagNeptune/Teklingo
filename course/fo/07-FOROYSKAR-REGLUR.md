@@ -27,7 +27,7 @@ Eftir “við” broytist fallið. Skriva “við tveimum bátum”, “við tve
 | Komma í desimaltølum | 2,7 |
 | Punktum millum bólkar av trimum siffrum í nøgdum | 8.000 eintøk, 75.000 krónur |
 | Samlað árstal ella eyðkennisnummar | árið 2025, nummar 8000 |
-| Glopp, sum heldur tali og tekni á somu reglu | 2,7 %, 2,7 km |
+| Glopp, sum heldur tali og tekni á somu linju | 2,7 %, 2,7 km |
 | Føroyskir bókstavir, eisini við stórum | Í GILDI, NÝTT, ÚTGÁVA |
 | Burturfalsmerki fyri ending á talstavi ella stytting | 7’ari, sms’ið |
 | Vanligt hvørsfall uttan burturfalsmerki | skúlans bókasavn |
