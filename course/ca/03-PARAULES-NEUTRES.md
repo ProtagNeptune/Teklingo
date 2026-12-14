@@ -28,13 +28,13 @@ Llegeix la frase com si parlés de tu. Et semblaria justa encara que el fet no t
 Reescriu les frases amb paraules neutres.
 
 1. El ministre va admetre que el pressupost era erroni. <!-- teklingo-lint ignore -->
-2. El partit va publicar finalment el seu programa, amb mesos de retard. <!-- teklingo-lint ignore -->
-3. Només es van construir 30 000 habitatges, un desastre per al govern. <!-- teklingo-lint ignore -->
-4. L’empresa es va vantar d’haver obtingut beneficis rècord. <!-- teklingo-lint ignore -->
+2. El partit va publicar finalment el seu programa, amb mesos de retard. (El partit havia anunciat la publicació per al 2025-01-15. La data de publicació que figura al programa és el 2025-04-10.) <!-- teklingo-lint ignore -->
+3. Només es van construir 30 000 habitatges, un desastre per al govern. (L’informe dona un recompte de 30 000 habitatges i un objectiu de 100 000.) <!-- teklingo-lint ignore -->
+4. L’empresa es va vantar d’haver obtingut beneficis rècord. (Segons l’empresa, el benefici del 2025 va ser de 2,1 milions d’euros. L’empresa va dir que era el més alt de la seva història.) <!-- teklingo-lint ignore -->
 
 ## Respostes
 
-1. El ministre va dir que el pressupost contenia un error.
-2. El partit va publicar el seu programa el 2025-04-10. El partit n’havia anunciat la publicació per al 2025-01-15.
+1. El ministre va dir que el pressupost era erroni.
+2. El partit va publicar el seu programa el 2025-04-10, segons la data que hi consta. El partit n’havia anunciat la publicació per al 2025-01-15.
 3. Segons l’informe, es van construir 30 000 habitatges. L’informe indica que l’objectiu era de 100 000 habitatges. Mantén la passiva si la font no diu qui els va construir.
-4. L’empresa va declarar que el benefici del 2025 va marcar un rècord. Segons les dades de l’empresa, el benefici va ser de 2,1 milions d’euros. Mantén «rècord» quan la font l’aplica a una xifra, i dona la xifra i la font.
+4. Segons les dades de l’empresa, el benefici del 2025 va ser de 2,1 milions d’euros. L’empresa va dir que era el més alt de la seva història. Pots usar «rècord» quan la font l’aplica a una xifra. Dona la xifra i la font.

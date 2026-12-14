@@ -4,7 +4,7 @@ Totes les regles.
 
 ## Pràctica quotidiana (15 minuts)
 
-1. **Llegeix (5 minuts).** Llegeix un text breu escrit en llenguatge planer. Trobaràs fonts gratuïtes a [SOURCES.md](../../SOURCES.md).
+1. **Llegeix (5 minuts).** Llegeix un text breu escrit en llenguatge planer. Pots començar amb [Pagar una taxa o una multa](https://web.gencat.cat/ca/ciutadania/atenem/pagar-taxa-o-multa), de la Generalitat de Catalunya.
 2. **Reescriu (5 minuts).** Tria un paràgraf difícil d’una notícia, d’un informe oficial o d’un correu de feina. Reescriu-lo en Català Planer.
 3. **Comprova (5 minuts).** Usa la llista de control d’aquesta lliçó. Després executa aquesta ordre.
 
@@ -28,7 +28,7 @@ Totes les regles.
 - [ ] Escric un fet per frase. Cada frase té 25 paraules com a màxim, llevat que calguin més paraules per mantenir el sentit.
 - [ ] Evito el punt i coma, els guions usats com a puntuació i abreviatures com `p. ex.`, `etc.` i `cf.`.
 - [ ] Uso la veu activa quan la font diu qui ha actuat.
-- [ ] Uso el passat perifràstic per a fets acabats amb data i el present per a allò que és cert avui.
+- [ ] Uso el passat perifràstic per als fets acabats i el present per a allò que és cert avui.
 - [ ] Quan m’adreço a qui llegeix, el tracto de tu. Uso el format ISO per a les dates completes.
 - [ ] Les etiquetes concorden amb els noms. Segueixo l’ortografia de l’IEC i la tipografia catalana.
 
@@ -41,4 +41,4 @@ Totes les regles.
 | 3. Pensador | Escriure un primer esborrany que passa la llista amb una o dues correccions. |
 | 4. Mestre | Reescriure un text oficial difícil, mantenir cada precisió i exposar els mateixos fets en Català Planer i en una altra llengua del curs. |
 
-Per provar el nivell 4, dona la teva versió i l’original a una altra persona. També els pots donar a un agent d’IA que usa la [guia Teknika](../../skills/teknika/). Demana una llista dels fets de cada text. Les dues llistes han de coincidir.
+Per provar el nivell 4, dona la teva versió i l’original a una altra persona. També els pots donar a un agent d’IA que usa la [guia Teknika](../../skills/teknika/SKILL.md). Demana una llista dels fets de cada text. Les dues llistes han de coincidir.

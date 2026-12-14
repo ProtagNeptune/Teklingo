@@ -21,9 +21,9 @@ Pots superar les 25 paraules si moure una precisió a una altra frase canvia el 
 
 Els fets, les dates, les xifres i les fonts d’aquesta lliçó són inventats.
 
-> **Abans.** L’ajuntament, que en el seu programa del 2020 havia promès construir una biblioteca abans d’acabar el mandat, va obrir l’edifici el 2024; l’obertura va arribar amb dos anys de retard i el cost va pujar a 14 milions d’euros enfront dels 9 previstos. <!-- teklingo-lint ignore -->
+> **Abans.** L’ajuntament, que en el seu programa del 2020 havia promès construir una biblioteca abans d’acabar el mandat, va obrir l’edifici el 2024; segons l’informe d’obres, la biblioteca va obrir amb dos anys de retard i va costar 14 milions d’euros, davant dels 9 milions previstos. <!-- teklingo-lint ignore -->
 >
-> **Després.** En el programa del 2020, l’ajuntament va prometre construir una biblioteca abans d’acabar el mandat. L’ajuntament va obrir la biblioteca el 2024. Segons l’informe d’obres, l’obertura va arribar amb dos anys de retard. L’informe indica que la biblioteca va costar 14 milions d’euros. El cost previst era de 9 milions d’euros, segons el mateix informe.
+> **Després.** En el programa del 2020, l’ajuntament va prometre construir una biblioteca abans d’acabar el mandat. L’ajuntament va obrir la biblioteca el 2024. Segons l’informe d’obres, la biblioteca va obrir amb dos anys de retard. L’informe indica que la biblioteca va costar 14 milions d’euros. El cost previst era de 9 milions d’euros, segons el mateix informe.
 
 ## Per reflexionar
 
@@ -39,4 +39,4 @@ Divideix cada text en frases curtes.
 ## Respostes
 
 1. L’oficina de control va revisar 120 projectes. L’oficina va publicar un informe dilluns. Segons l’informe, 40 projectes anaven amb retard. L’informe també indica que 15 projectes van costar més del previst.
-2. El ministre va anunciar el pla en roda de premsa. Segons el ministre, diversos sindicats havien demanat el pla. El ministre va indicar un objectiu de 50 000 places de formació. Si la font llista els altres objectius, escriu-los tots.
+2. El ministre va anunciar el pla en roda de premsa. Segons el ministre, diversos sindicats havien demanat el pla. El ministre va presentar diversos objectius. Un dels objectius era arribar a 50 000 places de formació.

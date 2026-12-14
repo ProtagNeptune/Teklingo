@@ -6,7 +6,7 @@ Regles 4 i 5.
 
 Quan escurces un text, dos errors poden canviar-ne el sentit.
 
-- **Afegir allò que no està confirmat.** El condicional de notícia no confirmada, com «El ministre hauria rebut l’informe», fa passar un rumor per un fet. Atribueix el fet a la font que el confirma. Si cap font el confirma, atribueix l’afirmació a qui l’ha feta o treu-la.
+- **Insinuar allò que no està confirmat.** Un condicional com «El ministre hauria rebut l’informe» dona a entendre que ha passat un fet sense dir qui ho afirma. Atribueix el fet a la font que el confirma. Si cap font el confirma, atribueix l’afirmació a qui l’ha feta o treu-la.
 - **Treure una precisió de la font.** Mantén «cap a», «almenys», «el 2023» o «a les regions que controla». Aquestes expressions poden canviar el sentit d’una frase.
 
 ## Exemples
@@ -31,7 +31,7 @@ Paraules com «tots», «la major part», «alguns» i «cap» indiquen a quina 
 | fins a 5 000 llocs de treball | 5 000 llocs de treball | fins a 5 000 llocs de treball |
 | cap a un 10 % | un 10 % | cap a un 10 % |
 
-Mantén la quantitat que indica la font. Passar d’«alguns» a «la major part» o de «la major part» a «tots» augmenta la quantitat. Passar de «tots» a «alguns» la redueix. Usa «cap» només quan la quantitat és zero.
+Mantén la quantitat que indica la font. «Alguns» no permet saber si són la majoria. Si la font diu «la major part», «tots» afirma més del que saps. Si la font diu «tots», «alguns» perd precisió. En una afirmació negativa, «cap» indica que la quantitat és zero.
 
 Comprova també quina part de la frase es nega. «El govern no va assolir tots els objectius» vol dir que almenys un objectiu va quedar pendent. El govern pot haver-ne assolit d’altres.
 
@@ -44,17 +44,17 @@ Quan escurcis una frase, pregunta’t «La frase curta continua essent certa en 
 Corregeix cada frase. Quan hi ha una font, en tens les paraules entre parèntesis.
 
 1. La fàbrica va tancar. (La font diu «La fàbrica va tancar dues de les seves tres línies de producció».) <!-- teklingo-lint ignore -->
-2. El director hauria amagat les pèrdues. <!-- teklingo-lint ignore -->
+2. El director hauria amagat les pèrdues. (La fiscalia va anunciar una investigació sobre el director el 2025-03-04 per esbrinar si va amagar pèrdues.) <!-- teklingo-lint ignore -->
 3. Ara tots els infants van a escola. (La font diu «El 2024 el 97 % dels infants de 6 a 11 anys anava a escola».) <!-- teklingo-lint ignore -->
-4. Es diu que la llei és contrària a la Constitució. <!-- teklingo-lint ignore -->
+4. Es diu que la llei és contrària a la Constitució. (El tribunal diu que un grup de diputats ha demanat que revisi la llei. El tribunal encara no s’hi ha pronunciat.) <!-- teklingo-lint ignore -->
 5. L’atur va baixar a totes les regions. (L’oficina d’estadística diu «L’atur va baixar a 9 de les 13 regions».) <!-- teklingo-lint ignore -->
-6. El govern no va assolir cap objectiu. (L’informe de control diu «El govern no va assolir tots els 5 objectius. En va assolir 2».) <!-- teklingo-lint ignore -->
+6. El govern no va assolir cap objectiu. (L’informe de control diu «El govern tenia cinc objectius i en va assolir dos».) <!-- teklingo-lint ignore -->
 
 ## Respostes
 
 1. Segons la font de l’exercici, la fàbrica va tancar dues de les seves tres línies de producció.
-2. Si una font confirma un fet, atribueix-lo a aquesta font. Pots escriure «La fiscalia va anunciar el 2025-03-04 l’obertura d’una investigació sobre el director per comprovar si va amagar pèrdues».
+2. El 2025-03-04 la fiscalia va anunciar una investigació sobre el director per esbrinar si va amagar pèrdues. L’anunci confirma la investigació.
 3. Segons la font de l’exercici, el 2024 el 97 % dels infants de 6 a 11 anys anava a escola.
-4. Indica qui ha demanat revisar la llei, si una font ho diu. Pots escriure «Segons el tribunal, un grup de diputats va demanar revisar la llei». Per dir que la llei és contrària a la Constitució, espera la decisió del tribunal.
+4. Segons el tribunal, un grup de diputats li ha demanat que revisi la llei. El tribunal encara no s’hi ha pronunciat.
 5. Segons l’oficina d’estadística, l’atur va baixar a 9 de les 13 regions. «Totes» ampliava el fet més enllà del que diu la font.
 6. Segons l’informe de control, el govern va assolir 2 dels seus 5 objectius. «No va assolir tots» no vol dir que no n’assolís cap.

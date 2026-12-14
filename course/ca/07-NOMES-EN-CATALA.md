@@ -16,19 +16,19 @@ Regles 19 i 20.
 | Coma per als decimals | 1,9 |
 | Espai inseparable entre grups de tres xifres, des de quatre xifres | 5 000 places, 40 000 habitatges |
 | Xifres dels anys i dels identificadors totes seguides | any 2024, codi 5000 |
-| Espai inseparable abans de % | 32 % |
+| Espai inseparable abans de símbols com % i kg | 32 %, 2,5 kg |
 | Punt volat (`·`) en la ela geminada (`l·l`) | sol·licitud, col·legi, il·legal |
 | Apòstrof tipogràfic (`’`) sense espai i sense apostrofar «la» davant «i» o «u» àtones | l’oficina, d’abril, la universitat, la informació |
 | Accents en majúscules i diacrítics vigents de l’IEC | ÉS, PERQUÈ, dona, soc, venen |
 
-Usa un espai inseparable (`U+00A0`) en les xifres i abans de %. Així les parts del nombre queden a la mateixa línia. Els referents d’ortografia i tipografia són a l’[Ortografia catalana de l’IEC](https://oiec.iec.cat), al [Llibre d’estil de la Universitat de Barcelona](https://www.ub.edu/llibre-estil/) i a [SOURCES.md](../../SOURCES.md).
+Usa un espai inseparable (`U+00A0`) entre els grups de xifres i abans de símbols com % i kg. Així la xifra i el símbol queden a la mateixa línia. Els referents d’ortografia i tipografia són l’[Ortografia catalana de l’IEC](https://oiec.iec.cat) i el [Llibre d’estil de la Universitat de Barcelona](https://www.ub.edu/llibre-estil/).
 
 ## Exercicis
 
-1. Corregeix el text. ¿Quin és el resultat de l'informe? La promesa surt com a "Complert" i la despesa va ser de l'1.9% del PIB. La sol.licitud de l'universitat indica 5.000 noves places i dóna dades de l'any 2.024. <!-- teklingo-lint ignore -->
+1. Corregeix aquest esborrany. ¿Quin és el resultat de l'informe? Estat de la promesa. "Complert". Segons l'informe, la despesa va ser de l'1.9% del PIB. La sol.licitud de l'universitat indica 5.000 noves places i dóna dades de l'any 2.024. <!-- teklingo-lint ignore -->
 2. Adapta les etiquetes als noms. Tres promeses (complert), un compromís (abandonada), dues promeses (en curs). <!-- teklingo-lint ignore -->
 
 ## Respostes
 
-1. Quin és el resultat de l’informe? Segons l’informe, la promesa surt com a «Complerta». L’informe indica que la despesa va ser de l’1,9 % del producte interior brut, el valor d’allò que produeix un país. La sol·licitud de la universitat indica 5 000 noves places i dona dades de l’any 2024. Revisa el signe d’interrogació, la concordança de «Complerta», les cometes, els apòstrofs i el punt volat. Revisa també els diacrítics, la coma decimal i els espais de les xifres i de %.
+1. Quin és el resultat de l’informe? Estat de la promesa. «Complerta». Segons l’informe, la despesa va ser de l’1,9 % del PIB (valor dels béns i serveis finals produïts en un territori durant un període). La sol·licitud de la universitat indica 5 000 noves places i dona dades de l’any 2024. Revisa el signe d’interrogació, la concordança de «Complerta», les cometes, els apòstrofs i el punt volat. Revisa també els diacrítics, la coma decimal i els espais de les xifres i de %.
 2. Tres promeses complertes, un compromís abandonat i dues promeses en curs. L’etiqueta «en curs» resta igual.

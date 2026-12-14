@@ -91,6 +91,7 @@ TYPOGRAPHY = {
     "quote_message": "usa cometes baixes «…» per a les citacions de primer nivell",
     "quote_space_message": "treu els espais dins les cometes",
     "decimal_message": "usa la coma per als decimals",
+    "not_decimal_after": r"\s+h(?:ores)?\b",
     "group_message": "en les quantitats separa els grups de tres xifres amb un espai inseparable",
     "group_min_digits": 4,
     "year_before": r"el|del|al|des\s+del|fins\s+al|fins\s+el|l['’]any|any|en|d['’]",
@@ -101,10 +102,10 @@ TYPOGRAPHY = {
             "revisa els diacrítics vigents de l’IEC (dona, soc, venen, fora, net)",
         ),
         (
-            r"l['’](?:universitat\w*|indústri\w*|informaci\w*|igualtat\w*|uni[oó]\w*"
+            r"l['’](?:universitat\w*|indústri\w*|informaci\w*|igualtat\w*|unió"
             r"|històri\w*|humitat\w*|hipòtesi\w*|imatge\w*|iniciativ\w*|instituci\w*"
             r"|investigaci\w*|infraestructur\w*|implementaci\w*|inversi\w*"
-            r"|incidènci\w*|independènci\w*|identitat\w*|il·lusi\w*|urgènci\w*)",
+            r"|incidènci\w*|independènci\w*|identitat\w*|il·lusió|urgènci\w*)",
             "davant de i o u àtones femenines no s’apostrofa (la universitat, la informació)",
         ),
         (r"\w+'\w+", "usa l’apòstrof tipogràfic (’)"),
@@ -122,15 +123,20 @@ QUOTE_PAIRS = {"«": "»", "“": "”"}
 OPENING_MARKS = re.compile(r"[¿¡]")
 BAD_ELA_GEMINADA = re.compile(r"(?<=[a-zà-üç])l[.\-•‧∙]l(?=[a-zà-üç])", re.I)
 STRAIGHT_APOSTROPHE_QUOTE = re.compile(r"(?<![\w'’])[ldmtnsc]'(?=[«“])", re.I)
+DOTTED_HOURS = re.compile(r"(?<![\w.,/-])([-−]?\d+\.\d+)\s+h(?:ores)?\b", re.I)
+CLOCK_TIME = re.compile(r"(?:[01]?\d|2[0-3])\.[0-5]\d")
 
 
 def extra_checks(line, prose, add):
     for m in OPENING_MARKS.finditer(prose):
-        add("warning", "20", "els signes d’obertura ¿ i ¡ només s’usen en frases llargues: comprova si cal", prose, m)
+        add("warning", "20", "en Català Planer, usa els signes d’interrogació i d’exclamació al final", prose, m)
     for m in BAD_ELA_GEMINADA.finditer(prose):
         add("warning", "20", "usa el punt volat (·) en la ela geminada (l·l)", prose, m)
     for m in STRAIGHT_APOSTROPHE_QUOTE.finditer(prose):
         add("warning", "20", "usa l’apòstrof tipogràfic (’)", prose, m)
+    for m in DOTTED_HOURS.finditer(prose):
+        if not CLOCK_TIME.fullmatch(m[1]):
+            add("warning", "20", TYPOGRAPHY["decimal_message"], prose, m)
 
 
 SELF_TESTS = {
@@ -142,8 +148,10 @@ SELF_TESTS = {
         "L’informe cita «¿No va fracassar; etc.?» i afegeix «Malgrat el retard;\nhem assolit l’objectiu».",
         "El pla podria costar més. Hauria de revisar les dades. Seria més car.",
         "El sac pesa 1,5 kg i la distància és de 10 km. El pressupost és de 5\u00a0000 euros.",
-        "El 2024 el govern va aprovar el pla. Des del 2020 fins al 2024 les dades comparen i declaren els resultats.",
+        "El 2024 el govern va aprovar el pla. L’informe compara els resultats del 2020 al 2024.",
         "Els veïns del país beuen aigües netes i venen a la reunió. ÉS una dada pública.",
+        "L’unionista va assistir a l’actuació de l’il·lusionista el 2026-03-14.",
+        "La reunió començarà a les 14.30 h. Està previst que duri 1,5 hores.",
     ],
     "bad": [
         (
@@ -173,14 +181,26 @@ SELF_TESTS = {
             "El sac pesa 1.5 kg.",
             [("error", "20")],
         ),
-        (
-            "L'oficina va rebre la sol.licitud del col-legi.",
-            [("warning", "20")],
-        ),
-        (
-            "L’universitat dóna 5.000 euros i 30% de quota.",
-            [("warning", "20")],
-        ),
+        ("El pla és vigent; la taxa es manté.", [("error", "16")]),
+        ("El pla —que va anunciar el govern— és vigent.", [("error", "16")]),
+        ("Hi ha ajuts, p. ex. per als llibres.", [("error", "16")]),
+        ("El pont es va obrir el 20 de maig de 2025.", [("warning", "18")]),
+        ("El pont es va obrir el 20-05-2025.", [("warning", "18")]),
+        ("La sol.licitud és al calaix.", [("warning", "20")]),
+        ("El col-legi és obert.", [("warning", "20")]),
+        ("L'oficina és oberta.", [("warning", "20")]),
+        ("L’autor d'«El riu» signarà llibres.", [("warning", "20")]),
+        ("L’unió manté les quotes.", [("warning", "20")]),
+        ("L’il·lusió es va acabar.", [("warning", "20")]),
+        ("El camí dura 1.5 hores.", [("warning", "20")]),
+        ("La universitat dóna la informació.", [("warning", "20")]),
+        ("El cost és de 5.000 euros.", [("warning", "20")]),
+        ("El cost és de 5000 euros.", [("warning", "20")]),
+        ("El cost és de 5 000 euros.", [("warning", "20")]),
+        ("La taxa és del 30%.", [("warning", "20")]),
+        ("La nota diu « sí ».", [("warning", "20")]),
+        ('La nota diu "sí".', [("warning", "20")]),
+        ("L’universitat és oberta.", [("warning", "20")]),
         (
             "El director es va vantar, presumptament, i va dir \"sí\" el 1 d’abril del 2024.",
             [
@@ -207,10 +227,6 @@ SELF_TESTS = {
                 ("error", "16"),
                 ("warning", "16"),
             ],
-        ),
-        (
-            "L’informe diu « sí » i indica 4 000 euros.",
-            [("warning", "20")],
         ),
         (
             " ".join(["paraula"] * 28) + ".",

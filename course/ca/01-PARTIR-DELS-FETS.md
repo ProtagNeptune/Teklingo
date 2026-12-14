@@ -22,7 +22,7 @@ Els exemples i les fonts d’aquesta lliçó són inventats.
 |---|---|
 | El pla va ser un gran èxit. | Segons el ministeri, 12 000 persones van trobar feina gràcies al pla el 2025. | <!-- teklingo-lint ignore -->
 | L’atur és molt alt. | El 2025 l’atur era del 9,4 %, segons l’oficina d’estadística. | <!-- teklingo-lint ignore -->
-| L’alcaldessa volia acontentar els votants. | Segons el pressupost municipal, l’alcaldessa va abaixar l’impost local un 2 % el 2024. | <!-- teklingo-lint ignore -->
+| L’alcaldessa va abaixar l’impost local per acontentar els votants. | Segons el comunicat municipal, l’alcaldessa va abaixar l’impost local un 2 % el 2024. | <!-- teklingo-lint ignore -->
 
 En el tercer exemple, la font indica què va fer l’alcaldessa. El motiu queda fora de la frase perquè la font no l’indica.
 
@@ -32,7 +32,7 @@ Quan llegeixis una notícia aquesta setmana, tria una frase i fes-te les cinc pr
 
 ## Exercicis
 
-Reescriu cada frase per expressar un fet. Si cal, inventa una xifra i una font versemblants. Marca cada dada que inventis.
+Reescriu cada frase per expressar un fet. Imagina que escrius el 2026. Si cal, inventa una xifra i una font versemblants. Marca cada dada que inventis.
 
 1. Les obres del nou hospital van acabar amb un retard increïble. <!-- teklingo-lint ignore -->
 2. Les exportacions es van enfonsar l’any passat. <!-- teklingo-lint ignore -->
@@ -43,7 +43,7 @@ Reescriu cada frase per expressar un fet. Si cal, inventa una xifra i una font v
 
 Les fonts, les dates i les xifres de les respostes són inventades.
 
-1. Segons l’informe d’obres, el nou hospital es va acabar el 2025-06-01. L’informe indica que la data prevista era el 2022-01-01. La diferència és de 3 anys i 5 mesos.
+1. Segons l’informe d’obres, les obres del nou hospital es van acabar el 2025-06-01. L’informe indica que la data prevista era el 2022-01-01. La diferència és de 3 anys i 5 mesos.
 2. Segons l’oficina de duanes, les exportacions van baixar un 18 % el 2025.
 3. L’empresa va declarar que el 2025 va retallar 400 llocs de treball. Treu el motiu dels accionistes si la font no l’indica. Si l’empresa va donar una raó, atribueix-la. Pots escriure «L’empresa va dir que les retallades redueixen les despeses».
-4. Segons l’informe de despeses, el president va invertir 2 000 milions d’euros a les escoles el 2025. La xifra permet que qui llegeix jutgi la inversió.
+4. Segons l’informe de despeses, el president va invertir 2 000 milions d’euros en les escoles el 2025. La xifra permet que qui llegeix jutgi la inversió.
