@@ -364,6 +364,9 @@ def mask_quotes(line, lang="en"):
         stop = end - 1 if end and inner[end - 1] in punctuation else end
         return s[0] + "_" * stop + inner[stop:] + s[-1]
     patterns = [TYPED_QUOTES.pattern] if lang in TYPOGRAPHY else [r"«[^»]*»", r"“[^”]*”", r"\"[^\"]*\""]
+    same = TYPOGRAPHY.get(lang, {}).get("quotes", "")
+    if len(same) == 2 and same[0] == same[1]:  # Swedish and Finnish ”…” open and close with one mark
+        patterns.append(re.escape(same[0]) + "[^" + re.escape(same[0]) + "]*" + re.escape(same[0]))
     for rx in patterns:
         line = re.sub(rx, quote, line)
     return line
@@ -382,6 +385,10 @@ def mask_wrapped_quotes(line, lang, closing):
     prose = "_" * head + mask_quotes(line[head:], lang)
     for opener, closers in QUOTE_PAIRS[lang].items():
         i = prose.rfind(opener)
+        if opener in closers:  # one mark opens and closes: an odd count leaves a quote open
+            if i >= head and prose[head:].count(opener) % 2:
+                return prose[:i + 1] + "_" * (len(prose) - i - 1), closers
+            continue
         if i >= head and not any(c in prose[i + 1:] for c in closers):
             return prose[:i + 1] + "_" * (len(prose) - i - 1), closers
     return prose, None
@@ -432,11 +439,14 @@ def check_typography(line, prose, lang, add):
         elif not re.match(r"\w", prose[m.end():]):
             add("warning", "20", style["decimal_message"], prose, m)
     four = style.get("four_digits_message")
+    dotted = style.get("group_separator") == "."  # Danish 40.000: a dotted group is right
     for m in THOUSANDS_GROUP.finditer(prose):
+        if dotted and "." in m.group():
+            continue
         if not style["reference"].search(prose[:m.start()]):
             digits = sum(c.isdigit() for c in m.group().split(",")[0])
             add("warning", "20", four if four and digits == 4 and "." in m.group() else style["group_message"], prose, m)
-    for m in SPACE_GROUP.finditer(prose):
+    for m in (() if dotted else SPACE_GROUP.finditer(prose)):  # with dots, the module checks spaced groups
         number = m.group()
         digits = sum(c.isdigit() for c in number)
         if four and digits == 4:
