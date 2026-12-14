@@ -1,21 +1,21 @@
 ---
 name: teknika-addon
-description: Legal add-on to Teknika. Use with Teknika when a text must hold up in law, such as factual statements about named people, companies or public bodies, reports of an accusation, an investigation or a trial, or a record that rates what a named actor did. Gives the rules of defamation and related law for the place where each Teklingo language is written.
+description: Use alongside Teknika to review factual writing about identifiable people or organisations, including allegations, investigations and court reports. Gives editorial safeguards, jurisdiction-specific legal sources and their limits.
 license: MIT
 metadata:
   version: "1.0.0"
   requires: teknika
 ---
 
-# Teknika legal add-on: factual text that must hold up in law
+# Teknika legal add-on for factual reporting
 
-This skill adds legal rules to Teknika, the skill in `skills/teknika/SKILL.md`. Load Teknika first. This add-on changes none of Teknika's 20 rules. It adds rules only where the law asks for more than Teknika does, for example when a text states facts about a named person, company or public body.
+Load [Teknika](../teknika/SKILL.md) first. Its 20 rules still apply. The add-on gives extra editorial safeguards for writing about identifiable people and organisations. Some go beyond what the law requires.
 
 ## How to use
 
 1. Write or check the text with Teknika, as usual.
-2. Find the section for the text's language under [Languages](#languages). Each section gives the law of the place where that written variety is used.
-3. Apply the general rules below, then the writing rules of that section, on top of Teknika.
+2. Identify the jurisdictions relevant to the publication and the people concerned. Language alone cannot determine which law applies. Use [Languages](#languages) to find a section and check its geographic scope. If it does not cover the publication, get local advice.
+3. Apply the general safeguards and the relevant local guidance. Check the current law and any reporting restrictions before publication. Flag gaps for legal review.
 4. When you report a problem, give the rule of the section and the Teknika rule it builds on.
 
 This skill is not legal advice. The rules support a legal defence. They are not a defence on their own. Before publication, ask a lawyer in the place where the text is published.
@@ -24,17 +24,17 @@ This skill is not legal advice. The rules support a legal defence. They are not 
 
 These rules hold in every section. Each one names the Teknika rules it builds on.
 
-1. **Name the source of every accusation.** Write who accuses whom, of what, when and where. Builds on Teknika rule 1. Adds: an accusation never stands without a named source, even when many people repeat it.
-2. **Never present an accusation or a charge as a fact.** An accusation, an arrest, an investigation or a charge is not a finding of guilt. Write "The prosecutor charged X with fraud", not "X committed fraud". Builds on Teknika rules 1, 4 and 14. Adds: the actor of the accusation is always named, and the verb says what that actor did.
+1. **Attribute each accusation.** Say who made it, about whom, when and where, as far as the record supports. Cite a public source, such as a court document. Protect confidential sources and anyone whose identity is restricted. If attribution would identify them, pause for review. Builds on Teknika rule 1.
+2. **Distinguish a charge from a finding of guilt.** Write "The prosecutor charged X with fraud" when that is all the record shows. Identify the authority and its action. An accusation, arrest or investigation alone establishes no guilt. Builds on Teknika rules 1, 4 and 14.
 3. **Keep every qualifier.** Keep the source's "suspected", "at least", "provisional" or "according to the first findings". A statement more absolute than its source says more than the writer can prove. Builds on Teknika rule 5. Adds: take extra care with qualifiers about a person's role or guilt.
 4. **Use neutral verbs and no words that judge the person.** Describe acts, not character. No motive that the source does not state. Builds on Teknika rules 3, 6 and 7. Adds: several sections below treat the wording itself as part of the defence.
-5. **Give the person's reply or denial when the source has one.** Put it next to the accusation, with the same attribution. If you asked the person and got no reply, say so. Builds on Teknika rules 1 and 13. Adds: an accusation and its reply are one unit, and neither is dropped.
+5. **Keep the reply with the accusation.** Attribute each side’s account separately. Include any denial or response in the source. Say you sought comment and received no reply only when you can verify both points. Builds on Teknika rules 1 and 13.
 6. **Respect the presumption of innocence.** Until a final judgment, write the stage of the case: investigated, arrested, charged, on trial, convicted at first instance, appeal pending. Builds on Teknika rules 1, 5 and 18. Adds: the stage of the case is a qualifier that must stay with the person's name.
 7. **In the fact list, an accusation sits inside `said(…)` or `according_to(…)`.** Write `said(prosecutor, committed(x, fraud))`, never `committed(x, fraud)` on its own (see "Facts as statements" in Teknika). Builds on Teknika rules 1 and 4. Adds: when the two lists are compared, a dropped attribution on an accusation is a legal risk, not only an accuracy problem.
 
 ## Languages
 
-The sections follow the order of the Languages table in the root README. Each one gives the place, the law opened at an official source, the writing rules, the limits and the date of the check.
+The sections follow the order of the Languages table in the root README. Each gives the jurisdiction, sources, editorial guidance and limits. Read the check notes for gaps and indirect sources.
 
 <!-- section: sq -->
 
@@ -259,23 +259,24 @@ The sections follow the order of the Languages table in the root README. Each on
 **Law:**
 - [Defamation Act 2013, section 1 (Serious harm)](https://www.legislation.gov.uk/ukpga/2013/26/section/1): a statement is defamatory only if its publication has caused or is likely to cause serious harm to the claimant's reputation. For a body that trades for profit, serious harm means serious financial loss.
 - [Defamation Act 2013, section 2 (Truth)](https://www.legislation.gov.uk/ukpga/2013/26/section/2): it is a defence to show that the imputation conveyed by the statement is substantially true.
-- [Defamation Act 2013, section 3 (Honest opinion)](https://www.legislation.gov.uk/ukpga/2013/26/section/3): an opinion is protected if the statement indicated its basis. An honest person must also have been able to hold it on facts that existed at the time.
-- [Defamation Act 2013, section 4 (Publication on matter of public interest)](https://www.legislation.gov.uk/ukpga/2013/26/section/4): it is a defence if the statement was on a matter of public interest. The defendant must also have reasonably believed that publishing it was in the public interest. An accurate and impartial account of a dispute does not need each claim in it to be verified.
+- [Defamation Act 2013, section 3](https://www.legislation.gov.uk/ukpga/2013/26/section/3). The defence covers an opinion whose basis the statement indicates. An honest person must have been able to hold it on existing facts or a qualifying earlier privileged statement. The defence fails if the claimant shows the defendant did not hold the opinion. For another author’s opinion, the test is whether the publisher knew or should have known the author did not hold it.
+- [Defamation Act 2013, section 4](https://www.legislation.gov.uk/ukpga/2013/26/section/4). The statement must concern a matter of public interest or form part of one that does. The defendant must reasonably have believed publication was in the public interest. The court considers all the circumstances, including the specific rule for disputes below.
 - [Defamation Act 2013, section 17 (Short title, extent and commencement)](https://www.legislation.gov.uk/ukpga/2013/26/section/17): the Act extends to England and Wales only.
-- [Contempt of Court Act 1981, section 2 (Limitation of scope of strict liability)](https://www.legislation.gov.uk/ukpga/1981/49/section/2): this rule applies across the United Kingdom. A publication can be contempt of court, whatever the intent, if it creates a substantial risk of serious prejudice to active proceedings.
-- [Serafin v Malkiewicz and others, [2020] UKSC 23](https://caselaw.nationalarchives.gov.uk/uksc/2020/23), paragraphs 74 to 76: the Supreme Court said that section 4 asks whether the statement was "on a matter of public interest". It also asks whether the belief was reasonable. A failure to invite comment from the claimant is not a strict requirement, but it "will no doubt always at least be the subject of consideration".
+- [Contempt of Court Act 1981, section 2](https://www.legislation.gov.uk/ukpga/1981/49/section/2). Strict liability concerns communications to the public or a section of it while proceedings are active. Publication must create a substantial risk of seriously impeding or prejudicing the course of justice in those proceedings.
+- [Section 4 of the same Act](https://www.legislation.gov.uk/ukpga/1981/49/section/4) protects fair, accurate, contemporaneous reports of public proceedings published in good faith, subject to its conditions. A court may postpone reporting.
+- [Serafin v Malkiewicz and others, 2020 UKSC 23](https://caselaw.nationalarchives.gov.uk/uksc/2020/23), paragraphs 74 to 76. Failing to invite comment can defeat the public-interest defence. The Supreme Court declined to make an invitation a strict requirement.
 
 **Writing rules:**
 - Write only the meaning you can prove. Check what each sentence implies about a person, not only what it says, and hold a document for that meaning. Builds on Teknika rules 1, 2 and 5. Adds: the truth defence protects the imputation that the statement conveys.
 - Report an opinion only with its author and the facts it rests on. Builds on Teknika rules 1 and 3. Adds: the honest opinion defence needs the statement to indicate the basis of the opinion.
 - Keep a dated note of the sources you checked before you publish. Builds on Teknika rules 1 and 18. Adds: under section 4, the court asks whether the belief that publication was in the public interest was reasonable in all the circumstances.
-- Ask the person or body for comment before you publish, and report the reply next to the claim. Builds on Teknika rule 1. Adds: the Supreme Court said that a failure to ask will always be considered.
-- In a dispute, give each side's account accurately, with equal attribution and neutral verbs. Builds on Teknika rules 1 and 6. Adds: section 4(3) protects an accurate and impartial account of a dispute.
-- While criminal proceedings are active, report the charge and what was said in court, and never state or suggest guilt. Builds on Teknika rules 1, 4 and 5. Adds: this rule applies across the United Kingdom, under the Contempt of Court Act 1981.
+- Ask for comment and give the reply alongside the allegation. Record when and how you asked. Builds on Teknika rule 1. This helps show what you did to check the account.
+- Give each side’s account accurately and impartially. Builds on Teknika rules 1 and 6. Section 4(3) concerns a dispute to which the claimant was a party. For a qualifying account, the court disregards omitted verification of the imputation when assessing reasonable belief in the public interest of publication.
+- Check whether proceedings are active and whether any order restricts reporting. Describe the stage reached without implying guilt from a charge. Builds on Teknika rules 1, 4 and 5. This reduces the risk of prejudicing proceedings.
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in England and Wales before you publish.
 
-**Checked:** 2026-12-14. Opened legislation.gov.uk for sections 1, 2, 3, 4 and 17 of the Defamation Act 2013 and section 2 of the Contempt of Court Act 1981. Each page said there were no known outstanding effects. Opened Serafin v Malkiewicz on Find Case Law (The National Archives). The page of the Supreme Court's own site returned 404.
+**Checked:** 2026-12-14. Read sections 1 to 4 and 17 of the Defamation Act 2013 and sections 2 and 4 of the Contempt of Court Act 1981 on legislation.gov.uk. Checked *Serafin* on Find Case Law.
 
 <!-- section: et -->
 
@@ -1045,18 +1046,18 @@ The sections follow the order of the Languages table in the root README. Each on
 **Law:**
 - [Defamation Act 2013, sections 1, 2, 3, 4 and 17](https://www.legislation.gov.uk/ukpga/2013/26/section/1): Applies to England and Wales (section 17), requires serious harm to reputation or serious financial loss for a for-profit body (section 1), and sets statutory defences of [truth (section 2)](https://www.legislation.gov.uk/ukpga/2013/26/section/2), [honest opinion based on indicated facts (section 3)](https://www.legislation.gov.uk/ukpga/2013/26/section/3) and [publication on a matter of public interest (section 4)](https://www.legislation.gov.uk/ukpga/2013/26/section/4).
 - [Government of Wales Act 2006, section 42](https://www.legislation.gov.uk/ukpga/2006/32/section/42): Grants absolute privilege in defamation law to any statement made in Senedd proceedings and any statement published under the authority of the Senedd.
-- [Contempt of Court Act 1981, section 2](https://www.legislation.gov.uk/ukpga/1981/49/section/2): Imposes strict liability on publications that create a substantial risk of seriously impeding or prejudicing active legal proceedings.
+- [Contempt of Court Act 1981, section 2](https://www.legislation.gov.uk/ukpga/1981/49/section/2). Strict liability applies only to public communications during active proceedings that create a substantial risk of seriously impeding or prejudicing justice in those proceedings. [Section 4](https://www.legislation.gov.uk/ukpga/1981/49/section/4) protects certain reports of public proceedings and permits postponement orders.
 
 **Writing rules:**
 - Check that the core meaning (imputation) of every factual statement about a named person or profit-making body is substantially true and backed by evidence. Builds on Teknika rules 1, 4, 5. Adds: Under section 2 of the Defamation Act 2013, the defendant bears the burden of proving that the imputation conveyed is substantially true.
-- When reporting a dispute on a matter of public interest, state both sides accurately and impartially, and include the affected party's response. Builds on Teknika rules 1, 6, 7. Adds: Under section 4(3), an accurate and impartial account of a dispute supports the public-interest defence without requiring verification of each party's allegation.
+- Report both sides accurately and impartially. Builds on Teknika rules 1, 6 and 7. Section 4(3) of the Defamation Act concerns a dispute involving the claimant. For a qualifying account, the court disregards omitted verification of the imputation when assessing reasonable belief in the public interest of publication.
 - Keep opinion clearly separate from fact, and state the factual basis on which any quoted opinion rests. Builds on Teknika rules 1, 3, 7. Adds: Section 3 requires an honest opinion to be recognisable as opinion and to indicate the facts it is based on.
-- Never publish material that assumes guilt or prejudices the outcome of active criminal or civil court proceedings. Builds on Teknika rules 4, 5, 6. Adds: The Contempt of Court Act 1981 section 2 applies strict liability once proceedings are active, even without intent to prejudice them.
+- Check the stage of the case and reporting restrictions. Avoid wording that assumes guilt or prejudges the outcome. Builds on Teknika rules 4, 5 and 6. Assess the risk to active proceedings even if you intend no prejudice.
 - Clearly identify when a statement comes directly from Senedd proceedings or an official Senedd publication, and do not extend that wording beyond what was said there. Builds on Teknika rules 1, 5. Adds: Absolute privilege under section 42 of the Government of Wales Act 2006 covers Senedd proceedings and Senedd-authorised publications specifically.
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in the United Kingdom (England and Wales) before you publish.
 
-**Checked:** 2026-12-14. Opened legislation.gov.uk for Defamation Act 2013 sections 1, 2, 3, 4 and 17, Government of Wales Act 2006 section 42, and Contempt of Court Act 1981 section 2 (all confirmed in force on 2026-12-14). All sources opened.
+**Checked:** 2026-12-14. Opened legislation.gov.uk for Defamation Act 2013 sections 1, 2, 3, 4 and 17, Government of Wales Act 2006 section 42, and Contempt of Court Act 1981 sections 2 and 4.
 
 <!-- section: fy -->
 
