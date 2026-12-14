@@ -1,20 +1,28 @@
 ---
 name: teknika
-description: Write, rewrite, check or teach plain, factual text in Simple English, Français Simple, Español Claro, Português Claro, Einfaches Deutsch or Italiano Chiaro (20 mirrored rules). Use when asked for one of these styles, plain or neutral factual wording, a faithful pair of texts in two of these languages, or a lesson or exercise in any of these styles.
+description: Write, rewrite, check or teach plain, factual text in Simple English, Français Simple, Español Claro, Português Claro, Einfaches Deutsch, Italiano Chiaro and 42 more European editions in the root README (20 mirrored rules). Use when asked for one of these styles, plain or neutral factual wording in a European language, a faithful pair of texts in two of these languages, or a lesson or exercise in any of these styles.
 license: MIT
 metadata:
-  version: "1.2.0"
-  languages: en fr es pt de it
+  version: "2.0.0"
+  languages: sq eu bs br bg ca hr cs da nl en et fo fi fr gl de el hu is ga it la lv lt lb mk mt cnr se nb nn pl pt oc-provenc-grclass oc-provenc-grmistr ro rm sco gd sr sk sl es sv uk cy fy
   based-on: AminBlg/SimpleEnglish (MIT), quantumsheep/simple-french (MIT)
 ---
 
-# Teknika: plain, factual text in six languages
+# Teknika: plain, factual text in 48 European editions
 
 Teknika is Teklingo's skill for AI agents. The course for people, in `course/`, teaches the same 20 rules.
 
-Simple English, Français Simple, Español Claro (Spain), Português Claro (Portugal), Einfaches Deutsch (Germany) and Italiano Chiaro (Italy) are plain, factual styles. A reader who is not an expert, or whose first language is not the text's language, understands each text on one read. Each sentence states one fact that a source supports. Always write the names with capitals: "Simple English", "Français Simple", "Español Claro", "Português Claro", "Einfaches Deutsch", "Italiano Chiaro". Einfaches Deutsch follows Einfache Sprache (plain language), not Leichte Sprache (easy-to-read).
+Write for readers who may be unfamiliar with the subject or the language. Aim for clarity on the first read. Each sentence states one fact that a source supports.
 
-The full rules, with examples, are in `rules/SIMPLE-ENGLISH.md`, `rules/FRANCAIS-SIMPLE.md`, `rules/ESPANOL-CLARO.md`, `rules/PORTUGUES-CLARO.md`, `rules/EINFACHES-DEUTSCH.md` and `rules/ITALIANO-CHIARO.md` at the root of the repository. The six files have the same 20 numbered rules. The short rules below give English and French examples. The rules files give the examples for each language. Rules 19 and 20 differ by language. Read the file for the language you write before your first text in a session. Never cite a rule number from memory: open the file. This skill expects a checkout of the repository. If you cannot open the rules file, use the short rules below, and say in your reply that you could not open the full rules. Then cite the short rule numbers below when you check a text. Without the course, teach from the short rules and write your own exercises, marked as invented.
+## Choose an edition
+
+1. Open the [language index](../../README.md#languages) in the repository root. Find the requested variety and spelling. Use the exact style name and code from its row.
+2. Follow the **Rules** link in that row before your first text in the edition in each session. Read the full rules and examples. Check rule 15 for tenses, 17 for address, and 19 and 20 for grammar, spelling and typography.
+3. For teaching, follow the **Course** link in the same row. The **README** link opens the introduction in that language.
+
+The 48 editions share the same 20 rule numbers. The edition’s rules file takes precedence over the short rules below. Open the file before citing a rule number.
+
+Teknika expects a checkout of the repository. If the full rules are unavailable, explain that limitation and follow the short rules below. Do not guess local conventions. If the course is unavailable, mark any exercises you create as invented.
 
 ## The 20 rules, short
 
@@ -40,19 +48,16 @@ Sentences:
 
 13. One fact per sentence, at most 25 words. Accuracy wins over length.
 14. Active voice, actor named. Passive only when the source does not say who acted. Never invent an actor.
-15. EN: simple past for events, present for what is true now. FR: passé composé and present. No passé simple, no subjunctive when avoidable.
+15. EN: simple past for events, present for what is true now. FR: passé composé and present. No passé simple, no subjunctive when avoidable. Check rule 15 in the edition’s rules file.
 16. No semicolons, no dashes as punctuation, no `e.g.` / `i.e.` / `etc.` / `p. ex.` / `c.-à-d.`
-17. Address the reader as "you" / « vous ». Each rules file gives its language's form: usted, the Portuguese third person, Sie, and «tu» in Italian.
+17. Address the reader directly, in the form that the language's rules file sets: "you" / « vous ».
 18. ISO dates (YYYY-MM-DD) when a date must be exact.
 
 Language-specific:
 
 - EN 19: no contractions. EN 20: British spelling (organisation, programme, licence).
 - FR 19: labels agree with their noun (une promesse « Tenue »). FR 20: French typography (« », non-breaking space before `:` `;` `?` `!`, inside « », between thousands and before %, decimal comma: 1,9 %).
-- ES 19: labels agree with their noun (una promesa «Cumplida»). ES 20: typography of Spain (opening ¿ and ¡, «» with no spaces inside, decimal comma, a space between thousands from five digits and before %).
-- PT 19: labels agree with their noun (uma promessa «Cumprida»). PT 20: the 1990 spelling agreement as applied in Portugal (facto, ação) and Portuguese typography («» with no spaces inside, decimal comma, a no-break space between thousands and before %).
-- DE 19: keep the Satzklammer short (the parts of the verb close together, the main facts early). DE 20: the official spelling of the Rat für deutsche Rechtschreibung for Germany (ß) and German typography („…“, decimal comma, a space between thousands and before %).
-- IT 19: labels agree with their noun (una promessa «Mantenuta»). IT 20: Italian typography («» with no spaces inside, decimal comma, a no-break space between thousands from four digits and before %) and spelling (qual è, po’).
+- For other editions, read rules 19 and 20 in the edition’s rules file.
 
 Text that is not yours stays as it is: quotes word for word, names of people, titles of documents, publishers, identifiers, URLs, code.
 
@@ -121,7 +126,7 @@ The comparison checks that a text says what its source says. It does not check t
 
 ## Write a pair (two languages)
 
-The two texts say exactly the same thing: same attribution, figures, units, dates and qualifiers. Translate the facts, not the sentences. Then compare the fact lists of the two texts ("Facts as statements", use 3). A French text can need one more sentence to stay under 25 words. Use the established name in each language (rule 12), and apply each language's typography.
+The two texts say exactly the same thing: same attribution, figures, units, dates and qualifiers. Translate the facts, not the sentences. Then compare the fact lists of the two texts ("Facts as statements", use 3). A French text can need one more sentence to stay under 25 words. Use the established name in each language (rule 12), and apply each language's typography (rule 20 in each edition’s rules file).
 
 ## Check a text
 
@@ -134,9 +139,9 @@ python3 tools/teklingo_lint.py text.md
 python3 tools/teklingo_lint.py --lang fr texte.md
 ```
 
-The other languages are `--lang es`, `--lang pt`, `--lang de` and `--lang it`. Without `--lang`, the linter guesses the language from the folder (`course/es/`) or the rules file's name.
+`--lang` takes any code from the [language index](../../README.md#languages), such as `--lang es`, `--lang sv` or `--lang oc-provenc-grclass`. Without `--lang`, the linter guesses the language from the edition README (`README.es.md`), course folder (`course/es/`) or rules filename. If the output shows broken characters, set the environment variable `PYTHONUTF8=1`.
 
-An error is always a mistake. Errors cover rule 16 (semicolons, dashes used as punctuation, listed abbreviations), English rule 19 (contractions) and the rule-20 typography that is certain. That is French spaces, a missing Spanish ¿ or ¡, and a decimal point before a unit. A warning shows a word or a pattern to check. Warnings cover rules 4, 6, 7, 8, 13 and 18, French rule 15, and rule 17 (the form of address) in French, Spanish, Portuguese, German and Italian. They also cover the rest of rule 20: English spelling, quotation marks, digit groups, the space before %, the Portuguese 1990 spelling, the German ß, Italian accents and apostrophes, and a dotted number that may be a decimal. Decide each one. The third-party linters can also count problems:
+An error is always a mistake. Errors cover rule 16 (semicolons, dashes used as punctuation, the abbreviations of each language), English rule 19 (contractions) and the rule-20 typography that is certain. That is French spaces, a missing Spanish ¿ or ¡, and a decimal point before a unit. In Greek, `;` is the question mark, so the linter does not count it as a semicolon. A warning shows a word or a pattern to check. Warnings cover rules 4, 6, 7, 8, 13 and 18, and some forms of rules 15, 17 and 19 in many languages. They also cover the rest of rule 20: spelling, quotation marks, digit groups, the space before %, and a dotted number that may be a decimal. Decide each one. The linter cannot check what needs the grammar of the sentence, such as the agreement of labels, verb aspect or initial mutations. Check these yourself, with the rules file. The third-party linters can also count problems:
 
 ```sh
 python3 third_party/simple-english/tools/ste_lint.py --type descriptive text.md
@@ -147,7 +152,7 @@ A count is not a verdict. No tool can say that a text is plain or fair. Say so w
 
 ## Teach a person
 
-The course is in `course/en/`, `course/fr/`, `course/es/`, `course/pt/`, `course/de/` and `course/it/`: 8 mirrored lessons in each. Lessons 1 to 7 have exercises and answers. Lesson 8 gives a daily practice and a checklist. When a person asks to learn or practise:
+The course has one folder for each edition, such as `course/en/` and `course/fr/`. The [language index](../../README.md#languages) links to each folder. Each folder has the same 8 lessons. Lessons 1 to 7 have exercises and answers. Lesson 8 gives a daily practice and a checklist. When a person asks to learn or practise:
 
 1. Ask which language, or use the language they write in.
 2. Give one lesson's idea in a few sentences, then its exercises. Do not show the answers before they try.
@@ -158,10 +163,11 @@ The course is in `course/en/`, `course/fr/`, `course/es/`, `course/pt/`, `course
 ## Self-check before you deliver
 
 - Each sentence answers who, did what, when, how much, according to whom (as far as the source allows).
-- Search for judging words (rules 6 and 7) and for hearsay (rule 4): "reportedly", « aurait », «habría», «terá recebido», „soll … haben“, «avrebbe ricevuto».
+- Search for judging words (rules 6 and 7) and for hearsay (rule 4): "reportedly", « aurait », and the forms that the language's rule 4 names.
 - Each qualifier from the source is still there.
 - Count the words of the three longest sentences. Split any over 25 unless accuracy needs it.
-- Search for `;`, `—`, `e.g.`, `i.e.`, `etc.`, `p. ex.`, `c.-à-d.`. EN: search for `'` in contractions and American spellings. FR: check « », non-breaking spaces, decimal commas and the agreement of labels. ES, PT, DE, IT: search for `p. ej.`, `p. ex.`, `z. B.`, `d. h.`, `usw.`, `bzw.`, `ad es.`, `ecc.`, `cfr.`. Check the quotation marks, decimal commas and digit groups. ES: opening ¿ and ¡. PT: the 1990 spelling. DE: ß. IT: accents and apostrophes.
+- Search for `;` (not in Greek, where it is the question mark), `—`, and the abbreviations that the language's rule 16 names. EN: `e.g.`, `i.e.`, `etc.`, and `'` in contractions and American spellings. FR: `p. ex.`, `c.-à-d.`.
+- Check rules 19 and 20 in the edition’s rules file. These include the agreement of labels, the spelling norm and its letters, the quotation marks, the decimal separator, the digit groups and the space before %.
 - Exact dates are ISO dates (YYYY-MM-DD).
 
 ## When the third-party skills disagree
@@ -171,3 +177,5 @@ The course is in `course/en/`, `course/fr/`, `course/es/`, `course/pt/`, `course
 ## Limits
 
 These rules are for facts, explanations and instructions. They remove persuasion, so they do not fit marketing copy, literature or speeches. Say so, and offer them for the factual parts.
+
+For factual writing that must hold up in law, such as statements about named people or bodies, also load the [legal add-on](../teknika-addon/SKILL.md). Use `--legal` for extra warnings about accusations and verdicts.

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Teklingo linter: check a text against the rules that a program can check.
 
-The rules in rules/ cover English, French, Spanish (Spain), Portuguese
-(Portugal), German (Germany) and Italian (Italy).
+The six original editions are built in. Other editions load their rules
+from tools/teklingo_langs/. Use --help for the available language codes.
 
 - An error breaks a rule for certain: a semicolon, a contraction, a missing
   non-breaking space in French.
@@ -14,12 +14,11 @@ The other rules (1, 2, 3, 5, 9, 10, 11, 12 and 14, and some of the rules for
 one language) need a person or an agent.
 
 Usage:
-    python3 tools/teklingo_lint.py [--lang en|fr|es|pt|de|it] [--errors-only] FILE...
+    python3 tools/teklingo_lint.py [--lang CODE] [--legal] [--errors-only] FILE...
     python3 tools/teklingo_lint.py --self-test
 
-Without --lang, the linter uses a language folder (fr, es, pt, de or it), a
-language suffix such as .fr.md, or the rules filename (FRANCAIS,
-ESPANOL-CLARO, PORTUGUES-CLARO, EINFACHES-DEUTSCH or ITALIANO-CHIARO).
+Without --lang, the linter uses a language suffix such as .fr.md, a rules
+filename or the nearest language folder (for example course/sv/).
 Otherwise it uses English. A FILE can be a pattern such as course/fr/*.md.
 A line that is only <!-- teklingo-lint off --> starts a region that is
 skipped, and a line that is only <!-- teklingo-lint on --> ends it. A line
@@ -27,8 +26,11 @@ that contains <!-- teklingo-lint ignore --> is skipped. Use them for
 deliberate mistakes, such as the "Before" examples and the exercises. Code
 blocks and YAML front matter are skipped. Quotes are the words of others:
 only the typography is checked inside them (French spaces, and for Spanish,
-Portuguese, German and Italian the style of the quote marks). Italic text is
+Portuguese, German and Italian the style of the quote marks). Single quotes
+(‘…’) and quotes inside quotes are quotes too, but an apostrophe is not. Italic text is
 checked, but a problem inside it is only a warning, because it is often a title.
+With --legal, selected words about accusations and court decisions prompt a
+review of the source, reply and stage of proceedings (Teknika legal add-on).
 The exit status is 1 when there is at least one error.
 
 Standard library only. MIT licence, like the rest of Teklingo.
@@ -36,10 +38,13 @@ Standard library only. MIT licence, like the rest of Teklingo.
 import argparse
 import glob
 import html
+import importlib.util
+import os
 import re
 import sys
 from pathlib import Path
 
+NAV_LINE = re.compile(r"(?:\[[^\]\n]+\]\([^)\s]+\)\s*){2,}")
 OFF, ON, IGNORE = "<!-- teklingo-lint off -->", "<!-- teklingo-lint on -->", "<!-- teklingo-lint ignore -->"
 
 # ---------------------------------------------------------------- word lists
@@ -134,6 +139,33 @@ WORD_CHECKS = {
     lang: [(rule, words(pattern, lang), message) for rule, pattern, message in checks]
     for lang, checks in (("en", EN_WORDS), ("fr", FR_WORDS), ("es", ES_WORDS),
                          ("pt", PT_WORDS), ("de", DE_WORDS), ("it", IT_WORDS))
+}
+# Literal phrases prompt review under the add-on. They cannot establish guilt.
+LEGAL_REVIEW = {
+    "en": (
+        ("accused of", "charged with", "convicted of", "guilty of"),
+        "Check the source, the response and the stage of the case.",
+    ),
+    "fr": (
+        ("accusé de", "accusée de", "mis en examen", "mise en examen", "coupable", "condamné pour", "condamnée pour"),
+        "Vérifiez la source, la réponse et le stade de la procédure.",
+    ),
+    "de": (
+        ("angeklagt", "verurteilt", "schuldig"),
+        "Prüfen Sie die Quelle, die Stellungnahme und den Verfahrensstand.",
+    ),
+    "es": (
+        ("acusado de", "acusada de", "condenado por", "condenada por", "culpable"),
+        "Compruebe la fuente, la respuesta y la fase del proceso.",
+    ),
+    "it": (
+        ("accusato di", "accusata di", "condannato per", "condannata per", "colpevole"),
+        "Verifica la fonte, la risposta e la fase del procedimento.",
+    ),
+    "pt": (
+        ("acusado de", "acusada de", "condenado por", "condenada por", "culpado", "culpada"),
+        "Verifique a fonte, a resposta e a fase do processo.",
+    ),
 }
 # Spelling is matched in lower case only: a capitalised word is usually a name
 # ("World Health Organization", "GNU General Public License"), which keeps its spelling.
@@ -240,6 +272,7 @@ TYPOGRAPHY = {
         "decimal_message": "usa la virgola per i decimali",
         "group_message": "nelle quantità separa i gruppi di tre cifre con uno spazio che impedisce il salto di riga",
         "group_min_digits": 4,
+        "year_before": r"nel|del|dal|al|il|entro|anno|fino a",
         "percent_message": "controlla lo spazio prima di %",
         "quote_space_message": "togli gli spazi dentro le virgolette",
         "spelling": [(r"qual['’]\s*è|pò|\w*chè|nè", "controlla la grafia di «qual è», «po’», «perché» e «né»"),
@@ -249,28 +282,117 @@ TYPOGRAPHY = {
         "quantity": r"euro|dollar[oi]|milion[ei]|miliard[oi]",
     },
 }
-for language, style in TYPOGRAPHY.items():
-    style["spelling"] = [(words(pattern, language), message) for pattern, message in style.get("spelling", [])]
+# Words that join numbers in a list after one reference word ("sections 2.1 and 2.2").
+TYPOGRAPHY["es"]["list_join"] = r"y|e|o|u"
+TYPOGRAPHY["pt"]["list_join"] = r"e|ou"
+TYPOGRAPHY["de"]["list_join"] = r"und|oder|bis"
+TYPOGRAPHY["it"]["list_join"] = r"e|ed|o"
+# A clock time: H.MM or HH.MM, with minutes 00 to 59.
+CLOCK = r"(?<![\w.,/-])(?:(?:[01]?\d|2[0-3])\.[0-5]\d|24\.00)(?!\d|[.,/-]\d)"
+# A number in a list after a reference word: 2, 2.1 or 2.1. (dots only, so that a comma always joins).
+LIST_NUMBER = r"\d+(?:\.\d+)*\.?"
+
+
+def compile_style(style, code):
+    """Compile the regex keys of one TYPOGRAPHY entry. See tools/teklingo_langs/README.md."""
+    style["spelling"] = [(words(pattern, code), message) for pattern, message in style.get("spelling", [])]
+    joins = r"\s*[,–-]\s*" + (r"|\s+(?:" + style["list_join"] + r")\s+" if style.get("list_join") else "")
+    style["reference_list"] = re.compile(r"(?<!\w)(?:" + style["reference"] + r")\s+(?:" + LIST_NUMBER
+                                         + r"(?:" + joins + r"))+$", re.I)
     style["reference"] = re.compile(r"(?<!\w)(?:" + style["reference"] + r")\s+$", re.I)
     style["quantity"] = re.compile(r"\s*(?:%|€|\$|£|°|(?:km|cm|mm|m|kg|mg|g|t|l|ha|" + style["quantity"] + r")\b(?![’']))", re.I)
+    if style.get("year_before"):
+        style["year_before"] = re.compile(r"(?<!\w)(?:" + style["year_before"] + r")\s+$", re.I)
+    if style.get("not_decimal_after"):  # a section word after the number: 4.3. pont
+        style["not_decimal_after"] = re.compile(r"\s*(?:" + style["not_decimal_after"] + r")(?!\w)", re.I)
+    if style.get("reference_after"):  # an identifier word after the number: 20018 kodea
+        style["reference_after"] = re.compile(r"[ \u00a0\u202f]+(?:" + style["reference_after"] + r")(?!\w)", re.I)
+    if style.get("number_exempt"):  # numbers the shared number checks leave alone: 06 12345678
+        style["number_exempt"] = re.compile(style["number_exempt"])
+    # Clock times: 14.00 uur, kl. 8.30, od 8.00 do 16.00. Only H.MM and HH.MM.
+    to = r"\s*[–-]\s*" + (r"|\s+(?:" + style["time_to"] + r")\s+" if style.get("time_to") else "")
+    first = r"(?P<first>" + CLOCK + r")"
+    second = r"(?P<second>" + CLOCK + r")"
+    pair = first + r"(?:(?:" + to + r")" + second + r")?"
+    times = []
+    if style.get("time_after"):
+        times.append(pair + r"\s*(?:" + style["time_after"] + r")(?!\w)")
+    if style.get("time_before"):
+        times.append(r"(?<!\w)(?:" + style["time_before"] + r")\s*" + pair)
+    if style.get("time_from"):
+        times.append(r"(?<!\w)(?:" + style["time_from"] + r")\s+" + first + r"(?:" + to + r")" + second)
+    style["times"] = [re.compile(rx, re.I) for rx in times]
+
+
+for language, style in TYPOGRAPHY.items():
+    compile_style(style, language)
+
+# Further languages live in tools/teklingo_langs/<code>.py, one module each.
+# See tools/teklingo_langs/README.md for what a module defines.
+LANG_DIR = Path(__file__).resolve().parent / "teklingo_langs"
+LANGUAGE_MODULES = {}
+SENTENCE_PUNCT = {}
+EXTRA_CHECKS = {}
+
+
+def load_languages():
+    only = os.environ.get("TEKLINGO_ONLY")  # load one module only, while others are being written
+    for path in sorted(LANG_DIR.glob("*.py")):
+        if only and path.stem != only:
+            continue
+        spec = importlib.util.spec_from_file_location("teklingo_lang_" + path.stem.replace("-", "_"), path)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        code = mod.CODE
+        if code in WORD_CHECKS:
+            raise SystemExit(f"{path}: language {code} is already defined")
+        LANGUAGE_MODULES[code] = mod
+        if getattr(mod, "LEGAL_REVIEW", None):
+            LEGAL_REVIEW[code] = mod.LEGAL_REVIEW
+        WORD_CHECKS[code] = [(rule, words(pattern, code), message) for rule, pattern, message in mod.WORDS]
+        ABBREVIATIONS[code] = re.compile(r"(?<!\w)(?:" + mod.ABBREVIATIONS + r")(?!\w)") if mod.ABBREVIATIONS else None
+        DATES[code] = [re.compile(rx, re.I) for rx in mod.DATES]
+        RULE_MESSAGES[code] = mod.MESSAGES
+        RANGE_MESSAGE[code] = mod.RANGE_MESSAGE
+        ITALIC_NOTE[code] = mod.ITALIC_NOTE
+        if getattr(mod, "SENTENCE_MESSAGE", None):
+            SENTENCE_MESSAGES[code] = mod.SENTENCE_MESSAGE
+        if getattr(mod, "SUMMARY_MESSAGE", None):
+            SUMMARY_MESSAGES[code] = mod.SUMMARY_MESSAGE
+        style = dict(mod.TYPOGRAPHY)
+        compile_style(style, code)
+        TYPOGRAPHY[code] = style
+        if getattr(mod, "QUOTE_PAIRS", None):
+            QUOTE_PAIRS[code] = mod.QUOTE_PAIRS
+        SENTENCE_PUNCT[code] = getattr(mod, "SENTENCE_PUNCT", ".!?")
+        if hasattr(mod, "extra_checks"):
+            EXTRA_CHECKS[code] = mod.extra_checks
+        RULE_FILENAMES[code] = mod.RULES_FILENAME
+
 
 TYPED_QUOTES = re.compile(r'«[^»]*»|„[^“”]*[“”]|“[^”]*”|»[^«]*«|"[^"]*"')
 DECIMAL_POINT = re.compile(r"(?<![\w.,/-])[-−]?\d+\.\d+(?!\d|[.,/-]\d)")
 THOUSANDS_GROUP = re.compile(r"(?<![\w.,/-])[-−]?(?:\d{5,}|[1-9]\d{0,2}(?:\.\d{3})+)(?:,\d+)?(?!\w|[.,/-]\d)")
 SPACE_GROUP = re.compile(r"(?<![\w.,/-])[-−]?\d{1,3}(?:[ \u2009\u00a0\u202f]\d{3})+(?!\w|[./-]\d)")
 PERCENT_SPACE = re.compile(r"(?<=\d)[ \u2009\t]*%(?![\w-])")
+PERCENT_ATTACHED = re.compile(r"(?<=\d)[ \u00a0\u2009\u202f\t]+%(?![\w-])")
 ES_MARKS = re.compile(r"\([?!]\)|\[[?!]\]|[¿¡]+|[?!]+|\|")
 ES_CLOSING_CONTEXT = re.compile(r"[*_\])]*(?:\[\^\w+\])?(?:\s*$|\s*[|,;:]|\s+[¿¡A-ZÁÉÍÓÚÜÑ«“\"*\d])")
 ES_QUESTION_WORD = re.compile(r"\s*(?:qué|quién(?:es)?|cuándo|dónde|cómo|cuál(?:es)?|cuánt[oa]s?|por qué)\b", re.I)
 # Quotes that can wrap onto the next line of a paragraph, with their closing marks.
 QUOTE_PAIRS = {
+    "en": {"“": "”", '"': '"', "‘": "’"},
+    "fr": {"«": "»", "“": "”"},
     "es": {"«": "»", "“": "”"},
     "pt": {"«": "»", "“": "”"},
     "de": {"„": "“”"},
     "it": {"«": "»", "“": "”"},
 }
 
-SENTENCE_END = re.compile(r"(?<=[.!?])[*\"'”“»)\]]*\s+(?=\S)")
+# Marks that can follow the end of a sentence: emphasis, brackets and the closing
+# mark of every quotation style (”, “, », « in Slovenian »…«, ’, ‘, ›, ‹).
+SENTENCE_CLOSE = r"[*\"'”“»«’‘›‹)\]]*"
+SENTENCE_END = re.compile(r"(?<=[.!?])" + SENTENCE_CLOSE + r"\s+(?=\S)")
 TABLE_CELL = re.compile(r"\s\|\s|^\||\|$")
 ITALIC = re.compile(r"(?<![*\w])\*(?!\*)[^*]+?\*(?![*\w])")
 ITALIC_NOTE = {
@@ -280,6 +402,23 @@ ITALIC_NOTE = {
     "pt": " (em itálico: ignore se for um título)",
     "de": " (kursiv: ignorieren Sie es, wenn es ein Titel ist)",
     "it": " (in corsivo. Ignora l’avviso se è un titolo)",
+}
+# Rule 13 and the summary line. A module sets SENTENCE_MESSAGE and SUMMARY_MESSAGE; English is the fallback.
+SENTENCE_MESSAGES = {
+    "en": "{count} words: split the sentence, unless accuracy needs it",
+    "fr": "{count} mots : couper la phrase, sauf si la précision l'exige",
+    "es": "{count} palabras: divida la frase, salvo que la precisión lo exija",
+    "pt": "{count} palavras: divida a frase, salvo se a exatidão o exigir",
+    "de": "{count} Wörter: Teilen Sie den Satz, wenn die Genauigkeit es zulässt",
+    "it": "{count} parole: dividi la frase, se la precisione lo permette",
+}
+SUMMARY_MESSAGES = {
+    "en": "{errors} error(s), {warnings} warning(s). A count is not a verdict.",
+    "fr": "{errors} erreur(s), {warnings} avertissement(s). Un décompte n'est pas un verdict.",
+    "es": "Errores: {errors}. Avisos: {warnings}. Un recuento no es un veredicto.",
+    "pt": "Erros: {errors}. Avisos: {warnings}. Uma contagem não é um veredicto.",
+    "de": "Fehler: {errors}. Warnungen: {warnings}. Eine Zählung ist kein Urteil.",
+    "it": "Errori: {errors}. Avvisi: {warnings}. Un conteggio non è un verdetto.",
 }
 RANGE_MESSAGE = {
     "en": "range: write \"from 2020 to 2024\"",
@@ -302,7 +441,58 @@ def clean(line):
     return re.sub(r"(?<=\|)\s*[—–-]\s*(?=\|)", " ", line)  # an empty table cell
 
 
-def mask_quotes(line, lang="en"):
+# Quote marks for masking: opening mark -> closing marks. A single mark opens
+# only at the start of a word and closes only at the end of one, so that an
+# apostrophe inside a word (O’Brien) cannot open or close a quote.
+DOUBLE_QUOTES = {"«": "»", "„": "“”", "“": "”", "»": "«", '"': '"'}
+SINGLE_QUOTES = {"‘": "’", "‚": "‘’", "‹": "›"}
+
+
+def quote_marks(lang):
+    marks = dict(DOUBLE_QUOTES) if lang in TYPOGRAPHY else {"«": "»", "“": "”", '"': '"'}
+    marks.update(SINGLE_QUOTES)
+    marks.update(QUOTE_PAIRS.get(lang, {}))
+    same = TYPOGRAPHY.get(lang, {}).get("quotes", "")
+    if len(same) == 2 and same[0] == same[1]:  # Swedish and Finnish ”…” open and close with one mark
+        marks[same[0]] = same[0]
+    if same == "»«":  # Slovenian »…« nests ›…‹
+        marks["›"] = "‹"
+    return marks
+
+
+def quote_spans(line, marks, lang="en", continued=None):
+    """The outermost quotes of a line, as (opening, closing) positions, and the
+    quotes still open at the end, outermost first, as (position, closing marks).
+    Inner quotes are nested: „… „…“ …“, „… ’…‘ …“, «… “…” …»."""
+    spans = []
+    stack = [(-1, ends) for ends in continued or ()]  # -1 starts before this line
+    for i, c in enumerate(line):
+        single = c in "‘’‚‹›"
+        before = line[i - 1] if i else " "
+        after = line[i + 1] if i + 1 < len(line) else " "
+        # Inside a single quotation, prefer a later closing mark after
+        # an apparent plural possessive (parents’ lawyer) or Maltese elision.
+        if (c == "’" and stack and "’" in stack[-1][1] and after.isspace()
+                and ((lang == "en" and before.lower() == "s")
+                     or (lang == "mt" and re.search(r"\b(?:jista|seta|ta|ma|sa|ra|sema)$", line[:i], re.I)))
+                and re.match(r"\s+\w[^‘]*’(?!\w)", line[i + 1:])):
+            continue
+        # A mark closes the innermost open quote it can close. Inner quotes that never closed are dropped.
+        depth = next((d for d in range(len(stack) - 1, -1, -1) if c in stack[d][1]), None)
+        if depth is not None and not (single and (before.isspace() or after.isalnum())):
+            start = stack[depth][0]
+            del stack[depth:]
+            if not stack:
+                spans.append((start, i))
+            continue
+        if c == "‘" and re.match(r"\d{2}s\b", line[i + 1:]) and line[i + 4:i + 5] != "’":
+            continue  # A shortened decade such as ‘90s.
+        if c in marks and not (single and (before.isalnum() or after.isspace())):
+            stack.append((i, marks[c]))
+    return spans, stack
+
+
+def mask_quotes(line, lang="en", spans=None):
     """Quotes are not the writer's text: rules 4 to 19 do not apply inside them.
 
     A quote becomes one word of the same length ("___"), and keeps a full stop
@@ -310,34 +500,29 @@ def mask_quotes(line, lang="en"):
     Spanish, a final ? or ! inside a quote is masked too, so that the check of
     opening marks does not see half a pair."""
     punctuation = "." if lang == "es" else ".!?"
-
-    def quote(m):
-        s = m.group(0)
-        inner = s[1:-1]
+    out = list(line)
+    for a, b in quote_spans(line, quote_marks(lang), lang)[0] if spans is None else spans:
+        inner = line[a + 1:b]
         end = len(inner.rstrip())
         stop = end - 1 if end and inner[end - 1] in punctuation else end
-        return s[0] + "_" * stop + inner[stop:] + s[-1]
-    patterns = [TYPED_QUOTES.pattern] if lang in TYPOGRAPHY else [r"«[^»]*»", r"“[^”]*”", r"\"[^\"]*\""]
-    for rx in patterns:
-        line = re.sub(rx, quote, line)
-    return line
+        out[a + 1:a + 1 + stop] = "_" * stop
+    return "".join(out)
 
 
-def mask_wrapped_quotes(line, lang, closing):
-    """A quote can wrap onto the next line of a paragraph. Mask the part of
-    this line inside a quote opened on an earlier line, and say whether a
-    quote opened on this line stays open. Return (prose, closing marks)."""
-    head = 0
-    if closing:
-        ends = [i for i, c in enumerate(line) if c in closing]
-        if not ends:
-            return "_" * len(line), closing
-        head = ends[0] + 1
-    prose = "_" * head + mask_quotes(line[head:], lang)
-    for opener, closers in QUOTE_PAIRS[lang].items():
-        i = prose.rfind(opener)
-        if i >= head and not any(c in prose[i + 1:] for c in closers):
-            return prose[:i + 1] + "_" * (len(prose) - i - 1), closers
+def mask_wrapped_quotes(line, lang, continued):
+    """Carry the entire nested quote stack across lines in a paragraph."""
+    spans, opened = quote_spans(line, quote_marks(lang), lang, continued)
+    prose = mask_quotes(line, lang, spans)
+    if spans and spans[0][0] == -1:
+        # Keep a continued quote's closing mark from pairing with the next
+        # opening mark when the two marks are identical, as in Danish.
+        end = spans[0][1] + 1
+        prose = "_" * end + prose[end:]
+    pairs = QUOTE_PAIRS[lang]
+    for depth, (start, _) in enumerate(opened):
+        if start == -1 or line[start] in pairs:
+            remaining = [ends if i == -1 else pairs.get(line[i], ends) for i, ends in opened[depth:]]
+            return prose[:start + 1] + "_" * (len(prose) - start - 1), remaining
     return prose, None
 
 
@@ -370,27 +555,58 @@ def spanish_openings(prose, openings, add):
     return openings
 
 
-def check_typography(line, prose, lang, add):
-    style = TYPOGRAPHY[lang]
-    for m in TYPED_QUOTES.finditer(line):
-        quoted = m.group()
-        if quoted[0] + quoted[-1] != style["quotes"]:
-            add("warning", "20", style["quote_message"], line, m)
-        elif quoted[1:2].isspace() or quoted[-2:-1].isspace():
-            add("warning", "20", style["quote_space_message"], line, m)
+def clock_times(prose, style):
+    """The start of each clock time that a time word or a range marks (14.00 uur, kl. 8.30, od 8.00 do 16.00)."""
+    found = set()
+    for rx in style["times"]:
+        for m in rx.finditer(prose):
+            # A lone "h" can mean a duration. Look for an independent clock cue.
+            if not m.group("second") and prose[m.end("first"):m.end()].strip().lower() == "h":
+                continue
+            # A unit after the last number makes the range a quantity: od 1.20 do 2.50 zł.
+            if not style["quantity"].match(prose, m.end("second") if m.group("second") else m.end("first")):
+                found.update(m.start(g) for g in ("first", "second") if m.group(g))
+    return found
+
+
+def check_comma_numbers(prose, style, add):
+    """Decimal comma and grouped thousands: 1,9 and 40 000."""
+    exempt = [m.span() for m in style["number_exempt"].finditer(prose)] if style.get("number_exempt") else []
+    after = style.get("reference_after")
+
+    def exempted(m):
+        return any(a < m.end() and m.start() < b for a, b in exempt)
+
+    def skip(m):
+        """A reference (section 4.3, sections 2.1 and 2.2, 20018 kodea) or an exempt number (a phone number)."""
+        if exempted(m):
+            return True
+        if style["reference"].search(prose[:m.start()]) or after and after.match(prose, m.end()):
+            return True
+        # In a list after a reference word, a number before a unit is still a quantity.
+        return bool(style["reference_list"].search(prose[:m.start()]) and not style["quantity"].match(prose, m.end()))
+    times = clock_times(prose, style) if style["times"] else ()
+    unit_level = style.get("decimal_unit_level", "error")
     for m in DECIMAL_POINT.finditer(prose):
-        if style["reference"].search(prose[:m.start()]) or THOUSANDS_GROUP.fullmatch(m.group()):
+        if skip(m) or THOUSANDS_GROUP.fullmatch(m.group()) or m.start() in times:
+            continue
+        if style.get("not_decimal_after") and style["not_decimal_after"].match(prose, m.end()):
             continue
         if style["quantity"].match(prose, m.end()):
-            add("error", "20", style["decimal_message"], prose, m)
+            add(unit_level, "20", style["decimal_message"], prose, m)
         elif not re.match(r"\w", prose[m.end():]):
             add("warning", "20", style["decimal_message"], prose, m)
     four = style.get("four_digits_message")
+    dotted = style.get("group_separator") == "."  # Danish 40.000: a dotted group is right
     for m in THOUSANDS_GROUP.finditer(prose):
-        if not style["reference"].search(prose[:m.start()]):
+        if dotted and "." in m.group():
+            continue
+        if not skip(m):
             digits = sum(c.isdigit() for c in m.group().split(",")[0])
             add("warning", "20", four if four and digits == 4 and "." in m.group() else style["group_message"], prose, m)
-    for m in SPACE_GROUP.finditer(prose):
+    for m in (() if dotted else SPACE_GROUP.finditer(prose)):  # with dots, the module checks spaced groups
+        if exempted(m):
+            continue
         number = m.group()
         digits = sum(c.isdigit() for c in number)
         if four and digits == 4:
@@ -399,17 +615,30 @@ def check_typography(line, prose, lang, add):
             add("warning", "20", style["group_message"], prose, m)
     if style.get("group_min_digits") == 4:
         for m in re.finditer(r"(?<![\w.,/-])\d{4}(?![\w.,/-]?\d)", prose):
-            year = re.search(r"\b(?:nel|del|dal|al|il|entro|anno|fino a)\s+$", prose[:m.start()], re.I)
-            if style["quantity"].match(prose, m.end()) and not year and not style["reference"].search(prose[:m.start()]):
+            year = style["year_before"].search(prose[:m.start()]) if style.get("year_before") else None
+            if style["quantity"].match(prose, m.end()) and not year and not skip(m):
                 add("warning", "20", style["group_message"], prose, m)
-    for m in PERCENT_SPACE.finditer(prose):
+
+
+def check_typography(line, prose, lang, add):
+    style = TYPOGRAPHY[lang]
+    for m in TYPED_QUOTES.finditer(line):
+        quoted = m.group()
+        if quoted[0] + quoted[-1] != style["quotes"]:
+            add("warning", "20", style["quote_message"], line, m)
+        elif quoted[1:2].isspace() or quoted[-2:-1].isspace():
+            add("warning", "20", style["quote_space_message"], line, m)
+    if not style.get("decimal_point"):  # Welsh 1.9 and 5,000: the module checks numbers in extra_checks
+        check_comma_numbers(prose, style, add)
+    # With "percent_attached", % follows the number directly (2,4%): only a space before it is flagged.
+    for m in (PERCENT_ATTACHED if style.get("percent_attached") else PERCENT_SPACE).finditer(prose):
         add("warning", "20", style["percent_message"], prose, m)
     for rx, message in style["spelling"]:
         for m in rx.finditer(prose):
             add("warning", "20", message, prose, m)
 
 
-def lint_text(text, lang):
+def lint_text(text, lang, *, legal=False):
     """Return a list of (line, level, rule, message, excerpt)."""
     out = []
     fence = None  # the opening fence, while inside a code block
@@ -418,6 +647,7 @@ def lint_text(text, lang):
     openings = 0
     closing = None  # the closing marks of a quote still open from an earlier line
     semicolon_message, dash_message, abbreviation_message, date_message = RULE_MESSAGES[lang]
+    legal_check = LEGAL_CHECKS.get(lang) if legal else None
     for n, raw in enumerate(text.split("\n"), 1):
         stripped = raw.strip()
         if lang == "es" and (not stripped or re.match(r"^(?:#{1,6}\s|[>*+-]\s|\d+\.\s|\|)", stripped)):
@@ -446,6 +676,8 @@ def lint_text(text, lang):
             continue
         if skip or IGNORE in re.sub(r"(`+).+?\1", "", raw) or re.match(r"^\s*\|?\s*:?-{3,}", raw):
             continue
+        if NAV_LINE.fullmatch(stripped):  # a line of links only, such as the language switcher
+            continue
         line = clean(raw)
         if lang in QUOTE_PAIRS:
             prose, closing = mask_wrapped_quotes(line, lang, closing)
@@ -458,19 +690,28 @@ def lint_text(text, lang):
                 level, msg = "warning", msg + ITALIC_NOTE[lang]
             out.append((n, level, rule, msg, excerpt(line, m)))
 
+        if legal_check:
+            pattern, message = legal_check
+            for match in pattern.finditer(prose):
+                add("warning", "L6", message, prose, match)
+
         # Rule 13: long sentences (quoted text counts as one word).
-        cuts = sorted((m.start(), m.end()) for rx in (TABLE_CELL, SENTENCE_END) for m in rx.finditer(prose))
+        ends = SENTENCE_END if SENTENCE_PUNCT.get(lang, ".!?") == ".!?" else re.compile(
+            r"(?<=[" + re.escape(SENTENCE_PUNCT[lang]) + r"])" + SENTENCE_CLOSE + r"\s+(?=\S)")
+        cuts = sorted((m.start(), m.end()) for rx in (TABLE_CELL, ends) for m in rx.finditer(prose))
         pos = 0
         for a, b in cuts + [(len(prose), len(prose))]:
             if a >= pos:
                 count = len([w for w in prose[pos:a].split() if re.search(r"\w", w)])
                 if count > 25:
-                    out.append((n, "warning", "13", f"{count} words: split the sentence, unless accuracy needs it",
+                    out.append((n, "warning", "13", SENTENCE_MESSAGES.get(lang, SENTENCE_MESSAGES["en"]).format(count=count),
                                 line[pos:a].strip()[:70] + "…"))
             pos = max(pos, b)
         # Rule 16: semicolons, dashes, abbreviations.
-        for m in re.finditer(r";", prose):
-            add("error", "16", semicolon_message, prose, m)
+        if semicolon_message:  # in Greek, ";" is the question mark
+            for m in re.finditer(r";", prose):
+                level = TYPOGRAPHY.get(lang, {}).get("semicolon_level", "error")
+                add(level, "16", semicolon_message, prose, m)
         for m in DASH.finditer(prose):
             # Between two numbers, a short dash can be a minus or a range,
             # and an em dash alone can stand for a missing value.
@@ -478,10 +719,12 @@ def lint_text(text, lang):
             if lang in TYPOGRAPHY and (prose.strip() == "—" or m.group() != "—" and re.search(r"\d$", prose[:m.start()])
                                        and re.match(r"[-−]?\d", prose[m.end():])):
                 level = "warning"
+            elif m.group().strip() == "–":  # Swedish allows a spaced en dash around a clause
+                level = TYPOGRAPHY.get(lang, {}).get("en_dash_level", "error")
             add(level, "16", dash_message, prose, m)
         for m in RANGE.finditer(prose):
             add("warning", "16", RANGE_MESSAGE[lang], prose, m)
-        for m in ABBREVIATIONS[lang].finditer(prose):
+        for m in (ABBREVIATIONS[lang].finditer(prose) if ABBREVIATIONS[lang] else ()):
             add("error", "16", abbreviation_message, prose, m)
         # Rule 18: dates that are not ISO.
         for rx in DATES[lang]:
@@ -523,17 +766,27 @@ def lint_text(text, lang):
             check_typography(line, prose, lang, add)
             if lang == "es":
                 openings = spanish_openings(prose, openings, add)
+            if lang in EXTRA_CHECKS:
+                EXTRA_CHECKS[lang](line, prose, add)
     if skip:
         out.append((off_line, "warning", "-", "teklingo-lint off with no teklingo-lint on: the rest of the file was skipped", OFF))
     return out
 
 
 RULE_FILENAMES = {
+    "en": "SIMPLE-ENGLISH",
     "fr": "FRANCAIS",
     "es": "ESPANOL-CLARO",
     "pt": "PORTUGUES-CLARO",
     "de": "EINFACHES-DEUTSCH",
     "it": "ITALIANO-CHIARO",
+}
+
+
+load_languages()
+LEGAL_CHECKS = {
+    lang: (words("|".join(re.escape(term).replace(r"\ ", r"\s+") for term in terms), lang), message)
+    for lang, (terms, message) in LEGAL_REVIEW.items()
 }
 
 
@@ -544,12 +797,19 @@ def guess_lang(path):
         if p.name.endswith(f".{lang}.md") or filename_matches:
             return lang
     for part in reversed(p.parts[:-1]):  # the nearest folder: es/course/en is English
-        if part in RULE_FILENAMES or part == "en":
+        if part in RULE_FILENAMES:
             return part
     return "en"
 
 
 def self_test():
+    for code, (terms, message) in LEGAL_REVIEW.items():
+        findings = lint_text(terms[0], code, legal=True)
+        assert any(row[1:4] == ("warning", "L6", message) for row in findings), code
+    assert not lint_text("She was charged with fraud.", "en")
+    assert not lint_text('She said “He was charged with fraud.”', "en", legal=True)
+    assert not lint_text("The battery was charged overnight.", "en", legal=True)
+    assert lint_text("Elle a été mise en examen.", "fr", legal=True)[0][1:3] == ("warning", "L6")
     bad_en = ("The minister reportedly said it's a disaster; the plan, e.g. the new one, failed. "
               "The organization met on 12/03/2024.")
     found = {(lvl, r) for _, lvl, r, _, _ in lint_text(bad_en, "en")}
@@ -662,6 +922,9 @@ def self_test():
     assert sorted(x[2] for x in lint_text("Ich schicke dir den Rekordgewinn.", "de")) == ["17", "7"]
     assert [x[1:3] for x in lint_text("Sie sagte: „nein”.", "de")] == [("warning", "20")]
     assert [x[3] for x in lint_text("Fueron 5.000 personas.", "es")] == [TYPOGRAPHY["es"]["four_digits_message"]]
+    # A line of links only (the language switcher) is not prose. A sentence with a link still is.
+    assert lint_text(" ".join(f"[L{i}](/README.{i}.md)" for i in range(30)), "en") == []
+    assert lint_text("See [the rules](rules/SIMPLE-ENGLISH.md) - and the course.", "en") != []
     assert not lint_text("La relazione di E. S. Rossi è pronta. L’ufficio è aperto un po’ prima.", "it")
     assert not lint_text("Il piano potrebbe costare di più. Lo ha deciso lei. Invia il modulo.", "it")
     assert not lint_text("Il rapporto dice «Nonostante il ritardo;\nabbiamo raggiunto l’obiettivo».", "it")
@@ -677,6 +940,7 @@ def self_test():
     assert [x[1:3] for x in lint_text("Scrivi, cfr. ad es. questo piano, ecc.", "it")] == [
         ("error", "16"), ("error", "16"), ("error", "16")
     ]
+    assert guess_lang(Path("fr") / "README.en.md") == "en"
     assert guess_lang(Path("es") / "course" / "en" / "01.md") == "en"
     # Second council round, Italian.
     for text in ["Il piano sarebbe questo. Sarebbe giusto aspettare. Avrebbe diritto a un riesame.",
@@ -692,6 +956,58 @@ def self_test():
                        ("Il piano costa 5000 euro.", "20"), ("Il ministro disse che era pronto.", "15"),
                        ("Il cosiddetto piano è pronto.", "7"), ("Il comune non ha fatto nè l’uno nè l’altro.", "20")]:
         assert [x[2] for x in lint_text(text, "it")] == [rule] * len(lint_text(text, "it")) != [], (text, lint_text(text, "it"))
+    # Core options for the language modules (tools/teklingo_langs/README.md).
+    style = {"decimal_message": "d", "group_message": "g", "reference": r"sections?", "quantity": r"euros?",
+             "list_join": r"and", "time_after": r"h", "time_before": r"at", "time_from": r"from", "time_to": r"to",
+             "reference_after": r"code", "number_exempt": r"tel\. \d+", "decimal_unit_level": "warning"}
+    compile_style(style, "en")
+
+    def numbers(text):
+        found = []
+        check_comma_numbers(text, style, lambda level, rule, msg, src, m: found.append((level, m.group())))
+        return found
+    assert numbers("Open from 8.00 to 16.00, closed at 7.45 h, from 9.30 to 11.00 h.") == []
+    assert numbers("It takes 1.50 h.") == [("warning", "1.50")]
+    assert numbers("At 24.00 h and at 24.30 h.") == [("warning", "24.30")]
+    assert numbers("It takes 2.5 h. It opens 09.05.") == [("warning", "2.5"), ("warning", "09.05")]
+    assert numbers("See sections 2.1 and 2.2, section 3.1, 3.2 and 4.1. Send 12345 code. Call tel. 12345678.") == []
+    assert numbers("It costs from 1.20 to 2.50 euros.") == [("warning", "1.20"), ("warning", "2.50")]
+    assert numbers("Section 3 and 4.5 euros.") == [("warning", "4.5")]
+    # Single and nested quotes, including a quotation split across lines.
+    assert not lint_text("She said ‘The parents’ lawyer was charged with fraud; the case continues.’", "en", legal=True)
+    assert not lint_text('She said “The lawyer\nwas charged with fraud; the case continues.”', "en", legal=True)
+    assert [x[1:3] for x in lint_text("„Er sagte „Ja,\ndas stimmt“; so war es.“ Danach; weiter.", "de")] == [("error", "16")]
+    assert ";" in mask_quotes("In the ‘90s; the users’ data was public.")
+    assert ";" not in mask_quotes("‘Jista’ jkun; iva’", "mt")
+    assert ";" in mask_quotes("‘Iva’ jista’ jkun; le.", "mt")
+    assert lint_text("She wrote ‘the plan failed; it is a disaster’ in the report.", "en") == []
+    assert lint_text("He said: “They wrote ‘we failed; it is a disaster’ and left.”", "en") == []
+    assert [x[1:3] for x in lint_text("O’Brien said it’s fine; the users’ data is safe.", "en")] == [
+        ("error", "16"), ("error", "19")
+    ]
+    assert not lint_text("Im Bericht steht: „Die Spalte „Frist“ sagt angeblich nein; gut.“ Abschnitte 2.1 und 2.2 nennen sie.", "de")
+    assert [x[1:3] for x in lint_text("Artikel 3 und 4.5 Millionen Euro.", "de")] == [("error", "20")]
+    # Rule 13: a sentence ends after any closing quote mark.
+    assert not lint_text("He said ‘yes.’ " + " ".join(["word"] * 24) + ".", "en")
+    assert lint_text(long_s, "fr")[0][3].startswith("30 mots")
+    for code, message in SENTENCE_MESSAGES.items():
+        assert "{count}" in message, code
+    for code, message in SUMMARY_MESSAGES.items():
+        assert "{errors}" in message and "{warnings}" in message, code
+    if "sv" in LANGUAGE_MODULES:  # the Swedish handbook allows a spaced en dash around a clause
+        assert [x[1:3] for x in lint_text("Planen – enligt ministern – gäller. Planen — så sa hon.", "sv")] == [
+            ("warning", "16"), ("warning", "16"), ("error", "16")
+        ]
+    if "ca" in LANGUAGE_MODULES:  # UB allows a decimal point where a system cannot write a comma
+        assert [x[1:3] for x in lint_text("El sac pesa 1.5 kg.", "ca")] == [("warning", "20")]
+    if "ga" in LANGUAGE_MODULES:  # the EU guide's first-level ‘…’: only the module's quote-mark warning
+        assert [x[1:3] for x in lint_text("Dúirt sí ‘Ba scannal é; níor léigh mé an tuarascáil’.", "ga")] == [("warning", "20")]
+    for code, mod in LANGUAGE_MODULES.items():
+        for text in mod.SELF_TESTS["good"]:
+            assert lint_text(text, code) == [], (code, text, lint_text(text, code))
+        for text, want in mod.SELF_TESTS["bad"]:
+            found = {(lvl, r) for _, lvl, r, _, _ in lint_text(text, code)}
+            assert set(want) <= found, (code, text, set(want) - found, found)
     print("self-test OK")
 
 
@@ -701,6 +1017,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Check a text against the Teklingo plain-language rules.")
     ap.add_argument("files", nargs="*")
     ap.add_argument("--lang", choices=tuple(WORD_CHECKS), help="language of the files (default: guessed from the path)")
+    ap.add_argument("--legal", action="store_true", help="flag accusation and verdict wording for review (warnings only)")
     ap.add_argument("--errors-only", action="store_true", help="show errors only, not warnings")
     ap.add_argument("--self-test", action="store_true")
     args = ap.parse_args(argv)
@@ -721,7 +1038,7 @@ def main(argv=None):
             print(f"{path}: cannot read: {e.strerror}", file=sys.stderr)
             return 2
         lang = args.lang or guess_lang(path)
-        for n, level, rule, msg, ex in lint_text(text, lang):
+        for n, level, rule, msg, ex in lint_text(text, lang, legal=args.legal):
             if level == "warning":
                 warnings += 1
                 if args.errors_only:
@@ -729,7 +1046,9 @@ def main(argv=None):
             else:
                 errors += 1
             print(f"{path}:{n}: {level}: rule {rule}: {msg}: {ex}")
-    print(f"{errors} error(s), {warnings} warning(s). A count is not a verdict.", file=sys.stderr)
+    # In the language given with --lang. Without it, the files can be in several languages: English.
+    summary = SUMMARY_MESSAGES.get(args.lang, SUMMARY_MESSAGES["en"]) if args.lang else SUMMARY_MESSAGES["en"]
+    print(summary.format(errors=errors, warnings=warnings), file=sys.stderr)
     return 1 if errors else 0
 
 

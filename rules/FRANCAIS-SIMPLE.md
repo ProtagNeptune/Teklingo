@@ -2,7 +2,7 @@
 
 Le Français Simple est un français clair et factuel. Un lecteur qui n'est pas spécialiste, ou dont le français n'est pas la première langue, comprend chaque texte en une seule lecture. Chaque phrase donne une information, et une source la soutient.
 
-Les règles ont les mêmes numéros que celles de [Simple English](SIMPLE-ENGLISH.md), [Español Claro](ESPANOL-CLARO.md), [Português Claro](PORTUGUES-CLARO.md), [Einfaches Deutsch](EINFACHES-DEUTSCH.md) et [Italiano Chiaro](ITALIANO-CHIARO.md). Les règles 19 et 20 sont différentes dans chaque langue.
+Les règles portent les mêmes numéros dans toutes les éditions. Consultez le [tableau des langues](../README.md#languages). Les règles 19 et 20 sont différentes dans chaque langue.
 
 Les règles s'appliquent aux textes que vous écrivez. Elles ne s'appliquent pas aux textes des autres : une citation reste mot pour mot, et les noms de personnes, les titres et les éditeurs restent tels qu'ils sont publiés.
 

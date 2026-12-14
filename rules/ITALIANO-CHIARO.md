@@ -2,7 +2,7 @@
 
 L’Italiano Chiaro è uno stile che espone i fatti con parole comuni. Chi legge può capire il testo in una sola lettura, anche senza conoscere l’argomento o avere l’italiano come prima lingua. Ogni frase espone un fatto che puoi verificare in una fonte.
 
-Le regole hanno gli stessi numeri di [Simple English](SIMPLE-ENGLISH.md), [Français Simple](FRANCAIS-SIMPLE.md), [Español Claro](ESPANOL-CLARO.md), [Português Claro](PORTUGUES-CLARO.md) e [Einfaches Deutsch](EINFACHES-DEUTSCH.md). Le regole 19 e 20 cambiano da una lingua all’altra.
+Le regole hanno gli stessi numeri in tutte le edizioni. Consulta la [tabella delle lingue](../README.md#languages). Le regole 19 e 20 cambiano da una lingua all’altra.
 
 Applica le regole al testo che scrivi. Riporta le citazioni parola per parola. Mantieni i nomi delle persone, i titoli e i nomi di chi pubblica ogni opera come appaiono nella fonte.
 

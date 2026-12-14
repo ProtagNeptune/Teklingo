@@ -2,7 +2,7 @@
 
 This course teaches you to think, and not only to write, in Simple English. Each lesson takes about 20 minutes. Do one lesson a day, then follow the daily practice in lesson 8.
 
-The rules are in [rules/SIMPLE-ENGLISH.md](../../rules/SIMPLE-ENGLISH.md). The same lessons are in [French](../fr/), [Spanish](../es/), [Portuguese](../pt/), [German](../de/) and [Italian](../it/).
+The rules are in [rules/SIMPLE-ENGLISH.md](../../rules/SIMPLE-ENGLISH.md). Use the [Languages](../../README.md#languages) table to find the same lessons in other editions.
 
 | Lesson | Subject | Rules |
 |---|---|---|
