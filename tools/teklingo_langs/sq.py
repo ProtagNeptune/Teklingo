@@ -5,7 +5,7 @@ Albanian Directorate of Free Legal Aid communication guide (Udhëzues për
 ofruesit e shërbimit të ndihmës juridike parësore, 2024), standard Albanian
 orthography (gjuha standarde shqipe), Fjalorthi (based on Fjalor i Gjuhës
 Shqipe, ASHSH, 2006), and INSTAT / official Albanian public portals. See
-.handoff/sq.md.
+SOURCES.md.
 
 Standard library only. MIT licence, like the rest of Teklingo.
 """

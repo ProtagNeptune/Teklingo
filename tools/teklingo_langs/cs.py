@@ -2,7 +2,7 @@
 
 The word checks follow rules/SROZUMITELNA-CESTINA.md. The government content
 guide, Czech Language Institute references and CzechEncy are listed in
-.handoff/cs.md.
+SOURCES.md.
 """
 
 import re

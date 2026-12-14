@@ -1,7 +1,7 @@
 """Jasan crnogorski (standard Montenegrin) for the Teklingo linter.
 
 The edition is written in Latin script. Checks also cover Cyrillic.
-The rules and source notes are in rules/JASAN-CRNOGORSKI.md and .handoff/cnr.md.
+The rules and source notes are in rules/JASAN-CRNOGORSKI.md and SOURCES.md.
 """
 import re
 

@@ -52,8 +52,8 @@ TYPOGRAPHY = {
     "year_before": r"...",        # optional, with group_min_digits 4: words before a year
     "percent_message": "...",     # the space before %
     "percent_attached": True,     # optional: % follows the number (2,4%); only a space before it is flagged
-    "decimal_point": True,        # optional: the language writes 1.9 and 5,000 (Welsh); the core decimal and
-                                  # thousands checks are off, so check numbers in extra_checks
+    "decimal_point": True,        # optional: the language writes 1.9 and 5,000 (Welsh); the module deals
+                                  # with decimals and digit grouping in extra_checks
     "spelling": [(r"...", "...")],  # optional: spellings to check, warnings
     "reference": r"...",          # words before a section number: avsnitt|kapitel|...
     "list_join": r"...",          # optional: words that join a list after a reference word: och|eller
@@ -92,7 +92,7 @@ SELF_TESTS = {
 
 `line` is the line with code, links and HTML comments removed. `prose` is the same line with quoted text replaced by `_`, so word checks do not apply inside quotes. Both have the same length, so a match in one gives the right excerpt.
 
-The linter masks every quote in `prose`: the double marks (`«…»`, `„…“`, `“…”`, `»…«`, `"…"`, and `”…”` when `"quotes"` has two equal marks) and the single marks `‘…’`, `‚…‘` and `‹…›` (`›…‹` when `"quotes"` is `»«`). A quote inside a quote is part of it: `„… „…“ …“`, `„… ’…‘ …“`. A single mark opens a quote only at the start of a word and closes it only at the end of one, so an apostrophe (O’Brien, pân’ la, jista’) is not a quote. For rule 13, a sentence also ends after a closing mark of any of these styles (`.«`, `.’`).
+The linter masks double quotation marks in `prose` (`«…»`, `„…“`, `“…”`, `»…«`, `"…"`, and `”…”` when `"quotes"` has two equal marks). It also masks the single marks `‘…’`, `‚…‘` and `‹…›` (`›…‹` when `"quotes"` is `»«`). A quote inside a quote is part of it: `„… „…“ …“`, `„… ’…‘ …“`. A single mark opens a quote at a word start and closes it at a word end. The apostrophe in O’Brien stays inside the word. At a word boundary, an apostrophe can look like a closing mark. The checks for possessives and elisions such as `parents’` and `jista’` are approximate. Use `QUOTE_PAIRS` to specify which quotations may continue on another line of the same paragraph. For rule 13, a sentence also ends after a closing mark of any of these styles (`.«`, `.’`).
 
 ## Messages
 
@@ -100,7 +100,7 @@ The linter masks every quote in `prose`: the double marks (`«…»`, `„…“
 
 ## Errors and warnings
 
-An error is always a mistake: a semicolon, a dash used as punctuation, a listed abbreviation, a decimal point before a unit, and other rule-20 typography that is certain. Everything that depends on context is a warning. When unsure, make it a warning.
+Reserve errors for certain mistakes. Use a warning when the guide permits a form, when context matters or when the check is uncertain. Severity settings below cover semicolons, spaced en dashes and decimal points before units.
 
 ## Testing one module
 
@@ -116,6 +116,7 @@ TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --lang sv README.sv.md rules/KLA
 - `"group_separator": "."` when the language groups thousands with a full stop (Danish and Dutch 40.000). The core then accepts dotted groups and leaves spaced groups to the module's `extra_checks`.
 - `"list_join"`: the words that join numbers in a list, such as `r"og|eða"`. A reference word then covers every number of the list: in "köflum 2.1 og 2.2", both numbers are references. Commas and dashes always join. A number before a unit is still checked: in "Artikel 3 und 4.5 Millionen", 4.5 is a quantity.
 - `"reference_after"`: words after a number that make it a code or a reference, such as `r"(?:posta-)?kode\w*"` (Basque 20018 kodea). The number then gets no decimal or grouping finding. The pattern is case-insensitive. Use `number_exempt` for whole addresses or telephone numbers.
+- With `"decimal_point": True`, the module handles decimals and digit grouping. The shared clock, reference and number exemptions do not run for these checks. The module must handle any exceptions in `extra_checks`.
 - Clock times. A clock time is H.MM or HH.MM, with minutes from 00 to 59. A lone "h" can also mark a duration. For "1.50 h" to count as a clock time, give a time word before it or use a range.
   - `"time_after"`: words after a clock time (Dutch `r"uur"`: 14.00 uur).
   - `"time_before"`: words before a clock time (Norwegian `r"kl\.|klokka|klokken"`: kl. 8.30).
@@ -129,6 +130,6 @@ TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --lang sv README.sv.md rules/KLA
 
 Some language guides allow forms that Teklingo asks writers to avoid. These keys lower the error to a warning for one language. The rule still teaches the same thing.
 
-- `"semicolon_level": "warning"` keeps the recommendation to split the sentence when a local guide permits semicolons, as in Faroese.
+- `"semicolon_level": "warning"` keeps the recommendation to split the sentence when a local guide permits semicolons, as in Faroese and Latvian.
 - `"en_dash_level": "warning"`: a spaced en dash (` – `) used as punctuation is a warning. Swedish sets it, because *Myndigheternas skrivregler* (§ 13.8.1) allows an en dash around a clause. An em dash and a spaced hyphen stay errors.
 - `"decimal_unit_level": "warning"`: a decimal point before a unit (1.5 kg) is a warning. Catalan sets it, because the University of Barcelona's style guide allows a decimal point where a system cannot write a comma.

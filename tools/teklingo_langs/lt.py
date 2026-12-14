@@ -2,7 +2,7 @@
 
 The word checks follow rules/AISKI-LIETUVIU-KALBA.md and the clear-writing
 guide of the European Commission. Typography follows Lietuvių kalbos rašyba
-and the university and municipal guidance recorded in .handoff/lt.md.
+and the university and municipal guidance recorded in SOURCES.md.
 """
 
 import re

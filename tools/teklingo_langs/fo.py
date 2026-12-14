@@ -1,7 +1,7 @@
 """Greitt føroyskt (standard written Faroese) for the Teklingo linter.
 
 Word checks follow rules/GREITT-FOROYSKT.md. The writing conventions use
-Málráðið's Stavsetingarreglur and Málslig ráð. See .handoff/fo.md.
+Málráðið's Stavsetingarreglur and Málslig ráð. See SOURCES.md.
 
 MIT licence, like the rest of Teklingo.
 """

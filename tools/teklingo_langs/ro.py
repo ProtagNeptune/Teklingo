@@ -2,7 +2,7 @@
 
 The word lists follow rules/ROMANA-CLARA.md. The European Commission's
 Mic ghid de redactare clară guides the register. DOOM³, the EU style guide
-and the SI Brochure guide spelling and typography. See .handoff/ro.md.
+and the SI Brochure guide spelling and typography. See SOURCES.md.
 """
 
 import re

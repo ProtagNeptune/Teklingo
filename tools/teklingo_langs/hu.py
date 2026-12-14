@@ -8,7 +8,7 @@ Hungarian booklet "A pontos fogalmazás művészete" (2015). The typography
 follows the Hungarian Academy of Sciences' spelling rules, 12th edition
 (AkH. 147, 257, 258, 274, 275, 291, 295, 298) and the Hungarian part of the
 EU Interinstitutional Style Guide (10.1.11 quotes, 10.3 abbreviations and
-units, 10.6.1 numbers, 10.6.2 dates). See .handoff/hu.md.
+units, 10.6.1 numbers, 10.6.2 dates). See SOURCES.md.
 
 The per cent sign follows the number with no space (48%): the module sets
 percent_attached. Section numbers end with a full stop (a 4.3. pont): the

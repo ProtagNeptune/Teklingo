@@ -1,6 +1,6 @@
 """Gàidhlig Shìmplidh, following Gaelic Orthographic Conventions.
 
-See rules/GAIDHLIG-SHIMPLIDH.md and .handoff/gd.md for the conventions.
+See rules/GAIDHLIG-SHIMPLIDH.md and SOURCES.md for the conventions.
 """
 
 import re

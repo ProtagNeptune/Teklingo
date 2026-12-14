@@ -1,6 +1,6 @@
 """Проста українська (uk): standard written Ukrainian.
 
-See rules/PROSTA-UKRAINSKA.md and .handoff/uk.md for the plain-language
+See rules/PROSTA-UKRAINSKA.md and SOURCES.md for the plain-language
 references, the 2026 Ukrainian orthography standard and number conventions.
 """
 

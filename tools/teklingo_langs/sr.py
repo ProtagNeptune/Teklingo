@@ -2,7 +2,7 @@
 
 The word checks follow rules/JASAN-SRPSKI.md and cover both Serbian scripts.
 The public-service guide informs the plain-word and direct-address choices.
-The typography follows the Serbian references listed in .handoff/sr.md.
+The typography follows the Serbian references listed in SOURCES.md.
 
 MIT licence, like the rest of Teklingo.
 """

@@ -6,7 +6,7 @@ the Polish part of the EU Interinstitutional Style Guide (10.1.5 quotes,
 10.1.9 the % sign, 10.3.1 abbreviations, 10.5.4 "nie", 10.8.1 numbers and
 ordinals, 10.8.5 dates), the Polish Language Council's spelling rules in force
 from 2026-01-01 ("nie" with participles) and answers of the PWN language advice
-service (aspect, numerals). See .handoff/pl.md.
+service (aspect, numerals). See SOURCES.md.
 """
 
 CODE = "pl"

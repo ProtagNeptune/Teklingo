@@ -3,7 +3,7 @@
 The rules and examples are in rules/KLOERT-LETZEBUERGESCH.md. The ZLS
 easy-reading guide informs the wording. The ZLS/CPLL orthography covers
 final n (§6), loanwords (§7), address (§8.7.4) and punctuation (§10).
-See .handoff/lb.md for sources and the limits of the checks.
+See SOURCES.md for references.
 """
 
 import re

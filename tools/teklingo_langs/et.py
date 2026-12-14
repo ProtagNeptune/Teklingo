@@ -2,7 +2,7 @@
 
 The word checks follow rules/SELGE-EESTI-KEEL.md. EKI's plain-language
 checklist, Ametniku soovitussõnastik and Teatmik support the choices in
-the rules. See .handoff/et.md for references and shared-linter limits.
+the rules. See SOURCES.md for references.
 """
 
 import re
@@ -64,7 +64,7 @@ TYPOGRAPHY = {
     "decimal_message": "kasuta kümnendmurrus koma, näiteks 2,4",
     "group_message": "kui see on vähemalt viiekohaline kogus, rühmita numbrid püsitühikuga (U+00A0): 24\u00a0500",
     "group_min_digits": 5,
-    # The shared linter warns on the attached form too. See .handoff/et.md.
+    # The shared linter warns on the attached form too.
     "percent_message": "kirjuta protsendimärk arvu külge, ilma tühikuta: 2,4%",
     "percent_attached": True,
     "spelling": [

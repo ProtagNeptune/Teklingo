@@ -5,7 +5,7 @@ Blaže Koneski's Grammar of the Macedonian Literary Language (critical edition,
 Vol. XI, MANU, 2021), Victor Friedman's Macedonian grammar hosted on MANU's
 Digital Resources for the Macedonian Language (drmj.manu.edu.mk), and the
 2017 Правопис на македонскиот јазик (§§ 303, 312–314, 325–328, 330–333).
-See .handoff/mk.md.
+See SOURCES.md.
 """
 
 import re

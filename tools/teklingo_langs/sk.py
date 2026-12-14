@@ -3,7 +3,7 @@
 Word checks follow rules/ZROZUMITELNA-SLOVENCINA.md and the Slovak edition
 of the European Commission's clear-writing guide. Typography follows
 Pravidlá slovenského pravopisu, the EU style guide and Slovenská reč.
-See .handoff/sk.md for sources and coverage.
+See SOURCES.md for references.
 """
 
 import re

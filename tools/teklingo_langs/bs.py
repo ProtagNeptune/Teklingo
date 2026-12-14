@@ -1,7 +1,7 @@
 """Jasan bosanski (standard Bosnian in Latin script) for the Teklingo linter.
 
-The wording and conventions follow rules/JASAN-BOSANSKI.md. The sources and
-editorial choices are recorded in .handoff/bs.md.
+The wording and conventions follow rules/JASAN-BOSANSKI.md. See SOURCES.md
+for the references.
 """
 import re
 

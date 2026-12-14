@@ -2,7 +2,7 @@
 
 The checks follow rules/SKAIDRA-LATVIESU-VALODA.md, the State Chancellery's
 letter-writing guidance and the State Language Centre's translation manual.
-See .handoff/lv.md for references and limits.
+See SOURCES.md for references.
 """
 
 import re

@@ -2,7 +2,7 @@
 
 Word checks follow rules/MALTI-CAR.md. Number and quotation style follows
 the EU Interinstitutional Style Guide for general Maltese publications.
-See .handoff/mt.md for the spelling and grammar sources.
+See SOURCES.md for the spelling and grammar sources.
 """
 
 import re

@@ -1,6 +1,6 @@
 """Skýr íslenska (standard written Icelandic) for the Teklingo linter.
 
-See rules/SKYR-ISLENSKA.md and .handoff/is.md for the sources and conventions.
+See rules/SKYR-ISLENSKA.md and SOURCES.md for the sources and conventions.
 The vocabulary checks ask the writer to review the context.
 
 MIT licence, like the rest of Teklingo.

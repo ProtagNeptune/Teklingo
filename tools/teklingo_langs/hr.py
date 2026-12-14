@@ -5,7 +5,7 @@ the Croatian ministry clear-communication guide (Uputa o upotrebi jezika i
 terminologije, 2015), Hrvatski pravopis (pravopis.hr) and Hrvatska školska
 gramatika (gramatika.hr) of the Institute of Croatian Language, the Croatian
 part of the EU Interinstitutional Style Guide (style-guide.europa.eu/hr),
-and gov.hr (Postanite e-Građanin). See .handoff/hr.md.
+and gov.hr (Postanite e-Građanin). See SOURCES.md.
 
 Standard library only. MIT licence, like the rest of Teklingo.
 """

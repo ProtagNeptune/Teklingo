@@ -1,7 +1,7 @@
 """Cymraeg Clir (contemporary written Welsh in Wales).
 
 See rules/CYMRAEG-CLIR.md for the examples behind the word checks and
-.handoff/cy.md for their sources. LLYW.CYMRU and Estyn use the decimal point,
+SOURCES.md for their sources. LLYW.CYMRU and Estyn use the decimal point,
 comma grouping and an attached percent sign. Unit spacing follows LLYW.CYMRU.
 """
 

@@ -5,7 +5,7 @@ BERON (beron.mon.bg, Institute for Bulgarian Language at BAS and Ministry of
 Education and Science), the European Commission's clear-writing guide in
 Bulgarian (Как да пишем ясно), and the Bulgarian sections of the EU
 Interinstitutional Style Guide (4.2.3, 6.4, 6.5, 10.1.7, 10.2.3, 10.4.2,
-10.5.1–10.5.7). See .handoff/bg.md.
+10.5.1–10.5.7). See SOURCES.md.
 """
 
 import re

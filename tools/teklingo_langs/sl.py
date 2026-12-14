@@ -5,7 +5,7 @@ the Statistical Office of the Republic of Slovenia style guide (Slogovnik,
 stat.si/Slogovnik), Slovenski pravopis 2001 (fran.si/134/slovenski-pravopis),
 Pravopis 8.0 (slovenski-pravopis.si), the Slovenian part of the EU
 Interinstitutional Style Guide (style-guide.europa.eu/sl), the European
-Commission's Pišimo jasno, and eUprava (e-uprava.gov.si). See .handoff/sl.md.
+Commission's Pišimo jasno, and eUprava (e-uprava.gov.si). See SOURCES.md.
 
 Standard library only. MIT licence, like the rest of Teklingo.
 """
