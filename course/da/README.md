@@ -1,6 +1,6 @@
 # Lær at tænke på Dansk Klarsprog
 
-Dette kursus lærer dig at tænke, og ikke kun at skrive, på Dansk Klarsprog. Hver lektion tager cirka 20 minutter. Tag én lektion om dagen. Følg derefter den daglige øvelse i lektion 8.
+Kurset lærer dig at finde fakta og skrive dem i Dansk Klarsprog. Hver lektion tager cirka 20 minutter. Tag én lektion om dagen. Følg derefter den daglige øvelse i lektion 8.
 
 Reglerne står i [Dansk Klarsprog. De 20 regler](../../rules/DANSK-KLARSPROG.md). De samme lektioner findes på [engelsk](../en/) og i de andre udgaver, som er nævnt i [README.md](../../README.md#languages).
 
@@ -23,4 +23,4 @@ Reglerne står i [Dansk Klarsprog. De 20 regler](../../rules/DANSK-KLARSPROG.md)
 
 ## Hvad det betyder at tænke på Dansk Klarsprog
 
-Når du skriver i en indviklet stil, tænker du først på et indtryk, for eksempel ”det var en fiasko”. Derefter leder du efter ord. Når du tænker på Dansk Klarsprog, begynder du med fakta: hvem, gjorde hvad, hvornår, hvor meget, ifølge hvem. Ordene kommer til sidst, og de er de enkleste ord, der bærer de fakta. Efter nogle uger har din første tanke allerede den form.
+Et indtryk som ”det var en fiasko” fortæller ikke, hvad der skete. Spørg først, hvem der gjorde hvad, hvornår, hvor meget og ifølge hvilken kilde. Vælg derefter de enkleste ord, der gengiver svarene præcist.

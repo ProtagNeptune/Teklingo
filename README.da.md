@@ -1,24 +1,16 @@
-[English](/README.md) [Français](/README.fr.md) [Español](/README.es.md) [Português](/README.pt.md) [Deutsch](/README.de.md) [Italiano](/README.it.md) [Dansk](/README.da.md)
-
 # Teklingo. Lær at tænke i et klart og faktuelt sprog
 
-*Teklingo* er et kursus for mennesker. *Teknika* er dets færdighed (skill) for AI-agenter. De deler 20 regler for at tænke og skrive i klare og faktuelle stilarter. Målet er, at hver tekst er klar ved første læsning.
+*Teklingo* er et kursus for mennesker. *Teknika* er en færdighed (skill) for AI-agenter. De har 20 fælles regler for at tænke og skrive klart og faktuelt. Målet er, at læseren forstår teksten første gang.
 
-- **Dansk Klarsprog** (dansk som det skrives i Danmark, bygget på Folketingets Ombudsmands Håndbog i klarsprog og Digitaliseringsstyrelsens skrivevejledning for borger.dk)
-- **Simple English** (europæisk engelsk, bygget på standarden ASD-STE100, med britisk stavning)
-- **Français Simple** (europæisk fransk, bygget på GIFAS’ vejledning i rationaliseret fransk)
-- **Español Claro** (europæisk spansk, bygget på Madrid Kommunes vejledning i klar kommunikation)
-- **Português Claro** (europæisk portugisisk, bygget på LabX’ vejledning i klart sprog)
-- **Einfaches Deutsch** (europæisk tysk, bygget på stilen Einfache Sprache)
-- **Italiano Chiaro** (europæisk italiensk, bygget på det italienske direktiv fra 2002 om klart sprog i den offentlige forvaltning)
+- **Dansk Klarsprog** bruger standarddansk i Danmark og bygger på Folketingets Ombudsmands *Håndbog i klarsprog* og Digitaliseringsstyrelsens skrivevejledning for borger.dk.
+- [Alle sprogudgaver](README.md#languages)
 
-Hver stil følger en europæisk sprogform. Derfor følger reglerne, lektionerne og tjekværktøjet de samme regler for ord, stavning og tegnsætning. Alle udgaver står i [README.md](README.md#languages). Se også [kilderne](SOURCES.md) og [filerne fra tredjepart](THIRD-PARTY.md).
+Reglerne, lektionerne og tjekværktøjet følger samme praksis for ordvalg, stavning og tegnsætning. Se også [kilderne](SOURCES.md) og [filerne fra tredjepart](THIRD-PARTY.md).
 
 ## Start her
 
 - **For mennesker.** Begynd på [kurset i Dansk Klarsprog](course/da/). Tag én lektion om dagen. Lektion 1 til 7 har øvelser og svar. Lektion 8 giver en daglig øvelse og en tjekliste.
 - **Regler.** Læs [de 20 regler for Dansk Klarsprog](rules/DANSK-KLARSPROG.md). Regel 19 og 20 handler om dansk.
-- **På engelsk.** Det samme kursus findes på engelsk i [course/en/](course/en/).
 - **For AI-agenter.** Indlæs Teknika, færdigheden i [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Den forklarer, hvordan agenten skriver, tjekker og underviser i stilarterne. Teknika har brug for en lokal kopi af repositoriet, fordi den læser reglerne og kurset.
 
 ## Repositoriets opbygning
@@ -30,7 +22,6 @@ Hver stil følger en europæisk sprogform. Derfor følger reglerne, lektionerne 
 - [tools/](tools/). Teklingos værktøj, der tjekker en tekst, og værktøjet, der tjekker Teknikas lister over fakta.
 - [LICENSE](LICENSE). Dette repositoriums MIT-licens.
 - [README.da.md](README.da.md). Denne fil.
-- [README.md](README.md), [README.fr.md](README.fr.md), [README.es.md](README.es.md), [README.pt.md](README.pt.md), [README.de.md](README.de.md) og [README.it.md](README.it.md). Denne fil i de andre stilarter.
 - [SOURCES.md](SOURCES.md). Gratis kilder og bøger, som du kan købe eller låne.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Hvor hver fil fra tredjepart kommer fra.
 
@@ -40,4 +31,4 @@ Teklingo er udgivet under [MIT-licensen](LICENSE). Teklingo genbruger filer fra 
 
 ## Bøger med ophavsret
 
-Teklingo gemmer eller henter aldrig kopier af bøger, der er beskyttet af ophavsret, og linker aldrig til sådanne kopier. Det gælder også, når projektet bygges. [SOURCES.md](SOURCES.md) nævner bøgerne. Du kan købe eller låne dem.
+Teklingo linker til udgaver, som udgiverne har gjort frit tilgængelige. Teklingo gemmer, henter og linker aldrig til uautoriserede kopier. Det gælder også, når projektet bygges. I [SOURCES.md](SOURCES.md) står der også bøger, du kan købe eller låne.

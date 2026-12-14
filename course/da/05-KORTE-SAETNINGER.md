@@ -23,6 +23,8 @@ Fakta, datoer, tal og kilder i lektionen er opdigtede.
 
 > **Før.** Kommunen, som i sit program fra 2020 havde lovet at bygge et nyt bibliotek inden udgangen af valgperioden, åbnede bygningen i 2024; åbningen kom dog to år for sent, og prisen nåede 14 millioner kr. i stedet for 9. <!-- teklingo-lint ignore -->
 >
+> **Kilde.** Oplysningerne om forsinkelsen og prisen kommer fra byggerapporten.
+>
 > **Efter.** Kommunen lovede i sit program fra 2020 at bygge et nyt bibliotek inden udgangen af valgperioden. Kommunen åbnede biblioteket i 2024. Ifølge byggerapporten kom åbningen to år for sent. Rapporten nævner, at biblioteket kostede 14 millioner kr. Den planlagte pris var 9 millioner kr.
 
 ## Tænk over det
@@ -38,5 +40,5 @@ Del hver tekst op i korte sætninger.
 
 ## Svar
 
-1. Revisionen gennemgik 120 projekter. Revisionen offentliggjorde en rapport mandag. Ifølge rapporten var 40 projekter forsinkede. Rapporten sagde også, at 15 projekter kostede mere end planlagt.
-2. Ministeren præsenterede planen på et pressemøde. Ifølge ministeren havde flere fagforeninger bedt om planen. Et af målene er 50.000 uddannelsespladser. Forkortelserne `bl.a.` og `osv.` skjulte de andre mål. Hvis kilden nævner dem, så giv dem alle.
+1. Revisionen offentliggjorde en rapport mandag. Rapporten dækker 120 projekter. Ifølge rapporten var 40 af projekterne forsinkede. Rapporten siger også, at 15 af dem kostede mere end planlagt.
+2. Ministeren præsenterede planen på et pressemøde. Flere fagforeninger havde bedt om planen. Et af planens mål var 50.000 uddannelsespladser. Hvis kilden nævner andre mål, kan du give dem i hver sin sætning.

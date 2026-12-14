@@ -22,9 +22,9 @@ Eksemplerne og deres kilder er opdigtede.
 |---|---|
 | Planen var en stor succes. | Ifølge ministeriet fik 12.000 personer et job gennem planen i 2025. | <!-- teklingo-lint ignore -->
 | Arbejdsløsheden er meget høj. | Arbejdsløsheden var 9,4 % i 2025 ifølge statistikkontoret. | <!-- teklingo-lint ignore -->
-| Borgmesteren ville gøre vælgerne glade. | Ifølge kommunens budget sænkede borgmesteren skatten med 2 % i 2024. | <!-- teklingo-lint ignore -->
+| Kommunalbestyrelsen sænkede skatten for at gøre vælgerne glade. | Ifølge kommunens årsrapport sænkede kommunalbestyrelsen skatten med 2 % i 2024. | <!-- teklingo-lint ignore -->
 
-I det tredje eksempel siger kilden, hvad borgmesteren gjorde. Den siger ikke hvorfor. Derfor står motivet ikke i sætningen (regel 3).
+I det tredje eksempel siger kilden, hvad kommunalbestyrelsen gjorde. Den siger ikke hvorfor. Derfor står motivet ikke i sætningen (regel 3).
 
 ## Tænk over det
 

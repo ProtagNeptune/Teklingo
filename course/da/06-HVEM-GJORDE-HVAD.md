@@ -6,7 +6,7 @@ Regel 14, 15, 17 og 18.
 
 Fakta, datoer, tal og kilder i lektionen er opdigtede.
 
-**Aktiv form.** Den handlende kommer først, derefter verbet: ”Folketinget vedtog loven.” Passiv form skjuler, hvem der handlede. Det gælder både s-passiv (”loven vedtages”) og blive-passiv (”loven blev vedtaget”). Brug passiv, når kilden ikke siger, hvem der handlede.
+**Aktiv form.** Gør den handlende til grundled i sætningen. Skriv for eksempel ”Parlamentet vedtog loven”. Du kan også begynde med tidspunktet: ”I 2024 vedtog parlamentet loven”. Brug kun passiv, hvis kilden ikke siger, hvem der handlede.
 
 **To tider klarer næsten alt.**
 
@@ -15,24 +15,24 @@ Fakta, datoer, tal og kilder i lektionen er opdigtede.
 
 Brug førnutid, når kilden ikke giver et tidspunkt, og resultatet gælder nu: ”Regeringen har vedtaget planen.” Når du kender datoen, så brug datid: ”Regeringen vedtog planen den 2024-03-12.”
 
-**”Du”.** Når du skriver til læseren, så tal direkte til læseren: ”Du skal have en gratis konto.” Skriv ikke ”Brugerne skal oprette en konto”. Skrivevejledningen for borger.dk bruger ”du” på samme måde.
+**”Du”.** Skriv direkte til læseren. Skriv ”Du skal have en gratis konto” i stedet for ”Man skal have en gratis konto”. Skrivevejledningen for borger.dk bruger ”du” på samme måde.
 
 **Datoer.** Når en dato skal være præcis, så brug ISO-formatet: den 2026-12-12. Det betyder det samme i alle lande.
 
 ## Tænk over det
 
-Peg på den handlende i hver sætning med fingeren. Hvis du ikke kan finde den handlende, skjuler sætningen den.
+Find den handlende i en sætning, der beskriver en handling. Hvis sætningen ikke nævner den handlende, så se efter i kilden.
 
 ## Øvelser
 
 1. Der blev begået fejl i optællingen. <!-- teklingo-lint ignore -->
-2. Broen har åbnet for trafik i maj 2025. <!-- teklingo-lint ignore -->
+2. Ifølge byggerapporten er broen åbnet for trafik i maj 2025. <!-- teklingo-lint ignore -->
 3. Ansøgere bedes indsende skemaet. <!-- teklingo-lint ignore -->
-4. Traktaten blev underskrevet den 12/03/2024 af de to lande. <!-- teklingo-lint ignore -->
+4. Ifølge meddelelsen blev traktaten underskrevet den 12/03/2024 af de to lande. <!-- teklingo-lint ignore -->
 
 ## Svar
 
 1. Nævn den handlende, hvis kilden gør det: ”Valgudvalget sagde, at det lavede fejl i optællingen.” Hvis ingen kilde siger, hvem der handlede, så behold passiv form.
-2. Ifølge byggerapporten åbnede broen for trafik den 2025-05-20. Brug datid, fordi sætningen nævner et tidspunkt. Hvis kilden siger, hvem der åbnede broen, så nævn den handlende.
-3. Du skal sende skemaet.
-4. Tjek kilden først. I Danmark står dagen som regel først. I USA står måneden som regel først. Hvis kilden er dansk, så skriv: ”Ifølge meddelelsen underskrev de to lande traktaten den 2024-03-12.”
+2. Ifølge byggerapporten åbnede broen for trafik i maj 2025. Brug datid, fordi sætningen nævner, hvornår det skete. Hvis kilden siger, hvem der åbnede broen, så nævn den handlende.
+3. Send skemaet. Sætningen henvender sig direkte til den, der læser den.
+4. Tjek datoformatet i meddelelsen. Hvis dagen står først, så skriv ”Ifølge meddelelsen underskrev de to lande traktaten den 2024-03-12”. Hvis måneden står først, er datoen 2024-12-03.

@@ -4,7 +4,7 @@ Alle regler.
 
 ## Daglig øvelse (15 minutter)
 
-1. **Læs (5 minutter).** Læs en kort tekst skrevet i klart dansk. Listen i [SOURCES.md](../../SOURCES.md) giver gratis kilder.
+1. **Læs (5 minutter).** Læs en kort tekst på klart dansk, for eksempel en vejledning på [borger.dk](https://www.borger.dk/).
 2. **Skriv om (5 minutter).** Tag et afsnit fra en svær tekst, for eksempel en nyhed, en officiel rapport eller en mail fra arbejdet. Skriv det om på Dansk Klarsprog.
 3. **Tjek (5 minutter).** Brug tjeklisten nedenfor. Kør derefter kommandoen:
 
@@ -18,7 +18,7 @@ Alle regler.
 
 ## Tjekliste
 
-- [ ] Hver sætning svarer på: hvem, gjorde hvad, hvornår, hvor meget, ifølge hvem?
+- [ ] Teksten svarer på, hvem der gjorde hvad, hvornår og hvor meget, når det er relevant. Kilden står ved hvert tal og hvert udsagn, der kræver belæg.
 - [ ] Intet motiv, som kilden ikke giver.
 - [ ] Intet rygte uden en navngiven kilde.
 - [ ] Hver præcisering fra kilden står der stadig, for eksempel ”cirka”, ”mindst” og ”i 2023”.
