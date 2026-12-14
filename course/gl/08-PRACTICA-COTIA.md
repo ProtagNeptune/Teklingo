@@ -28,7 +28,7 @@ Todas as regras.
 - [ ] Escribo un feito por frase. Ningunha frase pasa de 25 palabras, salvo se a precisión o esixe.
 - [ ] Evito o punto e coma, os guións ou raias como puntuación e abreviaturas como `p. ex.` e `etc.`.
 - [ ] Uso a voz activa cando a fonte di quen actuou.
-- [ ] Uso o pretérito de indicativo para feitos rematados con data e o presente para o que é certo hoxe. Evito tempos compostos e xerundios de posterioridade.
+- [ ] Uso o pretérito de indicativo para feitos rematados e o presente para o que é certo hoxe. Evito formas como «ten aprobado» para un feito puntual. Evito os xerundios de posterioridade.
 - [ ] Trato de vostede a persoa lectora. Uso o formato ISO para as datas exactas.
 - [ ] As etiquetas concordan cos nomes e os pronomes átonos van no seu lugar. Sigo a ortografía e a tipografía galegas.
 

@@ -6,7 +6,7 @@ Regras 6 e 7.
 
 Algúns verbos e adxectivos levan un xuízo dentro. «Confesar» suxire que unha persoa fixo algo malo. «Por fin» suxire que algo tardou demasiado. Un texto neutro describe o que pasou e deixa a valoración a quen le.
 
-As cifras, as datas e as fontes desta lección son inventadas.
+Os feitos, as cifras, as datas e as fontes desta lección son inventados.
 
 | Expresa un xuízo | Forma neutra |
 |---|---|
@@ -27,10 +27,10 @@ Lea a frase coma se falase de vostede. Pareceríalle xusta aínda que o feito no
 
 Reescriba cada frase con palabras neutras.
 
-1. O ministro admitiu que o orzamento estaba mal. <!-- teklingo-lint ignore -->
-2. O partido publicou por fin o seu programa, con meses de atraso. <!-- teklingo-lint ignore -->
-3. Construíronse só 30 000 vivendas, un desastre para o goberno. <!-- teklingo-lint ignore -->
-4. A empresa gabouse de obter beneficios récord. <!-- teklingo-lint ignore -->
+1. O ministro admitiu que o orzamento contiña un erro. <!-- teklingo-lint ignore -->
+2. O partido publicou por fin o seu programa, con meses de atraso. (O partido anunciárao para o 2025-01-15 e publicouno o 2025-04-10.) <!-- teklingo-lint ignore -->
+3. Construíronse só 30 000 vivendas, un desastre para o goberno. (Un informe indica que se construíron 30 000 vivendas. O obxectivo era de 100 000 vivendas.) <!-- teklingo-lint ignore -->
+4. A empresa gabouse de obter beneficios récord. (Segundo a empresa, o beneficio de 2025 marcou un récord e foi de 2100 millóns de euros.) <!-- teklingo-lint ignore -->
 
 ## Respostas
 

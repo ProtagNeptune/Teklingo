@@ -21,7 +21,7 @@ A precisión vai sempre primeiro. Se separar unha precisión noutra frase cambia
 
 Os feitos, as datas, as cifras e as fontes desta lección son inventados.
 
-> **Antes.** O concello, que no seu programa de 2020 prometera construír unha biblioteca antes do final do mandato, abriu o edificio en 2024; a apertura chegou con dous anos de atraso e o custo subiu a 14 millóns de euros fronte aos 9 previstos. <!-- teklingo-lint ignore -->
+> **Antes.** O concello, que no seu programa de 2020 prometera construír unha biblioteca antes do final do mandato, abriu o edificio en 2024; segundo o informe de obras, a apertura chegou con dous anos de atraso e a biblioteca custou 14 millóns de euros fronte aos 9 previstos. <!-- teklingo-lint ignore -->
 >
 > **Despois.** No programa de 2020, o concello prometeu construír unha biblioteca antes do final do mandato. O concello abriu a biblioteca en 2024. Segundo o informe de obras, a apertura chegou con dous anos de atraso. O informe indica que a biblioteca custou 14 millóns de euros. O custo previsto era de 9 millóns de euros, segundo o mesmo informe.
 
@@ -39,4 +39,4 @@ Divida cada texto en frases curtas.
 ## Respostas
 
 1. A oficina de control examinou 120 proxectos. A oficina publicou un informe o luns. Segundo o informe, 40 proxectos estaban atrasados. O informe indica tamén que 15 proxectos custaron máis do previsto.
-2. O ministro anunciou o plan nunha rolda de prensa. Segundo o ministro, varios sindicatos pediran o plan. O ministro indicou un obxectivo de 50 000 prazas de formación. Se a fonte enumera os outros obxectivos, inclúaos todos.
+2. O ministro anunciou o plan nunha rolda de prensa. Segundo o ministro, varios sindicatos pediran o plan. O ministro indicou varios obxectivos. Un deles era ofrecer 50 000 prazas de formación. Se a fonte enumera os outros obxectivos, inclúaos todos.

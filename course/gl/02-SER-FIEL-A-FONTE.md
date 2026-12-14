@@ -15,7 +15,7 @@ Os feitos, as datas, as cifras e as fontes desta lección son inventados.
 
 | Frase que cambia o sentido | Frase fiel á fonte |
 |---|---|
-| O ministro tería recibido o informe en maio. (Fonte: un comunicado do ministerio.) | O ministerio dixo que o ministro recibiu o informe en maio. | <!-- teklingo-lint ignore -->
+| O ministro tería recibido o informe en maio. (Comunicado do ministerio: «O ministro recibiu o informe en maio».) | O ministerio dixo que o ministro recibiu o informe en maio. | <!-- teklingo-lint ignore -->
 | Os prezos subiron un 10 %. (O instituto de estatística indica «arredor dun 10 % nas zonas urbanas».) | Segundo o instituto de estatística, os prezos subiron arredor dun 10 % nas zonas urbanas. | <!-- teklingo-lint ignore -->
 | O exército controla o norte. (Un informe de seguimento indica «a maior parte do norte».) | Segundo un informe de seguimento, o exército controla a maior parte do norte. | <!-- teklingo-lint ignore -->
 
@@ -25,11 +25,11 @@ Palabras como «todos», «a maior parte», «algúns» e «ningún» indican qu
 
 | Que di a fonte | Que cambia o sentido | Que manter |
 |---|---|---|
-| a maior parte do norte | o norte | a maior parte do norte |
-| algunhas rexións | as rexións | algunhas rexións |
-| polo menos 3 mortes | 3 mortes | polo menos 3 mortes |
-| ata 5000 empregos | 5000 empregos | ata 5000 empregos |
-| arredor dun 10 % | un 10 % | arredor dun 10 % |
+| a maior parte do norte | o norte | a maior parte do norte | <!-- teklingo-lint ignore -->
+| algunhas rexións | as rexións | algunhas rexións | <!-- teklingo-lint ignore -->
+| polo menos 3 mortes | 3 mortes | polo menos 3 mortes | <!-- teklingo-lint ignore -->
+| ata 5000 empregos | 5000 empregos | ata 5000 empregos | <!-- teklingo-lint ignore -->
+| arredor dun 10 % | un 10 % | arredor dun 10 % | <!-- teklingo-lint ignore -->
 
 Manteña a cantidade da fonte. Pasar de «algúns» a «a maior parte» ou de «a maior parte» a «todos» agranda a afirmación. Pasar de «todos» a «algúns» redúcea. Use «ningún» cando a cantidade sexa cero.
 
@@ -53,8 +53,8 @@ Corrixa cada frase. Cando hai unha fonte, as súas palabras van entre paréntese
 ## Respostas
 
 1. Segundo a fonte do exercicio, a fábrica pechou dúas das súas tres liñas de produción.
-2. Retíreo, salvo se unha fonte identificada confirma un feito. Neses casos atribúao: «A fiscalía anunciou o 2025-03-04 que abriu unha investigación sobre o director para comprobar se agochou perdas».
+2. Retire a acusación. Se unha fonte identificada confirma algún feito relacionado, pode contalo e citala. Se só confirma que hai unha investigación, describa a investigación.
 3. Segundo a fonte do exercicio, en 2024 o 97 % das nenas e dos nenos de 6 a 11 anos ían á escola.
-4. Indique quen pediu revisar a lei, se unha fonte o recolle. Pode escribir «Segundo o tribunal, sesenta deputados pediron revisar a lei». Agarde pola decisión antes de escribir que a lei é contraria á Constitución.
+4. Retire a afirmación. Se unha fonte indica quen considera que a lei é contraria á Constitución, atribúa esa opinión. Se un tribunal resolve o caso, describa que decidiu e cite a sentenza.
 5. Segundo o instituto de estatística, o desemprego baixou en 9 das 13 rexións. «Todas» estendía o dato máis alá do que di a fonte.
 6. Segundo un informe de control, o goberno acadou 2 dos seus 5 obxectivos. «Non acadou todos» non equivale a «ningún».
