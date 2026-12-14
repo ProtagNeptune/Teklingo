@@ -46,6 +46,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 | Macedonian | Јасен македонски | Standard Macedonian in Cyrillic, based on the Macedonian Academy’s grammar resources | [rules](rules/JASEN-MAKEDONSKI.md) | [course](course/mk/) | [README](README.mk.md) |
 | Maltese | Malti Ċar | Standard Maltese, based on the European Commission’s guide to clear writing in Maltese | [rules](rules/MALTI-CAR.md) | [course](course/mt/) | [README](README.mt.md) |
 | Montenegrin | Jasan crnogorski | Standard Montenegrin in Latin script, based on the Montenegrin government’s handbook for translation and revision | [rules](rules/JASAN-CRNOGORSKI.md) | [course](course/cnr/) | [README](README.cnr.md) |
+| Northern Sámi | Čielga davvisámegiella | Northern Sámi in the written standard shared by Norway, Sweden and Finland, based on the Language Council of Norway’s *Čielga giella* advice and the Sámi Parliament’s guidance | [rules](rules/CIELGA-DAVVISAMEGIELLA.md) | [course](course/se/) | [README](README.se.md) |
 | Norwegian Bokmål | Klarspråk på bokmål | Bokmål (Norway), based on the Language Council of Norway’s writing advice | [rules](rules/KLARSPRAK-PA-BOKMAL.md) | [course](course/nb/) | [README](README.nb.md) |
 | Norwegian Nynorsk | Klarspråk på nynorsk | Nynorsk (Norway), based on the Language Council of Norway’s writing advice | [rules](rules/KLARSPRAK-PA-NYNORSK.md) | [course](course/nn/) | [README](README.nn.md) |
 | Polish | Prosta Polszczyzna | Polish (Poland), based on the Ministry of Digital Affairs’ plain-language guide | [rules](rules/PROSTA-POLSZCZYZNA.md) | [course](course/pl/) | [README](README.pl.md) |
@@ -62,6 +63,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 | Swedish | Klar svenska | Swedish (Sweden), based on the Swedish government agencies’ writing rules | [rules](rules/KLAR-SVENSKA.md) | [course](course/sv/) | [README](README.sv.md) |
 | Ukrainian | Проста українська | Standard Ukrainian (Ukraine), based on Ukrainian public-sector guidance on *проста мова* and the official orthography | [rules](rules/PROSTA-UKRAINSKA.md) | [course](course/uk/) | [README](README.uk.md) |
 | Welsh | Cymraeg Clir | Contemporary written Welsh (Wales), based on the Welsh Government’s style guide and Estyn’s guide to writing Welsh | [rules](rules/CYMRAEG-CLIR.md) | [course](course/cy/) | [README](README.cy.md) |
+| West Frisian | Dúdlik Frysk | Written Frisian as taught in Fryslân, based on the Fryske Akademy’s preferred spelling list | [rules](rules/DUDLIK-FRYSK.md) | [course](course/fy/) | [README](README.fy.md) |
 
 ## Repository layout
 
