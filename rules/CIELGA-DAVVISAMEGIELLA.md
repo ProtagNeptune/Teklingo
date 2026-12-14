@@ -4,7 +4,7 @@
 
 Njuolggadusain leat seamma nummarat go [Simple English](SIMPLE-ENGLISH.md) ja eará veršuvnnain. [README.md](../README.md#languages) čájeha buot veršuvnnaid. Njuolggadusat 19 ja 20 gusket juohke giela iežas čállinvugiide.
 
-Čuovo njuolggadusaid go čálát iežat teavstta. Čále sitáhtaid sátni sátnái. Doala olbmuid namaid, teavsttaid bajilčállagiid ja almmustahttiid namaid nu go dat leat gáldus.
+Čuovo njuolggadusaid go čálát iežat teavstta. Čále sitáhtaid sánis sátnái. Doala olbmuid namaid, teavsttaid bajilčállagiid ja almmustahttiid namaid nu go dat leat gáldus.
 
 Ovdamearkkaid áššit, logut, beaivemearit ja gáldut leat hutkojuvvon. Njuolggadusa 12 namat leat duođat.
 

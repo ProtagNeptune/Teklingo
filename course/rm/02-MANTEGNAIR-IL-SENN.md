@@ -6,7 +6,7 @@ Reglas 4 e 5.
 
 Cun scursanir in text pudais Vus midar il senn. Dus sbagls èn frequents.
 
-- **Agiuntar ina vusch.** «Ins di ch’il directur avess survegnì il rapport» lascha avert tgi che di quai. Sche Vus avais ina funtauna che conferma il fatg, inditgai ella. Sche Vus savais mo tgi che ha fatg l’affirmaziun, attribui ella a quella persuna. Senza funtauna, laschai davent l’affirmaziun.
+- **Agiuntar ina tuna.** «Ins di ch’il directur avess survegnì il rapport» lascha avert tgi che di quai. Sche Vus avais ina funtauna che conferma il fatg, inditgai ella. Sche Vus savais mo tgi che ha fatg l’affirmaziun, attribui ella a quella persuna. Senza funtauna, laschai davent l’affirmaziun.
 - **Prender davent ina precisiun.** Mantegnai «circa», «almain», «il 2025» e «en la citad» sche quels pleds fan part dal fatg.
 
 Ils fatgs, las cifras, las datas e las funtaunas da la lecziun èn inventads.
@@ -41,7 +41,7 @@ Adattai las frasas a maun da las funtaunas inditgadas. Sche la frasa n’ha nagi
 
 1. La fabrica ha serrà. (Tenor ses rapport ha la fabrica serrà duas da sias trais lingias da producziun.) <!-- teklingo-lint ignore -->
 2. Ins di ch’il directur haja zuppentà las sperditas. <!-- teklingo-lint ignore -->
-3. Ussa van tut ils uffants a scola. (L’uffizi da scola inditgescha ch’il 2024 gievan 97 % dals uffants da 6 fin 11 onns a scola.) <!-- teklingo-lint ignore -->
+3. Ussa van tut ils uffants a scola. (L’uffizi da scola inditgescha che 97 % dals uffants da 6 fin 11 onns gievan a scola il 2024.) <!-- teklingo-lint ignore -->
 4. La punt vegn ad esser averta venderdi. (Tenor il rapport da lavur po ina squadra avrir la punt venderdi sche l’inspecziun è terminada.) <!-- teklingo-lint ignore -->
 5. La dischoccupaziun è sa reducida en tut las regiuns. (Tenor l’uffizi da statistica è la dischoccupaziun sa reducida en 9 da 13 regiuns.) <!-- teklingo-lint ignore -->
 6. La regenza n’ha cuntanschì nagina finamira. (Tenor il rapport da controlla ha la regenza cuntanschì duas da sias tschintg finamiras.) <!-- teklingo-lint ignore -->
@@ -50,7 +50,7 @@ Adattai las frasas a maun da las funtaunas inditgadas. Sche la frasa n’ha nagi
 
 1. Tenor ses rapport ha la fabrica serrà duas da sias trais lingias da producziun.
 2. Laschai davent la frasa senza funtauna. Sche Vus chattais ina funtauna, scrivai quai ch’ella conferma ed inditgai ella.
-3. L’uffizi da scola inditgescha ch’il 2024 gievan 97 % dals uffants da 6 fin 11 onns a scola.
+3. L’uffizi da scola inditgescha che 97 % dals uffants da 6 fin 11 onns gievan a scola il 2024.
 4. Tenor il rapport da lavur po ina squadra avrir la punt venderdi sche l’inspecziun è terminada.
 5. Tenor l’uffizi da statistica è la dischoccupaziun sa reducida en 9 da 13 regiuns.
 6. Tenor il rapport da controlla ha la regenza cuntanschì duas da sias tschintg finamiras.

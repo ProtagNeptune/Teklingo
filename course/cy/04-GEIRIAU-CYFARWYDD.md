@@ -19,7 +19,7 @@ Dewiswch y gair cyfarwydd os yw’n cyfleu’r un ystyr. Efallai y bydd angen ga
 - Eglurwch derm technegol y tro cyntaf. Er enghraifft, mae ‘llwybr hygyrch’ yn gallu golygu llwybr y gall pobl mewn cadair olwyn ei ddefnyddio. Gwiriwch ystyr y term yn y ffynhonnell.
 - Defnyddiwch yr un gair am yr un peth. Os ydych chi wedi dewis ‘targed’, cadwch y gair drwy’r testun.
 - Defnyddiwch yr un label yn y ffurflen, y tabl a’r hysbysiad. Er enghraifft, cadwch ‘Wedi dod i law’ ar gyfer yr un statws ym mhob man.
-- Defnyddiwch yr enw Cymraeg sydd mewn defnydd, fel ‘Senedd Cymru’ neu ‘y Deyrnas Unedig’. Cadwch enwau pobl a theitlau cyhoeddedig fel y maent.
+- Defnyddiwch yr enw Cymraeg sydd mewn defnydd, fel ‘Senedd Cymru’ neu ‘y Deyrnas Unedig’. Cadwch enwau pobl a theitlau cyhoeddedig fel y maen nhw.
 
 ## Meddyliwch am y geiriau
 

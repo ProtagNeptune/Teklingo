@@ -21,7 +21,7 @@ Ohca vástádusaid gáldus. Čále daid mielde ja atte lohkkái saji árvvoštal
 | Árvvoštallan | Ášši |
 |---|---|
 | Plána lihkostuvai hirbmat bures. | Bargoaddiid raportta mielde 740 olbmo ožžo barggu jagi 2025 plána bokte. | <!-- teklingo-lint ignore -->
-| Bargguhisvuohta lea menddo alla. | Statistihkkakantuvrra mielde bargguhisvuohta lei 8,4 % jagi 2025. | <!-- teklingo-lint ignore -->
+| Bargguhisvuohta lea menddo allat. | Statistihkkakantuvrra mielde bargguhisvuohta lei 8,4 % jagi 2025. | <!-- teklingo-lint ignore -->
 | Sátnejođiheaddji háliidii duhtadit jienasteaddjiid. | Gieldda beavdegirjji mielde gielddastivra vuolidii vearu 2 % jagi 2024. | <!-- teklingo-lint ignore -->
 
 Maŋimuš ovdamearkkas gáldu muitala geat vuolidedje vearu. Gáldu ii muital siva.

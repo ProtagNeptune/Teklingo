@@ -6,7 +6,7 @@ Buot njuolggadusat.
 
 1. **Loga 5 minuhta.** Vállje oanehis davvisámegielat teavstta. Sáhtát lohkat rávvaga [Mo guoddaleapmi ovdána?](https://oikeuskansleri.fi/se/mo-guoddaleapmi-ovdana). Eará gáldut leat [SOURCES.md](../../SOURCES.md)-fiillas.
 2. **Čále 5 minuhta.** Vállje ovtta teakstabihtá raporttas, ođđasis dahje bargoreivves. Čále dan ođđasit čielga davvisámegillii.
-3. **Dárkkis 5 minuhta.** Geavat dárkkistanlisttu ja viegat dárkkistanreaiddu.
+3. **Dárkkis 5 minuhta.** Geavat dárkkistanlisttu ja dárkkistanreaiddu.
 
    ```sh
    python3 tools/teklingo_lint.py --lang se mu-teaksta.md
@@ -41,6 +41,6 @@ Buot njuolggadusat.
 | 3. Hárjánan čálli | Divvut vuosttaš veršuvnnas ovtta dahje guokte saji. |
 | 4. Čeahppi | Čálát váttes teavstta ođđasit ja doalat buot áššiid ja rájiid. Sáhtát dahkat dan sihke Čielga davvisámegillii ja Simple English vuogi mielde. |
 
-Geahččal dási 4 nu ahte attát iežat teavstta ja álgoálgosaš teavstta eará lohkkái. Bivdde ahte lohkki čállá goappašagain áššelisttu. Listtuin galget leat seamma áššit. Sáhtát maiddái geavahit [Teknika-rávvaga](../../skills/teknika/SKILL.md) listtuid veardideapmái.
+Geahččal dási 4 nu ahte attát iežat teavstta ja álgoálgosaš teavstta eará lohkkái. Bivdde ahte lohkki čállá goappašagain duohtaáššiid listtu. Listtuin galget leat seamma áššit. Sáhtát maiddái geavahit [Teknika-rávvaga](../../skills/teknika/SKILL.md) listtuid veardideapmái.
 
 [Kurssa álggus](README.md)

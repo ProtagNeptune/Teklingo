@@ -7,10 +7,10 @@ Eksemplene, oppgavene og kildene i denne leksjonen er oppdiktet.
 ## Aktør, verb, leser og dato
 
 - **Aktiv form.** Skriv «Utvalget vedtok planen» når kilden nevner utvalget. Bruk «Planen ble vedtatt» når kilden lar spørsmålet om hvem som handlet, stå åpent.
-- **Preteritum.** Bruk formen ved en hendelse på et avsluttet tidspunkt. Skriv «Kontoret sendte kortene i 2025».
-- **Presens.** Bruk formen for noe som gjelder nå. Skriv «Kortet gjelder i ett år».
+- **Preteritum.** Bruk formen ved en hendelse på et avsluttet tidspunkt. Skriv «Kontoret sendte kortene i 2025.»
+- **Presens.** Bruk formen for noe som gjelder nå. Skriv «Kortet gjelder i ett år.»
 - **Presens perfektum.** Bruk formen når resultatet nå eller tiden fram til nå er viktig. «Kontoret har sendt kortene» kan si at kortene er på vei.
-- **Direkte tiltale.** Skriv «Du må vise kortet» eller «Vis kortet». Skriv «dere» til en gruppe.
+- **Direkte tiltale.** Skriv «Du må vise kortet» eller «Vis kortet.» Skriv «dere» til en gruppe.
 - **Hele datoer.** Skriv år, måned og dag i den rekkefølgen. Bruk bindestreker og to sifre for hver måned og dag, som i 2025-08-03.
 
 ## Oppgaver

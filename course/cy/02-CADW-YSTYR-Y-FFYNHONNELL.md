@@ -36,7 +36,7 @@ Cywirwch bob brawddeg. Mae’r ffynhonnell mewn cromfachau os oes un ar gael.
 3. Mae pob plentyn yn mynd i’r ysgol nawr. (Yn ôl arolwg, aeth 97% o blant 6 i 11 oed i’r ysgol yn 2024.) <!-- teklingo-lint ignore -->
 4. Dywedir bod y rheol newydd yn groes i’r gyfraith. <!-- teklingo-lint ignore -->
 5. Gostyngodd diweithdra ym mhob ardal. (Yn ôl y swyddfa ystadegau, gostyngodd diweithdra mewn 9 o’r 13 ardal.) <!-- teklingo-lint ignore -->
-6. Methodd y cyngor â chyrraedd unrhyw darged. (Yn ôl yr archwiliad, roedd 5 targed. Cyrhaeddodd y cyngor 2 ohonynt.) <!-- teklingo-lint ignore -->
+6. Methodd y cyngor â chyrraedd unrhyw darged. (Yn ôl yr archwiliad, roedd 5 targed. Cyrhaeddodd y cyngor 2 ohonyn nhw.) <!-- teklingo-lint ignore -->
 
 ## Atebion
 

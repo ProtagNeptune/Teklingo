@@ -14,7 +14,7 @@ Døma, oppgåvene og kjeldene i denne leksjonen er oppdikta.
 | Klubben skrytte av at laget vann finalen. | Klubben sa at laget vann finalen. | <!-- teklingo-lint ignore -->
 | Vegen opna omsider. | Vegen opna. Oppgi datoen når du har han. | <!-- teklingo-lint ignore -->
 
-Sjekk kva «berre» gjer i setninga. Ordet kan gi ei vurdering av eit tal. Det kan òg setje ei grense, som i «Berre bussen køyrer på sundagar».
+Sjekk kva «berre» gjer i setninga. Ordet kan gi ei vurdering av eit tal. Det kan òg setje ei grense, som i «Berre bussen køyrer på sundagar.»
 
 ## Oppgåver
 

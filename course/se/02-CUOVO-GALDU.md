@@ -16,11 +16,11 @@ Ovdamearkkaid ja bargobihtáid áššit, logut, beaivemearit ja gáldut leat hut
 | eanemustá 600 bargosaji | 600 bargosaji | eanemustá 600 bargosaji | <!-- teklingo-lint ignore -->
 | sullii 10 % | 10 % | sullii 10 % | <!-- teklingo-lint ignore -->
 
-Dárkkis maid biehttaleapmi guoská. ”Gielda ii olahan buot mihttomeriid” mearkkaša ahte unnimusat okta mihttomearri bázii olatkeahttá. Gielda sáhtii olahit muhtin mihttomeriid.
+Dárkkis masa biehttaleapmi guoská. ”Gielda ii olahan buot mihttomeriid” mearkkaša ahte unnimusat okta mihttomearri bázii olatkeahttá. Gielda sáhtii olahit muhtin mihttomeriid.
 
 ## Bargobihtát
 
-Čále ođđasit nu ahte gáldu dieđut seailot.
+Čále ođđasit nu ahte gáldu dieđut seilot.
 
 1. Buot mánát vázzet skuvlla. Statistihkkakantuvrra mielde 97 % 8-jahkásaš mánáin vázze skuvlla jagi 2024. <!-- teklingo-lint ignore -->
 2. Daddjojuvvo ahte fitnodat čiegai massimiid. Dus ii leat gáldu. <!-- teklingo-lint ignore -->

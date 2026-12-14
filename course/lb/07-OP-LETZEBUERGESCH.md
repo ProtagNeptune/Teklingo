@@ -17,7 +17,7 @@ D’Fakten, d’Zuelen, d’Datumer an d’Quelle vun de Beispiller an den Übun
 | Froenzeechen oder Ausruffzeechen direkt um Enn vum Saz | Ass de Sall op? Maacht d’Dier zou! |
 | Gänseféisercher ouni Sputt bannendran | „De Sall ass op“, huet de Veräin matgedeelt. |
 | Eenzel Gänseféisercher am Zitat | „Am Bilan steet ‚A Beaarbechtung‘.“ |
-| Apostroph bei verkierzte Formen | d’Ufro, z’änneren |
+| Apostroph bei verkierzte Formen | d’Ufro, z’iessen |
 | Akzenter och op grousse Buschtawen | Äntwert, Éischt |
 | Schreifweis vu Friemwierder | de Musée, de Rendez-vous |
 | Komma fir Dezimalzuelen | 2,7 |
@@ -31,7 +31,7 @@ Kuckt bei Friemwierder an de Lëtzebuerger Dictionnaire. E puer hu méi wéi eng
 
 1. Verbessert d’Schreifweis. Ass den Bericht fäerdeg ? D'Ufro steet als "A Beaarbechtung" dran. Dem Bericht no läit d’Tax bei 1.8%. De Wee ass dem Bericht no 2.4km laang. <!-- teklingo-lint ignore -->
 2. Setzt d’Bezeechnungen an déi richteg Form. En nei Dossier, eng neit Ufro an e neien Dokument. Gitt allen dräi de Status „A Beaarbechtung“. <!-- teklingo-lint ignore -->
-3. Verbessert d’Gänseféisercher an d’Zuelen. Den Titel vum Abschnitt ass „ Visitten “. De Rapport nennt 12,400 Visitten am Musee. Dem Rapport no sinn dat 2.5% méi wéi am Joer 2 024. <!-- teklingo-lint ignore -->
+3. Verbessert d’Gänseféisercher an d’Zuelen. Den Titel vum Abschnitt ass „ Visitten “. De Rapport nennt 12,400 Visitten am Musée. Dem Rapport no sinn dat 2.5% méi wéi am Joer 2 024. <!-- teklingo-lint ignore -->
 
 ## Äntwerten
 

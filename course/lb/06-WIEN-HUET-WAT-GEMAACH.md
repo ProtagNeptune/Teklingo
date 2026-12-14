@@ -25,7 +25,7 @@ Benotzt d’Quellen an de Klameren. Nennt, wien eppes gemaach huet, wa seng Iden
 1. Beim Ziele goufe Feeler gemaach. (De Walbüro huet matgedeelt, datt e sech verzielt huet.) <!-- teklingo-lint ignore -->
 2. D’Bréck gouf den 19. Mee 2025 fir Autoen opgemaach. (De Bericht nennt keen Numm.) <!-- teklingo-lint ignore -->
 3. D’Ufro ass vun de Kandidaten elektronesch anzereechen. (Dëst ass eng direkt Uweisung.) <!-- teklingo-lint ignore -->
-4. Den Accord gouf den 04/05/2024 vun deenen zwou Gemengen ënnerschriwwen. (Am Communiqué steet den Dag virum Mount.) <!-- teklingo-lint ignore -->
+4. Den Accord gouf de 04/05/2024 vun deenen zwou Gemengen ënnerschriwwen. (Am Communiqué steet den Dag virum Mount.) <!-- teklingo-lint ignore -->
 
 ## Äntwerten
 

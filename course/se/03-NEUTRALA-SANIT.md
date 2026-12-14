@@ -6,7 +6,7 @@ Ovdamearkkaid ja bargobihtáid áššit, logut, beaivemearit ja gáldut leat hut
 
 ## Namut dáhpáhusa
 
-Vearba sáhttá muitalit maid olmmoš dagai ja seammás árvvoštallat dan. ”Dohkkehii” muitala maid olmmoš dagai. ”Loahpas dohkkehii” sáhttá addit gova ahte dat ádjánii menddo guhká. Beaivemearri muitala goas dat dáhpáhuvai.
+Vearba sáhttá muitalit maid olmmoš dagai ja seammás árvvoštallat dan. ”Dohkkehii” muitala maid olmmoš dagai. ”Viimmat dohkkehii” sáhttá addit gova ahte dat ádjánii menddo guhká. Beaivemearri muitala goas dat dáhpáhuvai.
 
 | Árvvoštallan | Neutrála teaksta |
 |---|---|
@@ -22,7 +22,7 @@ Sátni sáhttá heivet muhtin oktavuođas. Jus gáldu gohčoda logu rekordan, s�
 Čále cealkagiid ođđasit neutrála sániiguin.
 
 1. Ministtar dovddastii ahte bušeahtas lei meattáhus. <!-- teklingo-lint ignore -->
-2. Bellodat almmuhii loahpas prográmma. Bellodat almmuhii dan 2025-04-10. Dat lei dieđihan beaivemearrin 2025-01-15. <!-- teklingo-lint ignore -->
+2. Bellodat almmuhii viimmat prográmma. Bellodat almmuhii dan 2025-04-10. Dat lei dieđihan beaivemearrin 2025-01-15. <!-- teklingo-lint ignore -->
 3. Raportta mielde dušše 18 000 viesu huksejuvvojedje. Dat lei skandála. Raportta mielde mihttomearri lei 24 000 viesu. <!-- teklingo-lint ignore -->
 4. Fitnodat rámidii iežas rekorda. Dat gohčodii jagi 2025 vuoittu rekordan. Vuoitu lei fitnodaga mielde 2,1 miljovnna evro. <!-- teklingo-lint ignore -->
 

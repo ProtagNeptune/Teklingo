@@ -1,28 +1,28 @@
 # Cymraeg Clir. Yr 20 rheol
 
-Arddull ar gyfer Cymraeg cyfoes fel y’i hysgrifennir yng Nghymru yw Cymraeg Clir. Mae’n defnyddio geiriau cyfarwydd i gyflwyno ffeithiau. Y nod yw bod y darllenydd yn deall y testun y tro cyntaf, hyd yn oed os yw’r pwnc neu’r iaith yn newydd iddo.
+Arddull ar gyfer Cymraeg cyfoes fel y mae’n cael ei hysgrifennu yng Nghymru yw Cymraeg Clir. Mae’n defnyddio geiriau cyfarwydd i gyflwyno ffeithiau. Y nod yw bod y darllenydd yn deall y testun y tro cyntaf, hyd yn oed os yw’r pwnc neu’r iaith yn newydd iddo.
 
-Mae gan y rheolau yr un rhifau â’r rheolau yn [Simple English](SIMPLE-ENGLISH.md) ac yn y rhifynnau eraill a restrir yn [README.md](../README.md#languages). Mae rheolau 19 ac 20 yn benodol i’r Gymraeg.
+Mae gan y rheolau yr un rhifau â’r rheolau yn [Simple English](SIMPLE-ENGLISH.md) ac yn y rhifynnau eraill sydd wedi’u rhestru yn [README.md](../README.md#languages). Mae rheolau 19 ac 20 yn benodol i’r Gymraeg.
 
-Defnyddiwch y rheolau yn y testun rydych yn ei ysgrifennu. Copïwch ddyfyniad air am air. Cadwch enwau pobl, teitlau ac enwau cyhoeddwyr fel y maent yn y ffynhonnell. Mae ffeithiau, ffigurau, dyddiadau a ffynonellau’r enghreifftiau wedi’u dyfeisio. Mae’r enwau yn rheol 12 yn rhai go iawn.
+Defnyddiwch y rheolau yn y testun rydych chi’n ei ysgrifennu. Copïwch ddyfyniad air am air. Cadwch enwau pobl, teitlau ac enwau cyhoeddwyr fel y maen nhw yn y ffynhonnell. Mae ffeithiau, ffigurau, dyddiadau a ffynonellau’r enghreifftiau wedi’u dyfeisio. Mae’r enwau yn rheol 12 yn rhai go iawn.
 
 ## Ffeithiau
 
 1. **Rhowch y ffaith a’i ffynhonnell.** Nodwch pwy wnaeth beth a phryd. Nodwch ffynhonnell pob ffigur a phob datganiad sydd angen tystiolaeth. Gallwch ddechrau gyda ‘Yn ôl yr adroddiad’ neu ‘Dywedodd y gweinidog’. Os mai’r corff ei hun yw’r unig ffynhonnell, dywedwch hynny. Er enghraifft, ‘yn ôl ffigurau’r cwmni ei hun’.
 2. **Rhowch y ffigur.** Rhowch y targed hefyd os yw’r ffynhonnell yn ei nodi. Er enghraifft, “Yn ôl y cyfrifon, gwariodd y cyngor £1.9 miliwn. Y targed oedd £2 miliwn.” Mae gwerthusiad am faint y gwahaniaeth yn ychwanegu barn.
-3. **Rhowch y rheswm neu’r bwriad os yw’r ffynhonnell yn ei nodi.** Dywedwch pwy roddodd y rheswm neu bwy fynegodd y bwriad. Er enghraifft, “Dywedodd y gweinidog fod diffyg arian wedi achosi’r oedi.”
+3. **Rhowch y rheswm neu’r bwriad dim ond os yw’r ffynhonnell yn ei nodi.** Dywedwch pwy roddodd y rheswm neu bwy fynegodd y bwriad. Er enghraifft, “Dywedodd y gweinidog fod diffyg arian wedi achosi’r oedi.”
 4. **Gwiriwch y ffaith.** Osgowch ymadroddion fel “Dywedir bod y cynllun yn barod” ac “Yn ôl pob sôn, mae’r cynllun yn barod”. Enwch y ffynhonnell neu gadewch y datganiad allan. Cadwch unrhyw amod neu ansicrwydd y mae’r ffynhonnell yn ei nodi (rheol 5). Er enghraifft, “Yn ôl yr adroddiad, gallai’r cynllun gostio mwy.”
-5. **Cadwch y manylion sy’n gwneud y datganiad yn wir.** Cadwch eiriau fel ‘tua’, ‘o leiaf’, ‘yn 2023’ ac ‘yn yr ardaloedd y mae’n eu rheoli’. Cadwch y manylion hyn hyd yn oed os ydynt yn gwneud y frawddeg yn hirach.
+5. **Cadwch y manylion sy’n gwneud y datganiad yn wir.** Cadwch eiriau fel ‘tua’, ‘o leiaf’, ‘yn 2023’ ac ‘yn yr ardaloedd y mae’n eu rheoli’. Cadwch y manylion hyn hyd yn oed os ydyn nhw’n gwneud y frawddeg yn hirach.
 
 ## Geiriau
 
-6. **Defnyddiwch ferfau niwtral.** Gallwch ddefnyddio ‘dweud’ neu ‘nodi’. Osgowch ‘honnodd’, ‘cyfaddefodd’ ac ‘ymffrostiodd’ os ydynt yn awgrymu barn. Ysgrifennwch ‘ni chyrhaeddodd y targed’ yn lle ‘methodd’. Defnyddiwch ‘newidiodd ei safbwynt’ yn lle ‘gwnaeth dro pedol’.
+6. **Defnyddiwch ferfau niwtral.** Gallwch ddefnyddio ‘dweud’ neu ‘nodi’. Osgowch ‘honnodd’, ‘cyfaddefodd’ ac ‘ymffrostiodd’ os ydyn nhw’n awgrymu barn. Ysgrifennwch ‘ni chyrhaeddodd y targed’ yn lle ‘methodd’. Defnyddiwch ‘newidiodd ei safbwynt’ yn lle ‘gwnaeth dro pedol’.
 7. **Tynnwch eiriau sy’n mynegi barn.** Gwiriwch eiriau fel ‘celwydd’, ‘brad’, ‘sgandal’, ‘trychineb’, ‘cywilyddus’, ‘honedig’, ‘o’r diwedd’, ‘enfawr’ a ‘dramatig’. Gwiriwch ‘dim ond’ pan fo’n awgrymu bod ffigur yn isel. Gwiriwch ‘er gwaethaf’ pan fo’n awgrymu bwriad gwael. Defnyddiwch ‘record’ os yw’r ffynhonnell yn ei ddefnyddio am y ffigur. Rhowch y ffaith neu’r ffigur.
 8. **Defnyddiwch eiriau cyfarwydd.** Defnyddiwch ‘gorffen’ yn lle ‘terfynu’, ‘tua’ yn lle ‘oddeutu’ a ‘fel’ yn lle ‘megis’ pan fydd yr ystyr yr un fath. Defnyddiwch ‘i’ yn lle ‘er mwyn’ os yw’r ystyr yn aros yr un fath. Tynnwch ymadroddion sy’n ychwanegu ychydig, fel ‘mae’n werth nodi bod’.
 9. **Eglurwch derm technegol pan fydd yn ymddangos gyntaf.** Rhowch esboniad byr. Er enghraifft, ‘ôl troed carbon (faint o nwyon tŷ gwydr y mae gweithgaredd yn eu rhyddhau)’. Gall enwau cyfarwydd sefyll ar eu pen eu hunain.
 10. **Defnyddiwch un gair ar gyfer pob ystyr.** Os ydych chi’n dewis ‘targed’, defnyddiwch ‘targed’ drwy’r testun. Gall newid i ‘nod’ neu ‘amcan’ awgrymu eich bod yn sôn am rywbeth arall.
 11. **Dewiswch y labeli unwaith.** Os ydych chi’n rhoi label i statws, categori neu lefel, defnyddiwch yr un label ym mhob testun. Gwnewch y newidiadau gramadegol sydd eu hangen pan fo’r label yn rhan o ymadrodd (rheol 19).
-12. **Defnyddiwch yr enw Cymraeg sydd mewn defnydd.** Er enghraifft, ‘y Deyrnas Unedig’ a ‘Senedd Cymru’. Cadwch enwau pobl fel y maent. Cadwch deitl dogfen fel y’i cyhoeddwyd. Rhowch gyfieithiad mewn cromfachau os oes angen. Os nad oes enw Cymraeg sefydledig, cadwch yr enw gwreiddiol. Gallwch wirio enwau yn [Arddulliadur BydTermCymru](https://www.gov.wales/bydtermcymru/style-guide).
+12. **Defnyddiwch yr enw Cymraeg sydd mewn defnydd.** Er enghraifft, ‘y Deyrnas Unedig’ a ‘Senedd Cymru’. Cadwch enwau pobl fel y maen nhw. Cadwch deitl dogfen fel y cafodd ei gyhoeddi. Rhowch gyfieithiad mewn cromfachau os oes angen. Os nad oes enw Cymraeg sefydledig, cadwch yr enw gwreiddiol. Gallwch wirio enwau yn [Arddulliadur BydTermCymru](https://www.gov.wales/bydtermcymru/style-guide).
 
 ## Brawddegau
 
@@ -36,7 +36,7 @@ Defnyddiwch y rheolau yn y testun rydych yn ei ysgrifennu. Copïwch ddyfyniad ai
 ## Yn benodol i’r Gymraeg
 
 19. **Cadwch ffurf naturiol ymadroddion a labeli.** Treiglwch ddechrau gair pan fo’r gramadeg yn galw am hynny. Er enghraifft, ‘cais gwag’, ‘ffurflen wag’ a ‘ffurflenni gwag’. Cadwch label ar ei ben ei hun fel y mae ar y rhestr. Mewn ymadrodd, addaswch y ffurf fel sydd angen. Er enghraifft, ‘cais heb ei gyflwyno’, ‘ffurflen heb ei chyflwyno’ a ‘ffurflenni heb eu cyflwyno’. Gallwch ddewis label sy’n addas i sawl enw, fel ‘Wedi dod i law’. Mae gan yr [Arddulliadur](https://www.gov.wales/bydtermcymru/style-guide) enghreifftiau o dreiglo.
-20. **Dilynwch gonfensiynau ysgrifennu Cymraeg.** Rhowch `?` ar ôl cwestiwn uniongyrchol a `!` ar ôl ebychiad, heb fwlch. Defnyddiwch ddyfynodau dwbl ar gyfer dyfyniad uniongyrchol yn y testun a rhai sengl o amgylch gair, label neu deitl. Defnyddiwch y ffurfiau `“…”` a `‘…’` heb fylchau y tu mewn. Cadwch gollnod lle mae ei angen, fel yn ‘mae’r’ a ‘i’w’. Defnyddiwch `’` yn y testun rydych yn ei ysgrifennu. Cadwch yr acenion, fel yn ‘tŷ’, ‘dŵr’ a ‘chaniatâd’. Defnyddiwch bwynt ar gyfer degolion. Rhowch sero o flaen y pwynt os nad oes digid arall o’i flaen, fel yn 0.75. Mewn meintiau o bedwar digid ymlaen, rhowch goma rhwng grwpiau o dri digid (5,000). Cadwch ddigidau blynyddoedd a rhifau adnabod gyda’i gilydd. Ysgrifennwch % yn syth ar ôl y rhif (1.9%). Defnyddiwch fwlch cyn uned wedi’i hysgrifennu’n llawn (2.5 cilometr). Yn arddull LLYW.CYMRU, mae symbol uned yn dilyn y rhif heb fwlch (2.5km). Mae’r [canllawiau](../SOURCES.md) yn rhoi rhagor o fanylion.
+20. **Dilynwch gonfensiynau ysgrifennu Cymraeg.** Rhowch `?` ar ôl cwestiwn uniongyrchol a `!` ar ôl ebychiad, heb fwlch. Defnyddiwch ddyfynodau dwbl ar gyfer dyfyniad uniongyrchol yn y testun a rhai sengl o amgylch gair, label neu deitl. Defnyddiwch y ffurfiau `“…”` a `‘…’` heb fylchau y tu mewn. Cadwch gollnod lle mae ei angen, fel yn ‘mae’r’ a ‘i’w’. Defnyddiwch `’` yn y testun rydych chi’n ei ysgrifennu. Cadwch yr acenion, fel yn ‘tŷ’, ‘caniatâd’ a ‘dŵr’. Defnyddiwch bwynt ar gyfer degolion. Rhowch sero o flaen y pwynt os nad oes digid arall o’i flaen, fel yn 0.75. Mewn meintiau o bedwar digid ymlaen, rhowch goma rhwng grwpiau o dri digid (5,000). Cadwch ddigidau blynyddoedd a rhifau adnabod gyda’i gilydd. Ysgrifennwch % yn syth ar ôl y rhif (1.9%). Defnyddiwch fwlch cyn uned wedi’i hysgrifennu’n llawn (2.5 cilometr). Yn arddull LLYW.CYMRU, mae symbol uned yn dilyn y rhif heb fwlch (2.5km). Mae’r [canllawiau](../SOURCES.md) yn rhoi rhagor o fanylion.
 
 ## Cyn ac ar ôl
 

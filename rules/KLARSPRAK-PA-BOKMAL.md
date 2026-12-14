@@ -12,8 +12,8 @@ Fakta, tall, datoer og kilder i eksemplene er oppdiktet. Stedsnavnet i regel 12 
 
 1. **Oppgi fakta og kilder.** Skriv hvem som gjorde hva, og når. Oppgi kilden til tall og påstander som må kunne kontrolleres. Skriv «ifølge selskapets egne tall» hvis selskapet er den eneste kilden.
 2. **Gi tall som viser omfanget.** Ta med målet eller budsjettet når kilden oppgir det. Skriv «Ifølge årsrapporten brukte etaten 4,2 millioner kroner. Budsjettet var på 5 millioner kroner.» Uttrykk som «langt under budsjettet» gir leseren mindre å gå etter.
-3. **Knytt motiver og hensikter til kilden.** Ta med et motiv eller en hensikt bare når kilden oppgir det. Skriv for eksempel «Kommunen sa at den utsatte arbeidet for å redusere kostnadene».
-4. **Sjekk hva kilden bekrefter.** Uttrykk som «etter sigende» og «ifølge rykter» gjør det uklart hvem som står bak en påstand. Formen «skal ha» kan også spre en opplysning uten å oppgi kilden. Bruk en navngitt kilde, eller utelat påstanden. Behold usikkerhet eller vilkår som kilden selv oppgir, for eksempel «Ifølge rapporten kan utgiftene øke».
+3. **Knytt motiver og hensikter til kilden.** Ta med et motiv eller en hensikt bare når kilden oppgir det. Skriv for eksempel «Kommunen sa at den utsatte arbeidet for å redusere kostnadene.»
+4. **Sjekk hva kilden bekrefter.** Uttrykk som «etter sigende» og «ifølge rykter» gjør det uklart hvem som står bak en påstand. Formen «skal ha» kan også spre en opplysning uten å oppgi kilden. Bruk en navngitt kilde, eller utelat påstanden. Behold usikkerhet eller vilkår som kilden selv oppgir, for eksempel «Ifølge rapporten kan utgiftene øke.»
 5. **Behold alle presiseringer.** Behold ord som «omtrent», «minst», «opptil», «de fleste» og «noen». Ta med tidsrom, sted, vilkår og forbehold. Sjekk hva «ikke» gjelder. «Ikke alle» betyr at minst én mangler. Kilden kan fortsatt si at noen er med.
 
 ## Ord
@@ -30,9 +30,9 @@ Fakta, tall, datoer og kilder i eksemplene er oppdiktet. Stedsnavnet i regel 12 
 
 13. **Skriv ett faktum per setning.** Bruk høyst 25 ord i hver setning. Bruk flere ord hvis en deling endrer hva kilden sier.
 14. **Navngi den som handlet, og bruk aktiv form.** Skriv «Havnestyret åpnet kaia» når kilden oppgir hvem som åpnet den. Skriv «Kaia ble åpnet» når kilden ikke sier hvem som gjorde det.
-15. **Bruk preteritum og presens.** Bruk vanligvis preteritum om hendelser på et avsluttet tidspunkt, som «Skolen sendte brevet i går». Bruk presens om det som gjelder nå, som «Skolen tar imot søknader». Bruk presens perfektum når kilden legger vekt på resultatet nå eller på en periode som varer fram til nå. [NTNUs grammatikk om verbtid](https://www.ntnu.edu/now2/1/grammatikk/1)
+15. **Bruk preteritum og presens.** Bruk vanligvis preteritum om hendelser på et avsluttet tidspunkt, som «Skolen sendte brevet i går.» Bruk presens om det som gjelder nå, som «Skolen tar imot søknader.» Bruk presens perfektum når kilden legger vekt på resultatet nå eller på en periode som varer fram til nå. [NTNUs grammatikk om verbtid](https://www.ntnu.edu/now2/1/grammatikk/1)
 16. **Sett punktum der leseren trenger en pause.** Unngå semikolon og tankestrek som skilletegn. Skriv «for eksempel», «det vil si» og «og så videre» fullt ut. Unngå forkortelsene `f.eks.`, `dvs.` og `osv.`.
-17. **Skriv «du» til én leser.** Skriv «Du må legge ved kvitteringen» eller «Legg ved kvitteringen». Bruk «dere» når du henvender deg til flere. Unngå høflighetsformene «De», «Dem» og «Deres» i egen tekst. [Språkrådets skriveråd på bokmål](https://sprakradet.no/klarsprak/om-skriving/generelle-skriverad-bokmal/)
+17. **Skriv «du» til én leser.** Skriv «Du må legge ved kvitteringen» eller «Legg ved kvitteringen.» Bruk «dere» når du henvender deg til flere. Unngå høflighetsformene «De», «Dem» og «Deres» i egen tekst. [Språkrådets skriveråd på bokmål](https://sprakradet.no/klarsprak/om-skriving/generelle-skriverad-bokmal/)
 18. **Skriv hele datoer i ISO-format.** Bruk ÅÅÅÅ-MM-DD når leseren trenger en bestemt dato. Et eksempel er 2025-11-06.
 
 ## Særregler for bokmål

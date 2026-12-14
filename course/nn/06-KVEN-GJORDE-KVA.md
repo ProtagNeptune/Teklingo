@@ -6,11 +6,11 @@ Døma, oppgåvene og kjeldene i denne leksjonen er oppdikta.
 
 ## Sjekk kven som handlar
 
-- **Aktiv form.** Skriv «Hamnestyret endra ruta» når kjelda namngir hamnestyret. Bruk passiv når kjelda ikkje seier kven som handla. Då kan du skrive «Ruta vart endra».
-- **Preteritum.** Bruk denne forma om ei avslutta hending i fortida. Skriv «Laget opna løypa i går».
-- **Presens.** Bruk denne forma om det som gjeld no. Skriv «Løypa går langs elva».
+- **Aktiv form.** Skriv «Hamnestyret endra ruta» når kjelda namngir hamnestyret. Bruk passiv når kjelda ikkje seier kven som handla. Då kan du skrive «Ruta vart endra.»
+- **Preteritum.** Bruk denne forma om ei avslutta hending i fortida. Skriv «Laget opna løypa i går.»
+- **Presens.** Bruk denne forma om det som gjeld no. Skriv «Løypa går langs elva.»
 - **Presens perfektum.** Bruk denne forma når resultatet no eller tida fram til no har noko å seie. Skriv «Laget har målt breidda tre gonger så langt i år» når året framleis går.
-- **Tiltale.** Skriv «Du må vise billetten» eller «Vis billetten». Skriv «No kan de ta med matpakke» når «de» viser til fleire lesarar.
+- **Tiltale.** Skriv «Du må vise billetten» eller «Vis billetten.» Skriv «No kan de ta med matpakke» når «de» viser til fleire lesarar.
 - **Dato.** Skriv år, månad og dag i den rekkjefølgja. Bruk bindestrekar, som i 2025-07-14.
 
 ## Oppgåver

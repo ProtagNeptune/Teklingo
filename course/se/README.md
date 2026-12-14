@@ -15,7 +15,7 @@ Loga [Čielga davvisámegiela njuolggadusaid](../../rules/CIELGA-DAVVISAMEGIELLA
 | [7](07-DAVVISAMEGIELA-HAMIT.md) | Davvisámegiela hámit ja čállinvuohki | 19, 20 |
 | [8](08-BEAIVVALAS-HARJEHALLAN.md) | Beaivválaš hárjehallan | Buot |
 
-## Nu barggat
+## Ná barggat
 
 1. Loga oahppooasi ja ovdamearkkaid.
 2. Bargga bargobihtáid báhpiris dahje teakstafiillas.

@@ -26,7 +26,7 @@ Pob rheol.
 - [ ] Mae’r berfau’n niwtral. Mae’r rhifau a’r ffeithiau yn lle’r geiriau sy’n mynegi barn.
 - [ ] Rwyf wedi defnyddio geiriau cyfarwydd ac egluro termau technegol pan fyddant yn ymddangos gyntaf.
 - [ ] Rwyf wedi cadw’r un gair am yr un peth a’r un label am yr un statws.
-- [ ] Rwyf wedi gwirio’r enwau Cymraeg a chadw enwau pobl a theitlau cyhoeddedig fel y maent.
+- [ ] Rwyf wedi gwirio’r enwau Cymraeg a chadw enwau pobl a theitlau cyhoeddedig fel y maen nhw.
 - [ ] Mae un ffaith ym mhob brawddeg. Mae pob brawddeg yn cynnwys hyd at 25 gair, oni bai bod mwy o eiriau’n angenrheidiol i gadw’r ystyr.
 - [ ] Rwyf wedi enwi’r sawl a weithredodd lle mae’r ffynhonnell yn ei enwi. Rwyf wedi gwirio amser pob berf.
 - [ ] Rwyf wedi osgoi hanner colon, llinell doriad rhwng rhannau o frawddeg a byrfoddau diangen.

@@ -12,8 +12,8 @@ Fakta, tal, datoar og kjelder i døma er oppdikta. Statsnamnet i regel 12 er ekt
 
 1. **Skriv fakta og vis til kjelda.** Sei kven som gjorde kva, og når. Oppgi kjelda til tala og til påstandar som må kunne kontrollerast. Skriv «ifølgje dei eigne tala til laget» dersom laget er den einaste kjelda.
 2. **Gi tal som viser omfanget.** Rapporten kan til dømes vise at 280 personar brukte ferja tysdag. Oppgi talet. Ta med målet når rapporten oppgir det. Ord som «svært mange» gir lesaren mindre å gå etter.
-3. **Oppgi kven som har sagt noko om ein grunn eller eit føremål.** Ta det berre med når kjelda seier noko om det. Skriv til dømes «Reiarlaget sa at det endra ruta for å spare drivstoff».
-4. **Sjekk kva kjelda stadfestar.** Formuleringar som «etter seiande» og «det blir sagt at» gir lesaren ein påstand utan ei kjelde å sjekke. «Skal ha» kan ha same verknad. Oppgi ei kjelde som stadfestar påstanden, vis kven som står bak han, eller lat han liggje. Ta med uvisse og vilkår som kjelda sjølv oppgir. Skriv til dømes «Ifølgje varselet kan fjellvegen stengje».
+3. **Oppgi kven som har sagt noko om ein grunn eller eit føremål.** Ta det berre med når kjelda seier noko om det. Skriv til dømes «Reiarlaget sa at det endra ruta for å spare drivstoff.»
+4. **Sjekk kva kjelda stadfestar.** Formuleringar som «etter seiande» og «det blir sagt at» gir lesaren ein påstand utan ei kjelde å sjekke. «Skal ha» kan ha same verknad. Oppgi ei kjelde som stadfestar påstanden, vis kven som står bak han, eller lat han liggje. Ta med uvisse og vilkår som kjelda sjølv oppgir. Skriv til dømes «Ifølgje varselet kan fjellvegen stengje.»
 5. **Hald på presiseringane frå kjelda.** Ord som «om lag», «minst», «opptil», «nokre» og «dei fleste» avgrensar påstanden. Ta med stad, tidsrom og vilkår. Sjekk kva «ikkje» gjeld. «Ikkje alle» seier at minst éin fell utanfor. Det er framleis mogleg at fleire er med.
 
 ## Ord
@@ -29,10 +29,10 @@ Fakta, tal, datoar og kjelder i døma er oppdikta. Statsnamnet i regel 12 er ekt
 ## Setningar
 
 13. **Skriv eitt faktum i kvar setning.** Bruk høgst 25 ord i ei setning. Du kan bruke fleire ord når ei deling endrar meininga.
-14. **Skriv aktivt og sei kven som handla.** Skriv «Nemnda valde ei ny rute». Bruk passiv når kjelda ikkje seier kven som handla. Då kan du skrive «Ei ny rute vart vald».
-15. **Bruk preteritum og presens.** Bruk til vanleg preteritum om noko som hende på eit avslutta tidspunkt. Skriv til dømes «Fiskarlaget sende brevet i går». Bruk presens om det som gjeld no. Skriv til dømes «Laget tek imot svar». Bruk presens perfektum når kjelda legg vekt på resultatet no eller tida fram til no. [Grammatikk frå Nynorsksenteret](https://nynorsksenteret.no/uploads/documents/Heile_grammatikken_1.pdf#page=97)
+14. **Skriv aktivt og sei kven som handla.** Skriv «Nemnda valde ei ny rute.» Bruk passiv når kjelda ikkje seier kven som handla. Då kan du skrive «Ei ny rute vart vald.»
+15. **Bruk preteritum og presens.** Bruk til vanleg preteritum om noko som hende på eit avslutta tidspunkt. Skriv til dømes «Fiskarlaget sende brevet i går.» Bruk presens om det som gjeld no. Skriv til dømes «Laget tek imot svar.» Bruk presens perfektum når kjelda legg vekt på resultatet no eller tida fram til no. [Grammatikk frå Nynorsksenteret](https://nynorsksenteret.no/uploads/documents/Heile_grammatikken_1.pdf#page=97)
 16. **Del setningar med punktum eller eit bindeord.** Unngå semikolon og tankestrek som skiljeteikn. Skriv «til dømes», «det vil seie» og «og så bortetter» fullt ut. Unngå forkortingane `t.d.`, `dvs.` og `osb.`.
-17. **Skriv «du» til éin lesar.** Skriv «Du kan sende svaret i dag» eller «Send svaret i dag». Til fleire brukar du «de» som subjekt, «dykk» som objekt og «dykkar» om det dei eig. Unngå høflegheitsformene «De», «Dykk» og «Dykkar» i eigen tekst. [Språkrådet om direkte tiltale på nynorsk](https://sprakradet.no/spraksporsmal-og-svar/de-og-dykk-pa-nynorsk/)
+17. **Skriv «du» til éin lesar.** Skriv «Du kan sende svaret i dag» eller «Send svaret i dag.» Til fleire brukar du «de» som subjekt, «dykk» som objekt og «dykkar» om det dei eig. Unngå høflegheitsformene «De», «Dykk» og «Dykkar» i eigen tekst. [Språkrådet om direkte tiltale på nynorsk](https://sprakradet.no/spraksporsmal-og-svar/de-og-dykk-pa-nynorsk/)
 18. **Skriv heile datoar i ISO-format.** Bruk ÅÅÅÅ-MM-DD når lesaren treng ein bestemt dato, som 2025-09-17.
 
 ## Særreglar for nynorsk

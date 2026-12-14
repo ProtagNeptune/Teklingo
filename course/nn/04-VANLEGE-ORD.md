@@ -24,7 +24,7 @@ Les setninga høgt. Sjekk om du kan bruke eit ord du ville ha brukt i ein samtal
 1. Skulen vil gjennomføre ei kartlegging av skadane med sikte på å finne lekkasjane. (Meldinga frå skulen seier det same.) <!-- teklingo-lint ignore -->
 2. «På vent» står i oversikta. «Stilt i kø» står i meldinga. (Begge viser til den same statusen.) <!-- teklingo-lint ignore -->
 3. Driftslaget brukte dramatisk mindre vatn. (Ifølgje målerapporten gjekk forbruket ned frå 25 000 til 21 000 liter.) <!-- teklingo-lint ignore -->
-4. Forklar fagordet for ein ny lesar. «Ifølgje rapporten dekkjer området 8 km²». <!-- teklingo-lint ignore -->
+4. Forklar fagordet for ein ny lesar. «Ifølgje rapporten dekkjer området 8 km².» <!-- teklingo-lint ignore -->
 
 ## Svar
 

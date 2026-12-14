@@ -62,7 +62,7 @@ MESSAGES = (
 RANGE_MESSAGE = "Schreift den Zäitraum aus, zum Beispill „vun 2020 bis 2024“."
 ITALIC_NOTE = " (Wann dat en Titel ass, behalt d’Originalform.)"
 SENTENCE_MESSAGE = "De Saz huet {count} Wierder. Deelt en op, ausser d’Genauegkeet verlaangt en esou."  # rule 13
-SUMMARY_MESSAGE = "Feeler: {errors}. Warnungen: {warnings}. Eng Zuel ass keen Uerteel."
+SUMMARY_MESSAGE = "Feeler: {errors}. Warnungen: {warnings}. Eng Zuel ass keen Urteel."
 
 TYPOGRAPHY = {
     "quotes": "„“",
@@ -76,7 +76,7 @@ TYPOGRAPHY = {
     "percent_message": "Setzt e Sputt ouni Zeilenëmbroch virum Prozentzeechen (1,9 %).",
     "spelling": [
         (r"\w+['´]\w+|['´][nt]", "Benotzt den typografeschen Apostroph (’), ewéi an „d’Ufro“."),
-        (r"[dsz]’[ \t]+\w+", "Schreift d’Wuert direkt nom Apostroph (d’Ufro, z’änneren)."),
+        (r"[dsz]’[ \t]+\w+", "Schreift d’Wuert direkt nom Apostroph (d’Ufro, z’iessen)."),
     ],
     "reference": r"abschnitt(?:er)?|artikel|kapitel|paragraf(?:en)?|punkt(?:en)?|reegel(?:en)?"
                  r"|lektioun(?:en)?|versioun(?:en)?|tabell(?:en)?|säit(?:en)?|annex(?:en)?"
@@ -116,7 +116,7 @@ SELF_TESTS = {
         "De Budget war 4500 Euro. An der Tabell 3.2 steet de Bilan vum Joer 2024.",
         "Am Kapitel 2.4 steet d’Reegel. D’Versioun 1.8 beschreift den Dossier 12001.",
         "De Sall mécht um 8.30 Auer op. Den Text steet ënner der Foto.",
-        "D’Äntwert steet op der éischter Säit. Et gëtt Zäit, d’Entrée vum Musée z’änneren.",
+        "D’Äntwert steet op der éischter Säit. Et gëtt Zäit, d’Entrée vum Musée ze änneren.",
         "Éischt Fro. Wou steet d’Lëscht? Hutt Dir ’t gemierkt? En Job fänkt mat engem anere Laut un.",
         "Si hunn d’Bezeechnung „A Beaarbechtung“ benotzt. Si hunn en neien Dossier opgemaach.",
         "Am Bericht steet „Anscheinend huet dech dat gestéiert; et war e Skandal, asw.“",

@@ -13,7 +13,7 @@ Svake partisipp får òg bøying framfor eit substantiv. Skriv «stengde grinder
 | Det du sjekkar | Døme |
 |---|---|
 | E-infinitiv i denne utgåva | å skrive og å lese |
-| Hermeteikn tett på teksten og enkle teikn i sitat | «Møteboka viser statusen ‘Skrive’». |
+| Hermeteikn tett på teksten og enkle teikn i sitat | «Møteboka viser statusen ‘Skrive’.» |
 | Komma i desimaltal og mellomrom før ei eining | 3,6 km |
 | Fast mellomrom før % | 8,4 % |
 | Gruppering i mengder med fem siffer eller fleire | 18 200 liter |

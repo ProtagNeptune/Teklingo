@@ -19,7 +19,7 @@
 
 - [course/](course/) siste leat oahppooasit.
 - [rules/](rules/) siste leat njuolggadusat.
-- [tools/](tools/) siste leat teavsttaid ja áššelisttuid dárkkistanreaiddut.
+- [tools/](tools/) siste leat teavsttaid ja duohtaáššiid listtuid dárkkistanreaiddut.
 - [SOURCES.md](SOURCES.md) čájeha gálduid ja lohkanteavsttaid.
 - [THIRD-PARTY.md](THIRD-PARTY.md) muitala gos eará prošeavttaid fiillat bohtet.
 
@@ -27,4 +27,4 @@
 
 Teklingo lea olámuttus [MIT-liseanssa](LICENSE) mielde. [third_party/](third_party/) siste leat eará prošeavttaid fiillat ja daid liseanssat.
 
-Teklingo liŋke almmustahttiid iežaset rabas neahttaveršuvnnaide. Eará girjjiid maid čálli vuoigatvuohta suodjala sáhtát oastit dahje luoikkahit. [SOURCES.md](SOURCES.md) namuha daid girjjiid.
+Teklingo liŋke almmustahttiid iežaset rabas neahttaveršuvnnaide. Eará girjjiid maid dahkkivuoigatvuohta suodjala sáhtát oastit dahje luoikkahit. [SOURCES.md](SOURCES.md) namuha daid girjjiid.

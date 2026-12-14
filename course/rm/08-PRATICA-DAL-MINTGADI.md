@@ -21,7 +21,7 @@ Tut las reglas.
 - [ ] Jau inditgesch tgi che ha fatg tge, cura e quant, sche la funtauna dat questas infurmaziuns.
 - [ ] Jau attribuesch las cifras e las pretensiuns che dovran ina funtauna.
 - [ ] Jau inditgesch tgi che ha dà in motiv u exprimì in’intenziun.
-- [ ] Jau lasch davent las vuschs senza funtauna. Jau mantegn ils dubis, las cundiziuns e las autras precisiuns da la funtauna.
+- [ ] Jau lasch davent las tunas senza funtauna. Jau mantegn ils dubis, las cundiziuns e las autras precisiuns da la funtauna.
 - [ ] Jau dovr pleds neutrals e pleds dal mintgadi. Jau decler ils terms tecnics l’emprima giada.
 - [ ] Jau dovr in pled per mintga chaussa e mantegn las denominaziuns tschernidas.
 - [ ] Jau dovr ils nums usitads en rumantsch. Jau mantegn ils nums originals da persunas.

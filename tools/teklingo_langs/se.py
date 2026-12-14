@@ -44,7 +44,7 @@ MESSAGES = (
 RANGE_MESSAGE = "čále áigodaga ollásit, ovdamearkka dihte ”2020 rájes 2024 rádjai”"
 ITALIC_NOTE = " (finjučállagis. Badjelgeahča dieđu jus sátni lea bajilčállagis.)"
 SENTENCE_MESSAGE = "{count} sáni: juoge cealkaga, jus dárkilvuohta ii gáibit eará"  # rule 13
-SUMMARY_MESSAGE = "Meattáhusat: {errors}. Várrehusat: {warnings}. Lohku ii leat duopmu."
+SUMMARY_MESSAGE = "Meattáhusat: {errors}. Váruhusat: {warnings}. Lohku ii leat duopmu."
 
 # Riektačállinrávvagat, sections 1.8, 2.6–2.7 and 3.4.
 TYPOGRAPHY = {
