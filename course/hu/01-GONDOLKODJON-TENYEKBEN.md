@@ -22,7 +22,7 @@ A példák számai és forrásai kitaláltak.
 |---|---|
 | A program nagy siker volt. | A minisztérium szerint 2025-ben 12 000 ember talált munkát a program révén. |
 | A munkanélküliség nagyon magas. | A statisztikai hivatal szerint a munkanélküliség 9,4 százalék volt 2025-ben. |
-| A polgármester a választók kedvében akart járni. | A polgármester 2024-ben 2 százalékkal csökkentette a helyi adót. |
+| A polgármester a választók kedvében akart járni. | Az önkormányzat közleménye szerint a polgármester 2024-ben 2 százalékkal csökkentette a helyi adót. |
 
 A harmadik példa elhagy egy indítékot (3. szabály). A forrás azt mondta, mit tett a polgármester. Azt nem mondta, miért.
 
@@ -32,7 +32,7 @@ Ha ezen a héten elolvas egy hírt, válasszon ki belőle egy mondatot, és tegy
 
 ## Feladatok
 
-Írja át minden mondatot ténnyé. Ha kell, találjon ki egy hihető számot és forrást, és jelölje, hogy kitalálta.
+Írja át a kitalált mondatokat úgy, hogy tényeket közöljenek. A második mondatot 2026-ban írták. Ha számot vagy forrást talál ki, ezt jelölje az átírásban is.
 
 1. Az új kórház hihetetlenül későn készült el. <!-- teklingo-lint ignore -->
 2. A kivitel tavaly összeomlott. <!-- teklingo-lint ignore -->
@@ -41,7 +41,7 @@ Ha ezen a héten elolvas egy hírt, válasszon ki belőle egy mondatot, és tegy
 
 ## Megoldások
 
-1. Az új kórház 2025-06-01-jén készült el. A tervezett dátum 2022-01-01 volt. (Mindkét dátum kitalált. A kórház 3 év és 5 hónappal a tervezett dátum után készült el.)
+1. Az építési jelentés szerint az új kórház 2025-06-01-jén készült el. A jelentésben szereplő tervezett dátum 2022-01-01 volt. A kórház 3 évvel és 5 hónappal később készült el. (A jelentés és a dátumok kitaláltak.)
 2. A vámhivatal szerint a kivitel 18 százalékkal csökkent 2025-ben (kitalált forrás és szám).
-3. A cég 2025-ben 400 munkahelyet szüntetett meg (kitalált szám). Hagyja el ezt a részt: „hogy a részvényesei elégedettek legyenek”. Ezt az indítékot egyetlen forrás sem közli. Ha a cég okot adott, tulajdonítsa neki: „A cég azt közölte, hogy a leépítés csökkenti a költségeit.”
-4. Az elnök 2025-ben 2 milliárd eurót fektetett az iskolákba (kitalált szám és év). A „hatalmas” szó ítélet. A számból az olvasó maga ítél.
+3. A cég saját adatai szerint 2025-ben 400 dolgozót bocsátott el (kitalált forrás, év és szám). Az indítékot hagyja el, ha a forrás nem közli.
+4. A kiadási jelentés szerint az elnök 2025-ben 2 milliárd eurót fektetett az iskolákba (kitalált forrás, év és összeg). A „hatalmas” szó ítélet. A számból az olvasó maga ítél.

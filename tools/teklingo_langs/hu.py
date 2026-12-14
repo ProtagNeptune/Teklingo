@@ -59,8 +59,9 @@ WORDS = [
           r"|(?:érdemes|fontos) megjegyezni|esetén|hiányában|jelentős\w*"
           r"|javaslatot (?:tesz|tett|tesznek|tettek|tegyen)|hatást gyakorol\w*|ellenőrzést folytat\w*",
      "használjon köznapi szót vagy igét"),
-    # Rule 14: hidden actor. "-ásra kerül" and the old passive "-tatik".
-    ("14", r"\w+(?:ásra|ésre)\s+kerül\w*|kerül\w*\s+\w+(?:ásra|ésre)|\w+(?:tatik|tetik)"
+    # Match some old passive forms by word to avoid flagging active verbs
+    # such as "ültetik".
+    ("14", r"\w+(?:ásra|ésre)\s+kerül\w*|kerül\w*\s+\w+(?:ásra|ésre)|kihirdettetik|közhírré tétetik"
            r"|által(?:a|uk)?",
      "nevezze meg, ki cselekedett, cselekvő igével. Ha nem tudni, írjon általános alanyt: „elfogadták”"),
     # Rule 17: the reader is addressed with "Ön", not with "te", and not in
@@ -100,19 +101,19 @@ TYPOGRAPHY = {
     "quote_space_message": "az idézőjel belső oldalán ne legyen szóköz",
     "decimal_message": "tizedesvesszőt használjon: 1,9",
     # A section number ends with a full stop: a 4.3. pont is not a decimal.
-    "not_decimal_after": r"\.\s+(?:pont\w*|alpont\w*|fejezet\w*|szakasz\w*|bekezdés\w*|táblázat\w*|ábr\w*|melléklet\w*|lecké\w*|szabály\w*)",
+    "not_decimal_after": r"\.\s+(?:pont\w*|alpont\w*|fejezet\w*|szakasz\w*|bekezdés\w*|táblázat\w*|ábr\w*|melléklet\w*|leck[ée]\w*|szabály\w*)",
     "group_message": "az öt- vagy többjegyű számot tagolja hármas csoportokra nem törő szóközzel (40 000)."
                      " Ha ez tizedes tört, használjon vesszőt",
     "group_min_digits": 5,
-    "four_digits_message": "a négyjegyű számot ne tagolja: 5000",
+    "four_digits_message": "a négyjegyű számot folyó szövegben ne tagolja: 5000",
     "percent_message": "a százalékjel szóköz nélkül áll a szám után (48%, 10%-os), az Akadémia szabályzata szerint",
     "percent_attached": True,
     "spelling": [
-        (r"\w+'\w+", "hiányjelnek a nyomdai aposztrófot (’) használja"),
+        (r"'\d{2}", "hiányjelnek a nyomdai aposztrófot (’) használja: ’56"),
         (r"\w*[õûÕÛ]\w*", "magyar szóban ő és ű áll (nem õ és û), hacsak nem idegen név"),
     ],
     "reference": r"szakasz\w*|fejezet\w*|pont|pontja|pontban|cikk\w*|bekezdés\w*|lecke|leckében"
-                 r"|szabály\w*|táblázat\w*|ábra|ábrán|melléklet\w*|verzió\w*|változat\w*|§",
+                 r"|szabály\w*|táblázat\w*|ábra|ábrán|melléklet\w*|verzió\w*|változat\w*|azonosító\w*|ügyiratszám\w*|§",
     "quantity": r"Ft|forint\w*|euró\w*|dollár\w*|millió\w*|milliárd\w*|ezer\w*|százalék\w*"
                 r"|kilométer\w*|méter\w*|kilogramm\w*|tonn\w*|liter\w*|hektár\w*",
 }
@@ -123,14 +124,14 @@ QUOTE_PAIRS = {"„": "”“"}
 
 # Suffixes that follow a number, an acronym or a sign after a hyphen (AkH. 275, 298).
 SUFFIXES = (r"ban|ben|ba|be|ból|ből|ra|re|ról|ről|tól|től|hoz|hez|höz|nál|nél|ig|nak|nek"
-            r"|val|vel|tal|tel|zal|zel|mal|mel|ként|szor|szer|ször|kor|as|es|os|ös|ás|és"
+            r"|val|vel|tal|tel|zal|zel|mal|mel|kal|kel|ként|szor|szer|ször|kor|as|es|os|ös|ás|és"
             r"|án|én|ján|jén|ik|adik|edik|odik|ödik|at|et|ot|öt|on|en|ön")
 NUMBER_SUFFIX = re.compile(r"(?<![\w.,/-])\d+(?:" + SUFFIXES + r")(?!\w)")
-SIGN_SUFFIX = re.compile(r"(?<=\d)[%§°](?=[a-záéíóöőúüű])")
+SIGN_SUFFIX = re.compile(r"(?:(?<=\d)[%°]|§)(?=(?:" + SUFFIXES + r")(?!\w))")
 ACRONYM_SUFFIX = re.compile(r"(?<![\w-])[A-ZÁÉÍÓÖŐÚÜŰ]{2,}(?:" + SUFFIXES + r"|szal|szel|t|s)(?!\w)")
 # "a" or "az" before a figure: the article follows how the figure is read.
 ARTICLE = re.compile(r"(?<![\w-])(a|az)\s+(\d{1,3}(?:[   ]\d{3})+(?!\d)|\d+)(?![\d/])", re.I)
-SPACE_PERCENT = re.compile(r"\d([    ]+)%")
+SPACE_PERCENT = re.compile(r"\d[ \u00a0\u202f\u2009\t]+%(?=-)")
 UNIT_NO_SPACE = re.compile(r"(?<![\w.,])\d+(?:,\d+)?(?:km|kg|cm|mm|Ft|ha|°C)(?!\w)")
 
 
@@ -168,8 +169,7 @@ def extra_checks(line, prose, add):
     # Rule 20: the AkH writes the per cent sign with no space. With percent_attached,
     # the shared linter warns on a space before % when no suffix follows (5 %).
     for m in SPACE_PERCENT.finditer(prose):
-        if prose[m.end():m.end() + 1] == "-":
-            add("warning", "20", TYPOGRAPHY["percent_message"], prose, m)
+        add("warning", "20", TYPOGRAPHY["percent_message"], prose, m)
     # Rule 20: a space between a figure and a unit (5 km, EU style guide 10.3).
     for m in UNIT_NO_SPACE.finditer(prose):
         add("warning", "20", "tegyen szóközt a szám és a mértékegység közé: 5 km, 23 °C", prose, m)
@@ -179,6 +179,7 @@ NB = " "
 SELF_TESTS = {
     "good": [
         "A 4.3. pont szerint az arány 48% volt. A 2.1. fejezet a 12%-os emelést írja le.",
+        "A 4.3. lecke a tényekről szól. A 4.3. leckében példák vannak.",
         # Rules 14, 15, 17 and 18: active voice, past tense with a preverb, "Ön", ISO date with a suffix.
         "A közgyűlés 2024-03-12-én elfogadta a rendeletet. A rendelet 32 százalékos célt tűz ki. Ingyenes fiókra van szüksége.",
         "Ha Önnek kérdése van, hívjon minket. Elfogadták a tervet. A tervet a tanács fogadta el.",
@@ -199,6 +200,8 @@ SELF_TESTS = {
         "A NATO-ban és az ENSZ-szel tárgyalt. Az ár 10%-os emelés után 5%-kal csökkent. A 2026/2027. tanév szeptemberben kezdődik.",
         # Hungarian letters, the typographic apostrophe, day suffixes.
         "Ősszel a tűzoltók 1-jén és 2-án gyakorlatot tartottak. Az ’56-os emlékmű a téren áll. Ütő és fűrész.",
+        "A könyv Daniel O'Brien nevét említi. Az ügy azonosítója 123456.",
+        "A kertészek holnap ültetik el a fákat.",
         # "végre" as a verbal prefix, "csak" without a figure, "állít" without "hogy".
         "A hivatal 2024-ben hajtotta végre a tervet. A tanács végrehajtja a döntést. Ezt csak Ön teheti meg.",
         "A város emlékművet állított fel. A katasztrófavédelem gyakorlatot tartott. Tetszik a terv.",
@@ -243,6 +246,8 @@ SELF_TESTS = {
         ("A tanács 2024ben ülésezett.", [("warning", "19")]),
         ("A NATOban vita volt.", [("warning", "19")]),
         ("A kamat 10%os.", [("warning", "19")]),
+        ("A szöget 3°kal növelték.", [("warning", "19")]),
+        ("A feltétel a 6. §ban áll.", [("warning", "19")]),
         ("Ez a 1990-es évek terve.", [("warning", "19")]),
         ("Az 2024-es terv kész.", [("warning", "19")]),
         ("Az 100 forintos érme régi.", [("warning", "19")]),
@@ -259,7 +264,7 @@ SELF_TESTS = {
         ("A városnak 40.000 lakosa van.", [("warning", "20")]),
         ("A városban 40 000 fa van.", [("warning", "20")]),
         ("A városban 5" + NB + "000 fa van.", [("warning", "20")]),
-        ("A jelentés O'Brient idézi.", [("warning", "20")]),
+        ("A téren áll az '56-os emlékmű.", [("warning", "20")]),
         ("A tanács elnöke Kõvári Gábor.", [("warning", "20")]),
         # In italics (often a title), an error becomes a warning.
         ("A miniszter *végre; állítólag* elfogadta a tervet.", [("warning", "16"), ("warning", "7"), ("warning", "4")]),

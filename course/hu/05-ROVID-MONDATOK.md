@@ -32,9 +32,9 @@ Minden alkalommal számolja meg a három leghosszabb mondata szavait. Két hét 
 Vágja rövid mondatokra a szövegeket. A szövegek kitaláltak.
 
 1. Az ellenőrző hivatal által hétfőn közzétett jelentés, amely 120 projektet vizsgált, megállapította, hogy közülük 40 késett; azt is közölte, hogy 15 többe került a tervezettnél. <!-- teklingo-lint ignore -->
-2. A miniszter egy sajtótájékoztatón jelentette be a tervet – amelyet több szakszervezet is kért –, pl. 50 000 képzési hellyel stb. <!-- teklingo-lint ignore -->
+2. A miniszter egy sajtótájékoztatón jelentette be a tervet – amelyet több szakszervezet is kért –, és célként említett pl. 50 000 képzési helyet. <!-- teklingo-lint ignore -->
 
 ## Megoldások
 
 1. Az ellenőrző hivatal hétfőn jelentést tett közzé. A jelentés 120 projektet vizsgált. A jelentés szerint 40 projekt késett. A jelentés azt is közölte, hogy 15 projekt többe került a tervezettnél.
-2. A miniszter egy sajtótájékoztatón jelentette be a tervet. Több szakszervezet is kérte a tervet. A terv egyik célja 50 000 képzési hely. (A „pl.” és a „stb.” elrejtette a többi célt. Ha a forrás felsorolja őket, adja meg mindet.)
+2. A miniszter egy sajtótájékoztatón jelentette be a tervet. Több szakszervezet is kérte a tervet. A miniszter 50 000 képzési helyet említett a célok között.

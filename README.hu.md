@@ -2,16 +2,16 @@
 
 # Teklingo. Tanuljon meg világosan és tényekre építve gondolkodni
 
-A *Teklingo* tanfolyam embereknek. A *Teknika* a tanfolyam készsége (skill) AI-ügynököknek. Mindkettő ugyanazt a 20 szabályt használja a világos, tényszerű gondolkodáshoz és íráshoz. A cél az, hogy minden szöveg első olvasásra érthető legyen.
+A *Teklingo* egy tanfolyam. A *Teknika* egy készség (skill) AI-ügynököknek. Mindkettő ugyanazt a 20 szabályt használja a világos, tényszerű gondolkodáshoz és íráshoz. A cél az, hogy minden szöveg első olvasásra érthető legyen.
 
 - **Közérthető magyar** (a magyar nyelv, ahogy Magyarországon írják). A Közérthető magyar a közérthető fogalmazás gyakorlatára épül, főként a budapesti Főpolgármesteri Hivatal kézikönyvére (2025). A helyesírása a Magyar Tudományos Akadémia szabályzatát (AkH. 12. kiadás) követi.
-- **Simple English** és a többi kiadás ugyanazokat a szabályokat használja, ugyanazokkal a számokkal. A [nyelvek táblázata](README.md#languages) mindet felsorolja.
+- A [nyelvek táblázata](README.md#languages) felsorolja a többi kiadást.
 
 Egy kiadáson belül a szabályok, a leckék és az ellenőrző program ugyanazokat a szó-, helyesírási és írásjelszabályokat követik. Olvasson a [forrásokról](SOURCES.md) és a [más projektekből átvett fájlokról](THIRD-PARTY.md).
 
 ## Itt kezdje
 
-- **Embereknek.** Kezdje el a [Közérthető magyar tanfolyamot](course/hu/). Naponta egy leckét végezzen el. Az első hét leckében feladatok és megoldások vannak. A 8. lecke napi gyakorlást és ellenőrző listát ad.
+- **Embereknek.** Kezdje el a [Közérthető magyar tanfolyamot](course/hu/). Naponta egy leckét végezzen el. Az első hét leckében feladatok és megoldások vannak. A 8. lecke napi gyakorlást és ellenőrzőlistát ad.
 - **Szabályok.** Olvassa el [a Közérthető magyar 20 szabályát](rules/KOZERTHETO-MAGYAR.md). A 19. és a 20. szabály a magyar nyelvre vonatkozik.
 - **Angolul.** Ugyanez a tanfolyam angolul a [course/en/](course/en/) mappában van.
 - **AI-ügynököknek.** Töltse be a Teknika készséget: [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ez leírja, hogyan ír, ellenőriz és tanít az ügynök az egyes stílusokban. A Teknikának szüksége van a tároló helyi másolatára, mert beolvassa a szabályokat és a tanfolyamot.
