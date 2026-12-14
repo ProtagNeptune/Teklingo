@@ -20,16 +20,18 @@ Pročitajte rečenicu naglas. Zamislite da je objašnjavate osobi koja prvi put 
 
 ## Zadaci
 
+Prepišite tekstove prema pravilima 8 do 12.
+
 1. Služba će izvršiti provjeru prijava u utorak. <!-- teklingo-lint ignore -->
 2. Prema zapisniku, cilj je smanjiti čekanje na deset dana. U zapisniku stoji da je vijeće postavilo tu metu 2025. godine. <!-- teklingo-lint ignore -->
-3. Zahtjev je u obradi. U poruci istu oznaku napišite kao „na obradi“. <!-- teklingo-lint ignore -->
+3. Zahtjev je u obradi. U poruci kasnije piše: „Zahtjev je na obradi.“ <!-- teklingo-lint ignore -->
 4. Mjerna stanica je zabilježila 5 mm padavina. Objasnite šta znači mjera za čitaoca koji se s njom prvi put susreće.
-5. Naziv organizacije u bosanskom tekstu je United Nations. U drugom odlomku navedite je kao „Ujedinjene nacije“. <!-- teklingo-lint ignore -->
+5. Prema izvještaju koji je objavio United Nations, broj korisnika je porastao. Ujedinjene nacije objavile su izvještaj u maju. <!-- teklingo-lint ignore -->
 
 ## Odgovori
 
 1. Služba će provjeriti prijave u utorak.
 2. Prema zapisniku, cilj je smanjiti čekanje na deset dana. U zapisniku stoji da je vijeće taj cilj postavilo 2025. godine.
-3. Zahtjev je u obradi. Zadržite „u obradi“ i u poruci.
-4. Mjerna stanica je zabilježila 5 mm padavina. To znači da je na svaki kvadratni metar palo vode koliko stane u pet boca od jednog litra.
-5. Koristite naziv „Ujedinjene nacije“ u cijelom tekstu.
+3. Zahtjev je u obradi. U poruci zadržite istu oznaku: „Zahtjev je u obradi.“
+4. Mjerna stanica je zabilježila 5 mm padavina. To znači da je na svaki kvadratni metar palo pet litara vode.
+5. Prema izvještaju Ujedinjenih nacija, broj korisnika je porastao. Ujedinjene nacije objavile su izvještaj u maju.

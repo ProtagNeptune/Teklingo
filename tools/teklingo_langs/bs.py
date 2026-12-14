@@ -9,7 +9,7 @@ CODE = "bs"
 RULES_FILENAME = "JASAN-BOSANSKI"
 
 WORDS = [
-    ("4", r"navodno|priča se da|kako se priča|prema neslužbenim informacijama",
+    ("4", r"navodno|navodn(?:i|a|e|og|oga|om|ome|oj|im|ima|ih|u)|priča se da|kako se priča|prema neslužbenim informacijama",
      "provjerite ima li tvrdnja izvor ili je izostavite"),
     ("6", r"prizna(?:o|la|li|le|je|ju)|pohvali(?:o|la|li|le) se|se pohvali(?:o|la|li|le)",
      "provjerite dodaje li glagol ocjenu. Prenesite ono što je osoba rekla"),
@@ -53,6 +53,7 @@ TYPOGRAPHY = {
     "group_separator": ".",
     "percent_message": "pišite znak % odmah iza broja (2,4%)",
     "percent_attached": True,
+    "not_decimal_after": r"sat(?:i|a)?|h|časova?",
     "spelling": [(r"kur'(?:an(?:a|u|om)?|ansk\w*)",
                   "u ovom izdanju koristite apostrof ’ u riječi Kur’an i njenim oblicima")],
     "reference": REFERENCES,
@@ -66,7 +67,7 @@ QUOTE_PAIRS = {"„": "“”", "“": "”", "«": "»", "»": "«"}
 SPACE_GROUP = re.compile(r"(?<![\w.,/-])[-−]?(?:\d{2,3}(?:[ \u00a0\u2009\u202f]\d{3})+"
                          r"|\d(?:[ \u00a0\u2009\u202f]\d{3}){2,})(?!\w|[./-]\d)")
 REFERENCE_BEFORE = re.compile(r"(?<!\w)(?:" + REFERENCES + r")\s+$", re.I)
-ATTACHED_UNIT = re.compile(r"(?<![\w.,/-])\d+(?:[.,]\d+)*(?:cm|mm|mg|kg|Hz|kWh|m²|m³)(?!\w)")
+ATTACHED_UNIT = re.compile(r"(?<![\w.,/-])\d+(?:[.,]\d+)*(?:km|cm|mm|ml|mg|kg|Hz|kW|kWh|MW|m²|m³)(?!\w)")
 FORMAL_ADDRESS = re.compile(r"(?<=[a-zčćđšž0-9,] )(?:Vi|Vas|Vam|Vaš(?:a|e|eg|em|im|ih|oj|u)?)(?![\w’-])")
 
 
@@ -90,11 +91,14 @@ SELF_TESTS = {
         "Služba radi od 2024. godine. Pogledajte tabelu 2026.",
         "U čitaonici su izdanja Kur’ana i časopisa. Građa uključuje i članke o džematu.",
         "Vi možete poslati i sken. Služba će vam odgovoriti.",
+        "Voz polazi u 14.30 sati. Ured radi od 8.00 h.",
+        "Ovo izdanje koristi navodnike „…“ i navodnik u paru.",
         "Ured je rekao „navodno“. U zapisniku stoji „Priznala je grešku; bila je to katastrofa.“",
         "U izvještaju piše „Navodno su\npriznali grešku.“ Služba je objavila izvještaj.",
     ],
     "bad": [
         ("Radovi navodno kasne.", [("warning", "4")]),
+        ("Navodni prekršaj nije dokazan.", [("warning", "4")]),
         ("Uprava je priznala grešku.", [("warning", "6")]),
         ("Rezultat je katastrofa.", [("warning", "7")]),
         ("Služba će izvršiti provjeru računa.", [("warning", "8")]),
@@ -119,6 +123,8 @@ SELF_TESTS = {
         ("Grupa je sakupila 25000 potpisa.", [("warning", "20")]),
         ("Grupa je sakupila 25 000 potpisa.", [("warning", "20")]),
         ("U pakovanju ima 2,4kg šećera.", [("warning", "20")]),
+        ("Put je dug 12km.", [("warning", "20")]),
+        ("Voz polazi u 14.30.", [("warning", "20")]),
         ("U čitaonici je izdanje Kur'ana.", [("warning", "20")]),
     ],
 }

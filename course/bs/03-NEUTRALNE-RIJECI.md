@@ -30,4 +30,4 @@ Napišite neutralne rečenice. Sačuvajte izvor i podatke.
 
 1. Načelnica je rekla da popis sadrži dvije greške.
 2. Služba je objavila raspored 2025-07-04. Objavu je najavila za 2025-06-20.
-3. Preduzeće je saopćilo da je u 2025. godini proizvelo 18.000 stolica. U istom saopćenju je navelo da je to njegova najveća godišnja proizvodnja.
+3. Preduzeće je saopćilo da je u 2025. godini proizvelo 18.000 stolica. U istom saopćenju je tu proizvodnju nazvalo rekordnom.

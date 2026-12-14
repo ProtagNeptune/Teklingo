@@ -18,6 +18,8 @@ Prebrojite riječi u tri najduže rečenice svog teksta. Podijelite one u kojima
 
 ## Zadaci
 
+Podijelite rečenice. Zamijenite tačku sa zarezom, crtu i skraćenicu.
+
 1. Ured je u ponedjeljak objavio pregled 46 mostova, gdje je utvrdio da je na sedam potreban popravak; na dva od tih sedam već je ograničio saobraćaj. <!-- teklingo-lint ignore -->
 2. Plan službe navodi dva cilja — pregled 200 vozila i zamjenu dijelova na 40 vozila, npr. svjetala i brisača. <!-- teklingo-lint ignore -->
 

@@ -8,7 +8,7 @@ Pravila imaju iste brojeve kao u izdanju [Simple English](SIMPLE-ENGLISH.md) i u
 
 1. **Navedite činjenice i izvore.** Recite ko je šta uradio i kada. Navedite izvor brojki i tvrdnji koje treba potvrditi. Ako podatke daje samo preduzeće o kojem pišete, navedite da su podaci njegovi.
 2. **Dajte broj.** Navedite i cilj ako ga izvor daje. Napišite „Prema izvještaju, općina je popravila 18 ulica. Cilj je bio 20 ulica.“ Čitalac iz tih podataka može procijeniti rezultat.
-3. **Pripišite razlog ili namjeru izvoru.** Navedite razlog ili namjeru ako ih izvor navodi. Napišite „Direktorica je rekla da je smjena počela kasnije zbog kvara.“
+3. **Pripišite razlog ili namjeru izvoru.** Ako izvor ne navodi razlog ili namjeru, nemojte ih dodavati. Ako ih navodi, recite ko ih navodi. Napišite „Direktorica je rekla da je smjena počela kasnije zbog kvara.“
 4. **Pišite ono što možete provjeriti.** Izostavite tvrdnje koje počivaju na glasinama. Formule poput „navodno“ i „priča se da“ ne daju izvor. Pripišite tvrdnju izvoru koji je iznosi. Zadržite mogućnost ako je izvor navodi. Napišite „Prema procjeni službe, popravka može trajati duže.“
 5. **Sačuvajte granice tvrdnje.** Zadržite riječi poput „oko“, „najmanje“, „najviše“ i „do“. Sačuvajte mjesto, vrijeme i uslove koje izvor navodi. Ako izvor kaže „većina“, zadržite „većina“. Provjerite šta tačno rečenica negira. „Uprava nije ispunila sve ciljeve“ znači da je barem jedan cilj ostao neispunjen.
 
