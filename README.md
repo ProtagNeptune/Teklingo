@@ -15,6 +15,8 @@ The language editions and legal guidance are open for review. If you read one of
 
 Legal specialists can also review the [legal add-on](skills/teknika-addon/SKILL.md). In the relevant issue, name the jurisdiction and link to an official source for your correction.
 
+See the [contribution guide](CONTRIBUTING.md) to add an edition, test a change or submit a pull request.
+
 ## Languages
 
 Teklingo puts **European** before each language name to reflect Europe’s linguistic heritage. Examples include **European English** and **European Greek**. Each edition follows a specific written tradition so that spelling, vocabulary and punctuation stay consistent across the course, rules and linter.
