@@ -27,6 +27,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 | French | Français Simple | European French, based on the GIFAS guide to *français rationalisé* | [rules](rules/FRANCAIS-SIMPLE.md) | [course](course/fr/) | [README](README.fr.md) |
 | Galician | Galego Claro | Standard Galician (RAG and ILG), based on the Xunta de Galicia’s guides to clear writing | [rules](rules/GALEGO-CLARO.md) | [course](course/gl/) | [README](README.gl.md) |
 | German | Einfaches Deutsch | German (Germany), based on *Einfache Sprache* | [rules](rules/EINFACHES-DEUTSCH.md) | [course](course/de/) | [README](README.de.md) |
+| Hungarian | Közérthető magyar | Hungarian (Hungary), based on the Budapest city handbook and the government’s guide to user-friendly writing | [rules](rules/KOZERTHETO-MAGYAR.md) | [course](course/hu/) | [README](README.hu.md) |
 | Italian | Italiano Chiaro | Italian (Italy), based on Italy’s 2002 directive on plain language in public administration | [rules](rules/ITALIANO-CHIARO.md) | [course](course/it/) | [README](README.it.md) |
 | Norwegian Bokmål | Klarspråk på bokmål | Bokmål (Norway), based on the Language Council of Norway’s writing advice | [rules](rules/KLARSPRAK-PA-BOKMAL.md) | [course](course/nb/) | [README](README.nb.md) |
 | Norwegian Nynorsk | Klarspråk på nynorsk | Nynorsk (Norway), based on the Language Council of Norway’s writing advice | [rules](rules/KLARSPRAK-PA-NYNORSK.md) | [course](course/nn/) | [README](README.nn.md) |
