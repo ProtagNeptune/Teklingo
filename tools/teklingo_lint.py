@@ -309,6 +309,7 @@ DECIMAL_POINT = re.compile(r"(?<![\w.,/-])[-−]?\d+\.\d+(?!\d|[.,/-]\d)")
 THOUSANDS_GROUP = re.compile(r"(?<![\w.,/-])[-−]?(?:\d{5,}|[1-9]\d{0,2}(?:\.\d{3})+)(?:,\d+)?(?!\w|[.,/-]\d)")
 SPACE_GROUP = re.compile(r"(?<![\w.,/-])[-−]?\d{1,3}(?:[ \u2009\u00a0\u202f]\d{3})+(?!\w|[./-]\d)")
 PERCENT_SPACE = re.compile(r"(?<=\d)[ \u2009\t]*%(?![\w-])")
+PERCENT_ATTACHED = re.compile(r"(?<=\d)[ \u00a0\u2009\u202f\t]+%(?![\w-])")
 ES_MARKS = re.compile(r"\([?!]\)|\[[?!]\]|[¿¡]+|[?!]+|\|")
 ES_CLOSING_CONTEXT = re.compile(r"[*_\])]*(?:\[\^\w+\])?(?:\s*$|\s*[|,;:]|\s+[¿¡A-ZÁÉÍÓÚÜÑ«“\"*\d])")
 ES_QUESTION_WORD = re.compile(r"\s*(?:qué|quién(?:es)?|cuándo|dónde|cómo|cuál(?:es)?|cuánt[oa]s?|por qué)\b", re.I)
@@ -427,14 +428,8 @@ def spanish_openings(prose, openings, add):
     return openings
 
 
-def check_typography(line, prose, lang, add):
-    style = TYPOGRAPHY[lang]
-    for m in TYPED_QUOTES.finditer(line):
-        quoted = m.group()
-        if quoted[0] + quoted[-1] != style["quotes"]:
-            add("warning", "20", style["quote_message"], line, m)
-        elif quoted[1:2].isspace() or quoted[-2:-1].isspace():
-            add("warning", "20", style["quote_space_message"], line, m)
+def check_comma_numbers(prose, style, add):
+    """Decimal comma and grouped thousands: 1,9 and 40 000."""
     for m in DECIMAL_POINT.finditer(prose):
         if style["reference"].search(prose[:m.start()]) or THOUSANDS_GROUP.fullmatch(m.group()):
             continue
@@ -464,7 +459,20 @@ def check_typography(line, prose, lang, add):
             year = style["year_before"].search(prose[:m.start()]) if style.get("year_before") else None
             if style["quantity"].match(prose, m.end()) and not year and not style["reference"].search(prose[:m.start()]):
                 add("warning", "20", style["group_message"], prose, m)
-    for m in PERCENT_SPACE.finditer(prose):
+
+
+def check_typography(line, prose, lang, add):
+    style = TYPOGRAPHY[lang]
+    for m in TYPED_QUOTES.finditer(line):
+        quoted = m.group()
+        if quoted[0] + quoted[-1] != style["quotes"]:
+            add("warning", "20", style["quote_message"], line, m)
+        elif quoted[1:2].isspace() or quoted[-2:-1].isspace():
+            add("warning", "20", style["quote_space_message"], line, m)
+    if not style.get("decimal_point"):  # Welsh 1.9 and 5,000: the module checks numbers in extra_checks
+        check_comma_numbers(prose, style, add)
+    # With "percent_attached", % follows the number directly (2,4%): only a space before it is flagged.
+    for m in (PERCENT_ATTACHED if style.get("percent_attached") else PERCENT_SPACE).finditer(prose):
         add("warning", "20", style["percent_message"], prose, m)
     for rx, message in style["spelling"]:
         for m in rx.finditer(prose):

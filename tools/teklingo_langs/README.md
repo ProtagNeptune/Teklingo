@@ -43,6 +43,9 @@ TYPOGRAPHY = {
     "four_digits_message": "...", # optional: when 4 digits must not be grouped
     "year_before": r"...",        # optional, with group_min_digits 4: words before a year
     "percent_message": "...",     # the space before %
+    "percent_attached": True,     # optional: % follows the number (2,4%); only a space before it is flagged
+    "decimal_point": True,        # optional: the language writes 1.9 and 5,000 (Welsh); the core decimal and
+                                  # thousands checks are off, so check numbers in extra_checks
     "spelling": [(r"...", "...")],  # optional: spellings to check, warnings
     "reference": r"...",          # words before a section number: avsnitt|kapitel|...
     "quantity": r"...",           # units and money words after a number: kronor|miljoner|...
