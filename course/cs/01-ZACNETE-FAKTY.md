@@ -19,7 +19,7 @@ V této lekci jsou fakta, čísla, data i zdroje vymyšlené.
 | Dojem | Fakt a zdroj |
 |---|---|
 | O nový kurz byl obrovský zájem. | Podle výroční zprávy se v roce 2025 do kurzu přihlásilo 320 lidí. | <!-- teklingo-lint ignore -->
-| Město má strašně drahé osvětlení. | Podle městského rozpočtu stálo pouliční osvětlení v roce 2025 1,8 milionu korun. | <!-- teklingo-lint ignore -->
+| Město má strašně drahé osvětlení. | Podle městského rozpočtu stálo pouliční osvětlení v roce 2025 celkem 1,8 milionu korun. | <!-- teklingo-lint ignore -->
 | Rada chtěla získat hlasy rodičů. | Podle zápisu rada schválila příspěvek na školní obědy 2025-02-11. | <!-- teklingo-lint ignore -->
 
 V posledním příkladu zápis uvádí rozhodnutí rady. Její záměr v zápisu chybí.
@@ -34,12 +34,12 @@ Přepište každou větu podle přiloženého zdroje.
 
 1. Oprava mostu skončila s ostudným zpožděním. Zpráva o opravě uvádí konec prací 2025-10-15 a původní termín 2025-08-15. <!-- teklingo-lint ignore -->
 2. Prodej vstupenek se propadl. Podle údajů samotného pořadatele prodal festival v roce 2024 celkem 900 vstupenek a v roce 2025 celkem 720. <!-- teklingo-lint ignore -->
-3. Správce zavřel hřiště, aby ušetřil za údržbu. V oznámení správce připsal uzavření prasklé trubce. Hřiště zavřel 2025-06-02. <!-- teklingo-lint ignore -->
+3. Správce zavřel hřiště, aby ušetřil za údržbu. V oznámení správce jako důvod uzavření uvedl prasklou trubku. Hřiště zavřel 2025-06-02. <!-- teklingo-lint ignore -->
 
 ## Odpovědi
 
 1. Podle zprávy o opravě práce skončily 2025-10-15. Zpráva uvádí, že původní termín byl 2025-08-15.
 2. Podle údajů samotného pořadatele festival prodal 900 vstupenek v roce 2024. V roce 2025 jich podle stejných údajů prodal 720.
-3. Správce v oznámení uvedl, že hřiště zavřel 2025-06-02. Uzavření připsal prasklé trubce.
+3. Správce zavřel hřiště 2025-06-02. V oznámení jako důvod uzavření uvedl prasklou trubku.
 
 [Přehled lekcí](README.md) · [Další lekce](02-DRZTE-SE-ZDROJE.md)

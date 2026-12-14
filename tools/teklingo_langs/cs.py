@@ -69,8 +69,10 @@ TYPOGRAPHY = {
         (r"[^\W\d_]+'[^\W\d_]+", "V sazbě použijte apostrof ’. Přesné znění jmen a citací zachovejte."),
     ],
     "reference": r"kapitol\w*|oddíl\w*|část\w*|bod\w*|polož\w*|tabul\w*|člán\w*|čl\.|odstav\w*|odst\."
-                 r"|§|verz\w*|kód\w*|číslo(?:\s+(?:dokladu|žádosti|zakázky|objednávky|spisu|jednací))?"
+                 r"|§|verz\w*|kód\w*|formulář\w*|příloh\w*|číslo(?:\s+(?:dokladu|žádosti|zakázky|objednávky|spisu|jednací))?"
                  r"|č\.|obráz\w*|obr\.|pravidl\w*|lekc\w*",
+    # A time of day such as 7.45 h is not a decimal. A bare "v 7.45" stays a warning.
+    "not_decimal_after": r"h|hod\.|hod|hodin",
     "quantity": r"Kč|eur[ao]?|korun\w*|dolar\w*|milion\w*|miliard\w*|procent\w*|"
                 r"(?:kilo)?metr(?:u|y|ů|em|ech)?|litr(?:u|y|ů|em|ech)?|kWh",
 }
@@ -107,6 +109,7 @@ SELF_TESTS = {
         "Pětikilometrový okruh je otevřený. Plán počítá se 7procentní slevou.",
         "V roce 2025 vyšla tabulka 1.2. Bod 4.3 odkazuje na oddíl 5.2 a kód 38200.",
         "Zapište číslo dokladu 45271 a číslo žádosti 11231.",
+        "Vyplňte formulář 3.1 a přílohu 2.4. Úřad otevírá v 7.45 h a zavírá v 16.30 hod.",
         "Od roku 2020 do roku 2024 obec vedla evidenci. V 7. ročníku se žáci učili měřit.",
         "Škola má 2 schválené plány a 5 schválených rozpočtů.",
         "Ředitel uvedl jméno D’Orvek. Údaje zůstaly v záhlaví. Potvrdil, žes dorazil.",

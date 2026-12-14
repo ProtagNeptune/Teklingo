@@ -2,7 +2,7 @@
 
 Srozumitelná čeština podává fakta běžnými slovy. Cílem je, aby lidé text pochopili při prvním čtení, i když téma neznají nebo čeština není jejich první jazyk. Každá věta podává jeden fakt, který lze ověřit ve zdroji.
 
-Pravidla mají stejná čísla jako v [Simple English](SIMPLE-ENGLISH.md) a v ostatních vydáních uvedených v [README.md](../README.md#languages). Pravidla 19 a 20 se řídí jednotlivými jazyky.
+Pravidla mají stejná čísla jako v [Simple English](SIMPLE-ENGLISH.md) a v ostatních vydáních uvedených v [README.md](../README.md#languages). Pravidla 19 a 20 se v každém jazyce liší.
 
 Toto vydání používá spisovnou češtinu pro širokou veřejnost. Vychází z [pravidel pro tvorbu obsahu na gov.cz](https://designsystem.gov.cz/pravidla/pravidla-pro-tvorbu-obsahu). Ministerstvo pro místní rozvoj [popisuje rozdíl mezi srozumitelným jazykem a snadným čtením](https://mmr.gov.cz/cs/microsites/socialni-zaclenovani/aktuality/snadne-cteni-pomaha-zpristupnit-informace-a-zapoji).
 
@@ -14,13 +14,13 @@ Fakta, čísla, data a zdroje v příkladech jsou vymyšlené. Názvy v pravidle
 
 1. **Uvádějte fakta a jejich zdroje.** Napište, kdo co udělal a kdy. U každého čísla a tvrzení, které není obecně známé, uveďte zdroj. Můžete napsat „Podle zprávy o stavbě…“ nebo „Starostka řekla, že…“. Pokud máte údaje jen od firmy, napište „podle údajů samotné firmy“.
 2. **Uvádějte čísla.** Pokud zdroj uvádí výsledek i cíl, napište oba údaje. „Podle zprávy dosáhly výdaje 1,9 milionu korun. Plán počítal se 2 miliony korun.“ Vynechte hodnocení jako „Výdaje zůstaly hluboko pod plánem“.
-3. **Důvody a záměry uvádějte se zdrojem.** Důvod nebo záměr uveďte, pokud ho zdroj uvádí. Napište, kdo ho popsal. „Starostka řekla, že práce zdržely dodávky materiálu.“
+3. **Důvody a záměry uvádějte se zdrojem.** Důvod nebo záměr uveďte, pokud ho zdroj uvádí. Napište, kdo ho popsal. „Starostka řekla, že se práce zdržely kvůli dodávkám materiálu.“
 4. **Pište, co lze ověřit.** Výrazy „prý“, „údajně“ a „říká se, že“ samy o sobě zdroj neuvádějí. Vyhněte se i podmiňovacímu způsobu, pokud jen naznačuje neověřenou zprávu. Přiřaďte tvrzení ke zdroji, který je uvádí, nebo je vynechte. Pokud zdroj uvádí možnost nebo podmínku, zachovejte ji. „Podle zprávy může stavba stát víc.“
 5. **Zachovejte upřesnění ze zdroje.** Ponechte výrazy jako „asi“, „nejméně“, „v roce 2023“ a „v obcích, kde platí vyhláška“. Zachovejte i rozsah záporu. „Rada nesplnila všechny cíle“ připouští, že některé splnila.
 
 ## Slova
 
-6. **Používejte neutrální slovesa.** Pište „řekl“, „uvedl“ nebo „potvrdil“, pokud to význam dovoluje. Zvažte, zda slova „tvrdil“, „přiznal“ nebo „chlubil se“ nepřidávají soud o tom, kdo mluví. Pište „nedosáhl cíle“ místo „selhal“ a „změnil postoj“ místo „otočil o 180 stupňů“.
+6. **Používejte neutrální slovesa.** Pište „řekl“, „uvedl“ nebo „sdělil“, pokud to význam dovoluje. Zvažte, zda slova „tvrdil“, „přiznal“ nebo „chlubil se“ nepřidávají soud o tom, kdo mluví. Pište „nedosáhl cíle“ místo „selhal“ a „změnil postoj“ místo „otočil o 180 stupňů“.
 7. **Vynechte slova, která hodnotí.** Výrazy jako „lež“, „zrada“, „skandál“, „katastrofa“, „ostuda“ nebo „takzvaný“ mohou čtenáři podsouvat soud. Totéž platí pro slova „konečně“, „masivní“ a „dramatický“. U čísla si dejte pozor na „pouhých“, „jen“ a „pouze“. Zvažte i „navzdory“, když naznačuje zlý úmysl. Slovo „rekord“ ponechte, pokud ho zdroj používá k číslu. Uveďte číslo nebo fakt.
 8. **Používejte běžná slova.** Napište „použít“ místo „aplikovat“, když popisujete práci s nástrojem. Pište „asi“ místo „přibližně“ a „později“ místo „následně“, pokud mají stejný význam. Místo „provést kontrolu“ napište „zkontrolovat“. Vynechte fráze jako „je třeba zdůraznit, že“ a slova jako „zásadní“, pokud nic neupřesňují.
 9. **Vysvětlete odborný termín při prvním použití.** Stačí pár slov. „Retenční nádrž (nádrž, která zadržuje dešťovou vodu).“ Obecně známé názvy nechte bez vysvětlení.
