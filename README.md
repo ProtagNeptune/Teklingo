@@ -19,6 +19,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 | Language | Style | Variety and main source | Rules | Course | README |
 |---|---|---|---|---|---|
 | Catalan | Català Planer | Standard Catalan (IEC), based on the Generalitat de Catalunya’s guide to clear communication | [rules](rules/CATALA-PLANER.md) | [course](course/ca/) | [README](README.ca.md) |
+| Croatian | Jasan hrvatski | Standard Croatian in Latin script, based on a Croatian ministry’s guide to clear communication and the *Hrvatski pravopis* | [rules](rules/JASAN-HRVATSKI.md) | [course](course/hr/) | [README](README.hr.md) |
 | Czech | Srozumitelná čeština | Czech (Czechia), based on the Czech government’s content rules for gov.cz | [rules](rules/SROZUMITELNA-CESTINA.md) | [course](course/cs/) | [README](README.cs.md) |
 | Danish | Dansk Klarsprog | Danish (Denmark), based on the Danish Ombudsman’s handbook of plain language | [rules](rules/DANSK-KLARSPROG.md) | [course](course/da/) | [README](README.da.md) |
 | Dutch | Helder Nederlands | Dutch (Netherlands), based on the Dutch government’s *Direct Duidelijk* guides | [rules](rules/HELDER-NEDERLANDS.md) | [course](course/nl/) | [README](README.nl.md) |
@@ -29,6 +30,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 | Galician | Galego Claro | Standard Galician (RAG and ILG), based on the Xunta de Galicia’s guides to clear writing | [rules](rules/GALEGO-CLARO.md) | [course](course/gl/) | [README](README.gl.md) |
 | German | Einfaches Deutsch | German (Germany), based on *Einfache Sprache* | [rules](rules/EINFACHES-DEUTSCH.md) | [course](course/de/) | [README](README.de.md) |
 | Hungarian | Közérthető magyar | Hungarian (Hungary), based on the Budapest city handbook and the government’s guide to user-friendly writing | [rules](rules/KOZERTHETO-MAGYAR.md) | [course](course/hu/) | [README](README.hu.md) |
+| Irish | Gaeilge Shoiléir | An Caighdeán Oifigiúil (Ireland), based on the Oireachtas guide to writing plain Irish | [rules](rules/GAEILGE-SHOILEIR.md) | [course](course/ga/) | [README](README.ga.md) |
 | Italian | Italiano Chiaro | Italian (Italy), based on Italy’s 2002 directive on plain language in public administration | [rules](rules/ITALIANO-CHIARO.md) | [course](course/it/) | [README](README.it.md) |
 | Norwegian Bokmål | Klarspråk på bokmål | Bokmål (Norway), based on the Language Council of Norway’s writing advice | [rules](rules/KLARSPRAK-PA-BOKMAL.md) | [course](course/nb/) | [README](README.nb.md) |
 | Norwegian Nynorsk | Klarspråk på nynorsk | Nynorsk (Norway), based on the Language Council of Norway’s writing advice | [rules](rules/KLARSPRAK-PA-NYNORSK.md) | [course](course/nn/) | [README](README.nn.md) |
