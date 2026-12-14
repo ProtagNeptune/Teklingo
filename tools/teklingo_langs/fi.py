@@ -43,7 +43,8 @@ WORDS = [
      "käytä tutumpaa sanaa tai verbiä: ”maksaa”, ei ”suorittaa maksu”"),
     ("14", r"toimesta|taholta",
      "kerro tekijä: ”ministeriö selvitti”, ei ”selvitettiin ministeriön toimesta”"),
-    ("17", r"(?:hakija|hakijoide|asiakkaa|asiakkaide|käyttäjä|käyttäjie)n\s+(?:tulee|on|pitää)|asianomai\w*|allekirjoittanut",
+    ("17", r"(?:hakija|hakijoide|asiakkaa|asiakkaide|käyttäjä|käyttäjie)n\s+"
+           r"(?:tulee|pitää|on\s+(?:\w+t[äa]v[äa]|syytä|pakko))|asianomai\w*|allekirjoittanut",
      "puhuttele lukijaa: ”Lähetä hakemus” tai ”Voit lähettää hakemuksen”"),
 ]
 
@@ -92,15 +93,16 @@ TYPOGRAPHY = {
 QUOTE_PAIRS = {"”": "”"}
 
 # Rule 4: the conditional perfect (ministeri olisi saanut) can report hearsay.
-# It is not flagged in a real condition (jos hallitus olisi tiennyt).
+# A condition can come before or after the conditional verb.
 CONDITIONAL = re.compile(r"(?<![\w-])olisi(?:vat)?\s+(?:\w+\s+){0,2}?\w+(?:nut|nyt|neet)(?!\w)", re.I)
 CONDITION_WORDS = re.compile(r"(?<![\w-])(?:jos|jollei|ellei|ellen|vaikka|kunpa|jospa|muuten)(?![\w-])", re.I)
+SENTENCE_BREAK = re.compile(r"[.!?]\s")
 CONDITIONAL_MESSAGE = "tarkista, kertooko konditionaali kuulopuheesta: nimeä lähde tai jätä väite pois"
 
 # Rule 15: the perfect (on hyväksynyt) with a past year or date: use the
 # imperfect (hyväksyi). Not when the year is a limit (vuodesta 2020 lähtien).
 PERFECT = re.compile(r"(?<![\w-])(?:on|ovat|olen|olet|olemme|olette)\s+(?:jo\s+|myös\s+|nyt\s+|vielä\s+|ensin\s+)?"
-                     r"\w+(?:nut|nyt|neet|ttu|tty)((?:\s+[^\s.!?]+){0,6}?)\s+(vuonna\s+(?:19|20)\d{2}|(?:19|20)\d{2}-\d{2}-\d{2})"
+                     r"\w+(?:nut|nyt|neet|ttu|tty)((?:\s+[^\s,.!?]+){0,6}?)\s+(vuonna\s+(?:19|20)\d{2}|(?:19|20)\d{2}-\d{2}-\d{2})"
                      r"(?![\w:-])(\s+\w+)?", re.I)
 YEAR_LIMIT = {"lähtien", "alkaen", "asti", "saakka", "mennessä", "jälkeen"}
 PERFECT_MESSAGE = "tapahtuma, jolla on aika: kirjoita imperfekti (”hyväksyi”, ei ”on hyväksynyt”)"
@@ -116,7 +118,7 @@ ENDINGS = r"n|ssa|ssä|sta|stä|lla|llä|lta|ltä|lle|ksi|na|nä|een|aan|ään|i
 ABBREVIATION_ENDING = re.compile(r"(?<![\w:’'-])[A-ZÅÄÖ]{2,}(?:" + ENDINGS + r")(?![\w'’:])")
 ABBREVIATION_MESSAGE = ("liitä pääte kaksoispisteellä, jos lyhenne luetaan kirjain kerrallaan: ”EU:n”, ”YK:ssa”"
                         " (sanana luettava lyhenne: ”Naton”)")
-NUMBER_ENDING = re.compile(r"(?<![\w.,:/-])\d+(?:[  ]?%)?(?:" + ENDINGS + r")(?![\w'’])")
+NUMBER_ENDING = re.compile(r"(?<![\w.,:/-])\d+(?:,\d+)?(?:[  ]?%)?(?:" + ENDINGS + r"|aa|ää)(?![\w'’])")
 NUMBER_MESSAGE = "liitä pääte numeroon tai %-merkkiin kaksoispisteellä: ”40:stä”, ”12 %:n”"
 
 # Rule 20, warnings.
@@ -138,8 +140,9 @@ QUOTE = re.compile(r"”[^”]*”")
 
 def extra_checks(line, prose, add):
     for m in CONDITIONAL.finditer(prose):
-        sentence = re.split(r"[.!?]\s", prose[:m.start()])[-1]
-        if not CONDITION_WORDS.search(sentence):
+        before = SENTENCE_BREAK.split(prose[:m.start()])[-1]
+        after = SENTENCE_BREAK.split(prose[m.end():], maxsplit=1)[0]
+        if not CONDITION_WORDS.search(before + after):
             add("warning", "4", CONDITIONAL_MESSAGE, prose, m)
     for m in PERFECT.finditer(prose):
         after = (m.group(3) or "").strip().lower()
@@ -188,6 +191,12 @@ SELF_TESTS = {
         # Address, a real condition and a verb that means "granted".
         "Voit lähettää hakemuksen. Lähetä hakemus. Te voitte ilmoittautua yhdessä.",
         "Jos hallitus olisi tiennyt asiasta, se olisi toiminut toisin.",
+        "Lautakunta olisi voinut pyytää uuden arvion, jos hakemus olisi muuttunut.",
+        "Hakijoiden on hyvä varata matkaan 20 minuuttia.",
+        "Kyselyn mukaan hakijoiden on vaikea täyttää lomaketta.",
+        "Hallitus on kertonut, että valtuusto hyväksyi suunnitelman vuonna 2024.",
+        "Ennusteessa puhutaan 3,5" + NB + "%:n kasvusta. Asia koskee 17:ää osallistujaa.",
+        "Asunto 3a on tyhjä. Oven avain on 65 mm.",
         "Ministeriö kertoi, että se myönsi tukea 30 kunnalle.",
         # Nouns that look like hearsay forms: a claim (väite), a rumour (huhu).
         "Jos muutat sanaa, muutat väitettä. Raportti käsittelee huhua ja huhun leviämistä.",
@@ -196,21 +205,38 @@ SELF_TESTS = {
         ("Ministeri on kuulemma saanut raportin. Väitetään, että suunnitelma on valmis.", [("warning", "4")]),
         ("Huhujen mukaan väitetty lahjus maksettiin.", [("warning", "4")]),
         ("Lehden mukaan ministeri olisi tiennyt asiasta.", [("warning", "4")]),
+        ("Ministeri olisi tiennyt asiasta. Jos tiedät lisää, kerro siitä.", [("warning", "4")]),
         ("Ministeri väitti, että budjetti oli väärä, ja myönsi, että virhe tapahtui.", [("warning", "6")]),
         ("Se oli skandaali. Puolue julkaisi vihdoin ohjelmansa. Vain 3" + NB + "% läpäisi kokeen.", [("warning", "7")]),
         ("Hakijan tulee suorittaa maksu kyseisen viraston kautta.", [("warning", "8"), ("warning", "17")]),
+        ("Hakijoiden on toimitettava lomake.", [("warning", "17")]),
         ("Asia selvitettiin ministeriön toimesta.", [("warning", "14")]),
         ("Lähetämme päätöksen Teille huomenna.", [("warning", "17")]),
         ("Hallitus on hyväksynyt suunnitelman vuonna 2024.", [("warning", "15")]),
-        ("Suunnitelma koskee kouluja; esim. pohjoisessa, mm. kylissä, jne.", [("error", "16")]),
+        ("Suunnitelma koskee kouluja; se koskee myös kirjastoja.", [("error", "16")]),
+        ("Suunnitelma koskee esim. kyläkouluja.", [("error", "16")]),
+        ("Paikalla oli mm. opettajia.", [("error", "16")]),
         ("Suunnitelma koskee – ministerin mukaan – kaikkia.", [("error", "16")]),
         ("Suunnitelma oli voimassa 2020–2024.", [("warning", "16")]),
-        ("Laki hyväksyttiin 12.3.2024 ja tuli voimaan 1. heinäkuuta 2024.", [("warning", "18")]),
+        ("Laki hyväksyttiin 12.3.2024.", [("warning", "18")]),
+        ("Laki tuli voimaan 1. heinäkuuta 2024.", [("warning", "18")]),
+        ("Laki tuli voimaan heinäkuun 1. päivänä 2024.", [("warning", "18")]),
         ("Kustannus oli 1.9 miljoonaa euroa.", [("error", "20")]),
         ("Pussi painaa 1.5kg.", [("error", "20")]),
-        ("Osuus oli 25%. Se koskee 40000 kotitaloutta, 40 000 henkeä ja 5000 euroa.", [("warning", "20")]),
-        ('Ministeri sanoi "kyllä". Hän sanoi “ei”. Hän sanoi ” ehkä ”.', [("warning", "20")]),
-        ("EUn säännöt ja YKssa tehty työ. Määrä nousi 40sta 55een.", [("warning", "19")]),
-        ("EU maat ja 1990 luvulla 3 vuotias lapsi. Liuos on 15-%:inen. Raa'an sään vuoksi.", [("warning", "20")]),
+        ("Osuus oli 25%.", [("warning", "20")]),
+        ("Se koskee 40000 kotitaloutta.", [("warning", "20")]),
+        ("Se koskee 40 000 henkeä.", [("warning", "20")]),
+        ("Hinta oli 5000 euroa.", [("warning", "20")]),
+        ("Arvosana oli 8.3.", [("warning", "20")]),
+        ('Ministeri sanoi "kyllä".', [("warning", "20")]),
+        ("Hän sanoi ” ehkä ”.", [("warning", "20")]),
+        ("EUn säännöt ja YKssa tehty työ.", [("warning", "19")]),
+        ("Määrä nousi 40sta 55een.", [("warning", "19")]),
+        ("Ennusteessa puhutaan 3,5" + NB + "%n kasvusta.", [("warning", "19")]),
+        ("Asia koskee 17ää osallistujaa.", [("warning", "19")]),
+        ("EU maat kokoontuivat.", [("warning", "20")]),
+        ("Talo rakennettiin 1990 luvulla.", [("warning", "20")]),
+        ("Liuos on 15-%:inen.", [("warning", "20")]),
+        ("Raa'an sään vuoksi tapahtuma peruttiin.", [("warning", "20")]),
     ],
 }

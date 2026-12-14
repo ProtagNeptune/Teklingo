@@ -14,7 +14,7 @@ Jotkin verbit ja adjektiivit sisältävät arvion. ”Väitti” antaa ymmärtä
 | epäonnistui <!-- teklingo-lint ignore --> | ei saavuttanut tavoitetta |
 | teki takinkäännön <!-- teklingo-lint ignore --> | muutti kantaansa |
 | skandaali <!-- teklingo-lint ignore --> | tosiasiat päivämäärineen ja lukuineen |
-| vain 3 % <!-- teklingo-lint ignore --> | 3 % (ja tavoite, jos sellainen on) |
+| vain 3 % <!-- teklingo-lint ignore --> | 3 % (ja tavoite, jos lähde sen kertoo) |
 | hyväksyi vihdoin <!-- teklingo-lint ignore --> | hyväksyi (ja päivämäärä) |
 
 Sama verbi voi olla neutraali yhdessä merkityksessä ja arvottava toisessa. ”Kunta myönsi tukea” on neutraali, koska ”myöntää” tarkoittaa siinä antamista. ”Ministeri myönsi, että hän erehtyi” sisältää arvion.
@@ -25,16 +25,16 @@ Lue virkkeesi sen ihmisen silmin, josta virke kertoo. Sanoisiko hän, että virk
 
 ## Harjoitukset
 
-Kirjoita jokainen virke neutraalisti.
+Kirjoita jokainen virke neutraalisti. Harjoitusten lähteet, päivämäärät ja luvut ovat keksittyjä.
 
 1. Ministeri myönsi, että budjetti oli väärä. <!-- teklingo-lint ignore -->
-2. Puolue julkaisi vihdoin ohjelmansa kuukausia myöhässä. <!-- teklingo-lint ignore -->
-3. Asuntoja rakennettiin vain 30 000, mikä oli katastrofi hallitukselle. <!-- teklingo-lint ignore -->
-4. Yritys kehuskeli ennätysvoitoillaan. <!-- teklingo-lint ignore -->
+2. Puolue julkaisi vihdoin ohjelmansa kuukausia myöhässä. (Puolue ilmoitti julkaisupäiväksi 2025-01-15 ja julkaisi ohjelman 2025-04-10.) <!-- teklingo-lint ignore -->
+3. Asuntoja rakennettiin vain 30 000, mikä oli katastrofi hallitukselle. (Tarkastuskertomuksen mukaan tavoite oli 100 000 asuntoa ja asuntoja rakennettiin 30 000.) <!-- teklingo-lint ignore -->
+4. Yritys kehuskeli ennätysvoitoillaan. (Yritys kertoi tiedotteessaan, että vuoden 2025 voitto oli ennätykselliset 2,1 miljardia euroa.) <!-- teklingo-lint ignore -->
 
 ## Vastaukset
 
 1. Ministeri sanoi, että budjetissa oli virhe.
-2. Puolue julkaisi ohjelmansa 2025-04-10. Se oli ilmoittanut julkaisupäiväksi 2025-01-15. (keksityt päivämäärät)
-3. Asuntoja rakennettiin yhteensä 30 000. Tavoite oli 100 000 (keksitty luku). Kerro tavoite, jos lähde kertoo sen. Poista ”vain” ja ”katastrofi”. Virke ei kerro, kuka asunnot rakensi, joten passiivi säilyy.
-4. Yritys sanoi, että sen voitto oli ”ennätys”: 2,1 miljardia euroa vuonna 2025 (keksitty luku ja vuosi). Sana voi jäädä, kun lähde käyttää sitä luvusta. Kerro, kuka sen sanoi, ja anna luku.
+2. Puolue julkaisi ohjelmansa 2025-04-10. Puolue oli ilmoittanut julkaisupäiväksi 2025-01-15.
+3. Tarkastuskertomuksen mukaan asuntoja rakennettiin 30 000. Kertomuksen mukaan tavoite oli 100 000 asuntoa. Käytä passiivia, koska kertomus ei nimeä rakentajaa.
+4. Yritys kertoi tiedotteessaan vuoden 2025 voiton olleen ”ennätykselliset 2,1 miljardia euroa”. Voit säilyttää kuvauksen, kun kerrot, kuka sen esitti.

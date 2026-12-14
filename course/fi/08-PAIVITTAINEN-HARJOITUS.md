@@ -4,7 +4,7 @@ Kaikki säännöt.
 
 ## Päivittäinen harjoitus (15 minuuttia)
 
-1. **Lue (5 minuuttia).** Lue lyhyt teksti, joka on kirjoitettu selkeällä virkakielellä. Tiedostossa [SOURCES.md](../../SOURCES.md) on maksuttomia lähteitä.
+1. **Lue (5 minuuttia).** Lue lyhyt teksti, joka on kirjoitettu selkeällä virkakielellä. Voit lukea esimerkiksi [Verohallinnon ohjeen verokortista](https://www.vero.fi/henkiloasiakkaat/verokortti-ja-veroilmoitus/verokortti/).
 2. **Kirjoita uudelleen (5 minuuttia).** Valitse yksi kappale mutkikkaasta tekstistä, kuten uutisesta, virallisesta raportista tai työsähköpostista. Kirjoita kappale uudelleen selkeällä suomella.
 3. **Tarkista (5 minuuttia).** Käytä alla olevaa tarkistuslistaa. Aja sitten komento:
 
@@ -28,7 +28,7 @@ Kaikki säännöt.
 - [ ] Nimikkeet on valittu kerran ja niitä käytetään samalla tavalla. Vakiintuneet nimet. Henkilöiden nimiä ei ole käännetty.
 - [ ] Yksi tosiasia virkkeessä. Ei yli 25 sanan virkkeitä, ellei tarkkuus sitä vaadi.
 - [ ] Ei puolipisteitä, ei ajatusviivoja välimerkkeinä eikä lyhenteitä, kuten `esim.`, `mm.` tai `jne.`
-- [ ] Aktiivi, jos lähde kertoo tekijän. Ei sanaa ”toimesta”. Imperfekti tapahtumista, joilla on aika, ja preesens siitä, mikä pätee nyt.
+- [ ] Aktiivi, jos lähde kertoo tekijän. Tekijä ja työn tilaaja on erotettu. Imperfekti kertoo menneestä tapahtumasta ja preesens siitä, mikä pätee nyt. Perfekti sopii tilanteeseen, joka jatkuu tai vaikuttaa yhä.
 - [ ] Lukijaa sinutellaan. ISO-päivämäärät, kun päivämäärän on oltava tarkka.
 - [ ] Päätteet kaksoispisteellä: EU:n, 40:stä, 12 %:n. Suomen oikeinkirjoitus ja typografia.
 

@@ -18,8 +18,8 @@ Lähteet ovat keksittyjä.
 | Näennäinen selkeys | Tosi ja selkeä |
 |---|---|
 | Ministeri sai kuulemma raportin toukokuussa. (Lähde: ministeriön tiedote) <!-- teklingo-lint ignore --> | Ministeriön mukaan ministeri sai raportin toukokuussa. |
-| Hinnat nousivat 10 %. (Lähde, tilastovirasto: ”noin 10 % kaupunkialueilla”) | Tilastoviraston mukaan hinnat nousivat noin 10 % kaupunkialueilla. |
-| Armeija hallitsee pohjoista. (Lähde, järjestön raportti: ”suurinta osaa pohjoisesta”) | Järjestön raportin mukaan armeija hallitsee suurinta osaa pohjoisesta. |
+| Hinnat nousivat 10 %. (Lähde: tilastokatsauksen mukaan hinnat nousivat noin 10 % kaupunkialueilla.) <!-- teklingo-lint ignore --> | Tilastokatsauksen mukaan hinnat nousivat noin 10 % kaupunkialueilla. |
+| Armeija hallitsee pohjoista. (Lähde, järjestön raportti: ”suurinta osaa pohjoisesta”) <!-- teklingo-lint ignore --> | Järjestön raportin mukaan armeija hallitsee suurinta osaa pohjoisesta. |
 
 ## Kuinka paljon: kaikki, useimmat, jotkin
 
@@ -33,7 +33,7 @@ Määrää ilmaiseva sana kertoo, kuinka suurta osaa väite koskee: kaikki, usei
 | enintään 5 000 työpaikkaa | 5 000 työpaikkaa | enintään 5 000 työpaikkaa |
 | noin 10 % | 10 % | noin 10 % |
 
-Säilytä lähteen määrä. Älä suurenna sitä (”jotkin” → ”useimmat”, ”useimmat” → ”kaikki”). Älä pienennä sitä (”kaikki” → ”jotkin”). ”Ei yksikään” ei ole pienempi ”jotkin”, vaan se sanoo päinvastaista. Älä koskaan kirjoita ”ei yksikään”, jos lähde laskee joitakin.
+Säilytä lähteen määrä. Älä suurenna sitä (”jotkin” → ”useimmat”, ”useimmat” → ”kaikki”). Älä pienennä sitä (”kaikki” → ”jotkin”). Sana ”jotkin” tarkoittaa, että tapauksia on. Ilmaus ”ei yksikään” tarkoittaa, ettei tapauksia ole.
 
 Kielto koskee vain sitä, minkä se kieltää. ”Hallitus ei saavuttanut kaikkia tavoitteitaan” tarkoittaa, että vähintään yksi tavoite jäi saavuttamatta. Se ei tarkoita, että hallitus ei saavuttanut yhtään tavoitetta.
 
@@ -47,16 +47,16 @@ Korjaa jokainen virke. Lähteen sanat ovat sulkeissa. Tämän oppitunnin lähtee
 
 1. Tehdas suljettiin. (Lähde: ”Tehdas sulki kaksi kolmesta tuotantolinjastaan.”) <!-- teklingo-lint ignore -->
 2. Toimitusjohtaja väitetysti salasi tappiot. <!-- teklingo-lint ignore -->
-3. Kaikki lapset käyvät nyt koulua. (Lähde: ”97 % 7-vuotiaista lapsista kävi koulua vuonna 2024.”) <!-- teklingo-lint ignore -->
+3. Kaikki lapset käyvät nyt koulua. (Lähde: koulutilasto, jonka mukaan 97 % 7-vuotiaista lapsista kävi koulua vuonna 2024.) <!-- teklingo-lint ignore -->
 4. Lain väitetään olevan perustuslain vastainen. <!-- teklingo-lint ignore -->
-5. Työttömyys laski kaikilla alueilla. (Lähde, tilastovirasto: ”Työttömyys laski 9 alueella 13 alueesta.”) <!-- teklingo-lint ignore -->
+5. Työttömyys laski kaikilla alueilla. (Lähde: tilastokatsaus, jonka mukaan työttömyys laski 9 alueella 13:sta.) <!-- teklingo-lint ignore -->
 6. Hallitus ei saavuttanut yhtään tavoitettaan. (Lähde, tarkastuskertomus: ”Hallitus ei saavuttanut kaikkia viittä tavoitettaan. Se saavutti kaksi.”) <!-- teklingo-lint ignore -->
 
 ## Vastaukset
 
 1. Tehdas sulki kaksi kolmesta tuotantolinjastaan.
 2. Jätä virke pois, ellei nimetty lähde vahvista tosiasiaa. Kerro silloin lähde: ”Poliisi kertoi 2025-03-04 aloittaneensa esitutkinnan. Se selvittää, salasiko toimitusjohtaja yhtiön tappioita.” (keksitty esimerkki)
-3. Vuonna 2024 koulua kävi 97 % 7-vuotiaista lapsista.
+3. Koulutilaston mukaan 97 % 7-vuotiaista lapsista kävi koulua vuonna 2024.
 4. Kerro, kuka niin sanoo: ”Kuusikymmentä kansanedustajaa pyysi, että lain suhde perustuslakiin arvioidaan.” (keksitty esimerkki) Voit myös jättää virkkeen pois. Pyyntö arvioida lakia ei ole päätös. Älä kirjoita, että laki on perustuslain vastainen, ennen kuin asiasta on päätös.
-5. Tilastoviraston mukaan työttömyys laski 9 alueella 13 alueesta. (”Kaikki” teki väitteestä suuremman kuin lähde.)
+5. Tilastokatsauksen mukaan työttömyys laski 9 alueella 13:sta. (”Kaikki” teki väitteestä laajemman.)
 6. Tarkastuskertomuksen mukaan hallitus saavutti kaksi viidestä tavoitteestaan. (”Ei saavuttanut kaikkia” tarkoittaa, että vähintään yksi tavoite jäi saavuttamatta. Se ei tarkoita, että yhtään tavoitetta ei saavutettu.)

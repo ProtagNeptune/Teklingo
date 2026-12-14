@@ -13,15 +13,17 @@ Näin jaat pitkän virkkeen:
 3. Järjestä tosiasiat ajan tai tärkeyden mukaan.
 4. Korvaa puolipiste ja ajatusviiva pisteellä tai sanalla, joka kertoo yhteyden: ”koska”, ”mutta”, ”siksi”, ”esimerkiksi”.
 
-Suomessa virkkeen voi tiivistää rakenteilla kuten ”hakemuksen saavuttua” tai ”käsittelijän tarkistettua liitteet”. Niistä puuttuu verbi, jolla on persoonamuoto. Kirjoita sen sijaan sivulause: ”kun hakemus saapuu”.
+Suomessa virkkeen voi tiivistää ilmauksilla ”hakemuksen saavuttua” tai ”käsittelijän tarkistettua liitteet”. Niistä puuttuu persoonamuotoinen verbi. Sivulause ”kun hakemus on saapunut” kertoo järjestyksen selvemmin.
 
 Tarkkuus on kuitenkin tärkeintä. Jos tarkennusta ei voi siirtää omaan virkkeeseensä muuttamatta merkitystä, pidempi virke on hyvä.
 
 ## Esimerkki
 
-> Ennen (32 sanaa): Valtuusto, joka oli luvannut vuoden 2020 ohjelmassaan rakentaa uuden kirjaston ennen kautensa loppua, avasi rakennuksen vuonna 2024; avaaminen tapahtui kuitenkin kaksi vuotta myöhässä, ja kustannukset nousivat 14 miljoonaan euroon 9 miljoonan sijaan. <!-- teklingo-lint ignore -->
+Esimerkki ja harjoitukset ovat keksittyjä.
+
+> **Ennen.** Valtuusto, joka oli luvannut vuoden 2020 ohjelmassaan rakentaa uuden kirjaston ennen kautensa loppua, avasi rakennuksen vuonna 2024; avaaminen tapahtui kuitenkin kaksi vuotta myöhässä, ja kustannukset nousivat 14 miljoonaan euroon suunnitellun 9 miljoonan euron sijaan. <!-- teklingo-lint ignore -->
 >
-> Jälkeen: Valtuusto lupasi vuoden 2020 ohjelmassaan rakentaa uuden kirjaston ennen kautensa loppua. Se avasi kirjaston vuonna 2024. Avaaminen oli kaksi vuotta myöhässä. Kirjasto maksoi 14 miljoonaa euroa. Suunniteltu hinta oli 9 miljoonaa euroa.
+> **Jälkeen.** Valtuusto lupasi vuoden 2020 ohjelmassaan rakentaa uuden kirjaston ennen kautensa loppua. Valtuusto avasi kirjaston vuonna 2024. Avaaminen oli kaksi vuotta myöhässä. Suunnitelman mukaan kirjaston piti maksaa 9 miljoonaa euroa. Kustannukset nousivat 14 miljoonaan euroon.
 
 ## Ajattele näin
 
@@ -39,4 +41,4 @@ Jaa jokainen teksti lyhyiksi virkkeiksi.
 
 1. Tarkastusvirasto julkaisi raportin maanantaina. Virasto tarkasteli raportissa 120 hanketta. Raportin mukaan 40 hanketta oli myöhässä. Raportin mukaan myös 15 hanketta maksoi suunniteltua enemmän.
 2. Ministeri julkisti suunnitelman tiedotustilaisuudessa. Useat ammattiliitot olivat vaatineet suunnitelmaa. Yksi suunnitelman tavoitteista on 50 000 koulutuspaikkaa. (”Esim.” ja ”jne.” kätkivät muut tavoitteet. Jos lähde luettelee ne, kerro ne kaikki.)
-3. Kun hakemus saapuu virastoon, käsittelijä tarkistaa liitteet. Sen jälkeen virasto lähettää päätöksen hakijalle.
+3. Ensin hakemus saapuu virastoon. Sitten käsittelijä tarkistaa liitteet. Sen jälkeen päätös lähetetään hakijalle.

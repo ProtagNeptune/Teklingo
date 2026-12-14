@@ -2,10 +2,10 @@
 
 # Teklingo. Opi ajattelemaan selkeällä kielellä, joka perustuu tosiasioihin
 
-*Teklingo* on kurssi ihmisille. *Teknika* on kurssin taito (skill) tekoälyagenteille. Molemmat käyttävät samoja 20 sääntöä, jotta ajattelu ja kirjoittaminen olisivat selkeitä ja asiallisia. Tavoite on, että jokainen teksti ymmärretään ensimmäisellä lukukerralla.
+*Teklingo* on kurssi ihmisille. *Teknika* opettaa kurssin säännöt tekoälyagenteille. Molemmat käyttävät samoja 20 sääntöä, jotta ajattelu ja kirjoittaminen olisivat selkeitä ja asiallisia. Tavoite on, että jokainen teksti ymmärretään ensimmäisellä lukukerralla.
 
-- **Selkeä suomi** (suomen yleiskieli). Selkeä suomi perustuu selkeään virkakieleen ja Kotimaisten kielten keskuksen ohjeisiin: Hyvän virkakielen ohjeisiin ja Kielitoimiston ohjepankkiin. Hallintolain 9 §:n mukaan viranomaisen on käytettävä ”asiallista, selkeää ja ymmärrettävää kieltä”.
-- **Simple English** ja muut kieliversiot käyttävät samoja sääntöjä samoin numeroin. Kaikki kielet on lueteltu [kielitaulukossa](README.md#languages).
+- **Selkeä suomi** (Suomessa käytetty suomen yleiskieli). Selkeä suomi perustuu selkeään virkakieleen ja Kotimaisten kielten keskuksen [Hyvän virkakielen ohjeisiin](https://kielitoimistonohjepankki.fi/virkakieli/). Hallintolain 9 §:n mukaan viranomaisen on käytettävä ”asiallista, selkeää ja ymmärrettävää kieltä”.
+- Muissa kieliversioissa säännöillä on samat numerot. Katso [kielitaulukko](README.md#languages).
 
 Säännöt, oppitunnit ja tarkistustyökalu noudattavat jokaisessa kieliversiossa samoja sanoja, oikeinkirjoitusta ja välimerkkejä koskevia käytäntöjä. Lue [lähteistä](SOURCES.md) ja [muiden projektien tiedostoista](THIRD-PARTY.md).
 
@@ -14,7 +14,7 @@ Säännöt, oppitunnit ja tarkistustyökalu noudattavat jokaisessa kieliversioss
 - **Ihmisille.** Aloita [Selkeän suomen kurssi](course/fi/). Tee yksi oppitunti päivässä. Ensimmäisillä seitsemällä oppitunnilla on harjoituksia ja vastauksia. Oppitunti 8 antaa päivittäisen harjoituksen ja tarkistuslistan.
 - **Säännöt.** Lue [Selkeän suomen 20 sääntöä](rules/SELKEA-SUOMI.md). Säännöt 19 ja 20 koskevat suomea.
 - **Englanniksi.** Sama kurssi on englanniksi kansiossa [course/en/](course/en/).
-- **Tekoälyagenteille.** Lataa Teknika, taito tiedostossa [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Se kertoo, miten agentti kirjoittaa, tarkistaa ja opettaa tyylejä. Teknika tarvitsee paikallisen kopion repositoriosta, koska se lukee säännöt ja kurssin.
+- **Tekoälyagenteille.** Lataa [Teknika-taito](skills/teknika/SKILL.md). Se neuvoo agenttia kirjoittamaan ja tarkistamaan tekstejä sekä opettamaan sääntöjä. Teknika tarvitsee paikallisen kopion repositoriosta, koska se lukee säännöt ja kurssin.
 
 ## Repositorion sisältö
 

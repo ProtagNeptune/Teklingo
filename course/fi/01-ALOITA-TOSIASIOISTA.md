@@ -21,10 +21,10 @@ Luvut ja lähteet ovat keksittyjä.
 | Vaikutelma | Tosiasia |
 |---|---|
 | Suunnitelma oli suuri menestys. | Ministeriön mukaan 12 000 ihmistä sai työpaikan suunnitelman avulla vuonna 2025. |
-| Työttömyys on hyvin korkea. | Tilastoviraston mukaan työttömyysaste oli 9,4 % vuonna 2025. |
-| Pormestari halusi miellyttää äänestäjiä. | Pormestari alensi kunnallisveroa 0,5 prosenttiyksikköä vuonna 2024. |
+| Työttömyys on hyvin korkea. | Kaupungin tilastoyksikön mukaan työttömyysaste oli 9,4 % vuonna 2025. |
+| Valtuusto halusi miellyttää äänestäjiä. | Pöytäkirjan mukaan valtuusto laski tuloveroprosenttia 0,5 prosenttiyksikköä vuonna 2024. |
 
-Kolmas esimerkki poistaa vaikuttimen (sääntö 3). Lähde kertoi, mitä pormestari teki. Se ei kertonut miksi.
+Kolmas esimerkki poistaa oletetun vaikuttimen (sääntö 3). Pöytäkirjasta käy ilmi, mitä valtuusto päätti.
 
 ## Ajattele näin
 
@@ -41,7 +41,7 @@ Kirjoita jokainen virke tosiasiana. Keksi tarvittaessa uskottava luku ja lähde 
 
 ## Vastaukset
 
-1. Uuden sairaalan rakennustyöt päättyivät 2025-06-01. Suunniteltu päivä oli 2022-01-01. (Molemmat päivämäärät ovat keksittyjä. Ero on 3 vuotta ja 5 kuukautta.)
-2. Tilastoviraston mukaan vienti väheni 18 % vuonna 2025 (keksitty lähde ja luku).
-3. Yritys vähensi 400 työpaikkaa vuonna 2025 (keksitty). Jätä pois ”ilahduttaakseen osakkeenomistajiaan”, koska mikään lähde ei kerro tätä vaikutinta. Jos yritys kertoi syyn, kerro kuka sen sanoi: ”Yritys sanoi, että vähennykset pienentävät sen kuluja.”
-4. Kaupunki käytti kouluihin 20 miljoonaa euroa vuonna 2025 (keksitty luku ja vuosi). ”Valtava” on arvio. Luku antaa lukijan arvioida itse.
+1. Rakennuttajan mukaan uusi sairaala valmistui 2025-06-01. Rakennuttaja oli ilmoittanut valmistumispäiväksi 2022-01-01. (Lähde ja päivämäärät ovat keksittyjä. Ero on 3 vuotta ja 5 kuukautta.)
+2. Tilastokatsauksen mukaan vienti väheni 18 % vuonna 2025 (keksitty lähde ja luku).
+3. Yrityksen mukaan se vähensi 400 työpaikkaa vuonna 2025 (keksitty lähde ja luku). Jätä pois ”ilahduttaakseen osakkeenomistajiaan”, sillä lähde ei kerro yrityksen aikeista. Jos yritys kertoi syyn, kerro, kuka sen sanoi: ”Yritys sanoi, että vähennykset pienentävät sen kuluja.” (keksitty esimerkki)
+4. Tilinpäätöksen mukaan kaupunki investoi kouluihin 20 miljoonaa euroa vuonna 2025 (keksitty lähde ja luku). ”Valtava” on arvio. Luvun avulla lukija voi arvioida määrää itse.

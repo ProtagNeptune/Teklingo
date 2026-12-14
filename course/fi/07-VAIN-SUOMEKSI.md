@@ -16,8 +16,9 @@ Esimerkkien luvut ja lähteet ovat keksittyjä.
 | Numero, jonka sijamuoto näkyy seuraavasta sanasta | kirje 2 400 asukkaalle |
 | Prosenttimerkki tai mittayksikkö, kun luku taipuu | 12 %:n kasvu, 80 km:n matka |
 | Luku perusmuodossa: mittayksikkö ilman päätettä | 3 km |
-| Järjestysluku | 3. kerroksessa |
-| Vieras nimi, joka äännetään vokaaliin päättyvänä | Bordeaux’ssa |
+| Järjestysluku ja sana, josta näkee sijamuodon | 3. kerroksessa |
+| Järjestysluku yksin | Kilpailussa hän oli 8:s. |
+| Vieras nimi, joka päättyy kirjoitettuna konsonanttiin ja äännettynä vokaaliin | Bordeaux’ssa |
 
 Kotus neuvoo päätteistä Kielitoimiston ohjepankissa: [lyhenteet](https://kielitoimistonohjepankki.fi/ohje/lyhenteet-taivutuspaatteen-merkitseminen/) ja [luvut](https://kielitoimistonohjepankki.fi/ohje/luvut-ja-numerot-peruslukujen-taivuttaminen/).
 
@@ -26,7 +27,7 @@ Kotus neuvoo päätteistä Kielitoimiston ohjepankissa: [lyhenteet](https://kiel
 | Sääntö | Esimerkki |
 |---|---|
 | Yhdyssanat kirjoitetaan yhteen | työmarkkinatuki, asumistuki |
-| Yhdysmerkki numeron tai lyhenteen jälkeen | EU-maat, 1990-luvulla, 3-vuotias |
+| Yhdysmerkki numeron, kirjaimittain luettavan lyhenteen tai lyhennetyn erisnimen jälkeen | EU-maat, 1990-luvulla, 3-vuotias, Kela-korvaus |
 | Sana ”prosenttinen” kirjoitetaan kokonaan | 15-prosenttinen |
 | Lainausmerkeissä sama merkki alussa ja lopussa, ei välilyöntiä sisäpuolella | ”Suunnitelma on valmis.” |
 | Puolilainausmerkit lainauksen sisällä | ”Raportissa on sana ’valmis’.” |
@@ -38,14 +39,16 @@ Kotus neuvoo päätteistä Kielitoimiston ohjepankissa: [lyhenteet](https://kiel
 | Heittomerkki ’ | raa’an, liu’un |
 | Kirjaimet ä, ö ja å säilyvät | äänestys, työ, Åsa |
 
-Sitova välilyönti (U+00A0) pitää numerot ja merkin samalla rivillä. Säännöt tulevat Kielitoimiston ohjepankista. Linkit ovat tiedostossa [SOURCES.md](../../SOURCES.md).
+Sitova välilyönti (U+00A0) pitää numeroryhmät ja prosenttimerkin samalla rivillä. Lähteet ovat [sääntöjen 19 ja 20 yhteydessä](../../rules/SELKEA-SUOMI.md#vain-suomeksi).
 
 ## Harjoitukset
 
 1. Korjaa teksti. TKV on keksitty tutkimusvirasto. TKVn raportin mukaan osuus oli 1.9% ja tukea sai 40000 kotitaloutta 1990 luvulla. "Valmis" leima annettiin 2024ssä. <!-- teklingo-lint ignore -->
 2. Kirjoita numeroin ja merkein: ”kahdentoista prosentin kasvu”, ”viisikymmentä euroa”, ”kolmannessa kerroksessa”. Kirjoita lisäksi lyhenteellä: ”Yhdistyneissä kansakunnissa”.
+3. Korjaa nimi ja kirjoita sijoitus numeroin. ”Näyttely oli Bordeauxssa. Joukkue oli kahdeksas.” <!-- teklingo-lint ignore -->
 
 ## Vastaukset
 
 1. TKV:n raportin mukaan osuus oli 1,9 %. Raportin mukaan tukea sai 40 000 kotitaloutta 1990-luvulla. Leima ”Valmis” annettiin vuonna 2024. Tarkista kaksoispiste lyhenteessä, desimaalipilkku, sitovat välilyönnit, yhdysmerkki ja lainausmerkit. Myös muoto ”2024:ssä” on oikein, mutta ”vuonna 2024” on tavallisempi.
 2. 12 %:n kasvu, 50 euroa, 3. kerroksessa, YK:ssa.
+3. Näyttely oli Bordeaux’ssa. Joukkue oli 8:s.
