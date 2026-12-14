@@ -6,14 +6,14 @@ Perskaitykite [Aiškios lietuvių kalbos taisykles](../../rules/AISKI-LIETUVIU-K
 
 | Pamoka | Tema | Taisyklės |
 |---|---|---|
-| [1](01-PRADĖKITE-NUO-FAKTŲ.md) | Pradėkite nuo faktų | 1, 2, 3 |
-| [2](02-IŠLAIKYKITE-ŠALTINIO-PRASMĘ.md) | Išlaikykite šaltinio prasmę | 4, 5 |
-| [3](03-NEUTRALŪS-ŽODŽIAI.md) | Neutralūs žodžiai | 6, 7 |
-| [4](04-ĮPRASTI-ŽODŽIAI.md) | Įprasti žodžiai | 8, 9, 10, 11, 12 |
+| [1](01-PRADEKITE-NUO-FAKTU.md) | Pradėkite nuo faktų | 1, 2, 3 |
+| [2](02-ISLAIKYKITE-SALTINIO-PRASME.md) | Išlaikykite šaltinio prasmę | 4, 5 |
+| [3](03-NEUTRALUS-ZODZIAI.md) | Neutralūs žodžiai | 6, 7 |
+| [4](04-IPRASTI-ZODZIAI.md) | Įprasti žodžiai | 8, 9, 10, 11, 12 |
 | [5](05-TRUMPI-SAKINIAI.md) | Trumpi sakiniai | 13, 16 |
-| [6](06-KAS-KĄ-PADARĖ-IR-KADA.md) | Kas ką padarė ir kada | 14, 15, 17, 18 |
-| [7](07-LIETUVIŲ-KALBOS-YPATYBĖS.md) | Lietuvių kalbos ypatybės | 19, 20 |
-| [8](08-KASDIENĖ-PRAKTIKA.md) | Kasdienė praktika | Visos |
+| [6](06-KAS-KA-PADARE-IR-KADA.md) | Kas ką padarė ir kada | 14, 15, 17, 18 |
+| [7](07-LIETUVIU-KALBOS-YPATYBES.md) | Lietuvių kalbos ypatybės | 19, 20 |
+| [8](08-KASDIENE-PRAKTIKA.md) | Kasdienė praktika | Visos |
 
 ## Kaip atlikti pamoką
 
