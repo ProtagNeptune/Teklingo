@@ -50,14 +50,18 @@ MESSAGES = (
 RANGE_MESSAGE = "scrieți intervalul în cuvinte, de pildă „din 2020 până în 2024”"
 ITALIC_NOTE = " (în cursive. Păstrați forma dacă este un titlu)"
 
+# DOOM³ §1.2.3 prefers a full stop between groups of three digits, from four digits: 5.000.
+GROUP_MESSAGE = ("grupați cifrele unei cantități cu punct, câte trei (5.000). "
+                 "Lăsați unite cifrele anilor și ale numerelor de identificare")
+
 TYPOGRAPHY = {
     "quotes": "„”",
     "quote_message": "folosiți ghilimelele românești „…” pentru citatul principal",
     "quote_space_message": "scoateți spațiile din interiorul ghilimelelor",
     "decimal_message": "folosiți virgula la zecimale (1,9)",
-    "group_message": "grupați cifrele unei cantități cu un spațiu care împiedică trecerea la alt rând (5 000). "
-                     "Lăsați unite cifrele anilor și ale numerelor de identificare",
+    "group_message": GROUP_MESSAGE,
     "group_min_digits": 4,
+    "group_separator": ".",
     "year_before": r"în|din|până în|după|an|anul|anului|pentru anul",
     "percent_message": "puneți înainte de % un spațiu care împiedică trecerea la alt rând (1,9 %)",
     # "ora" keeps a time such as 14.30 from the decimal check.
@@ -76,6 +80,8 @@ QUOTE_PAIRS = {"„": "”“"}
 
 CEDILLA = re.compile(r"\w*(?:[ŞşŢţ]|[SsTt]\u0327)\w*")
 ATTACHED_UNIT = re.compile(r"(?<![\w/])\d+(?:,\d+)?(?:km|cm|mm|m|kg|mg|g|ha|l|°C)(?!\w)")
+# Thousands grouped with a space of any kind: the Academy norm uses a full stop.
+SPACE_GROUP = re.compile(r"(?<![\w.,/-])\d{1,3}(?:[ \u00a0\u2009\u202f]\d{3})+(?!\w|[./-]\d)")
 PUNCT_SPACE = re.compile(r"(?<=\w)[ \t\u00a0\u202f]+[?!]")
 
 
@@ -84,6 +90,8 @@ def extra_checks(line, prose, add):
         add("warning", "20", "în textul românesc, scrieți ș și ț cu virgulă dedesubt (și Ș, Ț)", prose, match)
     for match in ATTACHED_UNIT.finditer(prose):
         add("warning", "20", "dacă este o unitate de măsură, puneți un spațiu înaintea ei (1,9 km)", prose, match)
+    for match in SPACE_GROUP.finditer(prose):
+        add("warning", "20", GROUP_MESSAGE, prose, match)
     for match in PUNCT_SPACE.finditer(prose):
         add("warning", "20", "scoateți spațiul dinaintea semnului întrebării sau al exclamării", prose, match)
 
@@ -96,8 +104,8 @@ SELF_TESTS = {
         "Potrivit notei, sala era închisă în 2024. Primăria a deschis sala în 2025.",
         "Aveți nevoie de un cont. Ați primit formularul pe adresa dumneavoastră?",
         "Regula se aplică numai cererilor semnate.",
-        "Masa este de 3,5 kg. Traseul are 1,9 km. Suma a ajuns la 40 000 de lei și apoi la 42 000 de lei.",
-        "Potrivit notei, școala a primit 5 000 de lei în 2024. Din 2020 până în 2024, școala a avut codul 5000.",
+        "Masa este de 3,5 kg. Traseul are 1,9 km. Suma a ajuns la 40.000 de lei și apoi la 1.205.200 de lei.",
+        "Potrivit notei, școala a primit 5.000 de lei în 2024. Din 2020 până în 2024, școala a avut codul 5000.",
         "Secțiunea 4.3 explică metoda. Tabelul 1.2 dă cifrele. A se vedea articolul 2.10 și dosarul 12000.",
         "Școala s-a deschis. Cererea v-a fost trimisă. În câmp sunt păsări și țestoase.",
         "S\u0326coala a primit informat\u0326ii.",
@@ -136,9 +144,9 @@ SELF_TESTS = {
         ("Costul este de 1.9 milioane de lei.", [("error", "20")]),
         ("Traseul are 1.9km.", [("error", "20"), ("warning", "20")]),
         ("Nota spune că valoarea este 1.9.", [("warning", "20")]),
-        ("Costul a ajuns la 40.000 de lei.", [("warning", "20")]),
         ("Costul a ajuns la 5000 de lei.", [("warning", "20")]),
         ("Costul a ajuns la 5 000 de lei.", [("warning", "20")]),
+        ("Costul a ajuns la 40\u00a0000 de lei.", [("warning", "20")]),
         ("Costul a ajuns la 40000 de lei.", [("warning", "20")]),
         ("Rata este de 1,9%.", [("warning", "20")]),
         ("Rata este de 1,9 %.", [("warning", "20")]),

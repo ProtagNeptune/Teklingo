@@ -33,9 +33,9 @@ Numărați cuvintele din cele mai lungi trei propoziții ale unui text pe care l
 Împărțiți textele în propoziții scurte.
 
 1. Echipa de control, care a verificat 80 de cereri, a publicat luni un raport care arată că 14 aveau acte lipsă; raportul mai spune că 6 au sosit după termen. <!-- teklingo-lint ignore -->
-2. Potrivit comunicatului, ministra a prezentat planul — cerut de mai multe sindicate, după cum a spus ministra — și a dat mai multe ținte, de ex. 8 000 de locuri la cursuri. <!-- teklingo-lint ignore -->
+2. Potrivit comunicatului, ministra a prezentat planul — cerut de mai multe sindicate, după cum a spus ministra — și a dat mai multe ținte, de ex. 8.000 de locuri la cursuri. <!-- teklingo-lint ignore -->
 
 ## Răspunsuri
 
 1. Echipa de control a verificat 80 de cereri. Echipa a publicat un raport luni. Potrivit raportului, 14 cereri aveau acte lipsă. Raportul mai arată că 6 cereri au sosit după termen.
-2. Potrivit comunicatului, ministra a prezentat planul. Comunicatul arată că, potrivit ministrei, mai multe sindicate au cerut planul. Tot potrivit comunicatului, una dintre țintele prezentate este de 8 000 de locuri la cursuri.
+2. Potrivit comunicatului, ministra a prezentat planul. Comunicatul arată că, potrivit ministrei, mai multe sindicate au cerut planul. Tot potrivit comunicatului, una dintre țintele prezentate este de 8.000 de locuri la cursuri.

@@ -29,7 +29,7 @@ Toate regulile.
 - [ ] Spun cine a acționat, dacă sursa precizează. Folosesc de obicei perfectul compus pentru ce s-a încheiat și prezentul pentru ce este valabil acum.
 - [ ] Evit punctul și virgula, linia de pauză și prescurtările precum `de ex.` și `etc.`.
 - [ ] Mă adresez direct și politicos, la persoana a doua plural. Scriu datele complete în format ISO.
-- [ ] Acord etichetele care au forma unui adjectiv. Verific diacriticele, cratima, apostroful, ghilimelele, zecimalele și spațiile din jurul cifrelor.
+- [ ] Acord etichetele care au forma unui adjectiv. Verific diacriticele, cratima, apostroful, ghilimelele, zecimalele, grupele de cifre și spațiul dinaintea unității și a semnului %.
 
 ## Niveluri de practică
 
