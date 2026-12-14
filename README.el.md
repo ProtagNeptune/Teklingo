@@ -31,7 +31,7 @@
 
 ## Άδεια χρήσης
 
-Το Teklingo διατίθεται με την [άδεια MIT](LICENSE). Χρησιμοποιεί αρχεία από τα έργα [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) και [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), που διατίθενται επίσης με άδεια MIT. Οι σχετικές σημειώσεις πνευματικών δικαιωμάτων διατηρούνται στον φάκελο [third_party/](third_party/) και στο αρχείο [LICENSE](LICENSE).
+Το Teklingo διατίθεται με την [άδεια MIT](LICENSE). Χρησιμοποιεί αρχεία από τα έργα [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) και [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), που διατίθενται επίσης με άδεια MIT. Οι σχετικές σημειώσεις πνευματικών δικαιωμάτων διατηρούνται στον φάκελο [third_party/](third_party/).
 
 ## Βιβλία με πνευματικά δικαιώματα
 

@@ -31,7 +31,7 @@ Teklingo met en valeur le patrimoine linguistique de l’Europe en choisissant d
 
 ## Licence
 
-Teklingo est sous [licence MIT](LICENSE). Elle reprend des fichiers de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) et de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), qui sont aussi sous licence MIT. Leurs mentions de droit d'auteur sont gardées dans [third_party/](third_party/) et dans [LICENSE](LICENSE).
+Teklingo est sous [licence MIT](LICENSE). Elle reprend des fichiers de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) et de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), qui sont aussi sous licence MIT. Leurs mentions de droit d'auteur sont gardées dans [third_party/](third_party/).
 
 ## Livres sous droit d'auteur
 

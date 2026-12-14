@@ -31,7 +31,7 @@
 
 ## Лиценз
 
-Teklingo се разпространява под [лиценз MIT](LICENSE). Проектът използва файлове от [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), които също са под лиценз MIT. Техните бележки за авторски права са запазени в [third_party/](third_party/) и в [LICENSE](LICENSE).
+Teklingo се разпространява под [лиценз MIT](LICENSE). Проектът използва файлове от [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), които също са под лиценз MIT. Техните бележки за авторски права са запазени в [third_party/](third_party/).
 
 ## Книги под авторско право
 

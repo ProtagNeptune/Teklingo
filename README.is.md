@@ -28,7 +28,7 @@ Reglurnar, kennsluefnið og yfirferðarforritið nota sömu venjur um orð, staf
 
 ## Leyfi
 
-Teklingo er gefið út með [MIT-leyfi](LICENSE). Verkefnið notar skrár úr [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Bæði verkefnin eru með MIT-leyfi. Tilkynningar um höfundarrétt þeirra eru í [third_party/](third_party/) og [LICENSE](LICENSE).
+Teklingo er gefið út með [MIT-leyfi](LICENSE). Verkefnið notar skrár úr [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Bæði verkefnin eru með MIT-leyfi. Tilkynningar um höfundarrétt þeirra eru í [third_party/](third_party/).
 
 ## Bækur sem njóta höfundarréttar
 

@@ -27,7 +27,7 @@
 
 ## Licence
 
-Teklingo uses the [MIT licence](LICENSE). The projects that gied it files use the MIT licence anaw. See thair copyright notices in [third_party/](third_party/) an [LICENSE](LICENSE).
+Teklingo uses the [MIT licence](LICENSE). The projects that gied it files use the MIT licence anaw. See thair copyright notices in [third_party/](third_party/).
 
 ## Books unner copyright
 

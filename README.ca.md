@@ -30,7 +30,7 @@ Cada estil segueix una varietat escrita concreta. Així les regles, les lliçons
 
 ## Llicència
 
-Teklingo es distribueix amb la [llicència MIT](LICENSE). Reusa fitxers d’[AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquests dos projectes també tenen llicència MIT. Els seus avisos de drets d’autor són a [third_party/](third_party/) i a [LICENSE](LICENSE).
+Teklingo es distribueix amb la [llicència MIT](LICENSE). Reusa fitxers d’[AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquests dos projectes també tenen llicència MIT. Els seus avisos de drets d’autor són a [third_party/](third_party/).
 
 ## Llibres protegits pels drets d’autor
 

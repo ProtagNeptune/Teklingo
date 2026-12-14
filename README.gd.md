@@ -26,6 +26,6 @@ Tha *Teklingo* na chùrsa do dhaoine. Tha *Teknika* na sgil do dh’àidseantan 
 
 ## Ceadachas agus còraichean
 
-Tha Teklingo fo [cheadachas MIT](LICENSE). Tha na faidhlichean a chleachdas e bho phròiseactan eile fo cheadachas MIT cuideachd. Tha brathan nan còraichean anns a’ phasgan [third_party/](third_party/) agus anns an fhaidhle [LICENSE](LICENSE).
+Tha Teklingo fo [cheadachas MIT](LICENSE). Tha na faidhlichean a chleachdas e bho phròiseactan eile fo cheadachas MIT cuideachd. Tha brathan nan còraichean anns a’ phasgan [third_party/](third_party/).
 
 Tha an stòras a’ ceangal ri tùsan an-asgaidh a rèir nan cumhachan aca. Tha e a’ toirt ainmean leabhraichean eile airson an ceannach no an toirt air iasad. Seallaibh [SOURCES.md](SOURCES.md).

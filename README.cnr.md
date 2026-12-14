@@ -29,7 +29,7 @@ Pravila, lekcije i alat za provjeru slijede iste jezičke običaje. Izvore i por
 
 ## Licenca
 
-Teklingo koristi [licencu MIT](LICENSE). Sadrži i datoteke iz projekata [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekta koriste licencu MIT. Njihova obavještenja o autorskim pravima nalaze se u [third_party/](third_party/) i u [LICENSE](LICENSE).
+Teklingo koristi [licencu MIT](LICENSE). Sadrži i datoteke iz projekata [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekta koriste licencu MIT. Njihova obavještenja o autorskim pravima nalaze se u [third_party/](third_party/).
 
 ## Knjige pod zaštitom autorskog prava
 

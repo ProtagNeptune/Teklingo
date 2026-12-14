@@ -31,7 +31,7 @@ Säännöt, oppitunnit ja tarkistustyökalu noudattavat jokaisessa kieliversioss
 
 ## Lisenssi
 
-Teklingolla on [MIT-lisenssi](LICENSE). Projekti käyttää tiedostoja projekteista [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) ja [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Myös näillä kahdella projektilla on MIT-lisenssi. Niiden tekijänoikeusilmoitukset ovat kansiossa [third_party/](third_party/) ja tiedostossa [LICENSE](LICENSE).
+Teklingolla on [MIT-lisenssi](LICENSE). Projekti käyttää tiedostoja projekteista [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) ja [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Myös näillä kahdella projektilla on MIT-lisenssi. Niiden tekijänoikeusilmoitukset ovat kansiossa [third_party/](third_party/).
 
 ## Tekijänoikeuden suojaamat kirjat
 

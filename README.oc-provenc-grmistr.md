@@ -31,7 +31,7 @@ Li règlo, li leiçoun e l’óutis de countourrole seguisson li mèmi counvenci
 
 ## Licènci
 
-Teklingo es souto la [licènci MIT](LICENSE). Re-emplego de fichié de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquéli dous proujèt soun tambèn souto la licènci MIT. Sis avis de dre d’autour soun dins [third_party/](third_party/) e dins [LICENSE](LICENSE).
+Teklingo es souto la [licènci MIT](LICENSE). Re-emplego de fichié de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquéli dous proujèt soun tambèn souto la licènci MIT. Sis avis de dre d’autour soun dins [third_party/](third_party/).
 
 ## Libre proutegi pèr lou dre d’autour
 

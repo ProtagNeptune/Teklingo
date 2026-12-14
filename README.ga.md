@@ -31,7 +31,7 @@ I ngach eagrán, leanann na rialacha, na ceachtanna agus na huirlisí seiceála 
 
 ## Ceadúnas
 
-Tá [ceadúnas MIT](LICENSE) ag Teklingo. Úsáideann an tionscadal comhaid ó [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) agus ó [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Tá ceadúnas MIT ag an dá thionscadal sin freisin. Tá a bhfógraí cóipchirt in [third_party/](third_party/) agus in [LICENSE](LICENSE).
+Tá [ceadúnas MIT](LICENSE) ag Teklingo. Úsáideann an tionscadal comhaid ó [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) agus ó [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Tá ceadúnas MIT ag an dá thionscadal sin freisin. Tá a bhfógraí cóipchirt in [third_party/](third_party/).
 
 ## Leabhair faoi chóipcheart
 

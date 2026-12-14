@@ -29,7 +29,7 @@ V každom vydaní sa pravidlá, lekcie a nástroj na kontrolu textu riadia rovna
 
 ## Licencia
 
-Teklingo má [licenciu MIT](LICENSE). Používa súbory z projektov [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekty majú licenciu MIT. Ich oznámenia o autorských právach sú v [third_party/](third_party/) a v súbore [LICENSE](LICENSE).
+Teklingo má [licenciu MIT](LICENSE). Používa súbory z projektov [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekty majú licenciu MIT. Ich oznámenia o autorských právach sú v [third_party/](third_party/).
 
 ## Knihy chránené autorským právom
 

@@ -31,7 +31,7 @@ Pravila, lekcije in pregledovalnik v vsaki izdaji sledijo istim dogovorom za bes
 
 ## Licenca
 
-Teklingo ima [licenco MIT](LICENSE). Projekt uporablja datoteke projektov [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) in [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Tudi ta dva projekta imata licenco MIT. Njuni obvestili o avtorskih pravicah sta v mapi [third_party/](third_party/) in v datoteki [LICENSE](LICENSE).
+Teklingo ima [licenco MIT](LICENSE). Projekt uporablja datoteke projektov [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) in [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Tudi ta dva projekta imata licenco MIT. Njuni obvestili o avtorskih pravicah sta v mapi [third_party/](third_party/).
 
 ## Knjige, zaščitene z avtorskim pravom
 

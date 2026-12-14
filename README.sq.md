@@ -31,7 +31,7 @@ Rregullat, mësimet dhe mjeti i kontrollit ndjekin të njëjtat konvencione për
 
 ## Licenca
 
-Teklingo shpërndahet me [licencën MIT](LICENSE). Projekti ripërdor skedarë nga [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) dhe [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), të cilët kanë gjithashtu licencën MIT. Njoftimet e tyre të së drejtës së autorit ruhen në [third_party/](third_party/) dhe në [LICENSE](LICENSE).
+Teklingo shpërndahet me [licencën MIT](LICENSE). Projekti ripërdor skedarë nga [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) dhe [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), të cilët kanë gjithashtu licencën MIT. Njoftimet e tyre të së drejtës së autorit ruhen në [third_party/](third_party/).
 
 ## Librat e mbrojtur me të drejtë autori
 

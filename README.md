@@ -9,6 +9,14 @@ Learn to write clear, factual text in 48 editions across 46 languages. Each cour
 - **For learners.** Choose an edition in the [language index](#languages). Open its README for an introduction in that language, or go straight to the course.
 - **For AI agents.** Load [Teknika](skills/teknika/SKILL.md) and follow the rules for the requested edition. For texts about named people or organisations, also consult the [legal add-on](skills/teknika-addon/SKILL.md).
 
+## Help review Teklingo
+
+The language editions and legal guidance are open for review. If you read one of these languages fluently, [find its review issue](https://github.com/ProtagNeptune/Teklingo/issues?q=is%3Aissue%20is%3Aopen%20label%3Aneeds-human%20%22Fluent%20review%20wanted%22%20in%3Atitle). Quote a passage, suggest a change and explain why it reads better.
+
+Legal specialists can also review the [legal add-on](skills/teknika-addon/SKILL.md). In the relevant issue, name the jurisdiction and link to an official source for your correction.
+
+See the [contribution guide](CONTRIBUTING.md) to add an edition, test a change or submit a pull request.
+
 ## Languages
 
 Teklingo puts **European** before each language name to reflect Europe’s linguistic heritage. Examples include **European English** and **European Greek**. Each edition follows a specific written tradition so that spelling, vocabulary and punctuation stay consistent across the course, rules and linter.
@@ -80,7 +88,7 @@ All editions share the same 20 rule numbers. The **Style** column gives the name
 
 ## Licence
 
-Teklingo is under the [MIT licence](LICENSE). It reuses files from [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) and [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), which are under the MIT licence too. Their copyright notices are kept in [third_party/](third_party/) and in [LICENSE](LICENSE).
+Teklingo is under the [MIT licence](LICENSE). It reuses files from [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) and [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), which are under the MIT licence too. Their copyright notices are kept in [third_party/](third_party/).
 
 ## Books under copyright
 

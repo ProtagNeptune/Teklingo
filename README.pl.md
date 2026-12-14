@@ -31,7 +31,7 @@ Zobacz [źródła](SOURCES.md) i [pliki stron trzecich](THIRD-PARTY.md).
 
 ## Licencja
 
-Teklingo jest udostępniane na [licencji MIT](LICENSE). Korzysta z plików projektów [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Te dwa projekty też są na licencji MIT. Ich informacje o prawach autorskich są w folderze [third_party/](third_party/) i w pliku [LICENSE](LICENSE).
+Teklingo jest udostępniane na [licencji MIT](LICENSE). Korzysta z plików projektów [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Te dwa projekty też są na licencji MIT. Ich informacje o prawach autorskich są w folderze [third_party/](third_party/).
 
 ## Książki chronione prawem autorskim
 

@@ -28,7 +28,7 @@ Edizio bakoitzean, arauek, ikasgaiek eta egiaztatzeko tresnak idazteko irizpide 
 
 ## Lizentzia
 
-Teklingok [MIT lizentzia](LICENSE) du. [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) eta [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) proiektuetako fitxategiak erabiltzen ditu. Bi proiektu horiek ere MIT lizentzia dute. Haien egile-eskubideen oharrak [third_party/](third_party/) karpetan eta [LICENSE](LICENSE) fitxategian daude.
+Teklingok [MIT lizentzia](LICENSE) du. [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) eta [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) proiektuetako fitxategiak erabiltzen ditu. Bi proiektu horiek ere MIT lizentzia dute. Haien egile-eskubideen oharrak [third_party/](third_party/) karpetan daude.
 
 ## Egile-eskubideak dituzten liburuak
 

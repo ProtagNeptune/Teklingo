@@ -31,7 +31,7 @@ En cada edición, as regras, as leccións e a ferramenta de control seguen as me
 
 ## Licenza
 
-Teklingo publícase baixo a [licenza MIT](LICENSE). Reutiliza ficheiros de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Eses dous proxectos tamén teñen licenza MIT. Os seus avisos de dereitos de autoría consérvanse en [third_party/](third_party/) e en [LICENSE](LICENSE).
+Teklingo publícase baixo a [licenza MIT](LICENSE). Reutiliza ficheiros de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Eses dous proxectos tamén teñen licenza MIT. Os seus avisos de dereitos de autoría consérvanse en [third_party/](third_party/).
 
 ## Libros protexidos por dereitos de autoría
 

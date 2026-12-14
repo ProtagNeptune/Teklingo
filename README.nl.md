@@ -31,7 +31,7 @@ De regels, de lessen en het controleprogramma volgen dezelfde afspraken voor woo
 
 ## Licentie
 
-Teklingo valt onder de [MIT-licentie](LICENSE). Teklingo gebruikt bestanden van [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) en [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Die twee projecten vallen ook onder de MIT-licentie. Hun auteursrechtvermeldingen staan in [third_party/](third_party/) en in [LICENSE](LICENSE).
+Teklingo valt onder de [MIT-licentie](LICENSE). Teklingo gebruikt bestanden van [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) en [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Die twee projecten vallen ook onder de MIT-licentie. Hun auteursrechtvermeldingen staan in [third_party/](third_party/).
 
 ## Boeken met auteursrecht
 

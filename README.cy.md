@@ -26,4 +26,4 @@ Mae *Teklingo* yn gwrs i bobl. Mae *Teknika* yn rhoi’r un rheolau i asiantau d
 
 ## Trwydded
 
-Mae Teklingo o dan [drwydded MIT](LICENSE). Mae rhai ffeiliau’n dod o [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a [simple-french](https://github.com/quantumsheep/simple-french). Mae gan y ddau brosiect drwydded MIT hefyd. Mae eu hysbysiadau hawlfraint yn [third_party/](third_party/) ac yn [LICENSE](LICENSE).
+Mae Teklingo o dan [drwydded MIT](LICENSE). Mae rhai ffeiliau’n dod o [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a [simple-french](https://github.com/quantumsheep/simple-french). Mae gan y ddau brosiect drwydded MIT hefyd. Mae eu hysbysiadau hawlfraint yn [third_party/](third_party/).

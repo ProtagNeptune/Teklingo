@@ -31,7 +31,7 @@ Regulae, lectiones et instrumentum quod textus inspicit eandem formam verborum, 
 
 ## Licentia
 
-Teklingo sub [licentia MIT](LICENSE) editur. Documentis ex [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) et [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) utitur. Haec duo incepta etiam sub licentia MIT eduntur. Notitiae de iure auctoris eorum in [third_party/](third_party/) et in [LICENSE](LICENSE) sunt.
+Teklingo sub [licentia MIT](LICENSE) editur. Documentis ex [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) et [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) utitur. Haec duo incepta etiam sub licentia MIT eduntur. Notitiae de iure auctoris eorum in [third_party/](third_party/) sunt.
 
 ## Libri iure auctoris protecti
 
