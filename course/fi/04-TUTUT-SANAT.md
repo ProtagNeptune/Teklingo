@@ -20,7 +20,7 @@ Kotus neuvoo suosimaan verbejä, kun teko voidaan kertoa verbillä. Kirjoita sii
 
 Muita tapoja:
 
-- **Selitä erikoissana kerran,** kun käytät sitä ensimmäisen kerran: ”BKT (bruttokansantuote eli maassa tuotettujen tavaroiden ja palveluiden arvon mittari)”.
+- **Selitä erikoissana kerran,** kun käytät sitä ensimmäisen kerran: ”BKT (bruttokansantuote eli maassa loppukäyttöön tuotettujen tavaroiden ja palveluiden arvon mittari)”.
 - **Pura pitkä yhdyssana,** jos lukija ei tunne sitä. Kirjoita ”oikeus vähentää asuntolainan korot verotuksessa”, älä ”asuntolainakorkovähennysoikeus”.
 - **Yksi sana, yksi merkitys.** Jos kutsut asiaa tavoitteeksi, kutsu sitä tavoitteeksi loppuun asti. Lukija luulee, että uusi sana tarkoittaa uutta asiaa.
 - **Kiinteät nimikkeet.** Jos tekstisi käyttävät nimikkeitä tiloille, luokille tai tasoille, valitse jokainen nimike kerran. Käytä sitä samalla tavalla jokaisessa tekstissä.

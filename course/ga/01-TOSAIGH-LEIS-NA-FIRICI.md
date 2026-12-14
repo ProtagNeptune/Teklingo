@@ -22,7 +22,7 @@ Tá na samplaí agus a bhfoinsí cumtha.
 |---|---|
 | D’éirigh thar barr leis an bplean. | De réir na haireachta, fuair 12 000 duine obair tríd an bplean in 2025. | <!-- teklingo-lint ignore -->
 | Tá an dífhostaíocht an-ard. | Ba é 9.4 % an ráta dífhostaíochta in 2025, de réir na hoifige staidrimh. | <!-- teklingo-lint ignore -->
-| Theastaigh ó chathaoirleach na comhairle na vótálaithe a shásamh. | De réir buiséad na comhairle, chuir cathaoirleach na comhairle laghdú 2 % ar an gcáin áitiúil in 2024. | <!-- teklingo-lint ignore -->
+| Theastaigh ó chathaoirleach na comhairle na vótálaithe a shásamh. | De réir bhuiséad na comhairle, chuir cathaoirleach na comhairle laghdú 2 % ar an gcáin áitiúil in 2024. | <!-- teklingo-lint ignore -->
 
 Baineann an tríú sampla cúis den abairt (riail 3). Deir an fhoinse cad a rinne an cathaoirleach. Ní deir sí cén fáth.
 

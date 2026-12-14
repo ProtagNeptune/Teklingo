@@ -1,6 +1,6 @@
-# Naucz się myśleć Prostą Polszczyzną
+# Naucz się myśleć prostą polszczyzną
 
-Ten kurs uczy myśleć i pisać Prostą Polszczyzną. Każda lekcja trwa około 20 minut. Rób jedną lekcję dziennie. Potem stosuj codzienną praktykę z lekcji 8.
+Ten kurs uczy myśleć i pisać prostą polszczyzną. Każda lekcja trwa około 20 minut. Rób jedną lekcję dziennie. Potem stosuj codzienną praktykę z lekcji 8.
 
 Zasady znajdziesz w pliku [rules/PROSTA-POLSZCZYZNA.md](../../rules/PROSTA-POLSZCZYZNA.md). Te same lekcje są w [Simple English](../en/) i w innych językach z listy w pliku [README.md](../../README.md#languages).
 
@@ -21,6 +21,6 @@ Zasady znajdziesz w pliku [rules/PROSTA-POLSZCZYZNA.md](../../rules/PROSTA-POLSZ
 2. Zrób ćwiczenia na papierze albo w pliku tekstowym. Nie patrz najpierw na odpowiedzi.
 3. Porównaj swój tekst z odpowiedziami na końcu lekcji. Twoja odpowiedź może brzmieć inaczej i nadal być dobra. Sprawdź, czy spełnia zasady.
 
-## Co znaczy myśleć Prostą Polszczyzną
+## Co znaczy myśleć prostą polszczyzną
 
-Gdy myślisz Prostą Polszczyzną, zaczynasz od faktów. Ustal, kto co zrobił, kiedy i co podaje źródło. Potem wybierz zwykłe słowa, żeby opisać te fakty.
+Gdy myślisz prostą polszczyzną, zaczynasz od faktów. Ustal, kto co zrobił, kiedy i co podaje źródło. Potem wybierz zwykłe słowa, żeby opisać te fakty.

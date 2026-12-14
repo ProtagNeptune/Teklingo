@@ -5,7 +5,7 @@ Wszystkie zasady.
 ## Codzienna praktyka (15 minut)
 
 1. **Czytaj (5 minut).** Przeczytaj krótki tekst napisany prostym językiem, na przykład stronę usługi na portalu gov.pl. Bezpłatne źródła znajdziesz w pliku [SOURCES.md](../../SOURCES.md).
-2. **Przepisz (5 minut).** Weź jeden akapit z trudnego tekstu: artykułu prasowego, raportu urzędowego albo służbowego e-maila. Przepisz go Prostą Polszczyzną.
+2. **Przepisz (5 minut).** Weź jeden akapit z trudnego tekstu: artykułu prasowego, raportu urzędowego albo służbowego e-maila. Przepisz go prostą polszczyzną.
 3. **Sprawdź (5 minut).** Użyj listy kontrolnej poniżej. Potem uruchom narzędzie:
 
    ```sh
@@ -40,6 +40,6 @@ Wszystkie zasady.
 | 1. Start | Znaleźć problemy w tekście z pomocą listy kontrolnej. |
 | 2. Pisanie | Przepisać akapit tak, aby lista kontrolna nie wykazała problemów, w 10 minut. |
 | 3. Myślenie | Napisać pierwszą wersję, która spełnia listę kontrolną po jednej lub dwóch poprawkach. |
-| 4. Biegłość | Przepisać trudny tekst urzędowy, zachować każde zastrzeżenie i podać te same fakty w Prostej Polszczyźnie i w innym języku kursu. |
+| 4. Biegłość | Przepisać trudny tekst urzędowy, zachować każde zastrzeżenie i podać te same fakty w prostej polszczyźnie i w innym języku kursu. |
 
 Sprawdzian poziomu 4: daj swoją wersję i oryginał innej osobie. Możesz też dać je agentowi AI, który używa umiejętności Teknika ([skills/teknika/](../../skills/teknika/)). Poproś o listę wszystkich faktów w każdym tekście. Obie listy muszą być takie same.

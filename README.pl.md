@@ -4,15 +4,15 @@
 
 *Teklingo* to kurs dla ludzi. *Teknika* to jego umiejętność (skill) dla agentów AI. Kurs i umiejętność mają 20 wspólnych zasad myślenia i pisania jasnym stylem opartym na faktach. Chodzi o to, aby każdy tekst był zrozumiały po pierwszej lekturze.
 
-- **Prosta Polszczyzna** korzysta ze standardowej polszczyzny używanej w Polsce. Opiera się na [zasadach prostego języka Ministerstwa Cyfryzacji](https://www.gov.pl/web/cyfryzacja/prosty-jezyk).
+- **Prosta polszczyzna** korzysta ze standardowej polszczyzny używanej w Polsce. Opiera się na [zasadach prostego języka Ministerstwa Cyfryzacji](https://www.gov.pl/web/cyfryzacja/prosty-jezyk).
 - Pozostałe wersje znajdziesz na [liście języków](README.md#languages).
 
 Zobacz [źródła](SOURCES.md) i [pliki stron trzecich](THIRD-PARTY.md).
 
 ## Od czego zacząć
 
-- **Dla uczących się.** Zacznij [kurs Prostej Polszczyzny](course/pl/). Rób jedną lekcję dziennie. Lekcje od 1 do 7 mają ćwiczenia i odpowiedzi. Lekcja 8 podaje codzienną praktykę i listę kontrolną.
-- **Zasady.** Przeczytaj [20 zasad Prostej Polszczyzny](rules/PROSTA-POLSZCZYZNA.md). Zasady 19 i 20 dotyczą tylko polszczyzny.
+- **Dla uczących się.** Zacznij [kurs prostej polszczyzny](course/pl/). Rób jedną lekcję dziennie. Lekcje od 1 do 7 mają ćwiczenia i odpowiedzi. Lekcja 8 podaje codzienną praktykę i listę kontrolną.
+- **Zasady.** Przeczytaj [20 zasad prostej polszczyzny](rules/PROSTA-POLSZCZYZNA.md). Zasady 19 i 20 dotyczą tylko polszczyzny.
 - **Kurs po angielsku.** Te same lekcje są w [kursie Simple English](course/en/).
 - **Dla agentów AI.** Wczytaj Teknikę, umiejętność z pliku [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Teknika mówi, jak pisać i sprawdzać teksty w tych stylach oraz jak ich uczyć. Potrzebuje lokalnej kopii repozytorium, bo czyta zasady i kurs.
 - **Teknika** · [Wskazówki prawne dotyczące pisania o konkretnych osobach i organizacjach](skills/teknika-addon/SKILL.md).

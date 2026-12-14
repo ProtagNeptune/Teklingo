@@ -62,10 +62,10 @@ Coinníonn spás crua (U+00A0) na figiúirí agus an comhartha ar an líne chéa
 
 ## Cleachtaí
 
-1. Ceartaigh an téacs. Is comhlacht cumtha é Aonad Iniúchta an Chiste (AIC). De réir na tuarascála ó AIC, fuair an tionscadal an lipéad "Comhlíonta". Ba é 1,9% den olltáirgeacht intíre an sciar. Chuaigh an tacaíocht chuig 40000 teaghlach ar fud na h-Éireann, i Mbaile Átha Cliath san áireamh. <!-- teklingo-lint ignore -->
+1. Ceartaigh an téacs. Is comhlacht cumtha é Aonad Iniúchta an Chiste (AIC). De réir na tuarascála ó AIC, fuair an tionscadal an lipéad "Comhlíonta". Ba é 1,9% den olltáirgeacht intíre an sciar. Chuaigh an tacaíocht chuig 40000 teaghlach ar fud na h-Éireann, teaghlaigh i Mbaile Átha Cliath san áireamh. <!-- teklingo-lint ignore -->
 2. Cuir na lipéid in oiriúint do na hainmfhocail. Trí ghealltanas comhlíonta, sprioc cealaithe amháin agus dhá sprioc ar siúl. <!-- teklingo-lint ignore -->
 
 ## Freagraí
 
-1. De réir na tuarascála ó AIC, fuair an tionscadal an lipéad “Comhlíonta”. Deir an tuarascáil gurbh é 1.9 % den olltáirgeacht intíre an sciar. Is é sin luach na n-earraí agus na seirbhísí deiridh a tháirgtear sa tír i dtréimhse ar leith. De réir na tuarascála céanna, chuaigh an tacaíocht chuig 40 000 teaghlach ar fud na hÉireann, i mBaile Átha Cliath san áireamh. Seiceáil na comharthaí athfhriotail, an pointe deachúlach, an spás crua, an fleiscín agus litir an urú.
+1. De réir na tuarascála ó AIC, fuair an tionscadal an lipéad “Comhlíonta”. Deir an tuarascáil gurbh é 1.9 % den olltáirgeacht intíre an sciar. Is é sin luach na n-earraí agus na seirbhísí deiridh a tháirgtear sa tír i dtréimhse ar leith. De réir na tuarascála céanna, chuaigh an tacaíocht chuig 40 000 teaghlach ar fud na hÉireann, teaghlaigh i mBaile Átha Cliath san áireamh. Seiceáil na comharthaí athfhriotail, an pointe deachúlach, an spás crua, an fleiscín agus litir an urú.
 2. Trí ghealltanas chomhlíonta, sprioc chealaithe amháin agus dhá sprioc ar siúl. I ndiaidh “trí”, tá an lipéad san iolra agus faoi shéimhiú. Tá “sprioc” baininscneach, mar sin tá séimhiú ar “chealaithe”. Ní athraíonn an lipéad “ar siúl”.

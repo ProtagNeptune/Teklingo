@@ -29,7 +29,7 @@ LEGAL_REVIEW = (
 # "végre" means "finally", but it is also the verbal prefix of "végrehajt"
 # when it stands after the verb: "hajtotta végre" (carried out). Fixed-width
 # look-behinds skip the forms of "hajt" before it.
-NOT_AFTER_HAJT = "".join(r"(?<!hajt" + r"\w" * n + r"\s)" for n in range(7))
+NOT_AFTER_VERB = "".join(r"(?<!(?:hajt|visz|vitt|vigy)" + r"\w" * n + r"\s)" for n in range(7))
 
 WORDS = [
     # Rule 4: hearsay.
@@ -47,7 +47,7 @@ WORDS = [
     # Rule 7: words that judge. "csak", "mindössze", "alig" and "csupán" only before a figure.
     ("7", r"hazugság\w*|hazud\w*|hazug\w*|árulás\w*|áruló\w*|botrány\w*|katasztróf(?!avédel)\w*"
           r"|katasztrofális\w*|szégyen\w*|gyalázat\w*|úgynevezett|kudarc\w*|fiaskó\w*"
-          r"|" + NOT_AFTER_HAJT + r"végre"
+          r"|" + NOT_AFTER_VERB + r"végre"
           r"|(?:csak|mindössze|alig|csupán)(?=\s+(?:körülbelül\s+)?\d)"
           r"|(?:ennek|annak) ellenére|dacára|hatalmas\w*|óriási\w*|masszív\w*|drámai\w*|drasztikus\w*"
           r"|látványos\w*|rekord\w*|gigantikus\w*|elképesztő\w*|brutális\w*|példátlan\w*",
@@ -73,7 +73,7 @@ WORDS = [
     # the third person as "the applicant".
     ("17", r"te|téged|neked|veled|rólad|tőled|hozzád|nálad|általad|érted|benned|beléd|belőled|tiéd|tied",
      "magázza az olvasót: „Ön”, „Önnek”, vagy az ige harmadik személyű alakja"),
-    ("17", r"az igénylő\w*|a kérelmező\w*|köteles\w*|kötelezett\w*|szíveskedj\w*"
+    ("17", r"(?:az igénylő\w*|a kérelmező\w*)\s+(?:[^\s.!?]+\s+){0,3}?kell\b|köteles\w*|kötelezett\w*|szíveskedj\w*"
            r"|felhívjuk (?:szíves )?figyelm\w*|tudomásulvétel\w*",
      "szóljon közvetlenül az olvasóhoz, magázva: „Be kell küldenie az űrlapot”"),
 ]

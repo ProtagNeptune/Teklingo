@@ -26,7 +26,7 @@ In secunda sententia obscura lector nescit uter vicerit. Fontem inspice ut scias
 | `u` pro vocali, `v` pro consonante | vivunt, novus, Unio |
 | Nulla macra, nulli accentus | Roma, non `Rōma` |
 | Formae classicae | cena, cum (non `coena`, `quum`) |
-| Verba aliena inter “…”, intra ea ‘…’ | “Relatio scribit ‘Servatum’.” |
+| Verba aliena inter “…”, intra ea ‘…’ | “In relatione scriptum est ‘Servatum’.” |
 | Numeri notis Arabicis, etiam anni | anno 2024, 12 000 homines |
 | Numeri Romani tantum in nominibus et titulis | titulus “Liber II” |
 | Virgula decimalis | 1,9 |
@@ -38,12 +38,12 @@ Spatium non frangibile (U+00A0) partes numeri in eodem versu tenet. Grammatica A
 
 ## Exercitationes
 
-1. Corrige textum. Jam relatio promissum “Servatus” notat. Ut in eadem relatione scriptum est, pretia 1.9% creuerunt. Ut ibi scriptum est, ciuitas 40000 domos annō MMXXIV aedificavit. <!-- teklingo-lint ignore -->
+1. Corrige textum. Jam in relatione promissum “Servatus” appellatur. Ut in eadem relatione scriptum est, pretia 1.9% creuerunt. Ut ibi scriptum est, ciuitas 40000 domos annō MMXXIV aedificavit. <!-- teklingo-lint ignore -->
 2. Titulos nominibus accommoda. Tria promissa (servatum), una promissio (servatum), duo consilia (in cursu). <!-- teklingo-lint ignore -->
 3. Ordinem verborum corrige. Magnam senatus anno 2024 de aqua legem probavit. <!-- teklingo-lint ignore -->
 
 ## Responsa
 
-1. Relatio iam promissum “Servatum” notat. Ut in eadem relatione scriptum est, pretia 1,9 % creverunt. Ut ibi scriptum est, civitas 40 000 domos anno 2024 aedificavit. (Inspice `i` pro `j`, `v` pro `u` consonante, concordiam tituli “Servatum”, macrum, virgulam decimalem, spatia et annum notis Arabicis.)
+1. Iam in relatione promissum “Servatum” appellatur. Ut in eadem relatione scriptum est, pretia 1,9 % creverunt. Ut ibi scriptum est, civitas 40 000 domos anno 2024 aedificavit. (Inspice `i` pro `j`, `v` pro `u` consonante, concordiam tituli “Servatum”, macrum, virgulam decimalem, spatia et annum notis Arabicis.)
 2. Tria promissa “Servata”, una promissio “Servata”, duo consilia “In cursu”. Titulus “In cursu” non mutatur.
 3. Senatus anno 2024 legem magnam de aqua probavit.

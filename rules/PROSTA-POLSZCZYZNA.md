@@ -1,6 +1,6 @@
-# Prosta Polszczyzna. 20 zasad
+# Prosta polszczyzna. 20 zasad
 
-Prosta Polszczyzna to styl, który przedstawia fakty zwykłymi słowami. Czytelnik rozumie tekst po pierwszej lekturze, nawet jeśli nie zna tematu albo polski nie jest jego pierwszym językiem. Każde zdanie podaje jeden fakt, który możesz sprawdzić w źródle.
+Prosta polszczyzna to styl, który przedstawia fakty zwykłymi słowami. Czytelnik rozumie tekst po pierwszej lekturze, nawet jeśli nie zna tematu albo polski nie jest jego pierwszym językiem. Każde zdanie podaje jeden fakt, który możesz sprawdzić w źródle.
 
 Zasady mają te same numery co [Simple English](SIMPLE-ENGLISH.md) i inne wersje wymienione w pliku [README.md](../README.md#languages). Zasady 19 i 20 są inne w każdym języku.
 

@@ -5,7 +5,7 @@ Mind a 20 szabály.
 ## Napi gyakorlás (15 perc)
 
 1. **Olvasson (5 perc).** Olvasson el egy rövid, közérthetően megírt szöveget, például a [budapesti kézikönyv](https://budapest.hu/api/file/doc/hogyan-irjunk-kozerthetoen-kezikonyv.pdf) egy fejezetét. További ingyenes forrásokat a [SOURCES.md](../../SOURCES.md) sorol fel.
-2. **Írja át (5 perc).** Válasszon egy bekezdést egy bonyolult szövegből: egy hírből, egy hivatalos jelentésből vagy egy munkahelyi e-mailből. Írja át Közérthető magyarul.
+2. **Írja át (5 perc).** Válasszon egy bekezdést egy bonyolult szövegből: egy hírből, egy hivatalos jelentésből vagy egy munkahelyi e-mailből. Írja át a Közérthető magyar szabályai szerint.
 3. **Ellenőrizze (5 perc).** Használja az alábbi ellenőrzőlistát. Utána futtassa az ellenőrző programot:
 
    ```sh

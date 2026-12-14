@@ -33,7 +33,7 @@ DATED_PARTICIPLE = r"afsluttet|besluttet|bygget|godkendt|indgået|modtaget|offen
 
 WORDS = [
     ("4", r"angiveligt|angivelig|efter sigende|efter forlydende|det forlyder|forlyder det|det rygtes|siges,?\s+at"
-          r"|(?:skal|skulle)\s+(?:\w+\s+){0,2}?have\s+(?!(?:" + NOT_PARTICIPLE + r")(?!\w))\w{2,}(?:et|t)",
+          r"|(?<!\bdu\s)(?<!\bvi\s)(?<!\bjeg\s)(?<!\bman\s)(?<!\bI\s)(?:skal|skulle)\s+(?!(?:du|I|man|vi|jeg)\s)(?:\w+\s+){0,2}?have\s+(?!(?:" + NOT_PARTICIPLE + r")(?!\w))\w{2,}(?:et|t)",
      "tjek, om det er et rygte: nævn kilden, eller lad det være ude"),
     ("6", r"påst(?:år|od|ået)|hævd(?:er|ede|et)|indrømme(?:r|de|t)?|erkend(?:er|te|t)|tilst(?:år|od|ået)"
           r"|pral(?:er|ede|et)|fejle(?:r|de|t)?|slog fejl|mislykke(?:s|des)|kovending(?:en|er|erne)?",
@@ -75,7 +75,7 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "interval: skriv ”fra 2020 til 2024”"
 ITALIC_NOTE = " (i kursiv: se bort fra det, hvis det er en titel)"
-SENTENCE_MESSAGE = "{count} ord: del sætningen, medmindre præcisionen kræver den"  # rule 13
+SENTENCE_MESSAGE = "{count} ord: del sætningen, medmindre præcisionen kræver det"  # rule 13
 SUMMARY_MESSAGE = "Fejl: {errors}. Advarsler: {warnings}. En optælling er ikke en dom."
 
 GROUP_MESSAGE = "tjek tallet: skriv tusinder med punktum (40.000) og decimaler med komma (1,9)"

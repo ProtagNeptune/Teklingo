@@ -270,7 +270,7 @@ How to read an entry:
 - Rule 19: status words agree in gender and number where the Nynorsk norm needs it (`meldinga er skriven`, `svaret er skrive`, `breva er skrivne`). `på vent` stays the same.
 - Rule 20: Nynorsk spelling, with the e-infinitive in this edition (`å skrive`). Quotes `«…»`, single quotes inside. Decimal comma: `3,6`. Thousands: a no-break space from five digits, `18 200`, and `6300` or `6 300` for four digits. Percent: a no-break space before %.
 
-## Polish: Prosta Polszczyzna (`pl`)
+## Polish: Prosta polszczyzna (`pl`)
 
 - Files: [rules/PROSTA-POLSZCZYZNA.md](../../rules/PROSTA-POLSZCZYZNA.md), [course/pl/](../../course/pl/).
 - Rule 15: the past tense, perfective (`przyjął`) when the source says that the act ended, imperfective for a state that lasted or a repeated act. The present for what is true now. Never the present for a past event.

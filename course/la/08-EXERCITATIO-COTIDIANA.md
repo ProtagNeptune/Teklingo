@@ -5,7 +5,7 @@ Omnes regulae.
 ## Exercitatio cotidiana (15 minuta)
 
 1. **Lege (5 minuta).** Textum brevem lege qui res factas plane narrat. [SOURCES.md](../../SOURCES.md) fontes gratuitos dat.
-2. **Rescribe (5 minuta).** Unam partem textus difficilis elige, ut partem nuntii, relationis publicae aut epistulae. Eam Latina Plana rescribe.
+2. **Rescribe (5 minuta).** Unam partem textus difficilis elige, ut partem nuntii, relationis publicae aut epistulae. Eam lingua Latina Plana rescribe.
 3. **Inspice (5 minuta).** Indicem infra scriptum adhibe. Deinde textum instrumento Teklingo inspice.
 
    ```sh
@@ -40,6 +40,6 @@ Omnes regulae.
 | 1. Tiro | Vitia in textu invenire cum indicem adhibes. |
 | 2. Scriptor | Partem textus 10 minutis rescribere et omnia indicis praecepta servare. |
 | 3. Cogitator | Primum exemplar scribere quod post unam aut duas correctiones indici satisfacit. |
-| 4. Magister | Textum publicum difficilem rescribere. Omnia facta, numeros et fontes servare. Eadem facta Latina Plana et alia lingua cursus dicere. |
+| 4. Magister | Textum publicum difficilem rescribere. Omnia facta, numeros et fontes servare. Eadem facta lingua Latina Plana et alia lingua cursus dicere. |
 
 Probatio bona gradus 4: textum tuum et textum originalem alteri homini da. Eos etiam instrumento intellegentiae artificialis dare potes quod Teknika adhibet ([skills/teknika/](../../skills/teknika/)). Roga ut omnia facta utriusque textus enumeret. Duo indices idem continere debent.

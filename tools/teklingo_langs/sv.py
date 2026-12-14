@@ -108,8 +108,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "intervall: skriv ”från 2020 till 2024”"
 ITALIC_NOTE = " (i kursiv stil: bortse från varningen om det är en titel)"
-SENTENCE_MESSAGE = "{count} ord: dela meningen, om inte exaktheten kräver den"  # rule 13
-SUMMARY_MESSAGE = "Fel: {errors}. Varningar: {warnings}. En räkning är ingen dom."
+SENTENCE_MESSAGE = "{count} ord: dela meningen, om inte korrektheten kräver det"  # rule 13
+SUMMARY_MESSAGE = "Fel: {errors}. Varningar: {warnings}. Antalet är inte ett omdöme."
 
 TYPOGRAPHY = {
     "quotes": "””",

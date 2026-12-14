@@ -22,7 +22,7 @@ Exempla et fontes eorum ficti sunt.
 |---|---|
 | Consilium magna victoria fuit. | Ut ministerium scribit, 12 000 homines anno 2025 per consilium opus invenerunt. | <!-- teklingo-lint ignore -->
 | Inopia operis maxima est. | Anno 2025, 9,4 % civium opus non habebant, ut officium statisticum scribit. | <!-- teklingo-lint ignore -->
-| Praefectus oppidi civibus placere voluit. | Ut in relatione oppidi scriptum est, praefectus tributum anno 2024 2 % minuit. | <!-- teklingo-lint ignore -->
+| Praefectus oppidi civibus placere voluit. | Ut in relatione oppidi scriptum est, praefectus anno 2024 tributum 2 % minuit. | <!-- teklingo-lint ignore -->
 
 Fons in tertio exemplo dicit quid praefectus fecerit. Non dicit cur id fecerit.
 
@@ -44,6 +44,6 @@ Quamque sententiam ut factum rescribe. Si numerus aut fons deest, finge eum et s
 Fontes, dies et numeri in responsis ficti sunt.
 
 1. Ut ministerium scribit, opera novi valetudinarii die 2025-06-01 finita sunt. Dies constitutus erat 2022-01-01. Opera igitur 3 annis et 5 mensibus post diem constitutum finita sunt.
-2. Ut officium agrorum scribit, messis frumenti anno 2025 18 % minor fuit quam anno 2024.
-3. Societas nuntiavit se anno 2025 400 operarios dimisisse. Verba “ut dominis suis placeret” omitte, quia nullus fons hanc causam dicit. Si societas causam dedit, eam societati tribue. Exempli gratia, scribe “Societas dixit se sumptus minuere voluisse.”
+2. Ut officium agrorum scribit, anno 2025 messis frumenti 18 % minor fuit quam anno 2024.
+3. Societas nuntiavit se 400 operarios anno 2025 dimisisse. Verba “ut dominis suis placeret” omitte, quia nullus fons hanc causam dicit. Si societas causam dedit, eam societati tribue. Exempli gratia, scribe “Societas dixit se sumptus minuere voluisse.”
 4. Ut ministerium scribit, praeses anno 2025 scholis 9 000 000 € dedit. Verbum “ingentem” iudicat. Numerus lectorem ipsum iudicare sinit.

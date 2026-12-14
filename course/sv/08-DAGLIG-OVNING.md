@@ -12,7 +12,7 @@ Alla regler.
    python3 tools/teklingo_lint.py --lang sv min-text.md
    ```
 
-   Ett fel är alltid ett misstag. En varning visar ett ord att kontrollera, och den är inte alltid ett misstag. En räkning är inte ett omdöme.
+   Ett fel är alltid ett misstag. En varning visar ett ord att kontrollera, och den är inte alltid ett misstag. Antalet är inte ett omdöme.
 
 4. **En gång i veckan,** skriv om samma stycke på [Simple English](../en/). Jämför de två texterna. De ska säga exakt samma sak, med samma källor och preciseringar.
 

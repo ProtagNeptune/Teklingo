@@ -1,4 +1,4 @@
-"""Prosta Polszczyzna (pl): Polish as written in Poland.
+"""Prosta polszczyzna (pl): Polish as written in Poland.
 
 The word lists follow rules/PROSTA-POLSZCZYZNA.md. The sources are the
 Ministry of Digital Affairs' plain-language page (gov.pl/web/cyfryzacja/prosty-jezyk),

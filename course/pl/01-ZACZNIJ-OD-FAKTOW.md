@@ -12,7 +12,7 @@ Zanim napiszesz zdanie, odpowiedz w myślach na pięć pytań.
 4. **Ile?** Liczba, jeśli jest.
 5. **Według kogo?** Źródło.
 
-Zdanie, które odpowiada na te pytania na podstawie źródła, podaje fakt. Wyrażenia takie jak „wielki sukces” albo „słaby wynik” wyrażają ocenę. Prosta Polszczyzna podaje fakty, a ocenę zostawia czytelnikowi.
+Zdanie, które odpowiada na te pytania na podstawie źródła, podaje fakt. Wyrażenia takie jak „wielki sukces” albo „słaby wynik” wyrażają ocenę. Prosta polszczyzna podaje fakty, a ocenę zostawia czytelnikowi.
 
 ## Przykłady
 

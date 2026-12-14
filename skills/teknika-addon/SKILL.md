@@ -747,7 +747,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 <!-- section: pl -->
 
-### Prosta Polszczyzna (`pl`)
+### Prosta polszczyzna (`pl`)
 
 **Where:** Poland, for standard Polish as written in Poland.
 

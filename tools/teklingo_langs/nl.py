@@ -43,7 +43,7 @@ WORDS = [
           r"|slechts|maar(?=\s+(?:ongeveer\s+)?\d)|ondanks|schokkend(?:e)?",
      "controleer of het woord oordeelt: geef het cijfer of het feit"),
     ("8", r"aanwend\w*|aangewend|aangaande|aanstonds|aanvang(?:en)?|alvorens|alwaar|alsmede|behoudens|bewerkstellig\w*"
-          r"|bovengenoemde?|circa|derhalve|dien(?:t|en|de|den)\s+te|doch|hetgeen|inzake|middels|omtrent|reeds"
+          r"|bovengenoemde?|circa|derhalve|dien(?:t|en|de|den)\s+te|doch|hetgeen|indien|inzake|middels|omtrent|reeds"
           r"|teneinde|ten behoeve van|thans|tevens|voorts|onderhavige?|ingevolge|krachtens|zulks|nimmer|wederom"
           r"|geenszins|voornoemde?|retourneren|significant\w*|cruciale?|essentiële?|essentieel"
           r"|het is belangrijk om op te merken dat",

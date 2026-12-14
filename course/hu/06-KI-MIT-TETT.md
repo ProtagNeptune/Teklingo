@@ -4,7 +4,7 @@ A 14., a 15., a 17. és a 18. szabály.
 
 ## A gondolat
 
-**Cselekvő ige.** Nevezze meg, ki mit tett: „A közgyűlés elfogadta a rendeletet.” Az „elfogadásra került” szerkezetből nem derül ki, ki fogadta el. Ha a forrás nem nevezi meg a cselekvőt, írjon általános alanyt: „Elfogadták a rendeletet.”
+**Cselekvő ige.** Nevezze meg, ki mit tett: „A közgyűlés elfogadta a rendeletet.” Az „elfogadásra került” szerkezetből nem derül ki, ki fogadta el. Ha a forrás nem nevezi meg a cselekvőt, írjon általános alanyt: „Elfogadták a rendeletet.” Ügyeljen arra, hogy az előző mondat többes számú alanyát az olvasó ne érthesse a mondat cselekvőjének.
 
 **Két igeidő szinte mindenre elég:**
 

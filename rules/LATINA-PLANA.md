@@ -62,6 +62,6 @@ Teklingo has formas elegit ut omnes textus Latini huius cursus eodem modo scriba
 
 > **Ante.** Civitas promissum suum maximum turpiter non servavit, pestilentiam causam esse contendens; tantum 40 000 domus aedificatae sunt. <!-- teklingo-lint ignore -->
 >
-> **Fons fictus.** Relatio officii quod rationes inspicit scribit civitatem 40 000 domos usque ad diem 2022-12-31 aedificavisse. Eadem relatio dicit propositum fuisse 100 000 domos aedificare. Minister cui cura domorum mandata est dixit pestilentiam opera tardavisse.
+> **Fons fictus.** In relatione officii quod rationes inspicit scriptum est civitatem 40 000 domos usque ad diem 2022-12-31 aedificavisse. In eadem relatione scriptum est propositum fuisse 100 000 domos aedificare. Minister cui cura domorum mandata est dixit pestilentiam opera tardavisse.
 >
-> **Post.** Ut in relatione scriptum est, civitas 40 000 domos usque ad diem 2022-12-31 aedificavit. Eadem relatio dicit propositum fuisse 100 000 domos aedificare. Minister cui cura domorum mandata est dixit pestilentiam opera tardavisse.
+> **Post.** Ut in relatione scriptum est, civitas 40 000 domos usque ad diem 2022-12-31 aedificavit. In eadem relatione scriptum est propositum fuisse 100 000 domos aedificare. Minister cui cura domorum mandata est dixit pestilentiam opera tardavisse.

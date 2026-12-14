@@ -1,6 +1,6 @@
 # Disce plane et ex factis cogitare
 
-Hic cursus te docet ex factis cogitare et Latina Plana scribere. Quaeque lectio circiter 20 minuta postulat. Unam lectionem cotidie fac. Deinde exercitationem cotidianam lectionis 8 sequere.
+Hic cursus te docet ex factis cogitare et lingua Latina Plana scribere. Quaeque lectio circiter 20 minuta postulat. Unam lectionem cotidie fac. Deinde exercitationem cotidianam lectionis 8 sequere.
 
 Regulae sunt in [rules/LATINA-PLANA.md](../../rules/LATINA-PLANA.md). Idem cursus etiam [Anglice](../en/) legi potest. [README.md](../../README.md#languages) omnes editiones enumerat.
 
