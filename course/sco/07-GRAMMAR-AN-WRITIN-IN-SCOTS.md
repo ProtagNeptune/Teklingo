@@ -4,9 +4,9 @@ Rules 19 an 20.
 
 ## The idea
 
-**Words beside a label.** In this edition, “thir” is the plural o “this”, an “thae” is the plural o “that”. Use the noun’s Scots plural. The label “Shut” stays the same for ae gate or twa gates. The [Open University’s Scots grammar](https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=147479&printable=1&section=2) explains these forms.
+**Words beside a label.** In this edition, “thir” is the plural o “this”, an “thae” is the plural o “that”. Use the noun’s Scots plural. The label “Shut” stays the same for ae gate or twa gates. The [Open University’s Scots grammar](https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=147479&printable=1&section=2) explains thir forms.
 
-**Spellins.** Pick ae Scots spellin for a word an keep it through the text. Keep the spellin in a quote as ye find it. Look up spellins in the [Dictionars o the Scots Leid](https://dsl.ac.uk/our-publications/what-is-dsl/).
+**Spellins.** Pick ae Scots spellin for a word an keep it throu the text. Keep the spellin in a quote as ye find it. Look up spellins in the [Dictionars o the Scots Leid](https://dsl.ac.uk/our-publications/what-is-dsl/).
 
 The examples, figures, dates an soorces in this lesson are made up.
 
@@ -27,9 +27,9 @@ The examples, figures, dates an soorces in this lesson are made up.
 
 ## Exercises
 
-1. Fix the number an quote forms. The cooncil’s log gies twa gates the label " Open ". Its log says the path is 1,8km lang. It gies a count o 5200 visits. The rate in the log is 2.5 %. <!-- teklingo-lint ignore -->
+1. Fix the nummer an quote forms. The cooncil’s log gies twa gates the label " Open ". Its log says the path is 1,8km lang. It gies a count o 5200 visits. The rate in the log is 2.5 %. <!-- teklingo-lint ignore -->
 2. Fix the words that gang wi the nouns. This twa gate hae the label “Shut”. Thae east gate haes the label “Open”. <!-- teklingo-lint ignore -->
-3. Fix the apostrophes in these lines. Ye'll need the warden's map. Bring it wi' ye. <!-- teklingo-lint ignore -->
+3. Fix the apostrophes in thir lines. Ye'll need the warden's map. Bring it wi' ye. <!-- teklingo-lint ignore -->
 
 ## Answers
 

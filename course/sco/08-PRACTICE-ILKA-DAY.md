@@ -5,7 +5,7 @@ Aw the rules.
 ## Practice for 15 minutes
 
 1. **Read for five minutes.** Pick a short text in Scots. On the [government page aboot Scots](https://www.gov.scot/policies/languages/scots/), follow the link tae read the page in Scots. Pick a paragraph frae it.
-2. **Rewrite for five minutes.** Tak a paragraph frae a news story, a report or a work message. List its facts, syne write them in Plain Scots.
+2. **Rewrite for five minutes.** Tak a paragraph frae a news story, a report or a work message. List its facts, syne write thaim in Plain Scots.
 3. **Check for five minutes.** Use the checklist, syne run the linter frae the repository.
 
    ```sh
@@ -38,6 +38,6 @@ Aw the rules.
 | 1. Beginner | Use the checklist tae find problems in a text. |
 | 2. Writer | Rewrite a paragraph in ten minutes sae it passes the checklist. |
 | 3. Thinker | Write a first draft that needs ane or twa wee fixes. |
-| 4. Practised writer | Rewrite a hard text an keep ilka fact an its limits in Scots an Inglis. |
+| 4. Practised writer | Rewrite a hard text an keep ilka fact an its limits in Scots an English. |
 
 Tae check level 4, gie the original an yer version tae anither body or an AI agent wi the [Teknika skill](../../skills/teknika/SKILL.md). Speir for a list o the facts in ilka text. The twa lists shuid match.

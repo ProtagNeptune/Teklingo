@@ -12,7 +12,7 @@ Ask yersel five questions afore ye write.
 4. **Hoo muckle or hoo mony?** The figure, if there is ane.
 5. **Wha says sae?** The soorce o the fact.
 
-Take yer answers frae the soorce. A phrase like “a braw result” gies a view. Gie the figure an let the reader mak up their ain mind.
+Tak yer answers frae the soorce. A phrase like “a braw result” gies a view. Gie the figure an let the reader mak up thair ain mind.
 
 The examples, figures, dates an soorces in this lesson are made up.
 
@@ -21,14 +21,14 @@ The examples, figures, dates an soorces in this lesson are made up.
 | View | Fact |
 |---|---|
 | The scheme wis a grand success. | Accordin tae the transport office, 7,200 folk used the new bus service in its first month. | <!-- teklingo-lint ignore -->
-| The river wis far ower heich. | The gauge log shows that the river reached 3.2 m on 2025-01-08. | <!-- teklingo-lint ignore -->
+| The river wis far ower heich. | The gauge log shaws that the river reached 3.2 m on 2025-01-08. | <!-- teklingo-lint ignore -->
 | The cooncil wantit tae keep the shopkeepers happy. | Accordin tae the minutes, the cooncil cut the stall fee by £4 a day in 2025. | <!-- teklingo-lint ignore -->
 
 In the last example the minutes say whit the cooncil did. The minutes gie nae reason, sae the rewrite leaves the reason oot.
 
-## Think it through
+## Think it throu
 
-Pick a sentence frae a news story. Whilk o the five questions does it answer? Find a word that stands in for a figure ye could check.
+Pick a sentence frae a news story. Whilk o the five questions daes it answer? Find a word that stands in for a figure ye could check.
 
 ## Exercises
 

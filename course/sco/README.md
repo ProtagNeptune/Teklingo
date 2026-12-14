@@ -1,6 +1,6 @@
 # Learn tae think in Plain Scots
 
-This course helps ye think through the facts afore ye write. It uses written Modern Scots that draws on Central Scots. Ilka lesson taks aboot 20 minutes. Dae ae lesson a day, syne dae the practice in lesson 8.
+This course helps ye think throu the facts afore ye write. It uses written Modern Scots that draws on Central Scots. Ilka lesson taks aboot 20 minutes. Dae ae lesson a day, syne dae the practice in lesson 8.
 
 Read the [20 rules for Plain Scots](../../rules/PLAIN-SCOTS.md). The same lessons are in the [Simple English course](../en/). [README.md](../../README.md#languages) lists aw the editions.
 

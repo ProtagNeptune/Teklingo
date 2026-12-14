@@ -6,7 +6,7 @@ Rules 14, 15, 17 an 18.
 
 The examples, figures, dates an soorces in this lesson are made up.
 
-**Wha did it?** Put the actor afore the verb in the active voice. Ye can write “The board passed the plan.” Wi the passive voice, “The plan wis passed” disnae say wha acted. Use the passive if the soorce disnae name the actor.
+**Wha did it?** Pit the actor afore the verb in the active voice. Ye can write “The board passed the plan.” Wi the passive voice, “The plan wis passed” disnae say wha acted. Use the passive if the soorce disnae name the actor.
 
 **Whan did it happen?** Use the simple past for an event that is by. Ye can write “The road crew cleared the path on 2025-02-11.” Use the present for whit is true noo. Ye can write “The path ends at the gate.” Keep anither tense if the meanin needs it.
 
@@ -14,9 +14,9 @@ The examples, figures, dates an soorces in this lesson are made up.
 
 **Is it a full date?** Write it in ISO format. First comes the fower-digit year, syne the twa-digit month an day. Ye can write 2025-02-11.
 
-## Think it through
+## Think it throu
 
-Point tae the words that tell ye wha did the thing. If ye cannae find them, look at the soorce. Keep the passive if the soorce leaves the actor oot.
+Point tae the words that tell ye wha did the thing. If ye cannae find thaim, look at the soorce. Keep the passive if the soorce leaves the actor oot.
 
 ## Exercises
 

@@ -19,11 +19,11 @@ The examples, figures, dates an soorces in this lesson are made up. The name in 
 | a significant rise | a rise o 12%, if the soorce gies that figure | <!-- teklingo-lint ignore -->
 
 - **Explain a technical word at its first use.** Ye can write “a culvert (a pipe or tunnel that cairries watter unner a road)”.
-- **Keep the same word for the same thing.** Stick wi “target” an the reader kens ye mean the same thing aw the wey through.
+- **Keep the same word for the same thing.** Stick wi “target” an the reader kens ye mean the same thing aw the wey throu.
 - **Keep the same labels.** If the map uses “Open” an “Shut”, use thae labels in the notice anaw.
 - **Use the names folk use in Scots.** Glesga is an established Scots name. Keep a person’s ain name an keep titles as thay were published.
 
-## Think it through
+## Think it throu
 
 Read yer sentence oot loud as if ye were tellin it tae a 14-year-auld. Try the words that come tae ye whan ye say it.
 

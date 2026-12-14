@@ -5,13 +5,13 @@
 *Teklingo* is a course for folk. *Teknika* is its skill for AI agents. Baith use 20 rules for thinkin an writin in plain words. The rules help ye set oot facts sae folk can get the meanin on the first read.
 
 - **Plain Scots** uses written Modern Scots that draws on Central Scots. It follows advice on clear writin frae the Centre for the Scots Leid’s [Scots Warks guide](https://www.scotslanguage.com/n/181).
-- **Simple English** an the ither editions hae the same rules wi the same nummers. [README.md](README.md#languages) lists them aw.
+- **Simple English** an the ither editions hae the same rules wi the same nummers. [README.md](README.md#languages) lists thaim aw.
 
 ## Stert here
 
 - **For learners.** Stert the [Plain Scots course](course/sco/). Dae ae lesson a day. Lessons 1 tae 7 hae exercises an answers. Lesson 8 gies ye practice for ilka day an a checklist.
 - **Rules.** Read the [20 rules for Plain Scots](rules/PLAIN-SCOTS.md). Rules 19 an 20 deal wi Scots grammar an writin.
-- **In Inglis.** The [Simple English course](course/en/) haes the same lessons.
+- **In English.** The [Simple English course](course/en/) haes the same lessons.
 - **For AI agents.** Load the [Teknika skill](skills/teknika/SKILL.md) tae write, check or teach the styles. It reads the rules an the lessons frae a local copy o this repository.
 
 ## Whit is in the repository
@@ -26,8 +26,8 @@
 
 ## Licence
 
-Teklingo uses the [MIT licence](LICENSE). The projects that gied it files use the MIT licence anaw. See their copyright notices in [third_party/](third_party/) an [LICENSE](LICENSE).
+Teklingo uses the [MIT licence](LICENSE). The projects that gied it files use the MIT licence anaw. See thair copyright notices in [third_party/](third_party/) an [LICENSE](LICENSE).
 
 ## Books unner copyright
 
-Teklingo keeps nae copies o books unner copyright. It disnae doonload them or link tae copies. Ye can buy or borrow the books listed in [SOURCES.md](SOURCES.md).
+Teklingo keeps nae copies o books unner copyright. It disnae doonload thaim or link tae copies. Ye can buy or borrow the books listed in [SOURCES.md](SOURCES.md).
