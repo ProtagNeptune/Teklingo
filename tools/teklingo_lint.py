@@ -42,6 +42,7 @@ import re
 import sys
 from pathlib import Path
 
+NAV_LINE = re.compile(r"(?:\[[^\]\n]+\]\([^)\s]+\)\s*){2,}")
 OFF, ON, IGNORE = "<!-- teklingo-lint off -->", "<!-- teklingo-lint on -->", "<!-- teklingo-lint ignore -->"
 
 # ---------------------------------------------------------------- word lists
@@ -516,6 +517,8 @@ def lint_text(text, lang):
             continue
         if skip or IGNORE in re.sub(r"(`+).+?\1", "", raw) or re.match(r"^\s*\|?\s*:?-{3,}", raw):
             continue
+        if NAV_LINE.fullmatch(stripped):  # a line of links only, such as the language switcher
+            continue
         line = clean(raw)
         if lang in QUOTE_PAIRS:
             prose, closing = mask_wrapped_quotes(line, lang, closing)
@@ -740,6 +743,9 @@ def self_test():
     assert sorted(x[2] for x in lint_text("Ich schicke dir den Rekordgewinn.", "de")) == ["17", "7"]
     assert [x[1:3] for x in lint_text("Sie sagte: „nein”.", "de")] == [("warning", "20")]
     assert [x[3] for x in lint_text("Fueron 5.000 personas.", "es")] == [TYPOGRAPHY["es"]["four_digits_message"]]
+    # A line of links only (the language switcher) is not prose. A sentence with a link still is.
+    assert lint_text(" ".join(f"[L{i}](/README.{i}.md)" for i in range(30)), "en") == []
+    assert lint_text("See [the rules](rules/SIMPLE-ENGLISH.md) - and the course.", "en") != []
     assert not lint_text("La relazione di E. S. Rossi è pronta. L’ufficio è aperto un po’ prima.", "it")
     assert not lint_text("Il piano potrebbe costare di più. Lo ha deciso lei. Invia il modulo.", "it")
     assert not lint_text("Il rapporto dice «Nonostante il ritardo;\nabbiamo raggiunto l’obiettivo».", "it")
