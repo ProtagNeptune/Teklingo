@@ -27,5 +27,5 @@ Prebroj riječi u tri najduže rečenice iz svog teksta. U svakoj koja ima više
 
 ## Odgovori
 
-1. Komisija je u ponedjeljak objavila izvještaj. U njemu piše da je komisija pregledala 120 prijava. Prema izvještaju, 40 prijava stiglo je poslije roka. Prema istom izvještaju, 15 prijava bilo je bez potpisa.
+1. Komisija je u ponedjeljak objavila izvještaj. U njemu piše da je komisija pregledala 120 prijava. Prema izvještaju, 40 tih prijava stiglo je poslije roka. Prema istom izvještaju, 15 prijava bilo je bez potpisa.
 2. Prevoznik je saopštio da će dodati polaske ako opština obezbijedi novac za gorivo. Kao primjer je naveo četiri dodatna polaska subotom. Isti uslov važi i za ta četiri polaska.

@@ -19,13 +19,16 @@ WORDS = [
     ("4", r"navodn[oa]|po glasinama|priča se da|priča se,\s*da"
           r"|наводн[оа]|по гласинама|прича се да|прича се,\s*да",
      "provjeri izvor tvrdnje pa ga navedi ili izostavi tvrdnju"),
-    ("6", r"tvrd(?:i|e|io|ila|ili|ile)|prizna(?:je|ju|o|la|lo|li|le|ti)|hvali(?:o|la|lo|li|le)? se|podbaci(?:o|la|lo|li|le|ti)"
+    ("6", r"tvrd(?:i|e|io|ila|ili|ile)|prizna(?:je|ju|o|la|lo|li|le|ti)"
+          r"|(?:po)?hval(?:i|e|io|ila|ilo|ili|ile|iti)\s+se|se\s+(?:po)?hval(?:i|e|io|ila|ilo|ili|ile)"
+          r"|podbaci(?:o|la|lo|li|le|ti)"
           r"|тврд(?:и|е|ио|ила|или|иле)|призна(?:је|ју|о|ла|ло|ли|ле|ти)"
-          r"|хвали(?:о|ла|ло|ли|ле)? се|подбаци(?:о|ла|ло|ли|ле|ти)",
+          r"|(?:по)?хвал(?:и|е|ио|ила|ило|или|иле|ити)\s+се|се\s+(?:по)?хвал(?:и|е|ио|ила|ило|или|иле)"
+          r"|подбаци(?:о|ла|ло|ли|ле|ти)",
      "provjeri dodaje li glagol sud. Navedi šta je osoba uradila ili rekla"),
-    ("7", r"skandal\w*|katastrof\w*|sramn\w*|takozvan\w*|konačno|laž|izdaj(?:a|om|nik\w*)|rekord\w*"
+    ("7", r"skandal\w*|katastrof\w*|srama?n\w*|takozvan\w*|konačno|laž|izdaj(?:a|om|nik\w*)|rekord\w*"
           r"|(?:svega|samo)(?=\s+\d)|uprkos"
-          r"|скандал\w*|катастроф\w*|срамн\w*|такозван\w*|коначно|лаж|издај(?:а|ом|ник\w*)|рекорд\w*"
+          r"|скандал\w*|катастроф\w*|срама?н\w*|такозван\w*|коначно|лаж|издај(?:а|ом|ник\w*)|рекорд\w*"
           r"|(?:свега|само)(?=\s+\d)|упркос",
      "provjeri izražava li riječ sud. Daj činjenicu ili brojku"),
     ("8", r"otpoč\w*|aproksimativno|u cilju|implementacij\w*|izvrš\w* provjer\w*|važno je napomenuti da"
@@ -77,7 +80,7 @@ TYPOGRAPHY = {
     ),
     "not_decimal_after": r"čas(?:ova|a)?|sat(?:i|a)?|час(?:ова|а)?|сат(?:и|а)?",
     "spelling": [
-        (r"nezna(?:m|š|te|ju)?|незна(?:м|ш|те|ју)?", "provjeri odrični oblik. Piši „ne znam“ odvojeno"),
+        (r"nezna(?:mo|m|š|te|ju)?|незна(?:мо|м|ш|те|ју)?", "provjeri odrični oblik. Piši „ne znam“ odvojeno"),
     ],
 }
 
@@ -88,7 +91,7 @@ FORMAL_ADDRESS = re.compile(r"\b(?:Vi|Vas|Vam|Vaš\w*|Ви|Вас|Вам|Ваш\
 STRAIGHT_APOSTROPHE = re.compile(r"(?<=\w)'(?:\w)?")
 SPACED_GROUP = re.compile(r"(?<![\w.,/-])\d{1,3}(?:[ \u00a0\u2009\u202f]\d{3})+(?!\w|[./-]\d)")
 ATTACHED_UNIT = re.compile(r"(?<=\d)(?:km|cm|mm|kg|mg|ha|m|g|l|L|°C|км|цм|мм|кг|мг|ха|м|г|л)(?!\w)")
-SPACE_BEFORE_MARK = re.compile(r"(?<=[\w)“»])[^\S\n]+[?!]")
+SPACE_BEFORE_MARK = re.compile(r"(?<=[\w%)“”»])[^\S\n]+[?!]")
 
 
 def extra_checks(line, prose, add):
@@ -113,6 +116,7 @@ SELF_TESTS = {
         "U tabeli 2.3 i odjeljku 1.2 naveden je izvor. Uputstvo ima šifru 5000. Plan važi od 2024. godine.",
         "У табели 2.3 и одјељку 1.2 наведен је извор. Упутство има шифру 5000. План важи од 2024. године.",
         "Staza je duga 2,4 km. Urađeno je 5.000 mjerenja. Prema izvještaju, udio iznosi 32%.",
+        "Стаза је дуга 2,4 км. Урађено је 5.000 мјерења. Према извјештају, удио износи 32%.",
         "Стаза је дуга 2,4 km. Урађено је 5.000 мјерења. Према извјештају, удио износи 32%.",
         "Prema planu, sastanak počinje u 8.30 časova. Preduzeće je potrošilo 1.234,56 eura.",
         "U obrascu piše „Navodno je konačno priznao grešku; nastao je skandal“.",
@@ -128,11 +132,16 @@ SELF_TESTS = {
         ("Радови наводно касне.", [("warning", "4")]),
         ("Preduzeće je priznalo grešku.", [("warning", "6")]),
         ("Предузеће је признало грешку.", [("warning", "6")]),
+        ("Preduzeće se pohvalilo dobiti.", [("warning", "6")]),
+        ("Предузеће се похвалило добити.", [("warning", "6")]),
         ("Dobili su svega 3% glasova.", [("warning", "7")]),
         ("Добили су свега 3% гласова.", [("warning", "7")]),
+        ("To je sraman postupak.", [("warning", "7")]),
+        ("То је сраман поступак.", [("warning", "7")]),
         ("Predlažu implementaciju plana.", [("warning", "8")]),
         ("Предлажу имплементацију плана.", [("warning", "8")]),
         ("Mole se podnosioci da pošalju obrazac.", [("warning", "17")]),
+        ("Моле се подносиоци да пошаљу образац.", [("warning", "17")]),
         ("Poslali smo Vam obrazac.", [("warning", "17")]),
         ("Послали смо Вам образац.", [("warning", "17")]),
         ("Plan je gotov; opština ga je usvojila.", [("error", "16")]),
@@ -141,6 +150,7 @@ SELF_TESTS = {
         ("Пошаљи НПР. рачун, потврду и сл.", [("error", "16")]),
         ("Plan je važio 2020–2024.", [("warning", "16")]),
         ("Radovi su počeli 12. 3. 2024.", [("warning", "18")]),
+        ("Radovi su počeli 12/03/2024 i 12-03-2024.", [("warning", "18")]),
         ("Радови су почели 12. марта 2024.", [("warning", "18")]),
         ("Staza je duga 2.4 km.", [("error", "20")]),
         ("Стаза је дуга 2.4 км.", [("error", "20")]),
@@ -152,12 +162,13 @@ SELF_TESTS = {
         ("Prema izvještaju, staza je duga 2,4km.", [("warning", "20")]),
         ("Према извјештају, стаза је дуга 2,4км.", [("warning", "20")]),
         ("Koliko je prijava stiglo ?", [("warning", "20")]),
+        ("Da li je udio 32% ?", [("warning", "20")]),
         ("U izvještaju piše «U obradi».", [("warning", "20")]),
         ("У извјештају пише „ У обради “.", [("warning", "20")]),
         ("Je l' blizu?", [("warning", "20")]),
         ("Је л' близу?", [("warning", "20")]),
         ("Neznam odgovor.", [("warning", "20")]),
-        ("Незнам одговор.", [("warning", "20")]),
+        ("Незнамо одговор.", [("warning", "20")]),
         ("U obrascu piše „Navodno kasni“, a opština je podbacila.", [("warning", "6")]),
         (" ".join(["riječ"] * 26) + ".", [("warning", "13")]),
     ],
