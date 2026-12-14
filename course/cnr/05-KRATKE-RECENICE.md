@@ -4,9 +4,9 @@ Pravila 13 i 16.
 
 ## Jedna činjenica po rečenici
 
-Ograniči rečenicu na 25 riječi. Kad nađeš dvije činjenice, probaj da svakoj daš svoju rečenicu. Poređaj ih po vremenu ili važnosti. Tačku sa zarezom ili crtu zamijeni tačkom ili riječju koja pokazuje vezu. Po potrebi napiši „jer“, „zato“ ili „na primjer“.
+Ograničite rečenicu na 25 riječi. Kad nađete dvije činjenice, probajte da svakoj date posebnu rečenicu. Poređajte ih po vremenu ili važnosti. Tačku sa zarezom ili crtu zamijenite tačkom ili riječju koja pokazuje vezu. Po potrebi napišite „jer“, „zato“ ili „na primjer“.
 
-Neke uslove treba držati uz činjenicu koju ograničavaju. Kad bi razdvajanje promijenilo smisao, zadrži dužu rečenicu.
+Neke uslove treba držati uz činjenicu koju ograničavaju. Kad bi razdvajanje promijenilo smisao, zadržite dužu rečenicu.
 
 ## Primjer
 
@@ -18,7 +18,7 @@ Neke uslove treba držati uz činjenicu koju ograničavaju. Kad bi razdvajanje p
 
 ## Za razmišljanje
 
-Prebroj riječi u tri najduže rečenice iz svog teksta. U svakoj koja ima više od 25 riječi pronađi radnje i uslove. Provjeri možeš li ih rasporediti u kraće rečenice.
+Prebrojte riječi u tri najduže rečenice iz svog teksta. U svakoj koja ima više od 25 riječi pronađite radnje i uslove. Provjerite možete li ih rasporediti u kraće rečenice.
 
 ## Vježbe
 

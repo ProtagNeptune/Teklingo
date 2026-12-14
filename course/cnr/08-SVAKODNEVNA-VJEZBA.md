@@ -4,17 +4,17 @@ Sva pravila.
 
 ## Petnaest minuta dnevno
 
-1. **Čitaj pet minuta.** Nađi kratak tekst na jasnom crnogorskom. [SOURCES.md](../../SOURCES.md) navodi besplatne tekstove za vježbu.
-2. **Piši pet minuta.** Izaberi jedan težak pasus iz vijesti, izvještaja ili poruke s posla. Prepiši ga jasnim riječima. Zadrži podatke i izvore.
-3. **Provjeravaj pet minuta.** Prođi kroz spisak ispod. Zatim pokreni alat.
+1. **Čitajte pet minuta.** Nađite kratak tekst na jasnom crnogorskom. [SOURCES.md](../../SOURCES.md) navodi besplatne tekstove za vježbu.
+2. **Pišite pet minuta.** Izaberite jedan težak pasus iz vijesti, izvještaja ili poruke s posla. Prepišite ga jasnim riječima. Zadržite podatke i izvore.
+3. **Provjeravajte pet minuta.** Prođite kroz spisak ispod. Zatim pokrenite alat.
 
    ```sh
    python -B tools/teklingo_lint.py --lang cnr moj-tekst.md
    ```
 
-   Ispravi greške. Kod svakog upozorenja provjeri da li riječ ili znak odgovara toj rečenici. Zatim ponovo pročitaj tekst.
+   Ispravite greške. Kod svakog upozorenja provjerite da li riječ ili znak odgovara toj rečenici. Zatim ponovo pročitajte tekst.
 
-4. **Jednom sedmično.** Napiši isti pasus na [jednostavnom engleskom](../en/). Uporedi verzije. Moraju iznijeti iste činjenice, uz iste izvore i ograničenja.
+4. **Jednom sedmično.** Napišite isti pasus na [jednostavnom engleskom](../en/). Uporedite verzije. Moraju iznijeti iste činjenice, uz iste izvore i ograničenja.
 
 ## Spisak za provjeru
 
@@ -30,16 +30,16 @@ Sva pravila.
 - [ ] Izostavio sam tačke sa zarezom, crte između djelova rečenice i skraćenice kao što su `npr.` i `itd.`.
 - [ ] Koristio sam aktiv kad izvor kaže ko je uradio posao.
 - [ ] Koristio sam perfekat za završene događaje i prezent za ono što važi sada. Sačuvao sam smisao kad je trebalo drugo vrijeme ili vid.
-- [ ] Obratio sam se čitaocu u drugom licu jednine. Pune datume napisao sam u formatu ISO.
+- [ ] Obratio sam se čitaocima u drugom licu množine i napisao „vi“ i „vaš“ malim slovom. Pune datume napisao sam u formatu ISO.
 - [ ] Uskladio sam pridjevske oznake s imenicama. Provjerio sam pismo, slova, brojeve i interpunkciju.
 
 ## Nivoi
 
-| Nivo | Šta možeš da uradiš |
+| Nivo | Šta možete da uradite |
 |---|---|
-| 1. Početni | Uz spisak pronađeš mjesta koja treba popraviti. |
-| 2. Osnovni | Za deset minuta prepišeš pasus koji ispunjava stavke sa spiska. |
-| 3. Srednji | Napišeš prvu verziju kojoj trebaju jedna ili dvije ispravke. |
-| 4. Napredni | Prepišeš težak tekst u dva jezika kursa i u oba sačuvaš sve činjenice. |
+| 1. Početni | Uz spisak pronađete mjesta koja treba popraviti. |
+| 2. Osnovni | Za deset minuta prepišete pasus koji ispunjava stavke sa spiska. |
+| 3. Srednji | Napišete prvu verziju kojoj trebaju jedna ili dvije ispravke. |
+| 4. Napredni | Prepišete težak tekst u dva jezika kursa i u oba sačuvate sve činjenice. |
 
-Za provjeru nivoa 4 daj svoj tekst i izvor drugoj osobi ili agentu koji koristi [Tekniku](../../skills/teknika/SKILL.md). Zatraži da za svaki tekst napravi spisak činjenica i njihovih izvora. Spiskovi treba da se podudaraju.
+Za provjeru nivoa 4 dajte svoj tekst i izvor drugoj osobi ili agentu koji koristi [Tekniku](../../skills/teknika/SKILL.md). Zatražite da za svaki tekst napravi spisak činjenica i njihovih izvora. Spiskovi treba da se podudaraju.

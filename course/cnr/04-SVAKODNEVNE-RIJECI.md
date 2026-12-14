@@ -4,7 +4,7 @@ Pravila 8, 9, 10, 11 i 12.
 
 ## Riječi koje čitalac zna
 
-Koristi riječi koje ljudi čuju i koriste svaki dan. Ako glagol saopštava istu radnju kao niz imenica, upotrijebi glagol.
+Koristite riječi koje ljudi čuju i koriste svaki dan. Ako glagol saopštava istu radnju kao niz imenica, upotrijebite glagol.
 
 Činjenice, brojke, datumi i izvori u ovoj lekciji su izmišljeni. Ustaljena imena navedena uz pravilo 12 su stvarna.
 
@@ -14,16 +14,16 @@ Koristi riječi koje ljudi čuju i koriste svaki dan. Ako glagol saopštava istu
 | aproksimativno | oko | <!-- teklingo-lint ignore -->
 | u cilju provjere | da bi provjerio | <!-- teklingo-lint ignore -->
 | izvršiti provjeru | provjeriti | <!-- teklingo-lint ignore -->
-| pristupiti izradi plana | početi da praviš plan | <!-- teklingo-lint ignore -->
+| pristupiti izradi plana | početi praviti plan | <!-- teklingo-lint ignore -->
 
-- **Objasni stručni izraz pri prvom pominjanju.** Napiši „kamatna stopa (procenat prema kojem se računa kamata)“.
-- **Koristi jednu riječ za istu stvar.** Kad izabereš riječ „cilj“, zadrži je do kraja teksta.
-- **Odredi oznake jednom.** Ako je oznaka u tabeli „U obradi“, zadrži taj naziv i u izvještaju.
-- **Za zemlje, organizacije i stranke koristi ustaljena imena.** Piši „Ujedinjeno Kraljevstvo“ i „Evropska unija“. Imena ljudi i naslove dokumenata prenesi kao u izvoru.
+- **Objasnite stručni izraz pri prvom pominjanju.** Napišite „kamatna stopa (procenat prema kojem se računa kamata)“.
+- **Koristite jednu riječ za istu stvar.** Kad izaberete riječ „cilj“, zadržite je do kraja teksta.
+- **Odredite oznake jednom.** Ako je oznaka u tabeli „U obradi“, zadržite taj naziv i u izvještaju.
+- **Za zemlje, organizacije i stranke koristite ustaljena imena.** Pišite „Ujedinjeno Kraljevstvo“ i „Evropska unija“. Imena ljudi i naslove dokumenata prenesite kao u izvoru.
 
 ## Za razmišljanje
 
-Objasni svoju rečenicu naglas kao da govoriš osobi od 14 godina. U tekst unesi riječi koje si izabrao u govoru.
+Objasnite svoju rečenicu naglas kao da govorite osobi od 14 godina. U tekst unesite riječi koje ste izabrali u govoru.
 
 ## Vježbe
 

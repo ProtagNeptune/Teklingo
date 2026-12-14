@@ -18,24 +18,35 @@ MONTHS = (
 WORDS = [
     ("4", r"navodn[oa]|po glasinama|priča se da|priča se,\s*da"
           r"|наводн[оа]|по гласинама|прича се да|прича се,\s*да",
-     "provjeri izvor tvrdnje pa ga navedi ili izostavi tvrdnju"),
+     "provjerite izvor tvrdnje pa ga navedite ili izostavite tvrdnju"),
     ("6", r"tvrd(?:i|e|io|ila|ili|ile)|prizna(?:je|ju|o|la|lo|li|le|ti)"
           r"|(?:po)?hval(?:i|e|io|ila|ilo|ili|ile|iti)\s+se|se\s+(?:po)?hval(?:i|e|io|ila|ilo|ili|ile)"
           r"|podbaci(?:o|la|lo|li|le|ti)"
           r"|тврд(?:и|е|ио|ила|или|иле)|призна(?:је|ју|о|ла|ло|ли|ле|ти)"
           r"|(?:по)?хвал(?:и|е|ио|ила|ило|или|иле|ити)\s+се|се\s+(?:по)?хвал(?:и|е|ио|ила|ило|или|иле)"
           r"|подбаци(?:о|ла|ло|ли|ле|ти)",
-     "provjeri dodaje li glagol sud. Navedi šta je osoba uradila ili rekla"),
+     "provjerite dodaje li glagol sud. Navedite šta je osoba uradila ili rekla"),
     ("7", r"skandal\w*|katastrof\w*|srama?n\w*|takozvan\w*|konačno|laž|izdaj(?:a|om|nik\w*)|rekord\w*"
           r"|(?:svega|samo)(?=\s+\d)|uprkos"
           r"|скандал\w*|катастроф\w*|срама?н\w*|такозван\w*|коначно|лаж|издај(?:а|ом|ник\w*)|рекорд\w*"
           r"|(?:свега|само)(?=\s+\d)|упркос",
-     "provjeri izražava li riječ sud. Daj činjenicu ili brojku"),
+     "provjerite izražava li riječ sud. Dajte činjenicu ili brojku"),
     ("8", r"otpoč\w*|aproksimativno|u cilju|implementacij\w*|izvrš\w* provjer\w*|važno je napomenuti da"
           r"|отпоч\w*|апроксимативно|у циљу|имплементациј\w*|изврш\w* провјер\w*|важно је напоменути да",
-     "probaj riječ iz svakodnevnog govora"),
+     "probajte riječ iz svakodnevnog govora"),
+    # Rule 17: impersonal requests and informal "ti" address to the reader.
+    # Bare "ti" is also the plural demonstrative ("ti zakoni"), so match it only
+    # after "treba" or before a 2sg verb. The imperatives listed have no
+    # homonymous present-tense form. Quoted text is masked before this runs.
     ("17", r"mol(?:i|e) se (?:podnosioci|korisnici)|мол(?:и|е) се (?:подносиоци|корисници)",
-     "ako se obraćaš čitaocu, koristi drugo lice jednine"),
+     "obratite se čitaocu u drugom licu množine („pošaljite“, „treba vam“)"),
+    ("17", r"tvoj\w*|tebi|tebe|tobom|treba\s+ti|ti\s+(?:si|imaš|trebaš|moraš|možeš|želiš)"
+           r"|(?:mo[žr]|im|treb|žel|zn|hoć|neć|piš|čit|rad|šalj|vid|nađ|pošalj|provjer|popun)(?:aš|eš|iš)"
+           r"|napiši|upiši|pošalji|pročitaj|pogledaj|sačuvaj|izaberi|navedi|unesi|preuzmi|klikni"
+           r"|твој\w*|теби|тебе|тобом|треба\s+ти|ти\s+(?:си|имаш|требаш|мораш|можеш|желиш)"
+           r"|(?:мо[жр]|им|треб|жел|зн|хоћ|нећ|пиш|чит|рад|шаљ|вид|нађ|пошаљ|провјер|попун)(?:аш|еш|иш)"
+           r"|напиши|упиши|пошаљи|прочитај|погледај|сачувај|изабери|наведи|унеси|преузми|кликни",
+     "u tekstu za javnost obratite se čitaocu sa „vi“ („pošaljite“, „treba vam“, „vaš“)"),
 ]
 
 # The shared loader compiles this pattern without re.I.
@@ -48,25 +59,25 @@ DATES = [
 ]
 
 MESSAGES = (
-    "tačka sa zarezom. Napiši dvije rečenice",
-    "crta između djelova rečenice. Odvoji rečenice ili ih poveži riječima",
-    "napiši pune riječi, kao u izrazu „na primjer“",
-    "za pun datum koristi format GGGG-MM-DD",
+    "tačka sa zarezom. Napišite dvije rečenice",
+    "crta između djelova rečenice. Odvojite rečenice ili ih povežite riječima",
+    "napišite pune riječi, kao u izrazu „na primjer“",
+    "za pun datum koristite format GGGG-MM-DD",
 )
-RANGE_MESSAGE = "napiši raspon riječima, kao u izrazu „od 2020. do 2024. godine“"
-ITALIC_NOTE = " (preskoči upozorenje ako je izraz dio naslova)"
+RANGE_MESSAGE = "napišite raspon riječima, kao u izrazu „od 2020. do 2024. godine“"
+ITALIC_NOTE = " (preskočite upozorenje ako je izraz dio naslova)"
 
 TYPOGRAPHY = {
     "quotes": "„“",
-    "quote_message": "u ovom izdanju koristi navodnike „…“",
-    "quote_space_message": "ukloni razmak s unutrašnje strane navodnika",
-    "decimal_message": "za decimalni broj koristi zarez (1,9)",
-    "group_message": "provjeri broj. U velikim količinama koristi tačku između grupa cifara (40.000)",
+    "quote_message": "u ovom izdanju koristite navodnike „…“",
+    "quote_space_message": "uklonite razmak s unutrašnje strane navodnika",
+    "decimal_message": "za decimalni broj koristite zarez (1,9)",
+    "group_message": "provjerite broj. U velikim količinama koristite tačku između grupa cifara (40.000)",
     "group_min_digits": 4,
     "group_separator": ".",
     "year_before": r"godina|godine|godini|od|do|tokom|година|године|години|од|до|током",
     "percent_attached": True,
-    "percent_message": "piši znak % uz broj (32%)",
+    "percent_message": "pišite znak % uz broj (32%)",
     "reference": (
         r"član(?:u|a)?|stav(?:u|a)?|odjeljak|odjeljku|poglavl(?:je|ju|ja)|stran(?:a|i|u)"
         r"|pravil(?:o|u|a)|tačk(?:a|i|u)|tabel(?:a|i|u)|slik(?:a|i|u)|verzij(?:a|i|u)|broj(?:u|a)?|šifr(?:a|i|u)"
@@ -80,14 +91,13 @@ TYPOGRAPHY = {
     ),
     "not_decimal_after": r"čas(?:ova|a)?|sat(?:i|a)?|час(?:ова|а)?|сат(?:и|а)?",
     "spelling": [
-        (r"nezna(?:mo|m|š|te|ju)?|незна(?:мо|м|ш|те|ју)?", "provjeri odrični oblik. Piši „ne znam“ odvojeno"),
+        (r"nezna(?:mo|m|š|te|ju)?|незна(?:мо|м|ш|те|ју)?", "provjerite odrični oblik. Pišite „ne znam“ odvojeno"),
     ],
 }
 
 # Mask both standard typesetting variants as well as straight quotes.
 QUOTE_PAIRS = {"„": "“”", "«": "»", '"': '"'}
 
-FORMAL_ADDRESS = re.compile(r"\b(?:Vi|Vas|Vam|Vaš\w*|Ви|Вас|Вам|Ваш\w*)\b")
 STRAIGHT_APOSTROPHE = re.compile(r"(?<=\w)'(?:\w)?")
 SPACED_GROUP = re.compile(r"(?<![\w.,/-])\d{1,3}(?:[ \u00a0\u2009\u202f]\d{3})+(?!\w|[./-]\d)")
 ATTACHED_UNIT = re.compile(r"(?<=\d)(?:km|cm|mm|kg|mg|ha|m|g|l|L|°C|км|цм|мм|кг|мг|ха|м|г|л)(?!\w)")
@@ -95,22 +105,25 @@ SPACE_BEFORE_MARK = re.compile(r"(?<=[\w%)“”»])[^\S\n]+[?!]")
 
 
 def extra_checks(line, prose, add):
-    for match in FORMAL_ADDRESS.finditer(prose):
-        add("warning", "17", "provjeri obraćanje. Čitaocu se obrati u drugom licu jednine", prose, match)
     for match in STRAIGHT_APOSTROPHE.finditer(prose):
-        add("warning", "20", "za apostrof koristi znak ’. Sačuvaj izvorni oblik imena", prose, match)
+        add("warning", "20", "za apostrof koristite znak ’. Sačuvajte izvorni oblik imena", prose, match)
     for match in SPACED_GROUP.finditer(prose):
         add("warning", "20", TYPOGRAPHY["group_message"], prose, match)
     for match in ATTACHED_UNIT.finditer(prose):
-        add("warning", "20", "ako je riječ o mjernoj jedinici, odvoji oznaku razmakom (5 km)", prose, match)
+        add("warning", "20", "ako je riječ o mjernoj jedinici, odvojite oznaku razmakom (5 km)", prose, match)
     for match in SPACE_BEFORE_MARK.finditer(prose):
-        add("warning", "20", "upitnik ili uzvičnik prisloni uz prethodnu riječ", prose, match)
+        add("warning", "20", "upitnik ili uzvičnik prislonite uz prethodnu riječ", prose, match)
 
 
 SELF_TESTS = {
     "good": [
-        "Opština je usvojila plan 2024-03-12. Plan važi još dvije godine. Pošalji obrazac.",
-        "Општина је усвојила план 2024-03-12. План важи још двије године. Пошаљи образац.",
+        "Opština je usvojila plan 2024-03-12. Plan važi još dvije godine. Pošaljite obrazac.",
+        "Општина је усвојила план 2024-03-12. План важи још двије године. Пошаљите образац.",
+        "Treba vam besplatan nalog. Upišite vaš broj. Vi i vaše komšije možete pogledati raspored.",
+        "Треба вам бесплатан налог. Упишите ваш број. Ви и ваше комшије можете погледати распоред.",
+        "Molim Vas da mi odgovorite. Ti zakoni važe od 2024. godine.",
+        "Молим Вас да ми одговорите. Ти закони важе од 2024. године. Ко зна ко ће доћи.",
+        "U poruci piše „Pošalji mi tvoj broj. Treba ti nalog“. Poruka je stigla u petak.",
         "Prema izvještaju, radovi mogu trajati duže ako poraste nivo rijeke.",
         "Према извјештају, радови могу трајати дуже ако порасте ниво ријеке.",
         "U tabeli 2.3 i odjeljku 1.2 naveden je izvor. Uputstvo ima šifru 5000. Plan važi od 2024. godine.",
@@ -125,7 +138,7 @@ SELF_TESTS = {
         "U poruci stoji „Je l’ stigla prijava?“ Primjer riječi sa ś je śekira. Pravopis dopušta i sjekira.",
         "Čuvar je našao śekiru. Na slici je źenica. U drugom tekstu piše zjenica.",
         "Чувар је нашао с́екиру. На слици је з́еница. У другом тексту пише зјеница.",
-        "Čitaj naglas. Čuješ li riječ?",
+        "Čitajte naglas. Čujete li riječ?",
     ],
     "bad": [
         ("Radovi navodno kasne.", [("warning", "4")]),
@@ -142,8 +155,15 @@ SELF_TESTS = {
         ("Предлажу имплементацију плана.", [("warning", "8")]),
         ("Mole se podnosioci da pošalju obrazac.", [("warning", "17")]),
         ("Моле се подносиоци да пошаљу образац.", [("warning", "17")]),
-        ("Poslali smo Vam obrazac.", [("warning", "17")]),
-        ("Послали смо Вам образац.", [("warning", "17")]),
+        ("Treba ti besplatan nalog.", [("warning", "17")]),
+        ("Треба ти бесплатан налог.", [("warning", "17")]),
+        ("Upiši tvoj broj u obrazac.", [("warning", "17")]),
+        ("Упиши твоје име у образац.", [("warning", "17")]),
+        ("Obrazac možeš poslati i poštom.", [("warning", "17")]),
+        ("Образац можеш послати и поштом.", [("warning", "17")]),
+        ("Napiši broj zahtjeva.", [("warning", "17")]),
+        ("Пошаљи образац до петка.", [("warning", "17")]),
+        ("Poslali smo tebi obrazac.", [("warning", "17")]),
         ("Plan je gotov; opština ga je usvojila.", [("error", "16")]),
         ("План је готов — општина га је усвојила.", [("error", "16")]),
         ("Pošalji npr. račun, potvrdu i sl.", [("error", "16")]),

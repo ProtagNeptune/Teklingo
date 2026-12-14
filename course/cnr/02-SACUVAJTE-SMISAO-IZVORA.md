@@ -1,12 +1,12 @@
-# Lekcija 2. Sačuvaj smisao izvora
+# Lekcija 2. Sačuvajte smisao izvora
 
 Pravila 4 i 5.
 
 ## Šta izvor stvarno kaže
 
-Kad skratiš rečenicu, možeš promijeniti njen smisao. Prvo provjeri da li izvor potvrđuje tvrdnju. Zatim provjeri da li si zadržao sve uslove i ograničenja.
+Kad skratite rečenicu, možete promijeniti njen smisao. Prvo provjerite da li izvor potvrđuje tvrdnju. Zatim provjerite da li ste zadržali sve uslove i ograničenja.
 
-Izraz „navodno“ često uvodi glasinu. Pronađi izvor koji potvrđuje činjenicu ili navedi ko je iznio tvrdnju. Ako izvora nema, izostavi tvrdnju. Kad izvor govori o mogućnosti, zadrži je.
+Izraz „navodno“ često uvodi glasinu. Pronađite izvor koji potvrđuje činjenicu ili navedite ko je iznio tvrdnju. Ako izvora nema, izostavite tvrdnju. Kad izvor govori o mogućnosti, zadržite je.
 
 Činjenice, brojke, datumi i izvori u ovoj lekciji su izmišljeni.
 
@@ -18,7 +18,7 @@ Izraz „navodno“ često uvodi glasinu. Pronađi izvor koji potvrđuje činjen
 
 ## Koliko i pod kojim uslovima
 
-Riječi „svi“, „većina“, „neki“ i „nijedan“ određuju dio grupe o kojem govoriš. Sačuvaj i odrednice uz brojke, poput „najmanje“, „najviše“, „oko“ i „do“.
+Riječi „svi“, „većina“, „neki“ i „nijedan“ određuju dio grupe o kojem govorite. Sačuvajte i odrednice uz brojke, poput „najmanje“, „najviše“, „oko“ i „do“.
 
 | Izvor kaže | Izmjena koja mijenja smisao |
 |---|---|
@@ -28,15 +28,15 @@ Riječi „svi“, „većina“, „neki“ i „nijedan“ određuju dio grupe
 | do 5.000 prijava | 5.000 prijava | <!-- teklingo-lint ignore -->
 | oko 10% | 10% | <!-- teklingo-lint ignore -->
 
-Provjeri i na šta se odnosi odricanje. „Opština nije ostvarila sve ciljeve“ znači da joj je izmakao najmanje jedan cilj. Možda je ostvarila ostale.
+Provjerite i na šta se odnosi odricanje. „Opština nije ostvarila sve ciljeve“ znači da joj je izmakao najmanje jedan cilj. Možda je ostvarila ostale.
 
 ## Za razmišljanje
 
-Da li skraćena rečenica važi za iste slučajeve kao i izvor? Ako važi za veći ili manji broj slučajeva, vrati ograničenje iz izvora.
+Da li skraćena rečenica važi za iste slučajeve kao i izvor? Ako važi za veći ili manji broj slučajeva, vratite ograničenje iz izvora.
 
 ## Vježbe
 
-Ispravi tvrdnje uz pomoć izvora u zagradi. Ako tvrdnja nema izvor, odluči da li ostaje u tekstu.
+Ispravite tvrdnje uz pomoć izvora u zagradi. Ako tvrdnja nema izvor, odlučite da li ostaje u tekstu.
 
 1. Fabrika je prestala s radom. (Fabrika kaže da je zatvorila dvije od tri proizvodne linije.) <!-- teklingo-lint ignore -->
 2. Upravnica je navodno sakrila gubitke. <!-- teklingo-lint ignore -->
@@ -48,7 +48,7 @@ Ispravi tvrdnje uz pomoć izvora u zagradi. Ako tvrdnja nema izvor, odluči da l
 ## Odgovori
 
 1. Fabrika je saopštila da je zatvorila dvije od tri proizvodne linije.
-2. Izostavi tvrdnju. Ako nađeš izvor koji potvrđuje šta se dogodilo, napiši šta taj izvor kaže.
+2. Izostavite tvrdnju. Ako nađete izvor koji potvrđuje šta se dogodilo, napišite šta taj izvor kaže.
 3. Prema anketi, u 2024. godini školu je pohađalo 97% djece uzrasta od 6 do 11 godina.
 4. Sud je saopštio da je primio zahtjev da ispita zakonitost ugovora. Sud je naveo da o zahtjevu još nije odlučio.
 5. Prema izvještaju o cijenama, cijene su pale u 9 od 13 opština koje su dostavile podatke.

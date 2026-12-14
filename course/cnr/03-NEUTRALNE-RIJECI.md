@@ -4,7 +4,7 @@ Pravila 6 i 7.
 
 ## Ko je šta rekao
 
-Glagol „priznati“ može navesti čitaoca da pomisli da je govornik pogriješio. Riječ „konačno“ može sugerisati da je nešto trajalo predugo. Opiši šta se dogodilo i ostavi čitaocu da procijeni događaj.
+Glagol „priznati“ može navesti čitaoca da pomisli da je govornik pogriješio. Riječ „konačno“ može sugerisati da je nešto trajalo predugo. Opišite šta se dogodilo i ostavite čitaocu da procijeni događaj.
 
 Činjenice, brojke, datumi i izvori u ovoj lekciji su izmišljeni.
 
@@ -13,16 +13,16 @@ Glagol „priznati“ može navesti čitaoca da pomisli da je govornik pogriješ
 | tvrdi, priznaje, hvali se | kaže, navodi, saopštava | <!-- teklingo-lint ignore -->
 | podbacila je | nije ostvarila cilj | <!-- teklingo-lint ignore -->
 | napravila je zaokret | promijenila je stav | <!-- teklingo-lint ignore -->
-| svega 3% | 3% (dodaj cilj ako ga izvor daje) | <!-- teklingo-lint ignore -->
-| konačno je počela | počela je (dodaj datum ako ga izvor daje) | <!-- teklingo-lint ignore -->
+| svega 3% | 3% (dodajte cilj ako ga izvor daje) | <!-- teklingo-lint ignore -->
+| konačno je počela | počela je (dodajte datum ako ga izvor daje) | <!-- teklingo-lint ignore -->
 
 ## Za razmišljanje
 
-Pročitaj rečenicu kao da govori o tebi. Podvuci riječ koja iznosi sud o tvom radu. Da li izvor daje brojku ili radnju kojom možeš zamijeniti tu riječ?
+Pročitajte rečenicu kao da govori o vama. Podvucite riječ koja iznosi sud o vašem radu. Da li izvor daje brojku ili radnju kojom možete zamijeniti tu riječ?
 
 ## Vježbe
 
-Prepiši rečenice tako da prenesu podatke iz izvora neutralnim riječima.
+Prepišite rečenice tako da prenesu podatke iz izvora neutralnim riječima.
 
 1. Ministarka je priznala grešku u obračunu. Na konferenciji je rekla da obračun sadrži jednu grešku. <!-- teklingo-lint ignore -->
 2. Stranka je konačno objavila program. U svom saopštenju navodi da ga je objavila 2025-04-10. Ranije je najavila objavu za 2025-01-15. <!-- teklingo-lint ignore -->
