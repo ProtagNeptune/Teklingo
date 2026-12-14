@@ -14,13 +14,15 @@ RULES_FILENAME = "JASAN-SRPSKI"
 WORDS = [
     ("4", r"наводно|navodno|прича\s+се\s+да|priča\s+se\s+da|говори\s+се\s+да|govori\s+se\s+da",
      "проверите извор. Наведите ко је то рекао или изоставите тврдњу"),
-    ("6", r"тврдио|тврдила|тврдили|тврдиле|tvrdio|tvrdila|tvrdili|tvrdile|признао|признала|признали|признале"
-          r"|priznao|priznala|priznali|priznale|похвали(?:о|ла|ли|ле)\s+се|pohvali(?:o|la|li|le)\s+se"
-          r"|није\s+успе(?:о|ла)|nije\s+uspe(?:o|la)",
+    ("6", r"тврди(?:о|ла|ло|ли|ле)|tvrdi(?:o|la|lo|li|le)|призна(?:о|ла|ло|ли|ле)|prizna(?:o|la|lo|li|le)"
+          r"|похвали(?:о|ла|ло|ли|ле)\s+се|pohvali(?:o|la|lo|li|le)\s+se"
+          r"|се\s+похвали(?:о|ла|ло|ли|ле)|se\s+pohvali(?:o|la|lo|li|le)"
+          r"|није\s+успе(?:о|ла|ло)|nije\s+uspe(?:o|la|lo)"
+          r"|нису\s+успел[иеа]|nisu\s+uspel[iea]",
      "проверите да ли глагол додаје суд. Напишите „рекао је“ или наведите исход"),
     ("7", r"скандал\w*|skandal\w*|срамн\w*|sramn\w*|дебакл\w*|debakl\w*|катастроф\w*|katastrof\w*"
           r"|такозван\w*|takozvan\w*|коначно|konačno|рекордн\w*|rekordn\w*"
-          r"|(?:само|samo)\s+(?=\d)",
+          r"|(?:само|samo)(?=\s+\d)",
      "проверите да ли реч додаје оцену. Наведите чињеницу и задржите ограничење из извора"),
     ("8", r"уколико|ukoliko|отпоч\w*|otpoč\w*|у\s+циљу|u\s+cilju|извршити\s+проверу|izvršiti\s+proveru"
           r"|треба\s+истаћи\s+да|treba\s+istaći\s+da",
@@ -64,7 +66,7 @@ TYPOGRAPHY = {
     "not_decimal_after": (
         r"одељ(?:ак|ка|ку)|odelj(?:ak|ka|ku)|поглављ[аеу]|poglavlj[aeu]"
         r"|табел[аеуи]|tabel[aeui]|тачк[аеуи]|tačk[aeui]|верзиј[аеуи]|verzij[aeui]"
-        r"|час(?:ова)?|čas(?:ova)?"
+        r"|час(?:а|ова)?|čas(?:a|ova)?|сат(?:а|и)?|sat(?:a|i)?"
     ),
     "reference": (
         r"одељ(?:ак|ка|ку)|odelj(?:ak|ka|ku)|поглављ[аеу]|poglavlj[aeu]"
@@ -90,9 +92,11 @@ SPACED_GROUP = re.compile(r"(?<![\w.,/-])\d{1,3}(?:[ \u00a0\u202f\u2009]\d{3})+(
 ATTACHED_UNIT = re.compile(r"(?<![\w.,/-])[-−]?\d+(?:\.\d{3})*(?:,\d+)?(?:mm|cm|km|mg|kg|m|g)(?![\w-])")
 SHORT_ALI = re.compile(r"(?<![\w’'])(?:ал|al)['’](?![\w’'])", re.I)
 JOINED_NEGATION = re.compile(r"(?<!\w)(?:незнам(?:о)?|незнаш|незнате|neznam(?:o)?|neznaš|neznate)(?!\w)", re.I)
-MID_SENTENCE_ADDRESS = re.compile(
-    r"(?<=[^.!?\s][ \u00a0])(?:Ви|Вам[а]?|Ваш\w*|Vi|Vam[a]?|Vaš\w*)(?!\w)"
+CAPITAL_ADDRESS = re.compile(
+    r"(?<!\w)(?:Ви|Вас|Вам(?:а)?|Ваш(?:а|е|и|у|ег|ега|ем|ему|ој|ом|их|им|има)?"
+    r"|Vi|Vas|Vam(?:a)?|Vaš(?:a|e|i|u|eg|ega|em|emu|oj|om|ih|im|ima)?)(?!\w)"
 )
+LIST_OR_BLOCK_PREFIX = re.compile(r"(?:^|\|)\s*(?:[#>*+-]+|\d+[.)])$")
 
 
 def extra_checks(line, prose, add):
@@ -104,8 +108,11 @@ def extra_checks(line, prose, add):
         add("warning", "20", "у свом тексту напишите „али“ у пуном облику", prose, match)
     for match in JOINED_NEGATION.finditer(prose):
         add("error", "20", "напишите „не“ одвојено од облика глагола „знати“", prose, match)
-    for match in MID_SENTENCE_ADDRESS.finditer(prose):
-        add("warning", "17", "у тексту за јавност пишите „ви“, „вам“ и „ваш“ малим словом усред реченице", prose, match)
+    for match in CAPITAL_ADDRESS.finditer(prose):
+        before = prose[:match.start()].rstrip()
+        trimmed = before.rstrip(" \u00a0*_”\"“»)]")
+        if trimmed and trimmed[-1] not in ".!?:|>#-+([„" and not LIST_OR_BLOCK_PREFIX.search(before):
+            add("warning", "17", "у тексту за јавност пишите „ви“, „вам“ и „ваш“ малим словом усред реченице", prose, match)
 
 
 SELF_TESTS = {
@@ -128,14 +135,22 @@ SELF_TESTS = {
         "Izveštaj navodi „Priznala je grešku\ni navodno je podnela prijavu“. Upis je trajao dva dana.",
         "На табли пише „Ознака ’У току’ остаје иста“. Одобрене пријаве су у списку.",
         "Na tabli piše „Oznaka ’U toku’ ostaje ista“. Odobrene prijave su u spisku.",
+        "Састанак у Вашингтону почиње у 8.30 сати и траје до 14.00 часа.",
+        "Sastanak u Vašingtonu počinje u 8.30 sati i traje do 14.00 časa.",
+        "- Ви бирате термин.\n**После.** Ви шаљете образац. Рекла је „Да.“ Ви можете да наставите.",
+        "- Vi birate termin.\n**Posle.** Vi šaljete obrazac. Rekla je „Da.“ Vi možete da nastavite.",
     ],
     "bad": [
         ("Наводно је стигао извештај.", [("warning", "4")]),
         ("Navodno je stigao izveštaj.", [("warning", "4")]),
         ("Рекла је „План је спреман“, па је признала грешку.", [("warning", "6")]),
         ("Rekla je „Plan je spreman“, pa je priznala grešku.", [("warning", "6")]),
+        ("Предузеће се похвалило резултатом.", [("warning", "6")]),
+        ("Preduzeće se pohvalilo rezultatom.", [("warning", "6")]),
         ("Коначно су отворили школу.", [("warning", "7")]),
         ("Konačno su otvorili školu.", [("warning", "7")]),
+        ("Стигло је само 30 пријава.", [("warning", "7")]),
+        ("Stiglo je samo 30 prijava.", [("warning", "7")]),
         ("Пошаљите пријаву уколико имате налог.", [("warning", "8")]),
         ("Pošaljite prijavu ukoliko imate nalog.", [("warning", "8")]),
         (" ".join(["реч"] * 26) + ".", [("warning", "13")]),
@@ -152,6 +167,8 @@ SELF_TESTS = {
         ("Korisnici su dužni da pošalju obrazac.", [("warning", "17")]),
         ("Треба Вам налог.", [("warning", "17")]),
         ("Treba Vam nalog.", [("warning", "17")]),
+        ("Пошаљите Ваш захтев.", [("warning", "17")]),
+        ("Pošaljite Vaš zahtev.", [("warning", "17")]),
         ("Упис је почео 20. маја 2025.", [("warning", "18")]),
         ("Upis je počeo 20. maja 2025.", [("warning", "18")]),
         ("Први дан уписа био је 20. новембар 2025.", [("warning", "18")]),
