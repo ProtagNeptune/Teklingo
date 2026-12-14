@@ -27,11 +27,11 @@ Perrašykite sakinius neutraliai. Skliaustuose pateikta informacija iš šaltini
 1. Direktorė prisipažino, kad suklydo rengdama sąmatą. <!-- teklingo-lint ignore -->
 2. Taryba pagaliau paskelbė planą. (Svetainėje taryba nurodė, kad planavo paskelbti planą 2025-02-01 ir jį paskelbė 2025-04-15.) <!-- teklingo-lint ignore -->
 3. Įrengė vos 16 rampų. Tai skandalas. (Darbų ataskaitoje nurodytas 30 rampų tikslas. Joje nenurodyta, kas rampas įrengė.) <!-- teklingo-lint ignore -->
-4. Įmonė pasigyrė rekordiniu pelnu. (Savo ataskaitoje įmonė nurodė, kad 2025 metų pelnas siekė 2,8 milijono eurų. Ji pridūrė „Tai mūsų rekordas“.) <!-- teklingo-lint ignore -->
+4. Įmonė pasigyrė rekordiniu pelnu. (Savo ataskaitoje įmonė nurodė, kad 2025 metų pelnas siekė 2,8 milijono eurų. Ji pridūrė: „Tai mūsų rekordas.“) <!-- teklingo-lint ignore -->
 
 ## Atsakymai
 
 1. Direktorė pasakė, kad suklydo rengdama sąmatą.
 2. Tarybos svetainės duomenimis, taryba planavo paskelbti planą 2025-02-01. Toje pačioje svetainėje nurodyta, kad taryba jį paskelbė 2025-04-15.
 3. Pagal darbų ataskaitą, įrengta 16 rampų. Ataskaitoje nurodyta, kad tikslas buvo įrengti 30 rampų.
-4. Savo ataskaitoje įmonė nurodė, kad jos pelnas 2025 metais siekė 2,8 milijono eurų. Įmonė pridūrė „Tai mūsų rekordas“.
+4. Savo ataskaitoje įmonė nurodė, kad jos pelnas 2025 metais siekė 2,8 milijono eurų. Įmonė pridūrė: „Tai mūsų rekordas.“

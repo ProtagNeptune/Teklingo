@@ -43,5 +43,5 @@ Perrašykite sakinius. Jei reikia, sugalvokite skaičių ir šaltinį. Pažymėk
 
 1. Pagal darbų ataskaitą, savivaldybė salę atidarė 2025-09-01. Ataskaitoje nurodyta, kad savivaldybė salę planavo atidaryti 2025-06-01.
 2. Įmonės duomenimis, 2025 metais ji pardavė 18 % mažiau dviračių nei 2024 metais.
-3. Pačios įmonės duomenimis, 2025 metais ji atleido 14 darbuotojų. Jei įmonė paaiškino priežastį, priskirkite paaiškinimą įmonei. Galite rašyti „Įmonė nurodė, kad taip siekė sumažinti išlaidas“.
+3. Pačios įmonės duomenimis, 2025 metais ji atleido 14 darbuotojų. Jei įmonė paaiškino priežastį, priskirkite paaiškinimą įmonei. Galite rašyti: „Įmonė nurodė, kad taip siekė sumažinti išlaidas.“
 4. Pagal biudžeto ataskaitą, taryba 2025 metais mokykloms skyrė 2,4 milijono eurų.

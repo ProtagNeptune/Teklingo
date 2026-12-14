@@ -4,7 +4,7 @@ Aiškia lietuvių kalba apie faktus rašome įprastais žodžiais. Tekstą turė
 
 Taisyklės turi tuos pačius numerius kaip [Simple English](SIMPLE-ENGLISH.md) ir kitos [README.md](../README.md#languages) išvardytos versijos. Kiekviena kalba turi savo 19 ir 20 taisykles.
 
-Taikykite taisykles tekstui, kurį rašote. Citatas perrašykite pažodžiui. Asmenvardžius, kūrinių pavadinimus ir leidėjų vardus rašykite taip, kaip jie pateikti šaltinyje.
+Taikykite taisykles tekstui, kurį rašote. Citatas perrašykite pažodžiui. Asmenvardžius, kūrinių ir leidėjų pavadinimus rašykite taip, kaip jie pateikti šaltinyje.
 
 Pavyzdžių faktai, skaičiai, datos ir šaltiniai išgalvoti. 12 taisyklėje pateikti tikri pavadinimai.
 
@@ -12,8 +12,8 @@ Pavyzdžių faktai, skaičiai, datos ir šaltiniai išgalvoti. 12 taisyklėje pa
 
 1. **Nurodykite faktą ir šaltinį.** Parašykite, kas ką padarė ir kada. Kiekvieną skaičių ir teiginį, kurį reikia pagrįsti, susiekite su šaltiniu. Jei skaičius pateikė tik pati įmonė, rašykite „pačios įmonės duomenimis“.
 2. **Pateikite skaičius.** Pagal išlaidų ataskaitą, savivaldybė išleido 1,9 milijono eurų. Ataskaitoje nurodyta, kad ji planavo išleisti 2 milijonus eurų. Šie skaičiai pasako daugiau už „išleido gerokai mažiau, nei planavo“.
-3. **Priežastys ir ketinimai.** Pateikite juos, jei šaltinis juos nurodo. Parašykite, kas juos nurodė. Pavyzdžiui, „Ministrė pasakė, kad darbai vėlavo dėl lėšų trūkumo“.
-4. **Patikrinkite teiginius.** Žodžiai „esą“, „neva“, „girdėti, kad“ ir „kalbama, kad“ gali paskleisti gandą. Rašykite, ką patvirtina šaltiniai. Kitus teiginius priskirkite juos išsakiusiam šaltiniui arba praleiskite. Jei šaltinis nurodo galimybę ar sąlygą, ją išlaikykite. Pavyzdžiui, „Ataskaitoje nurodyta, kad darbai gali pabrangti“.
+3. **Nenurodykite priežasties ar ketinimo, kurių šaltinis nenurodo.** Jei šaltinis juos nurodo, parašykite, kas tai pasakė. Pavyzdžiui, „Ministrė pasakė, kad darbai vėlavo dėl lėšų trūkumo“.
+4. **Patikrinkite teiginius.** Žodžiai „esą“, „neva“, „girdėti, kad“ ir „kalbama, kad“ gali paskleisti gandą. Rašykite tik tai, ką patvirtina šaltiniai. Kitus teiginius priskirkite juos išsakiusiam šaltiniui arba praleiskite. Jei šaltinis nurodo galimybę ar sąlygą, ją išlaikykite. Pavyzdžiui, „Ataskaitoje nurodyta, kad darbai gali pabrangti“.
 5. **Išlaikykite šaltinio patikslinimus.** Palikite „apie“, „bent“, „2023 metais“ ir „tose apylinkėse, kurias ji prižiūri“. Išlaikykite skaičiaus ribas, vietą, laiką, sąlygas ir tai, kurią teiginio dalį šaltinis neigia.
 
 ## Žodžiai

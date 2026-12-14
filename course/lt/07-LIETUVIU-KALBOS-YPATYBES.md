@@ -6,7 +6,7 @@
 
 Pamokos faktai, datos, skaičiai ir šaltiniai išgalvoti.
 
-Perskaitykite skaičių žodžiais ir tada parinkite daiktavardžio formą. Su „vienas“ vartokite vienaskaitą. Su „du“, „trys“ ir kitais skaičiais iki devynių vartokite daugiskaitą. Su „dešimt“, skaičiais nuo vienuolikos iki devyniolikos ir pilnomis dešimtimis vartokite daugiskaitos kilmininką.
+Perskaitykite skaičių žodžiais ir tada parinkite daiktavardžio formą. Su „vienas“ vartokite vienaskaitą. Su „du“, „trys“ ir kitais skaičiais iki devynių vartokite daugiskaitą. Su „dešimt“, skaičiais nuo vienuolikos iki devyniolikos, pilnomis dešimtimis, šimtais ir tūkstančiais vartokite daugiskaitos kilmininką.
 
 Sudėtiniame skaičiuje atkreipkite dėmesį į paskutinį ištartą žodį. Pavyzdžiui, 21 skaitome „dvidešimt vienas“, o 112 skaitome „šimtas dvylika“. Sakinio veiksmažodis ar prielinksnis taip pat gali lemti linksnį. Pavyzdžiui, „Gauti 22 prašymai“ ir „Gavome 22 prašymus“.
 
@@ -45,7 +45,7 @@ Tarp skaičiaus grupių ir prieš mato vieneto, valiutos ar procento ženklą ri
 
 1. Pagal ataskaitą, salės remontas kainavo 24.000 eurų. Išlaidos padidėjo 6%. Remonto metu nutiesta 2.75km kabelio. Darbų būsena yra "Baigta". <!-- teklingo-lint ignore -->
 2. Pagal ataskaitą, gauti 21 prašymai. Iš jų per pirmą savaitę gauti 12 prašymai. <!-- teklingo-lint ignore -->
-3. Pagal darbų ataskaitą, garantija galioja tris metus. Ataskaitoje rašoma, kad per remontą įrengė du duris. <!-- teklingo-lint ignore -->
+3. Pagal darbų ataskaitą, garantija galioja tris metus. Ataskaitoje rašoma, kad per remontą įrengė dvi duris. <!-- teklingo-lint ignore -->
 4. Pritaikykite būseną daiktavardžiui. Gautos prašymas. Gautas paraiškos. <!-- teklingo-lint ignore -->
 
 ## Atsakymai

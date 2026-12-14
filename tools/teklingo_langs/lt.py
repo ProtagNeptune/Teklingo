@@ -18,14 +18,16 @@ WORDS = [
     ("7", r"skandal\w*|gėding\w*|vadinam(?:asis|oji|ojo|osios|ieji|uosius|ąją)"
           r"|pagaliau|rekord\w*|(?:vos|tik)(?=\s+\d)|nepaisant",
      "patikrinkite, ar žodis nurodo faktą, ribą arba šaltinyje nurodytą ryšį"),
-    ("8", r"pažymėtina,?\s+kad|atlikti\s+patikrinimą|vykdyti\s+stebėseną|iniciju\w*|ženkl(?:us|i|ų|iai)",
+    ("8", r"pažymėtina,?\s+kad|atlikti\s+patikrinimą|vykdyti\s+stebėseną|iniciju\w*"
+          r"|ženkl(?:i(?:ai|os|ų|ą|us|as|am|a)?|aus)"
+          r"|ženkl(?:us|ų)\s+(?:padidėjim|sumažėjim|augim|nuosmuk|pokyt|skirtum)\w*",
      "jei prasmė lieka ta pati, vartokite įprastesnį žodį arba pateikite skaičių"),
     ("17", r"tu|tau|tave|tavo|pareiškėjas\s+privalo"
            r"|(?<=[a-ząčęėįšųūž,]\s)(?-i:Jūs|Jūsų|Jums|Jus|Jumis)",
      "jei kreipiatės į skaitytoją, rinkitės mandagią formą „jūs“ arba veiksmažodį be įvardžio"),
 ]
 
-ABBREVIATIONS = r"[pP][vV][zZ]\.|[tT]\.\s*[yY]\.|[iI][rR]\s+(?:[kK][tT]|[pP][aA][nN])\.|[tT]\.\s*[tT]\."
+ABBREVIATIONS = r"[pP][vV][zZ]\.|[tT]\.\s*y\.|[iI][rR]\s+(?:[kK][tT]|[pP][aA][nN])\.|[tT]\.\s*t\."
 
 MONTHS = (
     "sausio|vasario|kovo|balandžio|gegužės|birželio|liepos|rugpjūčio|"
@@ -49,8 +51,9 @@ ITALIC_NOTE = " (jei tai pavadinimas, išlaikykite jo rašybą)"
 
 # Lithuanian references also commonly put the number before the noun (2.4 skyrius).
 REFERENCES = (
-    r"skyr(?:ius|iaus|iui|ių|iuje)|punkt\w*|papunkt\w*|dalis|dalies|dalį|dalyje"
-    r"|lentel\w*|paveiksl\w*|taisyk\w*|pamok\w*|pried\w*|straipsn\w*"
+    r"skyr(?:ius|iaus|iui|ių|iuje|iumi|iai|iams|iais|iuose)|punkt\w*|papunkt\w*"
+    r"|dal(?:is|ies|į|yje|imi|ys|ių|ims|imis|yse)"
+    r"|lentel\w*|paveiksl\w*|pav\.|taisyk\w*|pamok\w*|pried\w*|straipsn\w*|str\."
     r"|versij\w*|kod\w*|numer\w*|nr\.|§"
 )
 TYPOGRAPHY = {
@@ -108,6 +111,9 @@ SELF_TESTS = {
         "Liko 12 eurų. Atgavome 21 eurą. Reikia 22 eurų. Kaina 2,50 euro.",
         "2025 metais įrašytas kodas 4000 ir numeris 12345. Posėdis prasideda 14.30 val.",
         "Žiūrėkite 2.4 skyrių ir 3.2 lentelę. Skyriaus 2.4 pabaigoje yra nuoroda. Tai versija 2.0.",
+        "Remiantis 2.4 skyriumi, 2.24 str. ir 3.1 pav., duomenys pateikti lentelėje.",
+        "Savivaldybė įrengė 14 naujų kelio ženklų ir pakeitė senus kelio ženklus.",
+        "Autorė T. Y. Kazlauskaitė parašė pranešimą apie 2025 metų biudžetą.",
         "Rytą čia žąsys ėda žirnius ir geria iš šaltinio. Žyma ĄČĘĖĮŠŲŪŽ.",
         "Užklausoje minima išgalvota pavardė „Lerave“. Patikrinome Lerave’o prašymą.",
     ],
@@ -117,6 +123,8 @@ SELF_TESTS = {
         ("Taryba pagaliau paskelbė protokolą.", [("warning", "7")]),
         ("Atėjo tik 12 žmonių.", [("warning", "7")]),
         ("Pažymėtina, kad taryba paskelbė protokolą.", [("warning", "8")]),
+        ("Kainos ženkliai padidėjo.", [("warning", "8")]),
+        ("Ataskaitoje minimas ženklus padidėjimas.", [("warning", "8")]),
         ("Pareiškėjas privalo pateikti prašymą.", [("warning", "17")]),
         ("Tu gali pateikti prašymą.", [("warning", "17")]),
         ("Patikrinkite, ar Jūsų paraiška gauta.", [("warning", "17")]),
@@ -143,6 +151,7 @@ SELF_TESTS = {
         ("Nuoma pabrango 6%.", [("warning", "20")]),
         ("Remontas kainavo 24.000 eurų.", [("warning", "20")]),
         ("Remontas kainavo 24 000 eurų.", [("warning", "20")]),
+        ("Remontas kainavo 24000 eurų.", [("warning", "20")]),
         ("Maišas sveria 12kg.", [("warning", "20")]),
         ("Maišas sveria 12 kg.", [("warning", "20")]),
         ("Patikrinome Lerave'o prašymą.", [("warning", "20")]),
