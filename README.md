@@ -13,6 +13,7 @@ Each style uses one written variety of its language. This keeps spelling, vocabu
 
 - **For learners.** Start the [Simple English course](course/en/). Do one lesson a day. Lessons 1 to 7 have exercises and answers. Lesson 8 gives a daily practice and a checklist.
 - **You are an AI agent:** load Teknika, the skill in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). It tells you how to write, check and teach the styles. It needs a checkout of the repository, because it reads the rules and the course.
+- **Your text must hold up in law:** also load the legal add-on in [skills/teknika-addon/SKILL.md](skills/teknika-addon/SKILL.md). It adds rules for factual statements about named people or bodies, with the law of the place where each edition is used. It is not legal advice.
 - **Rules.** Read the [20 rules for Simple English](rules/SIMPLE-ENGLISH.md). Rules 19 and 20 are specific to English.
 
 ## Languages
@@ -74,7 +75,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 
 - [course/](course/): the course, 8 lessons in each language
 - [rules/](rules/): the 20 rules, in each language
-- [skills/](skills/): Teknika, the skill for AI agents
+- [skills/](skills/): Teknika, the skill for AI agents, and its legal add-on
 - [third_party/](third_party/): files from two projects under the MIT licence, with their own licences
 - [tools/](tools/): the Teklingo linter, which checks a text, and the checker for Teknika's fact lists
 - [LICENSE](LICENSE): the MIT licence of this repository

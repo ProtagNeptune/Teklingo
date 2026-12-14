@@ -13,13 +13,14 @@ Chaque style suit une variété écrite de sa langue. Les règles, les leçons e
 
 - **Pour les apprenants.** Commencez le [cours de Français Simple](course/fr/). Faites une leçon par jour. Les leçons 1 à 7 ont des exercices et leurs réponses. La leçon 8 donne un entraînement quotidien et une liste de contrôle.
 - **Vous êtes un agent d'IA :** chargez Teknika, la compétence de [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Elle explique comment écrire, vérifier et enseigner les styles. Elle a besoin d'une copie locale du dépôt, car elle lit les règles et le cours.
+- **Votre texte doit tenir en droit :** chargez aussi le module juridique de [skills/teknika-addon/SKILL.md](skills/teknika-addon/SKILL.md). Il ajoute des règles pour les faits sur des personnes ou des organismes nommés, avec le droit du lieu de chaque édition. Ce n’est pas un conseil juridique.
 - **Règles.** Lisez les [20 règles du Français Simple](rules/FRANCAIS-SIMPLE.md). Les règles 19 et 20 sont propres au français.
 
 ## Organisation du dépôt
 
 - [course/](course/) : le cours, 8 leçons dans chaque langue
 - [rules/](rules/) : les 20 règles dans chaque langue
-- [skills/](skills/) : Teknika, la compétence (skill) pour les agents d'IA
+- [skills/](skills/) : Teknika, la compétence (skill) pour les agents d'IA, et son module juridique
 - [third_party/](third_party/) : des fichiers de deux projets sous licence MIT, avec leurs propres licences
 - [tools/](tools/) : l'outil Teklingo qui vérifie un texte, et l'outil qui vérifie les listes de faits de Teknika
 - [LICENSE](LICENSE) : la licence MIT de ce dépôt

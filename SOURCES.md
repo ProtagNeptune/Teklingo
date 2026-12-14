@@ -353,6 +353,10 @@ This file lists where to read, learn and practise. It has two kinds of sources:
 
 Simple English Wikipedia and Vikidia (an encyclopedia for children, in French) are also good for reading practice. Their texts are under CC BY-SA, which is not compatible with copying them into this MIT-licensed repository: read them, do not copy them.
 
+### Law
+
+The [Teknika legal add-on](skills/teknika-addon/SKILL.md) cites the laws and court decisions behind its rules, one section for each edition. Each section links to the official text and gives the date of the check. The laws are public texts. Their own terms of reuse apply.
+
 ## Books to buy or borrow
 
 These books are under copyright. Teklingo does not hold any copy of them, and it does not link to any copy, not even to a scan in an online archive. Buy them, or borrow them from a library (in France, a public library can also order a book for you).
