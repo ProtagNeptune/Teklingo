@@ -19,7 +19,7 @@ Ir-regoli kollha.
 ## Lista ta’ kontroll
 
 - [ ] Għal kull fatt għedt min għamel xiex, meta, kemm u skont min, sakemm is-sors jippermetti.
-- [ ] Semmejt kull raġuni jew intenzjoni li jagħti s-sors u għedt min taha.
+- [ ] Semmejt raġuni jew intenzjoni biss meta s-sors jagħtiha. Għedt min taha.
 - [ ] Iċċekkjajt il-fatti u semmejt is-sors fejn meħtieġ. Ħallejt ix-xnigħat barra.
 - [ ] Żammejt id-dubji u l-limiti tas-sors, bħal “madwar”, “mill-inqas” u “fl-2023”.
 - [ ] Użajt kliem newtrali u tajt il-fatt jew iċ-ċifra.

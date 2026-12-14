@@ -41,7 +41,7 @@ Erġa’ ikteb kull sentenza bil-fatti. Jekk għandek bżonn tivvinta ċifra jew
 
 ## Tweġibiet
 
-1. Skont rapport dwar ix-xogħlijiet, ix-xogħol intemm fl-2025-06-01. Id-data ppjanata kienet l-2025-01-01. Bejn id-dati għaddew ħames xhur.
-2. Skont l-uffiċċju tad-dwana, il-valur tal-esportazzjoni naqas bi 18 % fl-2025.
-3. Il-kumpanija qalet li neħħiet 40 impjieg fl-2025. Ħalli barra l-intenzjoni jekk is-sors ma jsemmihiex.
-4. Skont il-kontijiet tiegħu, il-kunsill nefaq 80 000 ewro fuq il-ġonna fl-2025.
+1. Skont rapport dwar ix-xogħlijiet, ix-xogħol intemm fl-2025-06-01. Id-data ppjanata kienet l-2025-01-01. Bejn id-dati għaddew ħames xhur. Is-sors u d-dati huma vvintati.
+2. Skont l-uffiċċju tad-dwana, il-valur tal-esportazzjoni naqas bi 18 % fl-2025. Is-sors u ċ-ċifra huma vvintati.
+3. Il-kumpanija qalet li neħħiet 40 impjieg fl-2025. Iċ-ċifra hi vvintata. Ħalli barra l-intenzjoni jekk is-sors ma jsemmihiex.
+4. Skont il-kontijiet tiegħu, il-kunsill nefaq 80 000 ewro fuq il-ġonna fl-2025. Is-sors u ċ-ċifra huma vvintati.

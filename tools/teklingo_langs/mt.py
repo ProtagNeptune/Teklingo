@@ -18,7 +18,7 @@ WORDS = [
     ("7", r"skandl(?:u|i)|diżastr(?:u|i)|tal-mistħija|fl-aħħar nett",
      "iċċekkja jekk il-kliem iżidx ġudizzju. Agħti l-fatt jew iċ-ċifra"),
     ("8", r"[jtn]utilizz(?:a|aw)|approssimattivament|ta[’'] min jinnota li|"
-          r"(?:jagħti|tagħti|ta|tat|taw) bidu għal[lrx]-\w+",
+          r"(?:jagħti|tagħti|jagħtu|tagħtu|ta|tat|taw) bidu għa(?:ll|[ċdnrstxżz])-\w+",
      "ara jekk tistax tuża kliem aktar komuni u żżomm l-istess tifsira"),
     ("17", r"l-applikant(?:a|i)? (?:hu|huwa|hi|hija|huma) mitlub(?:a|in)?",
      "jekk qed tagħti struzzjoni lil min jaqra, uża t-tieni persuna tas-singular"),
@@ -54,7 +54,7 @@ GROUP_MESSAGE = "ifred il-gruppi ta’ tliet ċifri bi spazju li ma jinqatax (5�
 DECIMAL_MESSAGE = "jekk dan hu deċimali, uża punt (1.9). Għall-eluf uża spazju (5 000)"
 TYPOGRAPHY = {
     "quotes": "“”",
-    "quote_message": "uża l-virgoletti doppji mgħawġa “…” għall-kwotazzjoni",
+    "quote_message": "uża l-virgoletti doppji mgħawġin “…” għall-kwotazzjoni",
     "quote_space_message": "neħħi l-ispazju bejn il-virgoletti u l-kliem",
     "decimal_point": True,
     "decimal_message": DECIMAL_MESSAGE,
@@ -63,7 +63,7 @@ TYPOGRAPHY = {
     "reference": REFERENCE,
     "quantity": UNIT_WORD,
     "spelling": [
-        (r"i?l-[ċdnrsxtżz]\w+", "iċċekkja l-artiklu quddiem din il-konsonanti. Ara “it-triq” u “iż-żona”"),
+        (r"(?:i|fi|bi|mil|ma|ta|sa|għal|lil|bħal|ġo)?l-[ċdnrsxtżz]\w+", "iċċekkja l-artiklu quddiem din il-konsonanti. Ara “it-triq” u “iż-żona”"),
         (r"l[’'](?:uffiċċju|uffiċjali|ewwel|aħħar|iskola|omm)",
          "ikteb l-artiklu quddiem vokali b’sing, bħal “l-uffiċċju”"),
         (r"ghandi|(?:is-)?sahha|(?:iċ-)?cifra|(?:iġ-)?gurnata|(?:iż-)?zieda",
@@ -84,7 +84,8 @@ NUMBER = re.compile(
 ATTACHED_UNIT = re.compile(
     r"(?<![\w.,/:-])\d+(?:[.,]\d+)*(?:" + SYMBOL + r")(?![\w’'-])"
 )
-STRAIGHT_APOSTROPHE = re.compile(r"(?<=\w)'(?=\w)|(?<!\w)(?:ta|ma|sa|baqa|reġa|laqa|qata)'(?!\w)", re.I)
+# Any straight apostrophe after a letter (ta', f'kamra, jista'), and before "il" ('il ġewwa).
+STRAIGHT_APOSTROPHE = re.compile(r"(?<=\w)'|(?<!\w)'(?=il(?!\w))", re.I)
 SPACE_BEFORE_MARK = re.compile(r"(?<=\S)[ \t\u00a0\u2009\u202f]+[?!]")
 
 
@@ -130,12 +131,14 @@ SELF_TESTS = {
         "Il-kumitat qal “Jingħad li l-pjan falla.\nIr-rapport jgħid ‘diżastru’.” It-test jinsab fl-uffiċċju.",
         "Il-kap qal “L-uffiċċju jiftaħ.” Fejn tinsab il-formola?",
         "Il-kodiċi sahha123 jidher fuq il-formola. L-uffiċċju kiteb iċ-ċifra fuq it-tabella.",
+        "Fis-sena 2024 mort għad-dar tas-sindku, lill-uffiċċju u ġot-triq. Ir-rapport ta’ Al-Nasr ħareġ.",
     ],
     "bad": [
         ("JINGĦAD li l-pjan se jieqaf.", [("warning", "4")]),
         ("Il-ministru FTAĦAR bir-riżultat.", [("warning", "6")]),
         ("Il-programm kien diżastru.", [("warning", "7")]),
         ("Il-kunsill ta bidu għall-kors. Kien hemm approssimattivament 60 persuna.", [("warning", "8")]),
+        ("Il-kumpanija tat bidu għat-taħriġ.", [("warning", "8")]),
         ("L-applikanti huma mitluba jibagħtu l-formola.", [("warning", "17")]),
         ("Nirreferu għal talba lest.", [("warning", "19")]),
         ("Il-pjan hu lest; il-kunsill se jivvota għada.", [("error", "16")]),
@@ -149,8 +152,12 @@ SELF_TESTS = {
         ("Il-kap qal “ L-uffiċċju jiftaħ. ”", [("warning", "20")]),
         ("L-uffiċċju ħa nota ta' dak li ġara.", [("warning", "20")]),
         ("Daħħal il-formola f'kaxxa.", [("warning", "20")]),
+        ("Il-kunsill jista' jiddeċiedi.", [("warning", "20")]),
+        ("Il-bieb jinfetaħ 'il barra.", [("warning", "20")]),
         ("L-uffiċċju qiegħed f’il-żona.", [("warning", "20")]),
         ("Ejja l’uffiċċju.", [("warning", "20")]),
+        ("Ir-rapport ħareġ fil-sena 2024.", [("warning", "20")]),
+        ("Mort għall-dar tal-sindku.", [("warning", "20")]),
         ("GHANDI bżonn kopja.", [("warning", "20")]),
         ("Il-kors hu dwar is-sahha.", [("warning", "20")]),
         ("It-triq twila 2,5 kilometri.", [("warning", "20")]),
