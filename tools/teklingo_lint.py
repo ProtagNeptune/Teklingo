@@ -36,6 +36,8 @@ Standard library only. MIT licence, like the rest of Teklingo.
 import argparse
 import glob
 import html
+import importlib.util
+import os
 import re
 import sys
 from pathlib import Path
@@ -240,6 +242,7 @@ TYPOGRAPHY = {
         "decimal_message": "usa la virgola per i decimali",
         "group_message": "nelle quantità separa i gruppi di tre cifre con uno spazio che impedisce il salto di riga",
         "group_min_digits": 4,
+        "year_before": r"nel|del|dal|al|il|entro|anno|fino a",
         "percent_message": "controlla lo spazio prima di %",
         "quote_space_message": "togli gli spazi dentro le virgolette",
         "spelling": [(r"qual['’]\s*è|pò|\w*chè|nè", "controlla la grafia di «qual è», «po’», «perché» e «né»"),
@@ -253,6 +256,49 @@ for language, style in TYPOGRAPHY.items():
     style["spelling"] = [(words(pattern, language), message) for pattern, message in style.get("spelling", [])]
     style["reference"] = re.compile(r"(?<!\w)(?:" + style["reference"] + r")\s+$", re.I)
     style["quantity"] = re.compile(r"\s*(?:%|€|\$|£|°|(?:km|cm|mm|m|kg|mg|g|t|l|ha|" + style["quantity"] + r")\b(?![’']))", re.I)
+    if style.get("year_before"):
+        style["year_before"] = re.compile(r"(?<!\w)(?:" + style["year_before"] + r")\s+$", re.I)
+
+# Further languages live in tools/teklingo_langs/<code>.py, one module each.
+# See tools/teklingo_langs/README.md for what a module defines.
+LANG_DIR = Path(__file__).resolve().parent / "teklingo_langs"
+LANGUAGE_MODULES = {}
+SENTENCE_PUNCT = {}
+EXTRA_CHECKS = {}
+
+
+def load_languages():
+    only = os.environ.get("TEKLINGO_ONLY")  # load one module only, while others are being written
+    for path in sorted(LANG_DIR.glob("*.py")):
+        if only and path.stem != only:
+            continue
+        spec = importlib.util.spec_from_file_location("teklingo_lang_" + path.stem.replace("-", "_"), path)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        code = mod.CODE
+        if code in WORD_CHECKS:
+            raise SystemExit(f"{path}: language {code} is already defined")
+        LANGUAGE_MODULES[code] = mod
+        WORD_CHECKS[code] = [(rule, words(pattern, code), message) for rule, pattern, message in mod.WORDS]
+        ABBREVIATIONS[code] = re.compile(r"(?<!\w)(?:" + mod.ABBREVIATIONS + r")(?!\w)") if mod.ABBREVIATIONS else None
+        DATES[code] = [re.compile(rx, re.I) for rx in mod.DATES]
+        RULE_MESSAGES[code] = mod.MESSAGES
+        RANGE_MESSAGE[code] = mod.RANGE_MESSAGE
+        ITALIC_NOTE[code] = mod.ITALIC_NOTE
+        style = dict(mod.TYPOGRAPHY)
+        style["spelling"] = [(words(pattern, code), message) for pattern, message in style.get("spelling", [])]
+        style["reference"] = re.compile(r"(?<!\w)(?:" + style["reference"] + r")\s+$", re.I)
+        style["quantity"] = re.compile(r"\s*(?:%|€|\$|£|°|(?:km|cm|mm|m|kg|mg|g|t|l|ha|" + style["quantity"] + r")\b(?![’']))", re.I)
+        if style.get("year_before"):
+            style["year_before"] = re.compile(r"(?<!\w)(?:" + style["year_before"] + r")\s+$", re.I)
+        TYPOGRAPHY[code] = style
+        if getattr(mod, "QUOTE_PAIRS", None):
+            QUOTE_PAIRS[code] = mod.QUOTE_PAIRS
+        SENTENCE_PUNCT[code] = getattr(mod, "SENTENCE_PUNCT", ".!?")
+        if hasattr(mod, "extra_checks"):
+            EXTRA_CHECKS[code] = mod.extra_checks
+        RULE_FILENAMES[code] = mod.RULES_FILENAME
+
 
 TYPED_QUOTES = re.compile(r'«[^»]*»|„[^“”]*[“”]|“[^”]*”|»[^«]*«|"[^"]*"')
 DECIMAL_POINT = re.compile(r"(?<![\w.,/-])[-−]?\d+\.\d+(?!\d|[.,/-]\d)")
@@ -399,7 +445,7 @@ def check_typography(line, prose, lang, add):
             add("warning", "20", style["group_message"], prose, m)
     if style.get("group_min_digits") == 4:
         for m in re.finditer(r"(?<![\w.,/-])\d{4}(?![\w.,/-]?\d)", prose):
-            year = re.search(r"\b(?:nel|del|dal|al|il|entro|anno|fino a)\s+$", prose[:m.start()], re.I)
+            year = style["year_before"].search(prose[:m.start()]) if style.get("year_before") else None
             if style["quantity"].match(prose, m.end()) and not year and not style["reference"].search(prose[:m.start()]):
                 add("warning", "20", style["group_message"], prose, m)
     for m in PERCENT_SPACE.finditer(prose):
@@ -459,7 +505,9 @@ def lint_text(text, lang):
             out.append((n, level, rule, msg, excerpt(line, m)))
 
         # Rule 13: long sentences (quoted text counts as one word).
-        cuts = sorted((m.start(), m.end()) for rx in (TABLE_CELL, SENTENCE_END) for m in rx.finditer(prose))
+        ends = SENTENCE_END if SENTENCE_PUNCT.get(lang, ".!?") == ".!?" else re.compile(
+            r"(?<=[" + re.escape(SENTENCE_PUNCT[lang]) + r"])[*\"'”“»)\]]*\s+(?=\S)")
+        cuts = sorted((m.start(), m.end()) for rx in (TABLE_CELL, ends) for m in rx.finditer(prose))
         pos = 0
         for a, b in cuts + [(len(prose), len(prose))]:
             if a >= pos:
@@ -469,8 +517,9 @@ def lint_text(text, lang):
                                 line[pos:a].strip()[:70] + "…"))
             pos = max(pos, b)
         # Rule 16: semicolons, dashes, abbreviations.
-        for m in re.finditer(r";", prose):
-            add("error", "16", semicolon_message, prose, m)
+        if semicolon_message:  # in Greek, ";" is the question mark
+            for m in re.finditer(r";", prose):
+                add("error", "16", semicolon_message, prose, m)
         for m in DASH.finditer(prose):
             # Between two numbers, a short dash can be a minus or a range,
             # and an em dash alone can stand for a missing value.
@@ -481,7 +530,7 @@ def lint_text(text, lang):
             add(level, "16", dash_message, prose, m)
         for m in RANGE.finditer(prose):
             add("warning", "16", RANGE_MESSAGE[lang], prose, m)
-        for m in ABBREVIATIONS[lang].finditer(prose):
+        for m in (ABBREVIATIONS[lang].finditer(prose) if ABBREVIATIONS[lang] else ()):
             add("error", "16", abbreviation_message, prose, m)
         # Rule 18: dates that are not ISO.
         for rx in DATES[lang]:
@@ -523,6 +572,8 @@ def lint_text(text, lang):
             check_typography(line, prose, lang, add)
             if lang == "es":
                 openings = spanish_openings(prose, openings, add)
+            if lang in EXTRA_CHECKS:
+                EXTRA_CHECKS[lang](line, prose, add)
     if skip:
         out.append((off_line, "warning", "-", "teklingo-lint off with no teklingo-lint on: the rest of the file was skipped", OFF))
     return out
@@ -535,6 +586,9 @@ RULE_FILENAMES = {
     "de": "EINFACHES-DEUTSCH",
     "it": "ITALIANO-CHIARO",
 }
+
+
+load_languages()
 
 
 def guess_lang(path):
@@ -692,6 +746,12 @@ def self_test():
                        ("Il piano costa 5000 euro.", "20"), ("Il ministro disse che era pronto.", "15"),
                        ("Il cosiddetto piano è pronto.", "7"), ("Il comune non ha fatto nè l’uno nè l’altro.", "20")]:
         assert [x[2] for x in lint_text(text, "it")] == [rule] * len(lint_text(text, "it")) != [], (text, lint_text(text, "it"))
+    for code, mod in LANGUAGE_MODULES.items():
+        for text in mod.SELF_TESTS["good"]:
+            assert lint_text(text, code) == [], (code, text, lint_text(text, code))
+        for text, want in mod.SELF_TESTS["bad"]:
+            found = {(lvl, r) for _, lvl, r, _, _ in lint_text(text, code)}
+            assert set(want) <= found, (code, text, set(want) - found, found)
     print("self-test OK")
 
 
