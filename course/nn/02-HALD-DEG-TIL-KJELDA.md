@@ -32,7 +32,7 @@ Skriv ei setning som held seg til kjelda i parentes. Vurder kva du kan skrive n�
 ## Svar
 
 1. Ifølgje driftsloggen mista 12 av 40 hus i grenda straumen.
-2. Lat påstanden liggje til du har ei kjelde. Dersom ei kjelde opplyser at nokon undersøker saka, kan du seie kven som undersøker henne.
+2. Lat påstanden liggje til du har ei kjelde. Dersom ei kjelde opplyser at nokon undersøkjer saka, kan du seie kven som undersøkjer henne.
 3. Ifølgje teljinga til skulen sykla minst 65 % av elevane på 8. trinn i 2025.
 4. Vakttenesta seier at stien kan stengje dersom vasstanden stig.
 5. Ifølgje rapporten steig temperaturen på 5 av 14 målestader.

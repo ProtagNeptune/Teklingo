@@ -7,9 +7,9 @@ CODE = "nn"
 RULES_FILENAME = "KLARSPRAK-PA-NYNORSK"
 
 WORDS = [
-    ("4", r"etter seiande|det blir sagt at|det vert sagt at|skal ha (?:(?:blitt|vorte) )?(?:halde att|gøymt|motteke|sendt|gjort|sagt|gjeve|betalt)",
+    ("4", r"etter seiande|det blir sagt at|det vert sagt at|skal ha (?:(?:blitt|vorte) )?(?:halde att|gøymt|motteke|sendt|gjort|sagt|gjeve|gitt|betalt)",
      "sjekk kven som oppgir dette, og ta med kjelda"),
-    ("6", r"hevd(?:e|ar|a)|vedg(?:å|år|jekk|ått)|skryt(?:e|er|te)",
+    ("6", r"hevd(?:e|ar|a)|vedg(?:å|år|jekk|ått)|skryt(?:e|a|er|te|t)",
      "vurder eit nøytralt verb som «sa» eller «opplyste»"),
     ("7", r"skandale(?:n|ar|ane)?|katastrofe(?:n|r|ar|ne|ane)?|omsider|rekord(?:en|ar|ane)?|berre(?=\s+\d)",
      "sjekk om ordet vurderer ei opplysning, og gi fakta eller tal"),
@@ -42,8 +42,8 @@ TYPOGRAPHY = {
     "group_message": "bruk fast mellomrom mellom siffergruppene dersom dette er ei mengd",
     "group_min_digits": 5,
     "percent_message": "set fast mellomrom før prosentteiknet",
-    "reference": r"avsnitt|del|figur|kapittel|punkt|bolk|seksjon|tabell|kode|saksnummer|varenummer|versjon|§",
-    "quantity": r"kr|kroner?|(?:kilo)?watt(?:ime|imar)?|kWh|(?:kvadrat)?(?:kilo)?meter|liter|minutt|tim(?:e|ar)|dag(?:ar)?|tonn|million(?:ar)?|milliard(?:ar)?|prosent(?:poeng)?",
+    "reference": r"artikkel|avsnitt|bolk|del|figur|kapittel|kl\.|klokka|kode|leksjon|paragraf|punkt|regel|saksnummer|seksjon|tabell|varenummer|vedlegg|versjon|§",
+    "quantity": r"kr|kroner?|(?:kilo)?watt(?:ime|imar)?|kWh|(?:km|cm|mm|m)[²³]|(?:kvadrat)?(?:kilo)?meter|liter|minutt|tim(?:e|ar)|dag(?:ar)?|tonn|million(?:ar)?|milliard(?:ar)?|prosent(?:poeng)?",
     "spelling": [
         (r"[^\W\d_]+[’']s", "sjekk eigedomsforma. Prøv eit uttrykk med «til» dersom det høver"),
     ],
@@ -71,12 +71,15 @@ SELF_TESTS = {
         "Hans’ notat ligg på ein kafé ved den øvste brua måndag. Vi fann éin feil.",
         "Eg kan sende brevet til dykk, og de kan svare.",
         "Laget skreiv meldinga 2025-09-17. Rapportane er skrivne.",
+        "Bussen går kl. 08.15. Sjå paragraf 3.2, artikkel 4.1 og vedlegg 2.1.",
     ],
     "bad": [
         ("Etter seiande kom brevet i august.", [("warning", "4")]),
         ("Det vert sagt at brua er stengd.", [("warning", "4")]),
         ("Leiaren skal ha halde att ei melding.", [("warning", "4")]),
-        ("Kassaren vedgjekk ein feil.", [("warning", "6")]),
+        ("Laget skal ha gitt ut tala.", [("warning", "4")]),
+        ("Kasseraren vedgjekk ein feil.", [("warning", "6")]),
+        ("Laget har skrytt av resultatet.", [("warning", "6")]),
         ("Turen kom omsider i gang. Berre 8 møtte.", [("warning", "7")]),
         ("Laget møttest med sikte på å finne feilen.", [("warning", "8")]),
         ("Eg kan gjere det for Dykk.", [("warning", "17")]),
@@ -93,6 +96,7 @@ SELF_TESTS = {
         ("Talet er 3.6.", [("warning", "20")]),
         ("Målaren viser 3.6 kvadratmeter.", [("error", "20")]),
         ("Målaren viser 3.6 kvadratkilometer.", [("error", "20")]),
+        ("Målaren viser 3.6 km².", [("error", "20")]),
         ("Målaren viser 18.200 liter.", [("warning", "20")]),
         ("Målaren viser 18200 liter.", [("warning", "20")]),
         ("Målaren viser 18 200 liter.", [("warning", "20")]),

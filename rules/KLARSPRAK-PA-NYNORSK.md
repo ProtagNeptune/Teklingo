@@ -12,8 +12,8 @@ Fakta, tal, datoar og kjelder i døma er oppdikta. Statsnamnet i regel 12 er ekt
 
 1. **Skriv fakta og vis til kjelda.** Sei kven som gjorde kva, og når. Oppgi kjelda til tala og til påstandar som må kunne kontrollerast. Skriv «ifølgje dei eigne tala til laget» dersom laget er den einaste kjelda.
 2. **Gi tal som viser omfanget.** Rapporten kan til dømes vise at 280 personar brukte ferja tysdag. Oppgi talet. Ta med målet når rapporten oppgir det. Ord som «svært mange» gir lesaren mindre å gå etter.
-3. **Oppgi kven som har sagt noko om ein grunn eller eit føremål.** Ta det med når kjelda seier noko om det. Skriv til dømes «Reiarlaget sa at det endra ruta for å spare drivstoff».
-4. **Sjekk kva kjelda stadfestar.** Formuleringar som «etter seiande» og «det blir sagt at» gir lesaren ein påstand utan ei kjelde å sjekke. «Skal ha» kan ha same verknad. Oppgi ei kjelde som stadfestar påstanden, vis kven som står bak han, eller la han liggje. Ta med uvisse og vilkår som kjelda sjølv oppgir. Skriv til dømes «Ifølgje varselet kan fjellvegen stengje».
+3. **Oppgi kven som har sagt noko om ein grunn eller eit føremål.** Ta det berre med når kjelda seier noko om det. Skriv til dømes «Reiarlaget sa at det endra ruta for å spare drivstoff».
+4. **Sjekk kva kjelda stadfestar.** Formuleringar som «etter seiande» og «det blir sagt at» gir lesaren ein påstand utan ei kjelde å sjekke. «Skal ha» kan ha same verknad. Oppgi ei kjelde som stadfestar påstanden, vis kven som står bak han, eller lat han liggje. Ta med uvisse og vilkår som kjelda sjølv oppgir. Skriv til dømes «Ifølgje varselet kan fjellvegen stengje».
 5. **Hald på presiseringane frå kjelda.** Ord som «om lag», «minst», «opptil», «nokre» og «dei fleste» avgrensar påstanden. Ta med stad, tidsrom og vilkår. Sjekk kva «ikkje» gjeld. «Ikkje alle» seier at minst éin fell utanfor. Det er framleis mogleg at fleire er med.
 
 ## Ord
@@ -37,7 +37,7 @@ Fakta, tal, datoar og kjelder i døma er oppdikta. Statsnamnet i regel 12 er ekt
 
 ## Særreglar for nynorsk
 
-19. **Bøy statusord som skifter form.** La adjektiv og partisipp følgje kjønn og tal der nynorsknorma krev det. Ved sterke verb skriv du «meldinga er skriven», «svaret er skrive» og «breva er skrivne». Framfor substantivet bøyer du også svake partisipp, som i «ei stengd grind» og «stengde grinder». Etter «vere», «bli» og «verte» kan svake partisipp stå i bøygd form eller i same form som etter «har». Eit fast uttrykk som «på vent» står likt. [Språkrådet om bøying](https://sprakradet.no/godt-og-korrekt-sprak/praktisk-sprakbruk/nynorskhjelp/rettleiing-om-konsekvent-nynorsk/)
+19. **Bøy statusord som skifter form.** Lat adjektiv og partisipp følgje kjønn og tal der nynorsknorma krev det. Ved sterke verb skriv du «meldinga er skriven», «svaret er skrive» og «breva er skrivne». Framfor substantivet bøyer du også svake partisipp, som i «ei stengd grind» og «stengde grinder». Etter «vere», «bli» og «verte» kan svake partisipp stå i bøygd form eller i same form som etter «har». Eit fast uttrykk som «på vent» står likt. [Språkrådet om bøying](https://sprakradet.no/godt-og-korrekt-sprak/praktisk-sprakbruk/nynorskhjelp/rettleiing-om-konsekvent-nynorsk/)
 20. **Følg nynorsk rettskriving og bruk norske teikn.** Denne utgåva brukar e-infinitiv som i «å skrive» og «å lese». Set «…» tett på teksten og bruk enkle hermeteikn inne i sitat. Bruk desimalkomma, som i 3,6. Del mengder frå fem siffer i grupper på tre med fast mellomrom, som i 18 200 liter. Fire siffer kan stå samla eller delast, som 6300 eller 6 300. Lat årstal og nummer som identifiserer noko, stå utan deling. Set mellomrom mellom tal og eining, som i 3,6 km. Set fast mellomrom før %. Skriv «avtalen med laget» når det viser forholdet klart. Når du brukar s-genitiv, skriv til dømes «ein dags arbeid» og «Hans’ brev». Hald på æ, ø og å. Nynorsknorma godtek skrivemåtar som «kafé» og «kafe».
 
 Du finn kjelder til rettskriving og teiknbruk i [SOURCES.md](../SOURCES.md).

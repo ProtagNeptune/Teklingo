@@ -27,7 +27,7 @@ Eit fast mellomrom held siffergruppene eller talet og teiknet på same linje. Sj
 ## Oppgåver
 
 1. Rett skrivemåten og statusen. Ifølgje måleboka er svaret "Skriven". Måleboka viser 3.6km og eit avvik på 8.4%. Målaren viser 18400 liter. <!-- teklingo-lint ignore -->
-2. Gje statusorda rett form. Ei (stengde) grind, to (stengd) grinder, rapportane er (skrive), svaret er (skriven), alle sakene er (på vent). <!-- teklingo-lint ignore -->
+2. Gi statusorda rett form. Ei (stengde) grind, to (stengd) grinder, rapportane er (skrive), svaret er (skriven), alle sakene er (på vent). <!-- teklingo-lint ignore -->
 3. Skriv om med ordet «til». Laget's notat ligg på bordet på kafeen. Hans's notat ligg i skuffa. <!-- teklingo-lint ignore -->
 
 ## Svar

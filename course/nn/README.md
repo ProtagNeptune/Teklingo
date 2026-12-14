@@ -15,7 +15,7 @@ Bruk [reglane for nynorsk](../../rules/KLARSPRAK-PA-NYNORSK.md) når du øver. D
 | [7](07-SKRIVEMATAR-PA-NYNORSK.md) | Skrivemåtar på nynorsk | 19, 20 |
 | [8](08-DAGLEG-OVING.md) | Dagleg øving | Alle |
 
-## Slik brukar du ei leksjon
+## Slik brukar du ein leksjon
 
 1. Les forklaringa og døma.
 2. Gjer oppgåvene på papir eller i ei tekstfil. Vent med å lese svara.
