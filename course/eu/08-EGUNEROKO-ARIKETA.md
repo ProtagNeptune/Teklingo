@@ -41,4 +41,4 @@ Arau guztiak.
 | 3. Pentsalaria | Prestatu lehen bertsio bat, eta zuzendu gehienez bi puntu zerrenda erabilita. |
 | 4. Aditua | Berridatzi testu ofizial zail bat bi hizkuntzatan, gertakari eta zehaztapen guztiak gordeta. |
 
-Laugarren maila probatzeko, eman jatorrizko testua eta zure bertsioa beste pertsona bati. [Teknika erabiltzen duen agente bati](../../skills/teknika/SKILL.md) ere eman diezazkiokezu. Eskatu testu bakoitzeko gertakarien zerrenda bat. Alderatu bi zerrendak.
+Laugarren maila probatzeko, eman jatorrizko testua eta zure bertsioa beste pertsona bati. [Teknika erabiltzen duen agente bati](../../skills/teknika/SKILL.md) ere eman diezazkiokezu. Eskatu testu bakoitzeko gertakarien zerrenda bat. Alderatu bi zerrendak. Berdinak izan behar dute.

@@ -4,7 +4,7 @@
 
 ## Hitz-ordena eta kasu-markak
 
-Eman berri nagusia goiz. Denbora, kopurua edo egilea nabarmendu nahi baduzu, zati hori aditzaren aurrean jar dezakezu. «Udalak 2025ean onartu zuen plana». Esaldi horrek noiz galderari erantzun diezaioke.
+Eman berri nagusia goiz. Denbora, kopurua edo egilea nabarmendu nahi baduzu, zati hori aditzaren aurrean jar dezakezu. «Udalak 2025ean onartu zuen plana». Esaldi horrek «Noiz onartu zuen?» galderari erantzuten dio.
 
 Etiketa bakarrik ageri denean, gorde aukeratutako forma. Adibidez, «Onartua». Esaldi barruan, kasu-marka izen multzoaren amaieran doa. Idatzi «eskaera onartuari erantzun dio» edo «eskaera onartuei erantzun die». Kasuak eta kopuruak aditzari ere eragin diezaiokete.
 
@@ -35,7 +35,7 @@ Zuriune banaezinak zenbakia eta ikurra lerro berean uzten ditu. Erabili zuriune 
 
 1. Zuzendu idazkera. Txostenaren arabera, udalak " Onartua " etiketa jarri zion eskaerari 2024-an. Bulegoak gastua 1.9% jaitsi dela esan du. Txostenak 40.000 bisita aipatzen ditu. <!-- teklingo-lint ignore -->
 2. Erantsi kasu-markak eta osatu aditza. Udalak laguntza eman dio eskaera onartua bat. Udalak laguntza eman dio eskaera onartu jakin batzuk. <!-- teklingo-lint ignore -->
-3. Osatu esaldia eta zuzendu idazkera. Maparen arabera, bigarren zatia 1.5km luze da eta 8kmko bidea osatzen du lehen zatiarekin. <!-- teklingo-lint ignore -->
+3. Zatitu esaldia eta zuzendu idazkera. Maparen arabera, bigarren zatia 1.5km luze da eta 8kmko bidea osatzen du lehen zatiarekin. <!-- teklingo-lint ignore -->
 
 ## Erantzunak
 

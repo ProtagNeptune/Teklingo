@@ -79,7 +79,7 @@ TYPOGRAPHY = {
     "percent_message": PERCENT_PLACEMENT,
     "reference": r"atal(?:a|ak)?|kapitulu(?:a|ak)?|artikulu(?:a|ak)?|taula(?:k)?|irudi(?:a|ak)?"
     r"|arau(?:a|ak)?|ikasgai(?:a|ak)?|alde(?:a|ak)?|orri(?:a|ak)?|orrialde(?:a|ak)?"
-    r"|kode(?:a|ak)?|bertsio(?:a|ak)?|eranskin(?:a|ak)?|puntu(?:a|ak)?|zenbaki(?:a|ak)?",
+    r"|kode(?:a|ak)?|kode\s+postal(?:a|ak)?|posta-kode(?:a|ak)?|bertsio(?:a|ak)?|eranskin(?:a|ak)?|puntu(?:a|ak)?|zenbaki(?:a|ak)?",
     "not_decimal_after": r"atal\w*|kapitulu\w*|artikulu\w*|taula\w*|irudi\w*|eranskin\w*|bertsio\w*",
     "quantity": r"euro\w*|dolar\w*|milioi\w*|mila|tona\w*|metro\w*|kilometro\w*"
     r"|kilogramo\w*|gramo\w*|litro\w*|lagun\w*|etxebizitza\w*|lanpostu\w*|biztanle\w*",
@@ -130,6 +130,7 @@ SELF_TESTS = {
         "Txostenak dio «Etiketa “Aukera ‘Onartua’” da». Kopurua 2.3 atalean ageri da.",
         "Zer dio oharrak? «¿Está abierto?» dio. Ongi etorri!",
         "Taula 1.2 da, eta atala 4.3. Kodea 5000 da. Kontua 08:15ean ireki zuen bulegoak.",
+        "Kode postala 20018 da. Posta-kodea 48001 da.",
         "Erosi 1,5 kg arroz. Bideak 8 km ditu. Mapak 10 km-ko beste bide bat erakusten du.",
         "Udalak 5000 lagun zenbatu zituen 2024an. Txostenak 40 000 euroko gastua jaso zuen.",
         "Andereñoak agur t'erdi idatzi zuen. Fitxategiak Zoë D’Arcy eta Ana D'Arcy izenak ditu.",

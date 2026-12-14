@@ -33,7 +33,7 @@ Azaldu esaldia ahoz gaia ezagutzen ez duen norbaiti. Saiatu azalpeneko hitz arru
 
 ## Erantzunak
 
-1. Udalak esan du maiatzean hasiko dela lanak berrikusten.
-2. Planaren arabera, helburua isuriak % 30 murriztea da. Planaren arabera, helburua 2020an ezarri zen.
-3. Ministerioak esan zuen neurriak itxaronaldia 40 egunetik 25era jaitsi zuela.
+1. Udalaren oharraren arabera, udala maiatzean hasiko da lanak berrikusten.
+2. Planaren arabera, helburua isuriak % 30 murriztea da. Helburua 2020an ezarri zen.
+3. Ministerioak esan zuen neurriak itxaronaldia murriztu zuela. Itxaronaldia 40 egunetik 25era jaitsi zen.
 4. Banku zentralak esan zuen interes-tasa nagusia 0,25 ehuneko-puntu igo zuela. Alde hori bera dago % 2tik % 2,25era igotzean.

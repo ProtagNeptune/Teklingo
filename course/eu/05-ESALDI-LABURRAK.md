@@ -35,4 +35,4 @@ Zatitu testu bakoitza.
 ## Erantzunak
 
 1. Kontrol-bulegoak 120 proiektu aztertu zituen. Bulegoak astelehenean argitaratu zuen txostena. Txostenaren arabera, 40 proiektu atzeratu ziren. Txostenaren arabera, 15 proiektuk aurreikusitakoa baino gehiago balio izan zuten.
-2. Ministroak plana iragarri zuen prentsaurrekoan. Ministroak esan zuen hainbat sindikatuk plana eskatu zutela. Ministroak helburuetako bat aipatu zuen. Helburua 20 000 prestakuntza-plaza eskaintzea da.
+2. Ministroak plana iragarri zuen prentsaurrekoan. Ministroak esan zuen hainbat sindikatuk plana eskatu zutela. Ministroak esan zuen planaren helburuetako bat 20 000 prestakuntza-plaza eskaintzea dela.

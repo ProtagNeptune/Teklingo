@@ -4,9 +4,9 @@
 
 ## Azalpena
 
-Zurrumurrua kendu, edo esan nork egin duen baieztapena egiaztatzeko iturria aurkitzen baduzu. Iturriak berak zalantza edo baldintza bat aipatzen badu, gorde hori ere.
+Kendu zurrumurrua. Baieztapena egiaztatzen duen iturria aurkitzen baduzu, esan nork egin duen baieztapena. Iturriak berak zalantza edo baldintza bat aipatzen badu, gorde hori ere.
 
-Hitz gutxik zehaztu dezakete baieztapenaren neurria. Adibidez, «gutxi gorabehera», «gutxienez» edo «hiriguneetan». Zehaztapena kentzeak baieztapena alda dezake.
+Hitz gutxi batzuek zehaztu dezakete baieztapenaren neurria. Adibidez, «gutxi gorabehera», «gutxienez» edo «hiriguneetan». Zehaztapena kentzeak baieztapena alda dezake.
 
 Ikasgai honetako gertakariak, zenbakiak, datak eta iturriak asmatuak dira.
 

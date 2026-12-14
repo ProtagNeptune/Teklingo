@@ -12,14 +12,14 @@ Adibideetako gertakariak, zenbakiak, datak eta iturriak asmatuak dira. 12. arauk
 
 1. **Eman gertakaria eta iturria.** Esan nork egin zuen zer eta noiz. Adierazi nondik atera duzun zenbaki bakoitza eta egiaztatu beharreko baieztapen bakoitza. Idatz dezakezu «estatistika-bulegoaren arabera» edo «ministroak esan zuen». Erakundeak berak emandako datuak badira, adierazi hori ere.
 2. **Eman zenbakiak.** Iturriak helburu bat ematen badu, eman emaitzarekin batera. «Txostenaren arabera, gastua 1,9 milioi eurokoa izan zen. Helburua 2 milioi eurokoa zen». Kendu «gastua helburutik oso urrun geratu zen» gisako balorazioak.
-3. **Egiaztatu arrazoiak eta asmoak.** Aipatu arrazoia edo asmoa iturriak jasotzen duenean. Esan nork adierazi duen. «Ministroak esan zuen aurrekontuak eragin zuela atzerapena».
+3. **Ez eman iturriak ematen ez duen arrazoirik edo asmorik.** Iturriak arrazoi edo asmo bat ematen badu, esan nork adierazi duen. «Ministroak esan zuen aurrekontuak eragin zuela atzerapena».
 4. **Baztertu egiaztatu gabeko zurrumurruak.** Saihestu «esan omen dute», «antza denez» eta «esaten denez» iturririk gabe. Adierazi nork egin duen baieztapena edo kendu esalditik. Mantendu iturriak berak ematen dituen baldintzak eta zalantzak. «Txostenaren arabera, planak gehiago balio dezake».
-5. **Gorde iturriaren zehaztapenak.** Mantendu «gutxi gorabehera», «gutxienez», «2023an» eta «kontrolatzen dituen eskualdeetan» bezalako zehaztapenak. Utzi esaldian haiek kentzeak esanahia aldatzen badu.
+5. **Gorde iturriaren zehaztapenak.** Mantendu «gutxi gorabehera», «gutxienez», «2023an» eta «kontrolatzen dituen eskualdeetan» bezalako zehaztapenak. Ez kendu zehaztapenik esaldia laburtzeko.
 
 ## Hitzak
 
-6. **Erabili baloraziorik gabeko aditzak.** Idatzi «esan zuen» edo «adierazi zuen». Berrikusi «harrotu zen» edo «porrot egin zuen» gisako aditzak. Helburua lortu ez bazuen, idatzi «ez zuen helburua lortu». Iritziz aldatu bazen, esan «jarrera aldatu zuen».
-7. **Kendu balorazioak.** Berrikusi «eskandalua», «lotsagarria», «azkenean» eta zenbakiari indarra kentzen dion «soilik». Eman gertakaria, zenbakia edo data. Erabili «errekorra» iturriak zenbaki bati buruz hala dioenean eta aipatu iturria.
+6. **Erabili baloraziorik gabeko aditzak.** Idatzi «esan zuen» edo «adierazi zuen». Saihestu «harrotu zen» edo «porrot egin zuen» gisako aditzak. Helburua lortu ez bazuen, idatzi «ez zuen helburua lortu». Iritziz aldatu bazen, esan «jarrera aldatu zuen».
+7. **Kendu balorazioak.** Saihestu «eskandalua», «lotsagarria», «azkenean» eta zenbakiari indarra kentzen dion «soilik». Eman gertakaria, zenbakia edo data. Erabili «errekorra» iturriak zenbaki bati buruz hala dioenean eta aipatu iturria.
 8. **Erabili hitz arruntak.** Idatzi «hasi» «hasiera eman» esamoldearen ordez. Erabili «ordaindu» «ordainketa egin» esapidearen ordez. Kendu «aipatzekoa da» gisako sarrerak. «Plana berrikusteko lanari ekin» laburtu dezakezu «plana berrikusten hasi» idatzita.
 9. **Azaldu hitz teknikoa lehen aipamenean.** Erabili hitz gutxi. Adibidez, «zerga-oinarria (zerga kalkulatzeko erabiltzen den zenbatekoa)». Izen ezagunak bere horretan utz ditzakezu.
 10. **Erabili hitz bera gauza bererako.** «Helburua» aukeratzen baduzu, eutsi hitz horri testu osoan.
@@ -31,8 +31,8 @@ Adibideetako gertakariak, zenbakiak, datak eta iturriak asmatuak dira. 12. arauk
 13. **Eman gertakari bat esaldi bakoitzean.** Idatzi gehienez 25 hitz esaldiko. Erabili gutxiago ahal baduzu. Zehaztapena beste esaldi batera eramateak esanahia aldatuko balu, utzi dagokion gertakariarekin.
 14. **Esan nork egin duen ekintza.** Iturriak egilea ematen badu, jarri esaldian. «Batzarrak 2024-03-12an onartu zuen araua». Iturriak egilea aipatzen ez badu, idatz dezakezu «araua 2024-03-12an onartu zen».
 15. **Aukeratu aditzaren aldia eta aspektua.** Amaitutako gertakari datatuetarako, erabili, oro har, lehenaldi burutua. «Gobernuak plana onartu zuen 2024an». Gaur indarrean dagoena adierazteko, erabili orainaldia. «Arauak % 32ko gutxienekoa ezartzen du». Gorde beste aldi edo aspektu bat esanahiak eskatzen duenean. Ikusi Euskaltzaindiaren [denborari eta aspektuari buruzko azalpena](https://www.euskaltzaindia.eus/index.php?Itemid=1765&kodea=260601&lang=eu-ES&option=com_liburuak&task=gramatika).
-16. **Idatzi esaldiak puntuz eta esapideak osorik.** Saihestu puntu eta koma eta esaldiko tartekiak mugatzeko marrak. Zatitu esaldia behar baduzu. Idatzi «adibidez» eta «eta abar» osorik. Laburdurak, hala nola `adib.`, `etab.` eta `e.a.`, utzi kanpoan.
-17. **Zuzendu irakurleari zuka.** Erabili bigarren pertsona singularra jarraibideetan. «Doako kontu bat behar duzu». Agindu laburretan, aditza aski izaten da. «Bidali inprimakia». Ikusi Euskaltzaindiaren [zu izenordainari buruzko azalpena](https://www.euskaltzaindia.eus/index.php?Itemid=1675&kodea=130303&lang=eu-ES&option=com_liburuak&task=gramatika).
+16. **Idatzi esaldiak puntuz eta esapideak osorik.** Saihestu puntu eta koma eta esaldiko tartekiak mugatzeko marrak. Zatitu esaldia behar baduzu. Idatzi «adibidez», «hau da» eta «eta abar» osorik. Laburdurak, hala nola `adib.`, `etab.` eta `e.a.`, utzi kanpoan.
+17. **Egin zuka irakurleari.** Erabili bigarren pertsona singularra irakurleari zuzendutako testuetan. «Doako kontu bat behar duzu». Agindu laburretan, aditza aski izaten da. «Bidali inprimakia». Ikusi Euskaltzaindiaren [zu izenordainari buruzko azalpena](https://www.euskaltzaindia.eus/index.php?Itemid=1675&kodea=130303&lang=eu-ES&option=com_liburuak&task=gramatika).
 18. **Idatzi data osoak ISO formatuan.** Erabili `UUUU-HH-EE` formatua. Adibidez, 2026-12-12. Data esaldi barruan badoa, erantsi kasu-marka irakurtzean bezala. «2026-12-12an».
 
 ## Euskarazko arauak

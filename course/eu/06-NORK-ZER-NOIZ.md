@@ -10,7 +10,7 @@ Ikasgai honetako gertakariak, zenbakiak, datak eta iturriak asmatuak dira.
 
 **Aditzaren aldia eta aspektua.** Erabili lehenaldi burutua amaitutako gertakari bat datatzeko. «Udalak 2024an ireki zuen liburutegia». Orainaldia erabili gaurko egoera edo ohitura bat adierazteko. «Liburutegia astelehenetan irekitzen dute». Lehenaldi burutugabea erabil dezakezu lehengo ohitura bat adierazteko. «Liburutegia astelehenetan irekitzen zuten».
 
-**Irakurlea.** Jarraibideetan, zuzendu irakurleari zuka. Idatz dezakezu «doako kontu bat behar duzu» edo «bidali inprimakia». Aditzak nori zuzentzen zatzaizkion argitzen badu, izenordaina isil dezakezu.
+**Irakurlea.** Irakurleari zuzendutako testuetan, egin zuka. Idatz dezakezu «doako kontu bat behar duzu» edo «bidali inprimakia». Aditz-formak berak erakusten du zuka ari zarela. Beraz, «zu» izenordaina isil dezakezu.
 
 **Data.** Eman data osoa ISO formatuan, urtea, hilabetea eta eguna hurrenkera horretan. Idatzi «2026-12-12». Esaldian, lotu kasu-marka datari. Adibidez, «2026-12-12an ireki zuten».
 
