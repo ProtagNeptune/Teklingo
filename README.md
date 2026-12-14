@@ -18,6 +18,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 
 | Language | Style | Variety and main source | Rules | Course | README |
 |---|---|---|---|---|---|
+| Breton | Brezhoneg Sklaer | Breton in Peurunvan spelling, based on the Gwalarn spelling guide and the Office public de la langue bretonne | [rules](rules/BREZHONEG-SKLAER.md) | [course](course/br/) | [README](README.br.md) |
 | Catalan | Català Planer | Standard Catalan (IEC), based on the Generalitat de Catalunya’s guide to clear communication | [rules](rules/CATALA-PLANER.md) | [course](course/ca/) | [README](README.ca.md) |
 | Croatian | Jasan hrvatski | Standard Croatian in Latin script, based on a Croatian ministry’s guide to clear communication and the *Hrvatski pravopis* | [rules](rules/JASAN-HRVATSKI.md) | [course](course/hr/) | [README](README.hr.md) |
 | Czech | Srozumitelná čeština | Czech (Czechia), based on the Czech government’s content rules for gov.cz | [rules](rules/SROZUMITELNA-CESTINA.md) | [course](course/cs/) | [README](README.cs.md) |
@@ -29,6 +30,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 | French | Français Simple | European French, based on the GIFAS guide to *français rationalisé* | [rules](rules/FRANCAIS-SIMPLE.md) | [course](course/fr/) | [README](README.fr.md) |
 | Galician | Galego Claro | Standard Galician (RAG and ILG), based on the Xunta de Galicia’s guides to clear writing | [rules](rules/GALEGO-CLARO.md) | [course](course/gl/) | [README](README.gl.md) |
 | German | Einfaches Deutsch | German (Germany), based on *Einfache Sprache* | [rules](rules/EINFACHES-DEUTSCH.md) | [course](course/de/) | [README](README.de.md) |
+| Greek | Σαφή Ελληνικά | Standard Modern Greek in monotonic spelling, based on the European Commission’s guide to clear writing in Greek | [rules](rules/SAFI-ELLINIKA.md) | [course](course/el/) | [README](README.el.md) |
 | Hungarian | Közérthető magyar | Hungarian (Hungary), based on the Budapest city handbook and the government’s guide to user-friendly writing | [rules](rules/KOZERTHETO-MAGYAR.md) | [course](course/hu/) | [README](README.hu.md) |
 | Irish | Gaeilge Shoiléir | An Caighdeán Oifigiúil (Ireland), based on the Oireachtas guide to writing plain Irish | [rules](rules/GAEILGE-SHOILEIR.md) | [course](course/ga/) | [README](README.ga.md) |
 | Italian | Italiano Chiaro | Italian (Italy), based on Italy’s 2002 directive on plain language in public administration | [rules](rules/ITALIANO-CHIARO.md) | [course](course/it/) | [README](README.it.md) |
