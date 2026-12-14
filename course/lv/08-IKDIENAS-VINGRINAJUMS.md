@@ -14,7 +14,7 @@ Visi noteikumi.
 
    Izlabojiet rīka atrastās kļūdas. Brīdinājuma gadījumā pārbaudiet, vai vārds vai rakstība teikumā der. Beigās pārlasiet visu tekstu.
 
-4. **Reizi nedēļā** pārrakstiet to pašu rindkopu arī [Simple English](../en/). Salīdziniet abu tekstu faktus, precizējumus un avotus.
+4. **Reizi nedēļā** pārrakstiet to pašu rindkopu arī angļu valodā ([Simple English](../en/)). Salīdziniet abu tekstu faktus, precizējumus un avotus.
 
 ## Pārbaudes saraksts
 
@@ -26,7 +26,7 @@ Visi noteikumi.
 - [ ] Lietoju ikdienas vārdus. Paskaidroju katru terminu pirmajā lietojumā.
 - [ ] Vienai lietai lietoju vienu vārdu. Saglabāju izvēlētos statusu apzīmējumus un ierastos nosaukumus.
 - [ ] Katrā teikumā izteicu vienu faktu. Teikumā ir līdz 25 vārdiem, ja vien garums nav vajadzīgs precizitātei.
-- [ ] Sadalīju teikumus ar semikolu vai domuzīmi. Izvērsu saīsinājumus, kas aizstāj ikdienas vārdus.
+- [ ] Sadalīju teikumus, kuros bija semikols vai domuzīme. Izvērsu saīsinājumus, kas aizstāj ikdienas vārdus.
 - [ ] Nosaucu darītāju, ja avots to nosauc. Izvēlējos laiku, kas saglabā faktu.
 - [ ] Uzrunāju lasītāju tieši. Pilnus datumus rakstīju ISO formātā.
 - [ ] Izvēlējos atbilstošos locījumus un saskaņoju apzīmējumus. Pārbaudīju rakstību, pēdiņas, skaitļus un atstarpes.

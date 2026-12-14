@@ -11,13 +11,13 @@ CODE = "lv"
 RULES_FILENAME = "SKAIDRA-LATVIESU-VALODA"
 
 WORDS = [
-    ("4", r"kā\s+runā|runā,\s+ka|(?<!tā,\s)it\s+kā",
+    ("4", r"kā\s+runā(?=\s*[,.])|runā,\s+ka|(?<!tā,\s)it\s+kā",
      "pārbaudiet, vai avots apstiprina apgalvojumu, un nosauciet avotu"),
     ("6", r"apgalvo(?:t|ja|ju|jis|jusi)?|atzinās|atzīstas|dižoj(?:ās|as|ies)|izgāz(?:ās|īsies)",
      "ja darbības vārds pauž vērtējumu, lietojiet neitrālu vārdu"),
     ("7", r"skandāl(?:s|a|u|ā|i|iem|us|os)|apkaunojoš\w*|beidzot|par\s+spīti|tikai(?=\s+\d)",
      "pārbaudiet, vai šis vārds pievieno vērtējumu"),
-    ("8", r"ar\s+mērķi|gadījumā,\s+ja|veikt\s+(?:mērījumus|pārbaudi)|jāatzīmē,\s+ka",
+    ("8", r"ar\s+mērķi(?=\s+\w+(?:t|ties)\b)|gadījumā,\s+ja|veikt\s+(?:mērījumus|pārbaudi)|jāatzīmē,\s+ka",
      "apsveriet īsāku, ikdienā lietotu izteiksmi"),
     ("17", r"(?:pieteikuma|iesnieguma)\s+iesniedzējam\s+ir\s+pienākums",
      "ja norāde domāta lasītājam, uzrunājiet viņu tieši"),
@@ -58,7 +58,9 @@ TYPOGRAPHY = {
     "group_message": "ja tas ir daudzums, grupējiet ciparus ar saistīto atstarpi (12\u00a0500)",
     "group_min_digits": 5,
     "percent_message": "pirms procentu zīmes lieciet saistīto atstarpi (1,9\u00a0%)",
-    "reference": REFERENCE_LABELS + r"|kods?|kod[āau]|numur\w*|ID|pulksten|plkst\.",
+    # A clock time after "līdz" in a range (pulksten 8.00 līdz 16.00) is not a decimal.
+    "reference": REFERENCE_LABELS + r"|kods?|kod[āau]|numur\w*|ID|pulksten|plkst\."
+    r"|(?:pulksten|plkst\.)\s+\d{1,2}\.\d{2}\s+līdz",
     "not_decimal_after": rf"\.\s+(?:{REFERENCE_LABELS})",
     "quantity": r"eiro|dolār\w*|miljon\w*|miljard\w*|metru\w*|procentpunkt\w*",
 }
@@ -102,15 +104,19 @@ SELF_TESTS = {
         "Ābele, egle, ērglis, īve, ūdrs, ģimene, ķērpis, ļaudis un siļķe.",
         "Čūska slēpjas zem akmeņa. Šūnā redzama daļiņa. Žagata lido pār pļavu.",
         "Vārdā O’Rins ir apostrofs. Avotā ir oriģinālrakstība “D'Ābele”.",
+        "Dome salīdzināja rezultātu ar mērķi. Kā runā Latgales iedzīvotāji, pētīja valodnieki.",
+        "Ēdnīca strādā no pulksten 8.00 līdz 16.00. Kase strādā no plkst. 9.30 līdz 17.00.",
     ],
     "bad": [
         ("Runā, ka plānu slēgs.", [("warning", "4")]),
         ("Dome it kā saņēma atzinumu.", [("warning", "4")]),
+        ("Vadītāja, kā runā, slēpa zaudējumus.", [("warning", "4")]),
         ("Vadītājs atzinās, ka rēķinā bija kļūda.", [("warning", "6")]),
         ("Dome apgalvoja, ka darbi ir galā.", [("warning", "6")]),
         ("Tas ir apkaunojošs lēmums.", [("warning", "7")]),
         ("Dome iestādīja tikai 3 kokus.", [("warning", "7")]),
         ("Nodaļa plāno veikt mērījumus.", [("warning", "8")]),
+        ("Pārvalde ar mērķi samazināt rindas pagarināja darba laiku.", [("warning", "8")]),
         ("Pieteikuma iesniedzējam ir pienākums norādīt adresi.", [("warning", "17")]),
         ("Ceļš ir vaļā; tilts ir slēgts.", [("error", "16")]),
         ("Ceļš ir – pēc pārskata datiem – vaļā.", [("error", "16")]),

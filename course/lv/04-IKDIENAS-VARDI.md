@@ -27,6 +27,8 @@ Izskaidrojiet teikumu skaļi cilvēkam, kurš tēmu nepārzina. Pārbaudiet, kur
 
 ## Uzdevumi
 
+Pārrakstiet pirmos trīs teikumus ar ikdienas vārdiem. Pārējos uzdevumus izpildiet pēc norādes.
+
 1. Paziņojumā norādīts, ka iestāde veiks datu pārbaudi nākamnedēļ. <!-- teklingo-lint ignore -->
 2. Pārskatā minētais mērķis ir samazināt ūdens zudumus. Uzdevumu noteica 2024. gadā. Izvirzītais sasniedzamais rezultāts ir zudumu samazinājums par 10 %. <!-- teklingo-lint ignore -->
 3. Pēc iestādes datiem, jaunā kārtība veicināja ievērojamu gaidīšanas laika samazinājumu. Pirms pārmaiņām gaidīja 20 dienas, pēc tam 12 dienas. <!-- teklingo-lint ignore -->
@@ -35,7 +37,7 @@ Izskaidrojiet teikumu skaļi cilvēkam, kurš tēmu nepārzina. Pārbaudiet, kur
 
 ## Atbildes
 
-1. Iestāde paziņoja, ka nākamnedēļ pārbaudīs datus.
+1. Paziņojumā norādīts, ka iestāde nākamnedēļ pārbaudīs datus.
 2. Pārskatā teikts, ka mērķis ir samazināt ūdens zudumus par 10 %. Pārskatā norādīts, ka mērķi noteica 2024. gadā.
 3. Pēc iestādes datiem, jaunā kārtība palīdzēja saīsināt gaidīšanas laiku no 20 līdz 12 dienām.
 4. Banka paziņoja, ka paaugstināja galveno procentu likmi par 0,25 procentpunktiem. Procentpunkti izsaka divu procentu vērtību starpību. Piemēram, pieaugums no 2 % līdz 2,25 % ir 0,25 procentpunkti.

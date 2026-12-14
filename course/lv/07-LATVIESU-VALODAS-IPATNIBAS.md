@@ -39,12 +39,12 @@ Saistīto atstarpi (U+00A0) lietojiet, lai skaitļa daļas, mērvienība un proc
 
 ## Uzdevumi
 
-1. Izlabojiet melnrakstu un tajā piedāvāto pārbaudes statusu. Kāds ir rezultāts ? Pārskatā rakstīts, ka dome pabeidza pārbaudi. Pārbaudes statuss tabulā ir "Pabeigts". Pārskatā norādīts 1.9% kāpums un 12500 pārbaudītu ierakstu. <!-- teklingo-lint ignore -->
+1. Izlabojiet melnrakstu. Melnrakstā piedāvāts jauns statuss pabeigtai pārbaudei. Saskaņojiet to ar vārdu “pārbaude”. Kāds ir rezultāts ? Pārskatā rakstīts, ka dome pabeidza pārbaudi. Piedāvātais pārbaudes statuss ir "Pabeigts". Pārskatā norādīts 1.9% kāpums un 12500 pārbaudītu ierakstu. <!-- teklingo-lint ignore -->
 2. Saskaņojiet apzīmējumu ar lietvārdu. Divas pabeigts pārbaudes. Ziņas par pabeigti pārbaudēm. Trešais iesniegums ar statusu “Izskatīšanā”. <!-- teklingo-lint ignore -->
 3. Izlabojiet rakstību. Saskaņa ar parvaldes ziņojumu garums ir 2,4km. Garums dots 3-tajā tabulā. <!-- teklingo-lint ignore -->
 
 ## Atbildes
 
-1. Kāds ir rezultāts? Pārskatā rakstīts, ka dome pabeidza pārbaudi. Tabulā pārbaudes statuss ir “Pabeigta”. Pārskatā norādīts 1,9 % kāpums. Tajā norādīti 12 500 pārbaudīti ieraksti.
+1. Kāds ir rezultāts? Pārskatā rakstīts, ka dome pabeidza pārbaudi. Piedāvātais pārbaudes statuss ir “Pabeigta”. Pārskatā norādīts 1,9 % kāpums. Tajā norādīti 12 500 pārbaudīti ieraksti.
 2. Divas pabeigtas pārbaudes. Ziņas par pabeigtām pārbaudēm. Trešajam iesniegumam ir statuss “Izskatīšanā”.
 3. Saskaņā ar pārvaldes ziņojumu garums ir 2,4 km. Garums dots 3. tabulā.
