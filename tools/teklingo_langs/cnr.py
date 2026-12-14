@@ -66,6 +66,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "napišite raspon riječima, kao u izrazu „od 2020. do 2024. godine“"
 ITALIC_NOTE = " (preskočite upozorenje ako je izraz dio naslova)"
+SENTENCE_MESSAGE = "{count} riječi. Podijelite rečenicu, osim ako to traži tačnost"  # rule 13
+SUMMARY_MESSAGE = "Greške: {errors}. Upozorenja: {warnings}. Broj nije presuda."
 
 TYPOGRAPHY = {
     "quotes": "„“",
@@ -84,12 +86,16 @@ TYPOGRAPHY = {
         r"|члан(?:у|а)?|став(?:у|а)?|одјељак|одјељку|поглављ(?:е|у|а)|стран(?:а|и|у)"
         r"|правил(?:о|у|а)|тачк(?:а|и|у)|табел(?:а|и|у)|слик(?:а|и|у)|верзиј(?:а|и|у)|број(?:у|а)?|шифр(?:а|и|у)"
     ),
+    "list_join": r"i|ili",  # a reference word covers a list: 2.1 i 2.2
     "quantity": (
         r"eur(?:o|a)|milion(?:a)?|milijard(?:a|e|i)|procen(?:at|ta|ata)|met(?:ar|ra|ara)|litar(?:a)?|litr[ai]"
         r"|еур(?:о|а)|милион(?:а)?|милијард(?:а|е|и)|процен(?:ат|та|ата)|мет(?:ар|ра|ара)|литар(?:а)?|литр[аи]"
         r"|kilomet(?:ar|ra|ara)|километ(?:ар|ра|ара)|км|цм|мм|м|кг|мг|г|т|л|ха"
     ),
-    "not_decimal_after": r"čas(?:ova|a)?|sat(?:i|a)?|час(?:ова|а)?|сат(?:и|а)?",
+    # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_after": r"čas(?:ova|a)?|sat(?:i|a)?|час(?:ова|а)?|сат(?:и|а)?|h",
+    "time_from": r"od|од",
+    "time_to": r"do|до",
     "spelling": [
         (r"nezna(?:mo|m|š|te|ju)?|незна(?:мо|м|ш|те|ју)?", "provjerite odrični oblik. Pišite „ne znam“ odvojeno"),
     ],
@@ -117,6 +123,8 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Šalter radi od 8.00 do 16.00. Sastanak počinje u 10.30 sati.',
         "Opština je usvojila plan 2024-03-12. Plan važi još dvije godine. Pošaljite obrazac.",
         "Општина је усвојила план 2024-03-12. План важи још двије године. Пошаљите образац.",
         "Treba vam besplatan nalog. Upišite vaš broj. Vi i vaše komšije možete pogledati raspored.",

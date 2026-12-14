@@ -91,6 +91,8 @@ MESSAGES = (
 
 RANGE_MESSAGE = "escriba o intervalo enteiro, por exemplo «de 2020 a 2024»"
 ITALIC_NOTE = " (en cursiva. Ignore o aviso se é un título)"
+SENTENCE_MESSAGE = "{count} palabras: divida a frase, salvo que a precisión o esixa"  # rule 13
+SUMMARY_MESSAGE = "Erros: {errors}. Avisos: {warnings}. Un reconto non é un veredicto."
 REFERENCE_WORDS = (
     r"sección(?:s)?|artigos?|apartados?|parágrafos?|capítulos?|puntos?|regras?"
     r"|lección(?:s)?|versión(?:s)?|anexos?|táboas?|cadros?|figuras?|códigos?|páxinas?"

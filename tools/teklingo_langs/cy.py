@@ -58,6 +58,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "ystod. Ysgrifennwch ‘o 2020 i 2024’"
 ITALIC_NOTE = " (os yw hwn yn deitl, cadwch ei ffurf gyhoeddedig)"
+SENTENCE_MESSAGE = "{count} gair. Rhannwch y frawddeg, oni bai fod cywirdeb yn gofyn amdani"  # rule 13
+SUMMARY_MESSAGE = "Gwallau: {errors}. Rhybuddion: {warnings}. Nid dyfarniad yw cyfrif."
 
 DECIMAL_MESSAGE = "gwiriwch y degolyn. Defnyddiwch bwynt a rhowch sero o’i flaen os oes angen (0.75)"
 GROUP_MESSAGE = "gwiriwch y rhif. Rhowch goma rhwng grwpiau o dri digid mewn maint (5,000)"

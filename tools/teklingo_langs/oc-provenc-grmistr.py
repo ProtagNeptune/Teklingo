@@ -88,6 +88,8 @@ MESSAGES = (
 
 RANGE_MESSAGE = "escrivès l’intervale entié, pèr eisèmple «de 2020 à 2024»"
 ITALIC_NOTE = " (en itali. Leissas l’avis de cousta s’es un titre)"
+SENTENCE_MESSAGE = "{count} mot: coupas la frase, franc se la precisioun lou demando"  # rule 13
+SUMMARY_MESSAGE = "Errour: {errors}. Averti: {warnings}. Un comte es pas un verdite."
 
 TYPOGRAPHY = {
     "quotes": "«»",
@@ -109,6 +111,7 @@ TYPOGRAPHY = {
         r"seicioun|article|paragrafo|capìtou|pount|règlo|leiçoun"
         r"|versioun|anèisse|tablèu|ligno|figuro|code|pajo"
     ),
+    "list_join": r"e|o",  # a reference word covers a list: 2.1 e 2.2
     "quantity": r"èuro|dòlar|milioun|miliard|plaço|loujamen|persouno|emplec|proujèt",
 }
 

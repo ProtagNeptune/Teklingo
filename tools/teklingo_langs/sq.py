@@ -81,6 +81,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "interval: shkruani “nga 2020 deri në 2024”"
 ITALIC_NOTE = " (në shkrim të pjerrët: shpërfilleni nëse është titull)"
+SENTENCE_MESSAGE = "{count} fjalë: ndajeni fjalinë, përveç kur saktësia e kërkon"  # rule 13
+SUMMARY_MESSAGE = "Gabime: {errors}. Paralajmërime: {warnings}. Një numërim nuk është vendim."
 
 TYPOGRAPHY = {
     "quotes": "“”",
@@ -90,7 +92,11 @@ TYPOGRAPHY = {
     "group_message": "te numrat me pesë shifra e lart ndani mijëshet me hapësirë të pandashme (40 000), jo me pikë apo hapësirë të zakonshme. Për dhjetorët përdorni presje",
     "group_min_digits": 5,
     "percent_message": "vendosni një hapësirë të pandashme para % (32 %)",
-    "not_decimal_after": r"or[eë]s?",
+    # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_after": r"or[eë]s?",
+    "time_before": r"or(?:a|ën|ës)",
+    "time_from": r"nga",
+    "time_to": r"deri(?:\s+në)?",
     "spelling": [
         # Straight apostrophe in Albanian contractions.
         (r"(?:t|ç|m|s)'(?:i|u|ia|iu|ua|ju|jua|është|bëhet|ka)",
@@ -111,9 +117,8 @@ TYPOGRAPHY = {
     "reference": r"nen(?:i|in|it|et|eve)?|pik(?:a|ën|ës|at|ave)?|paragraf(?:i|in|it|et)?|kapitull(?:i|in|it)?"
                  r"|kreu(?:n|t)?|seksion(?:i|in|it)?|rregull(?:i|in|it|at)?|mësim(?:i|in|it)?"
                  r"|version(?:i|in|it)?|shtojc(?:a|ën|ës)?|tabel(?:a|ën|ës)?|figur(?:a|ën|ës)?"
-                 r"|ligj(?:i|in|it)?|nr\.|faq(?:ja|en|es)?|f\.|§"
-                 # The second clock time can omit “orën”: nga ora 8.30 deri në 16.30.
-                 r"|or(?:a|ën|ës)(?:\s+(?:[01]?\d|2[0-3])\.[0-5]\d\s+deri\s+në)?",
+                 r"|ligj(?:i|in|it)?|nr\.|faq(?:ja|en|es)?|f\.|§",
+    "list_join": r"e|dhe|ose",  # a reference word covers a list: 2.1 e 2.2
     "quantity": r"euro\w*|lek[eë]\w*|dollar[eë]\w*|milion[eë]?\w*|miliard[eë]?\w*"
                 r"|për\s+qind|pikë\s+përqindjeje|banesa\w*|persona\w*|ton\w*|metra\w*",
 }
@@ -142,6 +147,8 @@ def extra_checks(line, prose, add):
 NB = "\u00a0"
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Zyra punon nga 8.00 deri në 16.00 dhe mbyllet në orën 16.30.',
         # Rules 14, 15, 17, 18: active voice, simple past, present, lowercase ju, ISO date.
         "Këshilli miratoi planin më 2024-03-12. Plani vendos një objektiv prej 32" + NB + "%. Ju nevojitet një llogari falas.",
         "Dërgoni formularin para afatit. Kontrolloni të dhënat tuaja. Ju keni të drejtë të merrni përgjigje.",

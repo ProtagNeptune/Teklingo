@@ -33,6 +33,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "skriv tidsrommet fullt ut, til dømes «frå 2020 til 2024»"
 ITALIC_NOTE = " (i kursiv. Sjå bort frå meldinga dersom teksten er ein tittel.)"
+SENTENCE_MESSAGE = "{count} ord: del setninga, med mindre presisjonen krev ho"  # rule 13
+SUMMARY_MESSAGE = "Feil: {errors}. Åtvaringar: {warnings}. Ei teljing er ingen dom."
 
 TYPOGRAPHY = {
     "quotes": "«»",
@@ -42,7 +44,12 @@ TYPOGRAPHY = {
     "group_message": "bruk fast mellomrom mellom siffergruppene dersom dette er ei mengd",
     "group_min_digits": 5,
     "percent_message": "set fast mellomrom før prosentteiknet",
-    "reference": r"artikkel|avsnitt|bolk|del|figur|kapittel|kl\.|klokka|kode|leksjon|paragraf|punkt|regel|saksnummer|seksjon|tabell|varenummer|vedlegg|versjon|§",
+    "reference": r"artikkel|avsnitt|bolk|del|figur|kapittel|kode|leksjon|paragraf|punkt|regel|saksnummer|seksjon|tabell|varenummer|vedlegg|versjon|§",
+    # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_before": r"kl\.|klokka|klokken",
+    "time_from": r"frå",
+    "time_to": r"til",
+    "list_join": r"og|eller",  # a reference word covers a list: 2.1 og 2.2
     "quantity": r"kr|kroner?|(?:kilo)?watt(?:ime|imar)?|kWh|(?:km|cm|mm|m)[²³]|(?:kvadrat)?(?:kilo)?meter|liter|minutt|tim(?:e|ar)|dag(?:ar)?|tonn|million(?:ar)?|milliard(?:ar)?|prosent(?:poeng)?",
     "spelling": [
         (r"[^\W\d_]+[’']s", "sjekk eigedomsforma. Prøv eit uttrykk med «til» dersom det høver"),
@@ -62,6 +69,8 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Kontoret er ope frå kl. 08.30 til 15.00.',
         "Møteboka seier «Laget vedgjekk at saka omsider var løyst; osb.»",
         "Møteboka seier «Laget har\nvedgått at dette er ein skandale».",
         "Ifølgje varselet kan vatnet stige med om lag 4,8 % dersom demninga lek.",
@@ -74,6 +83,7 @@ SELF_TESTS = {
         "Bussen går kl. 08.15. Sjå paragraf 3.2, artikkel 4.1 og vedlegg 2.1.",
     ],
     "bad": [
+        ('Bussen kjem fram 09.05.', [('warning', '20')]),
         ("Etter seiande kom brevet i august.", [("warning", "4")]),
         ("Det vert sagt at brua er stengd.", [("warning", "4")]),
         ("Leiaren skal ha halde att ei melding.", [("warning", "4")]),

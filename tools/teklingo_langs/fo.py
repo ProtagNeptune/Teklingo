@@ -42,6 +42,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "Skriva “frá 2020 til 2024” um tíðarskeiðið."
 ITALIC_NOTE = " (í skákskrift. Leiðbeiningin er fyri tín egna tekst)"
+SENTENCE_MESSAGE = "Setningurin hevur {count} orð. Být hann sundur, um neyvleikin loyvir tí."  # rule 13
+SUMMARY_MESSAGE = "Feilir: {errors}. Ávaringar: {warnings}. Eitt tal er ikki ein dómur."
 
 TYPOGRAPHY = {
     "quotes": "“”",
@@ -62,6 +64,7 @@ TYPOGRAPHY = {
         r"|talv(?:a|u|an|uni)|mynd(?:in|ini)?|grein(?:in|ini)?|síða|síðu|punkt(?:ið|i)?"
         r"|útgáv(?:a|u|an|uni)|nummar(?:ið)?|nr\.|kot(?:a|u|an|uni)|kl\.|klokkan|§"
     ),
+    "list_join": r"og|ella",  # a reference word covers a list: 2.1 og 2.2
     "quantity": (
         r"kr|krón(?:a|u|ur)|millión(?:ir)?|milljarð(?:ur|ar)?|prosent(?:stig)?"
         r"|met(?:ur|rar)|kilomet(?:ur|rar)|kilogramm|litur|litrar|tons?|eintøk|fólk|hús|ljós|pláss"

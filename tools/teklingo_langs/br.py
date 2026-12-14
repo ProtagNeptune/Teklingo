@@ -52,6 +52,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "skrivit ar mare en e bezh, da skouer eus 2020 betek 2024"
 ITALIC_NOTE = " (e lizherennoù stouet. Lezit an evezhiad a-gostez ma’z eo un titl)"
+SENTENCE_MESSAGE = "{count} ger: rannit ar frazenn, nemet ma c’houlenn ar resisted he dalc’hen"  # rule 13
+SUMMARY_MESSAGE = "Fazioù: {errors}. Evezhiadoù: {warnings}. Ur gont n’eo ket ur varnedigezh."
 
 TYPOGRAPHY = {
     "quotes": "«»",
@@ -75,6 +77,7 @@ TYPOGRAPHY = {
         r"(?:d|t|z)aolenn(?:où)?|rann(?:où)?|reolenn(?:où)?|pajenn(?:où)?"
         r"|kentel(?:ioù)?|gentel(?:ioù)?|niverenn(?:où)?|kod(?:où)?|skouer(?:ioù)?"
     ),
+    "list_join": r"ha|hag|pe",  # a reference word covers a list: 2.1 ha 2.2
     "quantity": r"euro(?:ioù)?|vilion|milion|(?:t|d)onenn(?:où)?|den|hentad|plas|kWh|kW",
 }
 

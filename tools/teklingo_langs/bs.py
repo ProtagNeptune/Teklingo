@@ -38,6 +38,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "napišite raspon riječima, kao u „od 2020. do 2024. godine“"
 ITALIC_NOTE = " (zanemarite upozorenje ako je izraz dio naslova)"
+SENTENCE_MESSAGE = "{count} riječi: podijelite rečenicu, osim ako to traži tačnost"  # rule 13
+SUMMARY_MESSAGE = "Greške: {errors}. Upozorenja: {warnings}. Broj nije presuda."
 
 GROUP_MESSAGE = "ako je riječ o količini, odvojite hiljade tačkom (25.000)"
 REFERENCES = (r"poglavl(?:je|ja|ju)|odjelja(?:k|ka|ku)|član(?:a|u|om)?|tačk[aeiou]"
@@ -53,10 +55,16 @@ TYPOGRAPHY = {
     "group_separator": ".",
     "percent_message": "pišite znak % odmah iza broja (2,4%)",
     "percent_attached": True,
-    "not_decimal_after": r"sat(?:i|a)?|h|časova?",
+    # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_after": r"sat(?:i|a)?|h|časova?",
+    "time_from": r"od",
+    "time_to": r"do",
+    # A postal code before a place name (71000 Sarajevo) is not a quantity.
+    "reference_after": r"(?<=(?<!\d)[78]\d{4}[ \u00a0\u202f])(?-i:[A-ZČĆĐŠŽ][a-zčćđšž]+)",
     "spelling": [(r"kur'(?:an(?:a|u|om)?|ansk\w*)",
                   "u ovom izdanju koristite apostrof ’ u riječi Kur’an i njenim oblicima")],
     "reference": REFERENCES,
+    "list_join": r"i|ili",  # a reference word covers a list: 2.1 i 2.2
     "quantity": r"m²|m³|kwh|hz|post[oa]|procen(?:t|ta|ata|tu)|mar(?:ka|ke|aka)|eura?|milion(?:a)?",
 }
 
@@ -83,6 +91,8 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Ured radi od 8.00 do 16.00. Adresa je Titova 7, 71000 Sarajevo.',
         "Vijeće je donijelo odluku 2025-02-14. Odluka vrijedi od danas.",
         "Isporuka može kasniti ako potraje snijeg, prema procjeni službe.",
         "Prema računu, stiglo je 4500 kg opreme vrijedne 25.000 maraka.",

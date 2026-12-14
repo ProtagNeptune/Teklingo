@@ -94,6 +94,8 @@ MESSAGES = (
 
 RANGE_MESSAGE = "escrivètz l’interval en entier, per exemple «de 2020 a 2024»"
 ITALIC_NOTE = " (en italica. Ignoratz l’avís s’es un títol)"
+SENTENCE_MESSAGE = "{count} mots: talhatz la frasa, levat se la precision o demanda"  # rule 13
+SUMMARY_MESSAGE = "Errors: {errors}. Avertiments: {warnings}. Un compte es pas un verdicte."
 
 TYPOGRAPHY = {
     "quotes": "«»",
@@ -131,6 +133,7 @@ TYPOGRAPHY = {
         r"|règl(?:a|as)|liçon(?:s)?|version(?:s)?|annèx(?:a|as|e|es)"
         r"|taul(?:a|as)|tablèu(?:s)?|linh(?:a|as)|figur(?:a|as)|còdi(?:s)?|pagin(?:a|as)"
     ),
+    "list_join": r"e|o",  # a reference word covers a list: 2.1 e 2.2
     "quantity": r"èuros?|euros?|dòlars?|milions?|miliards?|plaç(?:a|as)|lotjaments?|person(?:a|as)|pòstes?",
 }
 

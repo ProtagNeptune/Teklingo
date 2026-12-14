@@ -52,6 +52,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "напишите распон речима, на пример „од 2020. до 2024. године“"
 ITALIC_NOTE = " (ако је ово наслов, задржите изворни облик)"
+SENTENCE_MESSAGE = "{count} речи: поделите реченицу, осим ако то захтева тачност"  # rule 13
+SUMMARY_MESSAGE = "Грешке: {errors}. Упозорења: {warnings}. Број није пресуда."
 
 GROUP_MESSAGE = "проверите број. У количинама раздвојте групе цифара тачком, као у 5.000"
 TYPOGRAPHY = {
@@ -66,8 +68,11 @@ TYPOGRAPHY = {
     "not_decimal_after": (
         r"одељ(?:ак|ка|ку)|odelj(?:ak|ka|ku)|поглављ[аеу]|poglavlj[aeu]"
         r"|табел[аеуи]|tabel[aeui]|тачк[аеуи]|tačk[aeui]|верзиј[аеуи]|verzij[aeui]"
-        r"|час(?:а|ова)?|čas(?:a|ova)?|сат(?:а|и)?|sat(?:a|i)?"
     ),
+    # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_after": r"час(?:а|ова)?|čas(?:a|ova)?|сат(?:а|и)?|sat(?:a|i)?|h",
+    "time_from": r"од|od",
+    "time_to": r"до|do",
     "reference": (
         r"одељ(?:ак|ка|ку)|odelj(?:ak|ka|ku)|поглављ[аеу]|poglavlj[aeu]"
         r"|члан(?:а|у|ом)?|član(?:a|u|om)?|став(?:а|у|ом)?|stav(?:a|u|om)?"
@@ -76,6 +81,7 @@ TYPOGRAPHY = {
         r"|шифр[аеуи]|šifr[aeui]|код(?:а|у)?|kod(?:a|u)?|број(?:а|у)?|broj(?:a|u)?"
         r"|образац|obrazac|обрас(?:ца|цу)|obras(?:ca|cu)|§"
     ),
+    "list_join": r"и|или|i|ili",  # a reference word covers a list: 2.1 и 2.2
     "quantity": (
         r"динар(?:а|е)?|dinar(?:a|e)?|евр[ао]|evr[ao]|милион(?:а|е)?|milion(?:a|e)?"
         r"|милијард[аеуи]|milijard[aeui]|мет(?:ар|ра|ара)|met(?:ar|ra|ara)"
@@ -117,6 +123,8 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Шалтер ради од 8.00 до 16.00. Sastanak traje od 9.30 do 11.00 časova.',
         "Према извештају, радови могу да поскупе. Општина је рекла да би рок могао да се помери ако падне снег.",
         "Prema izveštaju, radovi mogu da poskupe. Opština je rekla da bi rok mogao da se pomeri ako padne sneg.",
         "Према подацима, у 2024. години поправљено је 5.000 возила. Удео је 1,9 %. Стаза је дуга 2,5 km.",
@@ -141,6 +149,7 @@ SELF_TESTS = {
         "- Vi birate termin.\n**Posle.** Vi šaljete obrazac. Rekla je „Da.“ Vi možete da nastavite.",
     ],
     "bad": [
+        ('Пут траје 2.5 сата.', [('warning', '20')]),
         ("Наводно је стигао извештај.", [("warning", "4")]),
         ("Navodno je stigao izveštaj.", [("warning", "4")]),
         ("Рекла је „План је спреман“, па је признала грешку.", [("warning", "6")]),

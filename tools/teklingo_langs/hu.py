@@ -94,6 +94,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "időszak: írja ki, például „2020 és 2024 között” vagy „2020-tól 2024-ig”"
 ITALIC_NOTE = " (dőlt betűs: hagyja figyelmen kívül, ha cím)"
+SENTENCE_MESSAGE = "{count} szó: bontsa fel a mondatot, hacsak a pontosság nem kívánja így"  # rule 13
+SUMMARY_MESSAGE = "Hibák: {errors}. Figyelmeztetések: {warnings}. A szám nem ítélet."
 
 TYPOGRAPHY = {
     "quotes": "„”",
@@ -114,6 +116,7 @@ TYPOGRAPHY = {
     ],
     "reference": r"szakasz\w*|fejezet\w*|pont|pontja|pontban|cikk\w*|bekezdés\w*|lecke|leckében"
                  r"|szabály\w*|táblázat\w*|ábra|ábrán|melléklet\w*|verzió\w*|változat\w*|azonosító\w*|ügyiratszám\w*|§",
+    "list_join": r"és|vagy",  # a reference word covers a list: 2.1 és 2.2
     "quantity": r"Ft|forint\w*|euró\w*|dollár\w*|millió\w*|milliárd\w*|ezer\w*|százalék\w*"
                 r"|kilométer\w*|méter\w*|kilogramm\w*|tonn\w*|liter\w*|hektár\w*",
 }

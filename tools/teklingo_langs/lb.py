@@ -56,6 +56,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "Schreift den Zäitraum aus, zum Beispill „vun 2020 bis 2024“."
 ITALIC_NOTE = " (Wann dat en Titel ass, behalt d’Originalform.)"
+SENTENCE_MESSAGE = "De Saz huet {count} Wierder. Deelt en op, ausser d’Genauegkeet verlaangt en esou."  # rule 13
+SUMMARY_MESSAGE = "Feeler: {errors}. Warnungen: {warnings}. Eng Zuel ass keen Uerteel."
 
 TYPOGRAPHY = {
     "quotes": "„“",
@@ -74,9 +76,13 @@ TYPOGRAPHY = {
     "reference": r"abschnitt(?:er)?|artikel|kapitel|paragraf(?:en)?|punkt(?:en)?|reegel(?:en)?"
                  r"|lektioun(?:en)?|versioun(?:en)?|tabell(?:en)?|säit(?:en)?|annex(?:en)?"
                  r"|dossier(?:en)?|code(?:n)?|nummer(?:en)?|postleitzuel|§",
+    "list_join": r"an|oder|bis",  # a reference word covers a list: 2.1 an 2.2
     "quantity": r"liter|meter|kilometer|kilogramm|gramm|zentimeter|euro|cent|prozent"
                 r"|millioun(?:en)?|milliard(?:en)?|tonn(?:en)?|dollar",
-    "not_decimal_after": r"auer",
+    # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_after": r"auer",
+    "time_from": r"vun|tëscht",
+    "time_to": r"bis|an",
 }
 
 QUOTE_PAIRS = {"„": "“”"}
@@ -94,6 +100,8 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'De Büro ass vun 8.30 bis 12.00 Auer op.',
         "Dem Bericht no huet d’Gemeng de Sall den 2024-05-10 opgemaach. De Sall huet 80 Plazen.",
         "Wann Dir nach eng Fro hutt, kënnt Der eis schreiwen. Schéckt Är Ufro eran.",
         "Dem Bericht no kéint de Projet méi deier ginn, wann d’Holz méi kascht.",

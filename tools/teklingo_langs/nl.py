@@ -12,8 +12,9 @@ digits, as the Toolkit Taal does. "group_separator" tells the shared linter
 that a dotted group is right. This module checks spaced groups (40 000) and
 four-digit numbers with a full stop (5.000).
 
-Dutch writes times with a full stop (14.00 uur). "not_decimal_after"
-tells the shared decimal check to accept this form.
+Dutch writes times with a full stop (14.00 uur). "time_after" tells the
+shared decimal check to accept this form, and "number_exempt" keeps phone
+numbers (06 12345678) out of the shared number checks.
 
 MIT licence, like the rest of Teklingo.
 """
@@ -68,6 +69,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "periode: schrijf “van 2020 tot en met 2024”"
 ITALIC_NOTE = " (cursief: negeer dit als het een titel is)"
+SENTENCE_MESSAGE = "{count} woorden: splits de zin, tenzij de nauwkeurigheid dat niet toelaat"  # rule 13
+SUMMARY_MESSAGE = "Fouten: {errors}. Waarschuwingen: {warnings}. Een telling is geen oordeel."
 
 GROUP_MESSAGE = "controleer het getal: groepeer vanaf vijf cijfers met een punt (40.000), en schrijf decimalen met een komma (1,9)"
 FOUR_MESSAGE = "schrijf een getal van vier cijfers zonder punt (5000)"
@@ -90,7 +93,14 @@ TYPOGRAPHY = {
          "een woord op een lange klinker krijgt een apostrof in het meervoud: foto’s, auto’s, baby’s"),
     ],
     "reference": REFERENCE,
-    "not_decimal_after": r"uur",  # 14.00 uur is a time
+    # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_after": r"uur",  # 14.00 uur and "van 9.30 tot 11.00 uur" are times
+    "time_from": r"van|tussen",
+    "time_to": r"tot|en",
+    # Phone numbers are not quantities: 06 12345678, 020 1234567, 0251 123456, 070 321 45 67.
+    "number_exempt": r"(?<!\w)(?:0\d[ \u00a0-]?\d{8}|0\d{2}[ \u00a0-]?\d{7}|0\d{3}[ \u00a0-]?\d{6}"
+                     r"|\+31[ \u00a0]?\d{1,3}[ \u00a0-]?\d{6,8})(?!\w)",
+    "list_join": r"en|of",  # a reference word covers a list: 2.1 en 2.2
     "quantity": r"euro|cent|dollar|miljoen|miljard|mln|mld|procent|kilometer|kilo|ton|liter",
 }
 
@@ -145,6 +155,8 @@ NBSP = " "
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Het loket is open van 9.30 tot 11.00 uur. Bel 06 12345678, 020 1234567 of 0251 123456.',
         "Het loket gaat om 14.00 uur open.",
         "Het kost €" + NBSP + "40.000. In 2024 kwamen 1200 mensen. Het rapport noemt 100.000 woningen.",
         "De huur is €" + NBSP + "4500,50 per maand.",
@@ -168,6 +180,7 @@ SELF_TESTS = {
         "De raad heeft het plan goedgekeurd. U kunt het plan lezen. Daarvoor overlegde de raad lang met de bewoners.",
     ],
     "bad": [
+        ('De reis duurt 2.5 uur.', [('warning', '20')]),
         ("Het kost 40 000 euro.", [("warning", "20")]),  # a normal space
         ("Het kost 40" + NBSP + "000 euro.", [("warning", "20")]),
         ("Het kost 40000 euro.", [("warning", "20")]),

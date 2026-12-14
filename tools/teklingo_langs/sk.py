@@ -44,6 +44,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "rozsah zapíšte slovami, napríklad „od roku 2020 do roku 2024“"
 ITALIC_NOTE = " (ak ide o názov, ponechajte ho v pôvodnom znení)"
+SENTENCE_MESSAGE = "{count} slov: rozdeľte vetu, ak to presnosť dovolí"  # rule 13
+SUMMARY_MESSAGE = "Chyby: {errors}. Upozornenia: {warnings}. Počet nie je verdikt."
 
 TYPOGRAPHY = {
     "quotes": "„“",
@@ -60,11 +62,14 @@ TYPOGRAPHY = {
     "reference": r"kapitol\w*|podkapitol\w*|člán\w*|čl\.|časť|časti|častí|sekci\w*"
                  r"|bod\w*|odsek\w*|ods\.|paragraf\w*|§|tabuľ\w*|obráz\w*"
                  r"|lekci\w*|pravidl\w*|verzi\w*|príloh\w*|kód\w*|číslo|čísla|číslom|č\.",
+    "list_join": r"a|alebo",  # a reference word covers a list: 2.1 a 2.2
     "quantity": r"eur(?:o|a|á|ám|ách|ami)?|dolár\w*|milión\w*|miliard\w*"
                 r"|(?:kilo)?metr(?:a|e|ov|om|ami|och)|(?:kilo)?meter|litr(?:a|e|ov|om|ami|och)|liter"
                 r"|percent(?:o|a|á)?|percente|minút\w*|hodín|hodin\w*|kus\w*|miest|obyvateľ(?:a|ov|om|och|mi)?|ľudí",
     # A full stop is usual in clock times, for example "o 10.30 hod.".
-    "not_decimal_after": r"hod\.",
+    "time_after": r"hod\.|h",
+    "time_from": r"od",
+    "time_to": r"do",
 }
 
 QUOTE_PAIRS = {"„": "“”"}
@@ -89,6 +94,8 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Úrad je otvorený od 8.00 do 16.00. Stretnutie sa začne o 10.30 hod.',
         "Obec otvorila most 2025-05-20. Obec v apríli opravovala most. Cesta je otvorená.",
         "Pošlite žiadosť. Skontrolujte, či je váš podpis čitateľný.",
         "Podľa správy môže oprava stáť viac, ak sa zmení cena ocele.",
@@ -105,6 +112,7 @@ SELF_TESTS = {
         "Ľad sa roztopil. Kôň pri vŕbe žerie. Nápis znel „ĽAD“. V texte je tvar kdes’.",
     ],
     "bad": [
+        ('Cesta trvá 1.5 h.', [('warning', '20')]),
         ("Minister vraj dostal správu.", [("warning", "4")]),
         ("Firma sa neskôr pochválila, že plán je hotový.", [("warning", "6")]),
         ("Riaditeľ tvrdil to isté. Ministerstvo priznalo, že urobilo chybu.", [("warning", "6")]),

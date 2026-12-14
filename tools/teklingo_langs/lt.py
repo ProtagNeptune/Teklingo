@@ -48,6 +48,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "ribas rašykite žodžiais, pavyzdžiui, „nuo 2022 iki 2025 metų“"
 ITALIC_NOTE = " (jei tai pavadinimas, išlaikykite jo rašybą)"
+SENTENCE_MESSAGE = "žodžių sakinyje: {count}. Skaidykite sakinį, nebent to reikalauja tikslumas"  # rule 13
+SUMMARY_MESSAGE = "Klaidų: {errors}. Įspėjimų: {warnings}. Skaičius nėra nuosprendis."
 
 # Lithuanian references also commonly put the number before the noun (2.4 skyrius).
 REFERENCES = (
@@ -67,7 +69,12 @@ TYPOGRAPHY = {
         (r"[^\W\d_]+'[^\W\d_]+", "kai reikia apostrofo, vartokite ženklą (’)"),
     ],
     "reference": REFERENCES,
-    "not_decimal_after": REFERENCES + r"|val\.?",
+    "not_decimal_after": REFERENCES,  # section words after the number
+    # Clock times: 7.30 val., 7.30–16.30 val., nuo 8.00 iki 17.00.
+    "time_after": r"val\.?",
+    "time_from": r"nuo",
+    "time_to": r"iki",
+    "list_join": r"ir|arba",  # a reference word covers a list: 2.1 ir 2.2
     "quantity": r"eur\w*|milijon\w*|milijard\w*|tūkstan\w*|mln|mlrd|tūkst|procent\w*|proc",
 }
 QUOTE_PAIRS = {"„": "“”"}
@@ -96,6 +103,8 @@ def extra_checks(line, prose, add):
 NB = "\u00a0"
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Darbo laikas nuo 8.00 iki 17.00. Žr. skyrius 2.1 ir 2.2.',
         "Taryba patvirtino planą 2025-03-12. Planas galioja iki metų pabaigos. Pateikite prašymą.",
         "Ką nurodo ataskaita? Perskaitykite pirmą pastraipą.",
         "Taryba rinkdavosi pirmadieniais. Patikrinkite, ar jūsų paraiška gauta.",

@@ -69,6 +69,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "aikaväli: kirjoita ”vuodesta 2020 vuoteen 2024”"
 ITALIC_NOTE = " (kursiivilla: ohita varoitus, jos kyse on teoksen nimestä)"
+SENTENCE_MESSAGE = "{count} sanaa: jaa virke, ellei tarkkuus vaadi sitä"  # rule 13
+SUMMARY_MESSAGE = "Virheitä: {errors}. Varoituksia: {warnings}. Määrä ei ole tuomio."
 
 TYPOGRAPHY = {
     "quotes": "””",
@@ -86,6 +88,7 @@ TYPOGRAPHY = {
     "reference": r"luku|luvu\w*|kohta|kohda\w*|kohdat|pykälä\w*|momentti\w*|taulukko\w*|taulukos\w*|taulukoi\w*"
                  r"|kuvio\w*|kuva|kuvan|kuvas\w*|liite|liitte\w*|versio\w*|sääntö\w*|säännö\w*|oppitunti\w*|oppitunni\w*"
                  r"|osio\w*|artikla\w*|postinumero\w*|klo|kello\w*|§",
+    "list_join": r"ja|tai",  # a reference word covers a list: 2.1 ja 2.2
     "quantity": r"e|euro\w*|snt|sentti\w*|miljoon\w*|miljard\w*|prosent\w*|tuhat\w*|tuhan\w*|dollari\w*|kruunu\w*|kpl",
 }
 

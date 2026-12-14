@@ -89,6 +89,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "raspon: napišite „od 2020. do 2024. godine”"
 ITALIC_NOTE = " (kurziv: zanemarite ako je naslov)"
+SENTENCE_MESSAGE = "{count} riječi: podijelite rečenicu, osim ako to traži točnost"  # rule 13
+SUMMARY_MESSAGE = "Pogreške: {errors}. Upozorenja: {warnings}. Broj nije presuda."
 
 TYPOGRAPHY = {
     "quotes": "„”",
@@ -101,7 +103,10 @@ TYPOGRAPHY = {
                      " Ako je decimalni broj, rabite zarez",
     "group_min_digits": 5,
     "percent_message": "ispred % stavite nedjeljivi razmak (32 %)",
-    "not_decimal_after": r"sat(?:i|a)?",
+    # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_after": r"sat(?:i|a)?|h",
+    "time_from": r"od",
+    "time_to": r"do",
     "spelling": [
         # Common č/ć misspellings (pravopis.hr/pravilo/glas-c/1/ and 2/).
         (r"obeč\w*|izvješč\w*|sljedeč\w*|buduč\w*|moguč\w*|tisuč\w*"
@@ -127,6 +132,7 @@ TYPOGRAPHY = {
                  r"|točk\w*|odjelj\w*|poglavlj\w*|odlom\w*|pravil\w*|lekcij\w*|verzij\w*"
                  r"|prilo\w*|tablic\w*|slik\w*|sl\.|grafikon\w*|br\.|broj\w*|str\.|stranic\w*"
                  r"|šifr\w*|oznak\w*|identifikator\w*|OIB|§",
+    "list_join": r"i|ili",  # a reference word covers a list: 2.1 i 2.2
     "quantity": r"eur(?:a|o|ima|om|u)?|dolar\w*|kun\w*|kn|mln|mld|milijun\w*|milijard\w*|postot\w*|posto",
 }
 
@@ -154,6 +160,8 @@ def extra_checks(line, prose, add):
 NB = "\u00a0"
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Ured radi od 8.00 do 16.00 sati.',
         # Rules 14, 15, 17 and 18: active voice, perfective perfekt, lowercase vi, ISO date.
         "Sabor je donio zakon 2024-03-12. Zakon određuje cilj od 32" + NB + "%. Treba vam besplatan račun.",
         "Pošaljite obrazac do roka. Ti zakoni vrijede za sve općine. Provjerite svoje podatke.",
@@ -182,6 +190,7 @@ SELF_TESTS = {
         "Vi imate pravo na uvid u podatke. Vaš zahtjev obrađen je 2025-04-10.",
     ],
     "bad": [
+        ('Put traje 2.5 sata.', [('warning', '20')]),
         ("Ministar je navodno primio izvješće.", [("warning", "4")]),
         ("Priča se da je direktor sakrio gubitke.", [("warning", "4")]),
         ("Ministar tvrdi da je proračun točan.", [("warning", "6")]),

@@ -31,6 +31,8 @@ DATES = [r"\b\d{1,2}([/.])\d{1,2}\1\d{4}\b", r"\b\d{1,2}\s+(?:januari|...)\s+\d{
 MESSAGES = ("...", "...", "...", "...")
 RANGE_MESSAGE = "..."             # for 2020–2024: write "from 2020 to 2024"
 ITALIC_NOTE = " (...)"           # added to a finding in italics: "ignore it if this is a title"
+SENTENCE_MESSAGE = "{count} ..."  # rule 13: "{count} words: split the sentence, unless accuracy needs it"
+SUMMARY_MESSAGE = "...: {errors}. ...: {warnings}. ..."  # "N error(s), M warning(s). A count is not a verdict."
 
 # Rule 20 typography. Keys as in TYPOGRAPHY in the linter:
 TYPOGRAPHY = {
@@ -48,7 +50,17 @@ TYPOGRAPHY = {
                                   # thousands checks are off, so check numbers in extra_checks
     "spelling": [(r"...", "...")],  # optional: spellings to check, warnings
     "reference": r"...",          # words before a section number: avsnitt|kapitel|...
+    "list_join": r"...",          # optional: words that join a list after a reference word: och|eller
+    "reference_after": r"...",    # optional: words after a number that make it a code: kodea
     "quantity": r"...",           # units and money words after a number: kronor|miljoner|...
+    "time_after": r"...",         # optional: words after a clock time: uur|h
+    "time_before": r"...",        # optional: words before a clock time: klockan|kl\.
+    "time_from": r"...",          # optional: words before a range of clock times: från|mellan
+    "time_to": r"...",            # optional: words between the two times of a range: till|och
+    "not_decimal_after": r"...",  # optional: section words after a number: \.\s+pont\w*
+    "number_exempt": r"...",      # optional: patterns the shared number checks skip: phone numbers
+    "en_dash_level": "warning",   # optional: a spaced en dash ( – ) is a warning, not an error
+    "decimal_unit_level": "warning",  # optional: a decimal point before a unit is a warning, not an error
 }
 
 # Optional. Quotes that can wrap onto the next line: opening mark -> closing marks.
@@ -74,6 +86,12 @@ SELF_TESTS = {
 
 `line` is the line with code, links and HTML comments removed. `prose` is the same line with quoted text replaced by `_`, so word checks do not apply inside quotes. Both have the same length, so a match in one gives the right excerpt.
 
+The linter masks every quote in `prose`: the double marks (`«…»`, `„…“`, `“…”`, `»…«`, `"…"`, and `”…”` when `"quotes"` has two equal marks) and the single marks `‘…’`, `‚…‘` and `‹…›` (`›…‹` when `"quotes"` is `»«`). A quote inside a quote is part of it: `„… „…“ …“`, `„… ’…‘ …“`. A single mark opens a quote only at the start of a word and closes it only at the end of one, so an apostrophe (O’Brien, pân’ la, jista’) is not a quote. For rule 13, a sentence also ends after a closing mark of any of these styles (`.«`, `.’`).
+
+## Messages
+
+`SENTENCE_MESSAGE` and `SUMMARY_MESSAGE` are optional. Without them, the linter writes these lines in English. Use the same register as the module's other messages, and keep them short. `SENTENCE_MESSAGE` contains `{count}`, the number of words. `SUMMARY_MESSAGE` contains `{errors}` and `{warnings}`. In a language with several plural forms, write a label and a colon ("Greške: {errors}"), so that the number does not need to agree with a noun. The linter prints the summary line in the language given with `--lang`. Without `--lang`, the files can be in several languages, so the summary line is in English.
+
 ## Errors and warnings
 
 An error is always a mistake: a semicolon, a dash used as punctuation, a listed abbreviation, a decimal point before a unit, and other rule-20 typography that is certain. Everything that depends on context is a warning. When unsure, make it a warning.
@@ -87,7 +105,23 @@ TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --self-test
 TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --lang sv README.sv.md rules/SVENSKA-KLARSPRAK.md course/sv/*.md
 ```
 
-Two more optional `TYPOGRAPHY` keys:
+## Optional `TYPOGRAPHY` keys for numbers
 
 - `"group_separator": "."` when the language groups thousands with a full stop (Danish and Dutch 40.000). The core then accepts dotted groups and leaves spaced groups to the module's `extra_checks`.
-- `"not_decimal_after": r"uur"`: words after which a dotted number is not a decimal, such as a time (Dutch 14.00 uur).
+- `"list_join"`: the words that join numbers in a list, such as `r"og|eða"`. A reference word then covers every number of the list: in "köflum 2.1 og 2.2", both numbers are references. Commas and dashes always join. A number before a unit is still checked: in "Artikel 3 und 4.5 Millionen", 4.5 is a quantity.
+- `"reference_after"`: words after a number that make it a code or a reference, such as `r"(?:posta-)?kode\w*"` (Basque 20018 kodea). The number then gets no decimal or grouping finding. The pattern is case-insensitive. It can start with a fixed-width lookbehind to limit the numbers it covers, and use `(?-i:...)` for a capital letter: the Bosnian module covers a postal code before a place name (71000 Sarajevo) this way.
+- Clock times. A clock time is H.MM or HH.MM, with minutes from 00 to 59. Only such a number is skipped, so a real decimal such as "2.5 h" is still checked.
+  - `"time_after"`: words after a clock time (Dutch `r"uur"`: 14.00 uur).
+  - `"time_before"`: words before a clock time (Norwegian `r"kl\.|klokka|klokken"`: kl. 8.30).
+  - `"time_to"`: words between the two times of a range (Dutch `r"tot|en"`). A dash always joins a range. Both times of "van 9.30 tot 11.00 uur" and "pulksten 8.00 līdz 16.00" are skipped.
+  - `"time_from"`: words before a range of clock times (Czech `r"od"`). With `time_to`, both times of "od 8.00 do 16.00" are skipped, even without a time word. A range followed by a unit is a quantity: "od 1.20 do 2.50 zł" is checked.
+  - A clock time with no time word ("kjem fram 09.05") stays a warning. A person decides.
+- `"not_decimal_after"`: section words after a number, for the languages that put them there (Hungarian `r"\.\s+(?:pont\w*|fejezet\w*)"`: a 4.3. pont). Only the decimal check skips the number. For clock times, use the time keys above.
+- `"number_exempt"`: a regex. The shared number checks (decimals, groups, four-digit quantities) skip every number inside a match. The Dutch module lists phone numbers (06 12345678) this way. The module's own `extra_checks` still see the number.
+
+## Severity for one language
+
+Some checks give an error that a language's own sources allow. These keys lower the error to a warning for one language. The rule still teaches the same thing.
+
+- `"en_dash_level": "warning"`: a spaced en dash ( – ) used as punctuation is a warning. Swedish sets it, because *Myndigheternas skrivregler* (§ 13.8.1) allows an en dash around a clause. An em dash and a spaced hyphen stay errors.
+- `"decimal_unit_level": "warning"`: a decimal point before a unit (1.5 kg) is a warning. Catalan sets it, because the University of Barcelona's style guide allows a decimal point where a system cannot write a comma.

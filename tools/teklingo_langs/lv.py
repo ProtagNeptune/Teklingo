@@ -43,6 +43,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "intervālu rakstiet ar “no” un “līdz”"
 ITALIC_NOTE = " (slīprakstā, pārbaudiet, vai tas ir nosaukums)"
+SENTENCE_MESSAGE = "vārdu skaits teikumā: {count}. Sadaliet teikumu, ja vien precizitāte neprasa citādi"  # rule 13
+SUMMARY_MESSAGE = "Kļūdas: {errors}. Brīdinājumi: {warnings}. Skaits nav spriedums."
 
 # VVC uses high opening quotes but also accepts a low opening mark.
 QUOTE_PAIRS = {"“": "”", "„": "“”"}
@@ -58,10 +60,13 @@ TYPOGRAPHY = {
     "group_message": "ja tas ir daudzums, grupējiet ciparus ar saistīto atstarpi (12\u00a0500)",
     "group_min_digits": 5,
     "percent_message": "pirms procentu zīmes lieciet saistīto atstarpi (1,9\u00a0%)",
-    # A clock time after "līdz" in a range (pulksten 8.00 līdz 16.00) is not a decimal.
-    "reference": REFERENCE_LABELS + r"|kods?|kod[āau]|numur\w*|ID|pulksten|plkst\."
-    r"|(?:pulksten|plkst\.)\s+\d{1,2}\.\d{2}\s+līdz",
+    "reference": REFERENCE_LABELS + r"|kods?|kod[āau]|numur\w*|ID",
+    # Clock times: pulksten 10.30, no plkst. 8.00 līdz 16.00, no 10.30 līdz 14.00.
+    "time_before": r"pulksten|plkst\.",
+    "time_from": r"no",
+    "time_to": r"līdz",
     "not_decimal_after": rf"\.\s+(?:{REFERENCE_LABELS})",
+    "list_join": r"un|vai",  # a reference word covers a list: 2.1 un 2.2
     "quantity": r"eiro|dolār\w*|miljon\w*|miljard\w*|metru\w*|procentpunkt\w*",
 }
 
@@ -87,6 +92,8 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Kase strādā no 10.30 līdz 14.00.',
         "Dome pieņēma plānu 2025-03-12. Plāns ir spēkā. Iesniedziet veidlapu.",
         "Dome ziņo, ka tilts var būt slēgts. Ja līmenis celsies, ceļu dienests var slēgt ielu.",
         "Lasiet teikumu tā, it kā tas būtu par jums.",
@@ -108,6 +115,7 @@ SELF_TESTS = {
         "Ēdnīca strādā no pulksten 8.00 līdz 16.00. Kase strādā no plkst. 9.30 līdz 17.00.",
     ],
     "bad": [
+        ('Ceļš ilgst 2.5 stundas.', [('warning', '20')]),
         ("Runā, ka plānu slēgs.", [("warning", "4")]),
         ("Dome it kā saņēma atzinumu.", [("warning", "4")]),
         ("Vadītāja, kā runā, slēpa zaudējumus.", [("warning", "4")]),

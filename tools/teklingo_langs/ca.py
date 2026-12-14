@@ -85,13 +85,20 @@ MESSAGES = (
 
 RANGE_MESSAGE = "escriu l’interval sencer, per exemple «del 2020 al 2024»"
 ITALIC_NOTE = " (en cursiva. Ignora l’avís si és un títol)"
+SENTENCE_MESSAGE = "{count} paraules: divideix la frase, tret que la precisió ho demani"  # rule 13
+SUMMARY_MESSAGE = "Errors: {errors}. Avisos: {warnings}. Un recompte no és un veredicte."
 
 TYPOGRAPHY = {
     "quotes": "«»",
     "quote_message": "usa cometes baixes «…» per a les citacions de primer nivell",
     "quote_space_message": "treu els espais dins les cometes",
     "decimal_message": "usa la coma per als decimals",
-    "not_decimal_after": r"\s+h(?:ores)?\b",
+    # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_after": r"h(?:ores)?",
+    "time_from": r"de|des\s+de|entre",
+    "time_to": r"a|fins\s+a|i",
+    # UB allows a decimal point where a system cannot write a comma: a point before a unit is a warning.
+    "decimal_unit_level": "warning",
     "group_message": "en les quantitats separa els grups de tres xifres amb un espai inseparable",
     "group_min_digits": 4,
     "year_before": r"el|del|al|des\s+del|fins\s+al|fins\s+el|l['’]any|any|en|d['’]",
@@ -115,6 +122,7 @@ TYPOGRAPHY = {
         r"|regl(?:a|es)|lliç(?:[oó]|ons)|versi(?:[oó]|ons)|annex(?:os|a|es)?"
         r"|taul(?:a|es)|figur(?:a|es)|codis?|pàgin(?:a|es)"
     ),
+    "list_join": r"i|o",  # a reference word covers a list: 2.1 i 2.2
     "quantity": r"euros?|dòlars?|mili(?:[oó]|ons)|miliards?|pla(?:ça|ces)|habitatges?|person(?:a|es)|llocs?",
 }
 
@@ -123,8 +131,6 @@ QUOTE_PAIRS = {"«": "»", "“": "”"}
 OPENING_MARKS = re.compile(r"[¿¡]")
 BAD_ELA_GEMINADA = re.compile(r"(?<=[a-zà-üç])l[.\-•‧∙]l(?=[a-zà-üç])", re.I)
 STRAIGHT_APOSTROPHE_QUOTE = re.compile(r"(?<![\w'’])[ldmtnsc]'(?=[«“])", re.I)
-DOTTED_HOURS = re.compile(r"(?<![\w.,/-])([-−]?\d+\.\d+)\s+h(?:ores)?\b", re.I)
-CLOCK_TIME = re.compile(r"(?:[01]?\d|2[0-3])\.[0-5]\d")
 
 
 def extra_checks(line, prose, add):
@@ -134,13 +140,12 @@ def extra_checks(line, prose, add):
         add("warning", "20", "usa el punt volat (·) en la ela geminada (l·l)", prose, m)
     for m in STRAIGHT_APOSTROPHE_QUOTE.finditer(prose):
         add("warning", "20", "usa l’apòstrof tipogràfic (’)", prose, m)
-    for m in DOTTED_HOURS.finditer(prose):
-        if not CLOCK_TIME.fullmatch(m[1]):
-            add("warning", "20", TYPOGRAPHY["decimal_message"], prose, m)
 
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'L’oficina obre de 9.00 a 14.00 h.',
         "L’assemblea va aprovar la llei el 2024-03-12. El pla afecta 40\u00a0000 habitatges. "
         "La quota és de l’1,9\u00a0%. La sol·licitud del col·legi és a la taula 1.2.",
         "La universitat dona la informació a la secció 4.3. El codi 5000 surt a la pàgina 1423.",
@@ -165,7 +170,7 @@ SELF_TESTS = {
                 ("warning", "15"),
                 ("warning", "17"),
                 ("warning", "8"),
-                ("error", "20"),
+                ("warning", "20"),
                 ("warning", "18"),
             ],
         ),
@@ -177,9 +182,10 @@ SELF_TESTS = {
             "¡El pla és obert!",
             [("warning", "20")],
         ),
+        # UB allows a decimal point where a system cannot write a comma: a warning, not an error.
         (
             "El sac pesa 1.5 kg.",
-            [("error", "20")],
+            [("warning", "20")],
         ),
         ("El pla és vigent; la taxa es manté.", [("error", "16")]),
         ("El pla —que va anunciar el govern— és vigent.", [("error", "16")]),

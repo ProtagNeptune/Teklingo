@@ -55,6 +55,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "V souvislém textu vypište rozsah. Například „od roku 2020 do roku 2024“."
 ITALIC_NOTE = " (V kurzivě může jít o název.)"
+SENTENCE_MESSAGE = "Věta má {count} slov. Rozdělte ji, pokud to přesnost dovolí."  # rule 13
+SUMMARY_MESSAGE = "Chyby: {errors}. Upozornění: {warnings}. Počet není verdikt."
 
 TYPOGRAPHY = {
     "quotes": "„“",
@@ -71,8 +73,12 @@ TYPOGRAPHY = {
     "reference": r"kapitol\w*|oddíl\w*|část\w*|bod\w*|polož\w*|tabul\w*|člán\w*|čl\.|odstav\w*|odst\."
                  r"|§|verz\w*|kód\w*|formulář\w*|příloh\w*|číslo(?:\s+(?:dokladu|žádosti|zakázky|objednávky|spisu|jednací))?"
                  r"|č\.|obráz\w*|obr\.|pravidl\w*|lekc\w*",
-    # A time of day such as 7.45 h is not a decimal. A bare "v 7.45" stays a warning.
-    "not_decimal_after": r"h|hod\.|hod|hodin",
+    # A time of day such as 7.45 h is not a decimal, nor are both times of
+    # "od 8.00 do 16.00". "2.5 h" is still checked. A bare "v 7.45" stays a warning.
+    "time_after": r"h|hod\.|hod|hodin",
+    "time_from": r"od",
+    "time_to": r"do",
+    "list_join": r"a|nebo|až",  # a reference word covers a list: 2.1 a 2.2
     "quantity": r"Kč|eur[ao]?|korun\w*|dolar\w*|milion\w*|miliard\w*|procent\w*|"
                 r"(?:kilo)?metr(?:u|y|ů|em|ech)?|litr(?:u|y|ů|em|ech)?|kWh",
 }
@@ -96,6 +102,8 @@ def extra_checks(line, prose, add):
 NBSP = "\u00a0"
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Úřad je otevřen od 8.00 do 16.00. Pokladna otevírá v 7.45 h.',
         "Obec schválila plán 2025-03-19. Plán obsahuje cíl 32" + NBSP + "%.",
         "Pošlete žádost. Pokud vám chybí doklad, vyžádejte si kopii.",
         "Podle zprávy se práce mohou zpozdit. Pokud zaprší, rada by mohla posunout termín.",
@@ -115,6 +123,7 @@ SELF_TESTS = {
         "Ředitel uvedl jméno D’Orvek. Údaje zůstaly v záhlaví. Potvrdil, žes dorazil.",
     ],
     "bad": [
+        ('Cesta trvá 2.5 h.', [('warning', '20')]),
         ("Předseda údajně dostal zprávu.", [("warning", "4")]),
         ("Starostka přiznala, že rozpočet obsahuje chybu.", [("warning", "6")]),
         ("Obec otevřela pouhé 3 zastávky.", [("warning", "7")]),

@@ -77,6 +77,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "zakres: napisz „od 2020 do 2024 roku”"
 ITALIC_NOTE = " (kursywa: pomiń, jeśli to tytuł)"
+SENTENCE_MESSAGE = "liczba słów w zdaniu: {count}. Podziel je, chyba że wymaga tego precyzja"  # rule 13
+SUMMARY_MESSAGE = "Błędy: {errors}. Ostrzeżenia: {warnings}. Liczba to nie werdykt."
 
 TYPOGRAPHY = {
     "quotes": "„”",
@@ -94,7 +96,12 @@ TYPOGRAPHY = {
     ],
     "reference": r"rozdzia\w*|podrozdzia\w*|punkt\w*|pkt|ust\.|ustęp\w*|art\.|artykuł\w*|sekcj\w*"
                  r"|częś\w*|lekcj\w*|reguł\w*|zasad\w*|wersj\w*|załącznik\w*|tabel\w*|rysun\w*|rys\."
-                 r"|paragraf\w*|§|poz\.|godzina|godzinie|godziny|godz\.",
+                 r"|paragraf\w*|§|poz\.",
+    # Clock times: o godzinie 8.00, od godz. 9.30, od 8.00 do 16.00.
+    "time_before": r"godzina|godzinie|godziny|godz\.",
+    "time_from": r"od",
+    "time_to": r"do",
+    "list_join": r"i|oraz|lub|albo",  # a reference word covers a list: 2.1 i 2.2
     "quantity": r"zł|złot\w*|euro|eur|dolar\w*|mln|mld|tys|tysi\w*|milion\w*|miliard\w*|proc|procent\w*",
 }
 
@@ -128,6 +135,8 @@ def extra_checks(line, prose, add):
 NB = "\u00a0"
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Biblioteka jest czynna od 8.00 do 16.00. Zobacz punkty 2.1 i 2.2.',
         # Rules 14, 15, 17 and 18: active voice, perfective past, "ty", ISO date.
         "Sejm uchwalił ustawę 2024-03-12. Ustawa wyznacza cel 32" + NB + "%. Potrzebujesz bezpłatnego konta.",
         "Jeśli twój dowód traci ważność, złóż wniosek. Szkoła należy do gminy. Nie wolno parkować przed szkołą.",
@@ -160,6 +169,7 @@ SELF_TESTS = {
     ],
     # One check per text, so that each check is tested on its own.
     "bad": [
+        ('Bilet kosztuje od 1.20 do 2.50 zł.', [('error', '20')]),
         ("Minister podobno otrzymał raport.", [("warning", "4")]),
         ("Prezes miał ukryć straty.", [("warning", "4")]),
         ("Posłowie mieli przyjąć ustawę w tajemnicy.", [("warning", "4")]),

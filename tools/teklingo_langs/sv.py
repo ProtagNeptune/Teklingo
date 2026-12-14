@@ -104,6 +104,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "intervall: skriv ”från 2020 till 2024”"
 ITALIC_NOTE = " (i kursiv stil: bortse från varningen om det är en titel)"
+SENTENCE_MESSAGE = "{count} ord: dela meningen, om inte exaktheten kräver den"  # rule 13
+SUMMARY_MESSAGE = "Fel: {errors}. Varningar: {warnings}. En räkning är ingen dom."
 
 TYPOGRAPHY = {
     "quotes": "””",
@@ -113,10 +115,16 @@ TYPOGRAPHY = {
     "group_message": "dela upp tal med fem siffror eller fler i grupper om tre med ett fast mellanrum (40 000). Om det är ett decimaltal, använd komma",
     "group_min_digits": 5,
     "percent_message": "skriv ett fast mellanrum före %: 1,9 %",
-    # A dotted number after these expressions can be a reference or a time.
+    # A dotted number after these words is a reference.
     "reference": r"avsnitt(?:et)?|kapitel|kapitlet|paragraf(?:en)?|punkt(?:en)?|regel(?:n)?|regler(?:na)?|lektion(?:en)?"
-                 r"|version(?:en)?|bilaga(?:n)?|tabell(?:en)?|figur(?:en)?|artikel|artikeln|klockan|kl\.|§"
-                 r"|avgår|anländer|mötet\s+(?:är|börjar|slutar)",
+                 r"|version(?:en)?|bilaga(?:n)?|tabell(?:en)?|figur(?:en)?|artikel|artikeln|§",
+    # Clock times: klockan 10.30, Tåget avgår 9.40, mellan 8.00 och 16.00.
+    "time_before": r"klockan|kl\.|avgår|anländer|mötet\s+(?:är|börjar|slutar)",
+    "time_from": r"från|mellan",
+    "time_to": r"till|och",
+    # Myndigheternas skrivregler § 13.8.1 allows an en dash around a clause: a warning.
+    "en_dash_level": "warning",
+    "list_join": r"och|eller",  # a reference word covers a list: 2.1 och 2.2
     "quantity": r"kr|kronor|krona|miljon(?:er)?|miljard(?:er)?|euro|dollar|procent|procentenheter",
 }
 
@@ -148,6 +156,8 @@ def extra_checks(line, prose, add):
 NB = " "
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Kontoret är öppet mellan 8.00 och 16.00. Avsnitt 2.1 och 2.2 anger källan.',
         "Hon sa ”det var\nen skandal” i går.",  # a quote that wraps
         "Han sa ”ja” och ”skandal”.",
         # Plain facts, ISO dates, a no-break space before % and in digit groups.
@@ -179,7 +189,8 @@ SELF_TESTS = {
         ("Regeringen har antagit planen 2024.", [("warning", "15")]),
         ("Planen gäller; flera skolor har redan fått stöd.", [("warning", "16")]),
         ("Planen gäller t.ex. skolor.", [("warning", "16")]),
-        ("Planen gäller – enligt ministern – för alla.", [("error", "16")]),
+        ("Planen gäller – enligt ministern – för alla.", [("warning", "16")]),
+        ("Planen gäller — enligt ministern — för alla.", [("error", "16")]),
         ("Planen gällde 2020–2024.", [("warning", "16")]),
         ("Lagen antogs den 12 mars 2024 och gäller från 1/7 2024.", [("warning", "18")]),
         ("Kostnaden var 1.9 miljoner kronor.", [("error", "20")]),

@@ -62,6 +62,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "begiratu tartea hitzez argiago geratzen den. Adibidez, «2020tik 2024ra»"
 ITALIC_NOTE = " (letra etzanez. Izenburua bada, utzi bere horretan)"
+SENTENCE_MESSAGE = "{count} hitz. Banatu esaldia, zehaztasunak bestela eskatzen ez badu"  # rule 13
+SUMMARY_MESSAGE = "Akatsak: {errors}. Oharrak: {warnings}. Zenbaketa bat ez da epaia."
 
 PERCENT_PLACEMENT = "testu arruntean, jarri % aurretik zuriune banaezinarekin (% 32)"
 PERCENT_SPACE = "jarri zuriune banaezina % ikurraren ondoren (% 32)"
@@ -81,6 +83,9 @@ TYPOGRAPHY = {
     r"|arau(?:a|ak)?|ikasgai(?:a|ak)?|alde(?:a|ak)?|orri(?:a|ak)?|orrialde(?:a|ak)?"
     r"|kode(?:a|ak)?|kode\s+postal(?:a|ak)?|posta-kode(?:a|ak)?|bertsio(?:a|ak)?|eranskin(?:a|ak)?|puntu(?:a|ak)?|zenbaki(?:a|ak)?",
     "not_decimal_after": r"atal\w*|kapitulu\w*|artikulu\w*|taula\w*|irudi\w*|eranskin\w*|bertsio\w*",
+    # A code before its label: 20018 kodea, 48001 posta-kodea.
+    "reference_after": r"(?:posta-)?kode(?:a|ak|an|ko)?|kode\s+postal(?:a|ak)?",
+    "list_join": r"eta|edo",  # a reference word covers a list: 2.1 eta 2.2
     "quantity": r"euro\w*|dolar\w*|milioi\w*|mila|tona\w*|metro\w*|kilometro\w*"
     r"|kilogramo\w*|gramo\w*|litro\w*|lagun\w*|etxebizitza\w*|lanpostu\w*|biztanle\w*",
 }
@@ -124,6 +129,8 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Bidali eskaera 20018 kodea duen bulegora.',
         "Udalak plana 2024-03-12an onartu zuen. 2025eko txostenak % 1,9ko igoera jaso zuen.",
         "Txostenaren arabera, lanak garestitu daitezke. Baliteke plana luzatzea. Euria egiten badu, itxita egon daiteke.",
         "Txostenak dio «Porrot egin genuen; etab.». Udalak «Ez da eskandalua\neta plana hasi omen da» idatzi zuen.",

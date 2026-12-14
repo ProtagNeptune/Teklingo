@@ -49,6 +49,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "scrieți intervalul în cuvinte, de pildă „din 2020 până în 2024”"
 ITALIC_NOTE = " (în cursive. Păstrați forma dacă este un titlu)"
+SENTENCE_MESSAGE = "{count} de cuvinte: împărțiți propoziția, dacă exactitatea permite"  # rule 13
+SUMMARY_MESSAGE = "Erori: {errors}. Avertismente: {warnings}. Un număr nu este un verdict."
 
 # DOOM³ §1.2.3 prefers a full stop between groups of three digits, from four digits: 5.000.
 GROUP_MESSAGE = ("grupați cifrele unei cantități cu punct, câte trei (5.000). "
@@ -64,10 +66,14 @@ TYPOGRAPHY = {
     "group_separator": ".",
     "year_before": r"în|din|până în|după|an|anul|anului|pentru anul",
     "percent_message": "puneți înainte de % un spațiu care împiedică trecerea la alt rând (1,9 %)",
-    # "ora" keeps a time such as 14.30 from the decimal check.
-    "reference": r"art\.|articol\w*|alineat\w*|alin\.|capitol\w*|cod\w*|dosar\w*|figur\w*|lecți\w*|or(?:a|ele)|poștal"
+    # Clock times: ora 14.30, între orele 9.00 și 17.00, de la 9.00 la 17.00.
+    "time_before": r"or(?:a|ele)",
+    "time_from": r"între|de\s+la",
+    "time_to": r"și|la|până\s+la",
+    "reference": r"art\.|articol\w*|alineat\w*|alin\.|capitol\w*|cod\w*|dosar\w*|figur\w*|lecți\w*|poștal"
                  r"|număr\w*|nr\.|pag\.|pagin\w*|paragraf\w*|punct\w*|regul\w*|secți\w*"
                  r"|subsecți\w*|tabel\w*|versiun\w*|§",
+    "list_join": r"și|sau",  # a reference word covers a list: 2.1 și 2.2
     "quantity": r"lei|RON|euro|milio(?:n|an)\w*|miliard\w*|mi[ei]|procente?"
                 r"|de\s+(?:lei|euro|mii|milioane|miliarde)",
     "spelling": [
@@ -98,6 +104,8 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Ghișeul este deschis între orele 9.00 și 17.00.',
         "Consiliul a aprobat bugetul la 2024-03-12. Bugetul prevede o creștere de 1,9 %. Trimiteți cererea.",
         "Când ați trimis cererea? Păstrați copia!",
         "Potrivit raportului, planul ar putea costa mai mult. Dacă plouă, lucrările ar putea întârzia.",

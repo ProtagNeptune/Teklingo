@@ -41,6 +41,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "write the range in full, like “frae 2020 tae 2024”"
 ITALIC_NOTE = " (in italics. Leave the words as thay are if it is a title.)"
+SENTENCE_MESSAGE = "{count} words: brak the sentence in twa, unless accuracy needs it"  # rule 13
+SUMMARY_MESSAGE = "Errors: {errors}. Warnins: {warnings}. A coont isnae a verdict."
 
 REFERENCE = r"chapter|code|figure|lesson|line|page|pairt|point|rule|section|table|version"
 UNITS = r"km|cm|mm|kg|mg|ml|kWh"

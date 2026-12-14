@@ -49,6 +49,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "skriuw it tiidrek folút, bygelyks “fan 2020 oant 2024”"
 ITALIC_NOTE = " (negearje it as dit in titel is)"
+SENTENCE_MESSAGE = "{count} wurden. Diel de sin op, útsein as de krektens it net talit"  # rule 13
+SUMMARY_MESSAGE = "Flaters: {errors}. Warskôgings: {warnings}. In telling is gjin oardiel."
 
 TYPOGRAPHY = {
     "quotes": "“”",
@@ -60,8 +62,12 @@ TYPOGRAPHY = {
     "percent_message": "skriuw “prosint” yn in sin en set in fêste spaasje foar % yn in tabel",
     "reference": r"alinea(?:’s)?|diel(?:en)?|figuer(?:en)?|haadstik(?:ken)?|kêst(?:en)?|les(?:sen)?|nûmer(?:s)?"
                  r"|paragraaf|punt(?:en)?|regel(?:s)?|side(?:n)?|tabel(?:len)?|taheakke(?:n)?|ferzje(?:s)?|§",
+    "list_join": r"en|of",  # a reference word covers a list: 2.1 en 2.2
     "quantity": r"euro(?:’s)?|liter|meter|kilometer|kilo|ton|miljoen|miljard|prosint|persintaazje",
-    "not_decimal_after": r"oere(?:n)?",
+    # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_after": r"oere(?:n)?",
+    "time_from": r"fan|tusken",
+    "time_to": r"oant|ta|en",
 }
 
 QUOTE_PAIRS = {"“": "”"}
@@ -84,6 +90,8 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'It kantoar is iepen fan 9.30 oant 12.00 oere.',
         "De ried karde it plan goed op 2024-03-12. De regeling jildt foar hierders. Jo hawwe in pas nedich.",
         "De brêge is tichtgien. It fabryk hat sûnt 2024 gjin wetter brûkt.",
         "Neffens it rapport kin it plan mear kostje. It buro sei dat de priis heger wêze soe as de bou langer duorre.",

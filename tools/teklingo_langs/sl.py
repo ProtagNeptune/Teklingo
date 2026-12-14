@@ -97,6 +97,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "razpon: napišite »od leta 2020 do leta 2024«"
 ITALIC_NOTE = " (ležeče: prezrite, če gre za naslov)"
+SENTENCE_MESSAGE = "{count} besed: razdelite poved, razen če to zahteva natančnost"  # rule 13
+SUMMARY_MESSAGE = "Napake: {errors}. Opozorila: {warnings}. Število ni sodba."
 
 TYPOGRAPHY = {
     "quotes": "»«",
@@ -109,7 +111,10 @@ TYPOGRAPHY = {
     "group_min_digits": 5,
     "four_digits_message": "v tej izdaji pišite štiriznamenkaste količine brez ločila (5000)",
     "percent_message": "pred znakom % napišite nedeljivi presledek (32 %)",
-    "not_decimal_after": r"ur(?:a|i|ah|o|e)?",
+    # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_after": r"ur(?:a|i|ah|o|e)?",
+    "time_before": r"ob|od|do",
+    "time_to": r"do",
     "spelling": [
         (r"(?:med|z)\s+otroci", "v orodniku množine pišite »z otroki« ali »med otroki«"),
         (r"kadarkoli|kdorkoli|kjerkoli|čimprej(?!šnj)|čimbolj|čimveč|čimmanj",
@@ -119,8 +124,9 @@ TYPOGRAPHY = {
     "reference": (
         r"poglavj\w*|oddel\w*|točk\w*|člen\w*|čl\.|odstav\w*|odst\.|pravil\w*|lekcij\w*|različic\w*"
         r"|prilog\w*|preglednic\w*|tabel\w*|slik\w*|sl\.|grafikon\w*|str\.|stran\w*|št\.|številk\w*"
-        r"|oznak\w*|okenc\w*|koda|kodo|ob|do|od|§"
+        r"|oznak\w*|okenc\w*|koda|kodo|§"
     ),
+    "list_join": r"in|ali",  # a reference word covers a list: 2.1 in 2.2
     "quantity": r"eur|evr\w*|dolar\w*|mio\.?|mld\.?|milijon\w*|milijard\w*|odstot\w*",
 }
 
@@ -160,6 +166,9 @@ def extra_checks(line, prose, add):
 NB = "\u00a0"
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Uradne ure so od 8.00 do 15.00. Sestanek se začne ob 10.30.',
+        'Direktor je rekel: »Poročilo je pripravljeno.« beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda beseda.',
         # Rules 14, 15, 17 and 18: active voice, perfective past, lowercase vi, ISO date.
         "Državni zbor je zakon sprejel 2024-03-12. Zakon določa cilj 32" + NB + "%. Potrebujete brezplačen račun.",
         "Oddajte svojo vlogo do roka. Ti projekti veljajo za vse občine. Preverite svoje podatke.",

@@ -38,6 +38,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "scrivai la perioda per extens, sco «dal 2020 fin il 2024»"
 ITALIC_NOTE = " (en cursiv. Sche quai è in titel, laschai alura la furma originala)"
+SENTENCE_MESSAGE = "{count} pleds: dividai la frasa, nun che la precisiun pretendia insatge auter"  # rule 13
+SUMMARY_MESSAGE = "Errurs: {errors}. Avertiments: {warnings}. Ina dumbraziun n’è nagin verdict."
 
 GROUP_MESSAGE = "separai las gruppas da trais cifras cun in spazi senza sigl da lingia"
 TYPOGRAPHY = {
@@ -53,6 +55,7 @@ TYPOGRAPHY = {
         r"paginas?|figuras?|versiuns?|codes?|numers?(?:\s+da\s+referenza)?|"
         r"paragrafs?|alineas?|reglas?|lecziuns?|illustraziuns?|§"
     ),
+    "list_join": r"e|ed|u",  # a reference word covers a list: 2.1 e 2.2
     "quantity": r"francs?|CHF|euros?|dollars?|milliuns?|milliardas?|pertschient",
 }
 QUOTE_PAIRS = {"«": "»", "“": "”", '"': '"'}
@@ -73,6 +76,8 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Tenor las secziuns 2.4 e 3.1 è il termin in urden.',
         "L’uffizi ha publitgà il rapport il 2024-03-12. En l’offerta approvada ha l’interpresa inditgà "
         "in cust da 24\u00a0000 francs. Il rapport inditgescha ina pendenza da 2,4\u00a0%.",
         "Tenor il rapport po il plan custar dapli. La ministra ha ditg ch’il plan possia custar dapli. "

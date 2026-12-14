@@ -33,6 +33,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "skriv tidsrommet fullt ut, for eksempel «fra 2020 til 2024»"
 ITALIC_NOTE = " (i kursiv. Se bort fra meldingen hvis teksten er en tittel.)"
+SENTENCE_MESSAGE = "{count} ord: del setningen, med mindre presisjonen krever den"  # rule 13
+SUMMARY_MESSAGE = "Feil: {errors}. Advarsler: {warnings}. En opptelling er ingen dom."
 
 TYPOGRAPHY = {
     "quotes": "«»",
@@ -42,7 +44,12 @@ TYPOGRAPHY = {
     "group_message": "bruk fast mellomrom mellom siffergruppene hvis dette er en mengde",
     "group_min_digits": 5,
     "percent_message": "sett fast mellomrom før prosenttegnet",
-    "reference": r"artikkel|avsnitt|del|figur|kapittel|kl\.|klokka|klokken|kode|leksjon|nr\.|nummer|org\.nr\.|paragraf|postnr\.|postnummer|punkt|regel|saksnummer|seksjon|tabell|varenummer|vedlegg|versjon|§",
+    "reference": r"artikkel|avsnitt|del|figur|kapittel|kode|leksjon|nr\.|nummer|org\.nr\.|paragraf|postnr\.|postnummer|punkt|regel|saksnummer|seksjon|tabell|varenummer|vedlegg|versjon|§",
+    # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_before": r"kl\.|klokka|klokken",
+    "time_from": r"fra",
+    "time_to": r"til",
+    "list_join": r"og|eller",  # a reference word covers a list: 2.1 og 2.2
     "quantity": r"kr|kroner?|(?:kilo)?watt(?:imer?)?|kWh|(?:kilo)?meter|liter|minutter?|timer?|dager?|tonn|million(?:er)?|milliard(?:er)?|prosent(?:poeng)?",
     "spelling": [
         (r"[^\W\d_]+[’']s", "sjekk genitiven. På bokmål står s vanligvis uten apostrof"),
@@ -62,6 +69,8 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Kontoret er åpent fra 08.30 til 15.00.',
         "Notatet sier «Laget hevdet at planen endelig var klar; osv.»",
         "Notatet sier «Laget har\ninnrømmet at dette er en skandale».",
         "Ifølge rapporten kan prisen stige med omtrent 3,2 % hvis strømmen blir dyrere.",

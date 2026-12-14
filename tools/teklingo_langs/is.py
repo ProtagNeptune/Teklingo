@@ -70,6 +70,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "Skrifaðu tímabilið með orðum, til dæmis „frá 2020 til 2024“."
 ITALIC_NOTE = " (Ef þetta er heiti rits skaltu halda rithætti heimildarinnar.)"
+SENTENCE_MESSAGE = "Setningin er {count} orð. Skiptu henni, nema nákvæmnin krefjist hennar."  # rule 13
+SUMMARY_MESSAGE = "Villur: {errors}. Viðvaranir: {warnings}. Talning er ekki dómur."
 GROUP_MESSAGE = "Aðgreindu þriggja stafa hópa í magni með punkti, til dæmis 5.000."
 
 TYPOGRAPHY = {
@@ -86,10 +88,15 @@ TYPOGRAPHY = {
     "reference": (
         r"kafl(?:i|a|ar|anum)|grein(?:in|ar|inni)?|gr\."
         r"|t(?:afl(?:a|an)|öfl(?:u|unni|ur|um))|mynd(?:in|inni|ir)?"
-        r"|regl(?:a|u|ur)|lið(?:ur|num|ir)?|útgáf(?:a|u|an|ur)|nr\.|kóði|auðkenni|kl\.|klukkan|§"
+        r"|regl(?:a|u|ur)|lið(?:ur|num|ir)?|útgáf(?:a|u|an|ur)|nr\.|kóði|auðkenni|§"
         r"|köfl(?:um|unum)|kafl(?:ana|anna|arnir)|greinum|töflum|liðum|myndum"
         r"|kt\.|kennitöl(?:u|una)|kennitala|sím(?:i|a|anúmer(?:i|ið)?)|reikningsnúmer(?:i|ið)?"
     ),
+    # Clock times: kl. 8.30, klukkan 14.00, frá 8.30 til 16.00.
+    "time_before": r"kl\.|klukkan",
+    "time_from": r"frá",
+    "time_to": r"til",
+    "list_join": r"og|eða",  # a reference word covers a list: 2.1 og 2.2
     "quantity": (
         r"kr(?:ón(?:a|ur|u|um|na))?|evr(?:a|u|ur)|milljón(?:ir|um|a)?"
         r"|milljarð(?:ur|ar|a|i|inum|num)?|metrar?|metr(?:i|a|um)|prósent(?:a|u|ur|um|ustig)?"
@@ -123,6 +130,8 @@ def extra_checks(line, prose, add):
 
 SELF_TESTS = {
     "good": [
+        # Clock times, references in a list, codes and nested quotes (core options).
+        'Í köflum 2.1 og 2.2 er sama talan. Opið er frá 8.30 til 16.00.',
         "Bæjarráðið samþykkti áætlunina 2024-03-12. Nú gildir hún um 5.000 erindi.",
         "Samkvæmt skýrslu gæti verkið kostað meira. Nefndin segir að kostnaður geti aukist ef verkið tefst.",
         "Kafli 4.3 og tafla 1.2 sýna mælinguna. Í töflu 2.4 er sama tala. Húsið opnar kl. 8.30.",

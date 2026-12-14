@@ -49,6 +49,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "kirjuta vahemik sõnadega, näiteks „2020. aastast 2024. aastani“"
 ITALIC_NOTE = " (kaldkirjas sõnastus võib olla pealkiri)"
+SENTENCE_MESSAGE = "{count} sõna: jaga lause kaheks, kui täpsus seda lubab"  # rule 13
+SUMMARY_MESSAGE = "Vead: {errors}. Hoiatused: {warnings}. Loendus ei ole otsus."
 
 TYPOGRAPHY = {
     "quotes": "„“",
@@ -67,6 +69,7 @@ TYPOGRAPHY = {
     "reference": r"alajaotis\w*|jaotis\w*|peatük\w*|paragrahv\w*|lõik\w*|punkt\w*|reeg\w*"
                  r"|tabel\w*|joonis\w*|versioon\w*|lisa\w*|kell(?:a)?|kl\.|§(?:-\w+)?"
                  r"|(?:(?:tellimus|arve|registri|isiku)?kood\w*|sihtnum\w*|telefon\w*)(?:\s+on)?|nr\.?",
+    "list_join": r"ja|või|kuni",  # a reference word covers a list: 2.1 ja 2.2
     "quantity": r"meetr(?:it|i)|kilomeetr(?:it|i)|sekund(?:it|i)|minut(?:it|i)|liitr(?:it|i)"
                 r"|ml|kW|euro(?:t)?|miljon(?:it|i)?|miljard(?:it|i)?|protsent(?:i)?|protsendipunkt(?:i)?",
 }

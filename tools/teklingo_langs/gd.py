@@ -43,6 +43,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "sgrìobhaibh an dà chrìoch ann am faclan, mar ‘bho 2020 gu 2024’"
 ITALIC_NOTE = " (ma tha e na thiotal, cumaibh an cruth a dh’fhoillsich am foillsichear)"
+SENTENCE_MESSAGE = "{count} facal. Roinnibh an seantans, mur eil cruinneas ga iarraidh"  # rule 13
+SUMMARY_MESSAGE = "Mearachdan: {errors}. Rabhaidhean: {warnings}. Chan e breith a th’ ann an cunntas."
 
 REFERENCES = r"earrann|earrannan|clàr|clàran|caibideil|caibideilean|riaghailt|leasan|figear|dreach|duilleag|còd|àireamh"
 UNIT_SYMBOLS = r"km|cm|mm|m|kg|mg|g|ha|l"

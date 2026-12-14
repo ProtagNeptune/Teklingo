@@ -44,6 +44,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "ikteb il-medda bil-kliem, bħal “mill-2020 sal-2024”"
 ITALIC_NOTE = " (jekk dan hu titlu, żommu kif ġie ppubblikat)"
+SENTENCE_MESSAGE = "{count} kelma: aqsam is-sentenza, sakemm il-preċiżjoni ma titlobx mod ieħor"  # rule 13
+SUMMARY_MESSAGE = "Żbalji: {errors}. Twissijiet: {warnings}. Għadd mhuwiex verdett."
 
 SYMBOL = r"km/h|km|cm|mm|m|kg|mg|g|ha|ml|l|°C"
 UNIT_WORD = (r"kilometr[ui]|metr[ui]|kilogramm[ai]|litr[ui]|tunnellat[ai]|"

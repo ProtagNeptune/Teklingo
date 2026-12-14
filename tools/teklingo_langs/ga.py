@@ -126,6 +126,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "réimse: scríobh “ó 2020 go 2024”"
 ITALIC_NOTE = " (i gcló iodálach: ná bac leis más teideal é)"
+SENTENCE_MESSAGE = "{count} focal: roinn an abairt, mura n-éilíonn an cruinneas í"  # rule 13
+SUMMARY_MESSAGE = "Earráidí: {errors}. Rabhaidh: {warnings}. Ní breithiúnas é comhaireamh."
 
 TYPOGRAPHY = {
     "quotes": "“”",

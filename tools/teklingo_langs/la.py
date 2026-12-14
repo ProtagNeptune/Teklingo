@@ -70,6 +70,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "spatium temporis: scribe “ab anno 2020 ad annum 2024”"
 ITALIC_NOTE = " (litteris obliquis: omitte monitionem si titulus est)"
+SENTENCE_MESSAGE = "{count} verba: sententiam divide, nisi accuratio eam postulat"  # rule 13
+SUMMARY_MESSAGE = "Errata: {errors}. Monitiones: {warnings}. Numerus non est iudicium."
 
 DECIMAL_MESSAGE = "si numerus est, virgulam decimalem scribe: 1,9"
 GROUP_MESSAGE = "a quinque notis numerum in ternas notas spatio non frangibili divide: 40 000"

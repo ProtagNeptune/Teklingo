@@ -70,6 +70,8 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "interval: skriv ”fra 2020 til 2024”"
 ITALIC_NOTE = " (i kursiv: se bort fra det, hvis det er en titel)"
+SENTENCE_MESSAGE = "{count} ord: del sætningen, medmindre præcisionen kræver den"  # rule 13
+SUMMARY_MESSAGE = "Fejl: {errors}. Advarsler: {warnings}. En optælling er ikke en dom."
 
 GROUP_MESSAGE = "tjek tallet: skriv tusinder med punktum (40.000) og decimaler med komma (1,9)"
 
@@ -88,6 +90,7 @@ TYPOGRAPHY = {
     ],
     "reference": r"afsnit(?:tet)?|kapitel|kapitler|artikel|artikler|paragraf(?:fer)?|stk\.|punkt(?:er)?|regel|regler"
                  r"|lektion(?:en|er)?|version(?:en|er)?|bilag|tabel(?:len|ler)?|figur(?:en|er)?|side|kl\.|klokken(?: er)?|§",
+    "list_join": r"og|eller",  # a reference word covers a list: 2.1 og 2.2
     "quantity": r"kr|kroner|mio|mia|millioner|million|milliarder|milliard|euro|dollars?|procent|pct|tons?|meter|kilo",
 }
 
