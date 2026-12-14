@@ -123,5 +123,5 @@ TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --lang sv README.sv.md rules/SVE
 
 Some checks give an error that a language's own sources allow. These keys lower the error to a warning for one language. The rule still teaches the same thing.
 
-- `"en_dash_level": "warning"`: a spaced en dash ( – ) used as punctuation is a warning. Swedish sets it, because *Myndigheternas skrivregler* (§ 13.8.1) allows an en dash around a clause. An em dash and a spaced hyphen stay errors.
+- `"en_dash_level": "warning"`: a spaced en dash (` – `) used as punctuation is a warning. Swedish sets it, because *Myndigheternas skrivregler* (§ 13.8.1) allows an en dash around a clause. An em dash and a spaced hyphen stay errors.
 - `"decimal_unit_level": "warning"`: a decimal point before a unit (1.5 kg) is a warning. Catalan sets it, because the University of Barcelona's style guide allows a decimal point where a system cannot write a comma.
