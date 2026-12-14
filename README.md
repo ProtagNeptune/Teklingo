@@ -2,33 +2,46 @@
 
 # Teklingo: learn to think in plain, factual language
 
-*Teklingo* is a course for people. *Teknika* is its skill for AI agents. They share 20 rules for thinking and writing in six plain, factual styles. The goal is to make each text clear on the first read:
+*Teklingo* is a course for people. *Teknika* is its skill for AI agents. They share 20 rules for thinking and writing in plain, factual styles, one for each language in the [Languages](#languages) table below. The goal is to make each text clear on the first read.
 
-- **Simple English** (European English, based on ASD-STE100 with British spelling)
-- **Français Simple** (European French, based on the GIFAS guide to *français rationalisé*)
-- **Español Claro** (European Spanish, based on Madrid’s *Comunicación Clara* guide)
-- **Português Claro** (European Portuguese, based on LabX’s guide to plain language)
-- **Einfaches Deutsch** (European German, based on *Einfache Sprache*)
-- **Italiano Chiaro** (European Italian, based on Italy’s 2002 directive on plain language in public administration)
-
-Each style uses a European variety. This keeps spelling, vocabulary and punctuation consistent across the rules, lessons and linter. See [Sources](SOURCES.md) and [Third-party files](THIRD-PARTY.md).
+Each style uses one written variety of its language. This keeps spelling, vocabulary and punctuation consistent across the rules, lessons and linter. See [Sources](SOURCES.md) and [Third-party files](THIRD-PARTY.md).
 
 ## Start here
 
 - **For learners.** Start the [Simple English course](course/en/). Do one lesson a day. Lessons 1 to 7 have exercises and answers. Lesson 8 gives a daily practice and a checklist.
-- **You are an AI agent:** load Teknika, the skill in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). It tells you how to write, check and teach the six styles. It needs a checkout of the repository, because it reads the rules and the course.
+- **You are an AI agent:** load Teknika, the skill in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). It tells you how to write, check and teach the styles. It needs a checkout of the repository, because it reads the rules and the course.
 - **Rules.** Read the [20 rules for Simple English](rules/SIMPLE-ENGLISH.md). Rules 19 and 20 are specific to English.
+
+## Languages
+
+Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 differ by language.
+
+| Language | Style | Variety and main source | Rules | Course | README |
+|---|---|---|---|---|---|
+| Catalan | Català Planer | Standard Catalan (IEC), based on the Generalitat de Catalunya’s guide to clear communication | [rules](rules/CATALA-PLANER.md) | [course](course/ca/) | [README](README.ca.md) |
+| Danish | Dansk Klarsprog | Danish (Denmark), based on the Danish Ombudsman’s handbook of plain language | [rules](rules/DANSK-KLARSPROG.md) | [course](course/da/) | [README](README.da.md) |
+| Dutch | Helder Nederlands | Dutch (Netherlands), based on the Dutch government’s *Direct Duidelijk* guides | [rules](rules/HELDER-NEDERLANDS.md) | [course](course/nl/) | [README](README.nl.md) |
+| English | Simple English | European English, based on ASD-STE100 with British spelling | [rules](rules/SIMPLE-ENGLISH.md) | [course](course/en/) | [README](README.md) |
+| French | Français Simple | European French, based on the GIFAS guide to *français rationalisé* | [rules](rules/FRANCAIS-SIMPLE.md) | [course](course/fr/) | [README](README.fr.md) |
+| German | Einfaches Deutsch | German (Germany), based on *Einfache Sprache* | [rules](rules/EINFACHES-DEUTSCH.md) | [course](course/de/) | [README](README.de.md) |
+| Italian | Italiano Chiaro | Italian (Italy), based on Italy’s 2002 directive on plain language in public administration | [rules](rules/ITALIANO-CHIARO.md) | [course](course/it/) | [README](README.it.md) |
+| Norwegian Bokmål | Klarspråk på bokmål | Bokmål (Norway), based on the Language Council of Norway’s writing advice | [rules](rules/KLARSPRAK-PA-BOKMAL.md) | [course](course/nb/) | [README](README.nb.md) |
+| Norwegian Nynorsk | Klarspråk på nynorsk | Nynorsk (Norway), based on the Language Council of Norway’s writing advice | [rules](rules/KLARSPRAK-PA-NYNORSK.md) | [course](course/nn/) | [README](README.nn.md) |
+| Polish | Prosta Polszczyzna | Polish (Poland), based on the Ministry of Digital Affairs’ plain-language guide | [rules](rules/PROSTA-POLSZCZYZNA.md) | [course](course/pl/) | [README](README.pl.md) |
+| Portuguese | Português Claro | European Portuguese, based on LabX’s guide to plain language | [rules](rules/PORTUGUES-CLARO.md) | [course](course/pt/) | [README](README.pt.md) |
+| Spanish | Español Claro | European Spanish, based on Madrid’s *Comunicación Clara* guide | [rules](rules/ESPANOL-CLARO.md) | [course](course/es/) | [README](README.es.md) |
+| Swedish | Klar svenska | Swedish (Sweden), based on the Swedish government agencies’ writing rules | [rules](rules/KLAR-SVENSKA.md) | [course](course/sv/) | [README](README.sv.md) |
 
 ## Repository layout
 
 - [course/](course/): the course, 8 lessons in each language
-- [rules/](rules/): the 20 rules, in six languages
+- [rules/](rules/): the 20 rules, in each language
 - [skills/](skills/): Teknika, the skill for AI agents
 - [third_party/](third_party/): files from two projects under the MIT licence, with their own licences
 - [tools/](tools/): the Teklingo linter, which checks a text, and the checker for Teknika's fact lists
 - [LICENSE](LICENSE): the MIT licence of this repository
 - [README.md](README.md): this file
-- [README.de.md](README.de.md), [README.es.md](README.es.md), [README.fr.md](README.fr.md), [README.it.md](README.it.md), [README.pt.md](README.pt.md): this file in the other five styles
+- `README.<code>.md`: this file in the other styles (see [Languages](#languages))
 - [SOURCES.md](SOURCES.md): free sources, and books to buy or borrow
 - [THIRD-PARTY.md](THIRD-PARTY.md): where each third-party file comes from
 

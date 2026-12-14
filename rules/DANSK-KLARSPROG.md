@@ -2,7 +2,7 @@
 
 Dansk Klarsprog er Teklingos klare og faktuelle stil på dansk, som det skrives i Danmark. Stilen bygger på klarsprog, som danske myndigheder bruger, når de skriver til borgerne. En læser, der ikke er ekspert eller ikke har dansk som modersmål, skal forstå teksten ved første læsning. Hver sætning giver én oplysning, som en kilde støtter.
 
-Reglerne har de samme numre som i [Simple English](SIMPLE-ENGLISH.md) og i de andre udgaver, som er nævnt i [LANGUAGES.md](../LANGUAGES.md). Regel 19 og 20 gælder kun for dansk.
+Reglerne har de samme numre som i [Simple English](SIMPLE-ENGLISH.md) og i de andre udgaver, som er nævnt i [README.md](../README.md#languages). Regel 19 og 20 gælder kun for dansk.
 
 Reglerne gælder for de tekster, du selv skriver. Gengiv citater ord for ord. Behold navne på personer, titler og udgivere, som de er udgivet.
 

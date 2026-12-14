@@ -83,3 +83,8 @@ The linter loads every module. While other modules are being written, set `TEKLI
 TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --self-test
 TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --lang sv README.sv.md rules/SVENSKA-KLARSPRAK.md course/sv/*.md
 ```
+
+Two more optional `TYPOGRAPHY` keys:
+
+- `"group_separator": "."` when the language groups thousands with a full stop (Danish and Dutch 40.000). The core then accepts dotted groups and leaves spaced groups to the module's `extra_checks`.
+- `"not_decimal_after": r"uur"`: words after which a dotted number is not a decimal, such as a time (Dutch 14.00 uur).

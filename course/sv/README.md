@@ -2,7 +2,7 @@
 
 Den här kursen lär dig att tänka och skriva på Klar svenska. Varje lektion tar cirka 20 minuter. Gör en lektion om dagen. Följ sedan den dagliga övningen i lektion 8.
 
-Reglerna finns i [Klar svenska. De 20 reglerna](../../rules/KLAR-SVENSKA.md). Samma lektioner finns på engelska i [Simple English](../en/). Alla språk finns i [LANGUAGES.md](../../LANGUAGES.md).
+Reglerna finns i [Klar svenska. De 20 reglerna](../../rules/KLAR-SVENSKA.md). Samma lektioner finns på engelska i [Simple English](../en/). Alla språk finns i [README.md](../../README.md#languages).
 
 | Lektion | Ämne | Regler |
 |---|---|---|

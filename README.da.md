@@ -12,7 +12,7 @@
 - **Einfaches Deutsch** (europæisk tysk, bygget på stilen Einfache Sprache)
 - **Italiano Chiaro** (europæisk italiensk, bygget på det italienske direktiv fra 2002 om klart sprog i den offentlige forvaltning)
 
-Hver stil følger en europæisk sprogform. Derfor følger reglerne, lektionerne og tjekværktøjet de samme regler for ord, stavning og tegnsætning. Alle udgaver står i [LANGUAGES.md](LANGUAGES.md). Se også [kilderne](SOURCES.md) og [filerne fra tredjepart](THIRD-PARTY.md).
+Hver stil følger en europæisk sprogform. Derfor følger reglerne, lektionerne og tjekværktøjet de samme regler for ord, stavning og tegnsætning. Alle udgaver står i [README.md](README.md#languages). Se også [kilderne](SOURCES.md) og [filerne fra tredjepart](THIRD-PARTY.md).
 
 ## Start her
 

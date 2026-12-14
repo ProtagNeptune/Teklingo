@@ -2,7 +2,7 @@
 
 El Català Planer és un estil que exposa els fets amb paraules comunes. Qui llegeix pot entendre el text en una sola lectura, sense conèixer el tema ni tenir el català com a primera llengua. Cada frase exposa un fet que pots comprovar en una font.
 
-Les regles segueixen l’estàndard general de l’Institut d’Estudis Catalans i les pautes de llenguatge planer de la Generalitat de Catalunya. Tenen els mateixos números que [Simple English](SIMPLE-ENGLISH.md) i la resta d’edicions de [LANGUAGES.md](../LANGUAGES.md). Les regles 19 i 20 canvien en cada llengua.
+Les regles segueixen l’estàndard general de l’Institut d’Estudis Catalans i les pautes de llenguatge planer de la Generalitat de Catalunya. Tenen els mateixos números que [Simple English](SIMPLE-ENGLISH.md) i la resta d’edicions de [README.md](../README.md#languages). Les regles 19 i 20 canvien en cada llengua.
 
 Aplica les regles al text que escrius. Copia les citacions paraula per paraula. Mantén els noms de les persones, els títols i els noms de qui publica cada obra tal com surten a la font.
 

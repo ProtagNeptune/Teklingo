@@ -258,6 +258,8 @@ for language, style in TYPOGRAPHY.items():
     style["quantity"] = re.compile(r"\s*(?:%|€|\$|£|°|(?:km|cm|mm|m|kg|mg|g|t|l|ha|" + style["quantity"] + r")\b(?![’']))", re.I)
     if style.get("year_before"):
         style["year_before"] = re.compile(r"(?<!\w)(?:" + style["year_before"] + r")\s+$", re.I)
+    if style.get("not_decimal_after"):  # Dutch 14.00 uur: a time, not a decimal
+        style["not_decimal_after"] = re.compile(r"\s*(?:" + style["not_decimal_after"] + r")(?!\w)", re.I)
 
 # Further languages live in tools/teklingo_langs/<code>.py, one module each.
 # See tools/teklingo_langs/README.md for what a module defines.
@@ -291,6 +293,8 @@ def load_languages():
         style["quantity"] = re.compile(r"\s*(?:%|€|\$|£|°|(?:km|cm|mm|m|kg|mg|g|t|l|ha|" + style["quantity"] + r")\b(?![’']))", re.I)
         if style.get("year_before"):
             style["year_before"] = re.compile(r"(?<!\w)(?:" + style["year_before"] + r")\s+$", re.I)
+        if style.get("not_decimal_after"):
+            style["not_decimal_after"] = re.compile(r"\s*(?:" + style["not_decimal_after"] + r")(?!\w)", re.I)
         TYPOGRAPHY[code] = style
         if getattr(mod, "QUOTE_PAIRS", None):
             QUOTE_PAIRS[code] = mod.QUOTE_PAIRS
@@ -433,6 +437,8 @@ def check_typography(line, prose, lang, add):
             add("warning", "20", style["quote_space_message"], line, m)
     for m in DECIMAL_POINT.finditer(prose):
         if style["reference"].search(prose[:m.start()]) or THOUSANDS_GROUP.fullmatch(m.group()):
+            continue
+        if style.get("not_decimal_after") and style["not_decimal_after"].match(prose, m.end()):
             continue
         if style["quantity"].match(prose, m.end()):
             add("error", "20", style["decimal_message"], prose, m)

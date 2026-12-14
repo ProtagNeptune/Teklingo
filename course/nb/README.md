@@ -2,7 +2,7 @@
 
 Kurset lærer deg å finne fakta og skrive dem så leseren forstår dem. Bruk omtrent 20 minutter på hver leksjon. Etter åtte leksjoner kan du fortsette med den daglige øvingen.
 
-Slå opp i [reglene for bokmål](../../rules/KLARSPRAK-PA-BOKMAL.md). Du finner de samme leksjonene i [Simple English](../en/) og de andre utgavene i [LANGUAGES.md](../../LANGUAGES.md).
+Slå opp i [reglene for bokmål](../../rules/KLARSPRAK-PA-BOKMAL.md). Du finner de samme leksjonene i [Simple English](../en/) og de andre utgavene i [README.md](../../README.md#languages).
 
 | Leksjon | Emne | Regler |
 |---|---|---|

@@ -2,7 +2,7 @@
 
 Klarspråk på bokmål er Teklingos stil for tekster som legger fram fakta på norsk bokmål. Bruk vanlige ord slik at leseren kan forstå teksten ved første gjennomlesning.
 
-Reglene har samme nummer som i [Simple English](SIMPLE-ENGLISH.md) og de andre utgavene i [LANGUAGES.md](../LANGUAGES.md). Regel 19 og 20 gjelder denne utgaven.
+Reglene har samme nummer som i [Simple English](SIMPLE-ENGLISH.md) og de andre utgavene i [README.md](../README.md#languages). Regel 19 og 20 gjelder denne utgaven.
 
 Bruk reglene på det du selv skriver. Gjengi sitater ordrett. Behold navn på personer, titler og navn på utgivere slik de står i kilden.
 

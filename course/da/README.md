@@ -2,7 +2,7 @@
 
 Dette kursus lærer dig at tænke, og ikke kun at skrive, på Dansk Klarsprog. Hver lektion tager cirka 20 minutter. Tag én lektion om dagen. Følg derefter den daglige øvelse i lektion 8.
 
-Reglerne står i [Dansk Klarsprog. De 20 regler](../../rules/DANSK-KLARSPROG.md). De samme lektioner findes på [engelsk](../en/) og i de andre udgaver, som er nævnt i [LANGUAGES.md](../../LANGUAGES.md).
+Reglerne står i [Dansk Klarsprog. De 20 regler](../../rules/DANSK-KLARSPROG.md). De samme lektioner findes på [engelsk](../en/) og i de andre udgaver, som er nævnt i [README.md](../../README.md#languages).
 
 | Lektion | Emne | Regler |
 |---|---|---|

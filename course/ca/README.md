@@ -2,7 +2,7 @@
 
 Aquest curs t’ensenya a pensar i a escriure en Català Planer, seguint l’estàndard general de l’Institut d’Estudis Catalans. Cada lliçó dura uns 20 minuts. Fes una lliçó al dia. Després segueix la pràctica quotidiana de la lliçó 8.
 
-Consulta les [regles del Català Planer](../../rules/CATALA-PLANER.md). Les mateixes lliçons existeixen en [Simple English](../en/) i en la resta d’edicions de [LANGUAGES.md](../../LANGUAGES.md).
+Consulta les [regles del Català Planer](../../rules/CATALA-PLANER.md). Les mateixes lliçons existeixen en [Simple English](../en/) i en la resta d’edicions de [README.md](../../README.md#languages).
 
 | Lliçó | Tema | Regles |
 |---|---|---|

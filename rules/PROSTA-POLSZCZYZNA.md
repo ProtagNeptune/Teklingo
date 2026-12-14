@@ -2,7 +2,7 @@
 
 Prosta Polszczyzna to styl, który przedstawia fakty zwykłymi słowami. Czytelnik rozumie tekst po pierwszej lekturze, nawet jeśli nie zna tematu albo polski nie jest jego pierwszym językiem. Każde zdanie podaje jeden fakt, który możesz sprawdzić w źródle.
 
-Zasady mają te same numery co [Simple English](SIMPLE-ENGLISH.md) i inne wersje wymienione w pliku [LANGUAGES.md](../LANGUAGES.md). Zasady 19 i 20 są inne w każdym języku.
+Zasady mają te same numery co [Simple English](SIMPLE-ENGLISH.md) i inne wersje wymienione w pliku [README.md](../README.md#languages). Zasady 19 i 20 są inne w każdym języku.
 
 Przykłady są napisane standardową polszczyzną używaną w Polsce. Pisownia jest zgodna z [zasadami pisowni Rady Języka Polskiego](https://rjp.pan.pl/zasady-pisowni-i-interpunkcji-polskiej-2/), które obowiązują od 2026-01-01. Styl opiera się na [zasadach prostego języka](https://www.gov.pl/web/cyfryzacja/prosty-jezyk) Ministerstwa Cyfryzacji.
 

@@ -2,7 +2,7 @@
 
 Ten kurs uczy myśleć i pisać Prostą Polszczyzną. Każda lekcja trwa około 20 minut. Rób jedną lekcję dziennie. Potem stosuj codzienną praktykę z lekcji 8.
 
-Zasady znajdziesz w pliku [rules/PROSTA-POLSZCZYZNA.md](../../rules/PROSTA-POLSZCZYZNA.md). Te same lekcje są w [Simple English](../en/) i w innych językach z listy w pliku [LANGUAGES.md](../../LANGUAGES.md).
+Zasady znajdziesz w pliku [rules/PROSTA-POLSZCZYZNA.md](../../rules/PROSTA-POLSZCZYZNA.md). Te same lekcje są w [Simple English](../en/) i w innych językach z listy w pliku [README.md](../../README.md#languages).
 
 | Lekcja | Temat | Zasady |
 |---|---|---|

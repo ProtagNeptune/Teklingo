@@ -5,7 +5,7 @@
 *Teklingo* är en kurs för människor. *Teknika* är kursens färdighet (skill) för AI-agenter. Båda använder samma 20 regler för att tänka och skriva klart och sakligt. Målet är att varje text ska vara begriplig vid första läsningen.
 
 - **Klar svenska** (svenska som den skrivs i Sverige). Klar svenska bygger på klarspråk och på Myndigheternas skrivregler från Språkrådet. Enligt 11 § i språklagen ska språket i offentlig verksamhet vara ”vårdat, enkelt och begripligt”.
-- **Simple English** och de andra utgåvorna har samma regler med samma nummer. Alla språk finns i [LANGUAGES.md](LANGUAGES.md).
+- **Simple English** och de andra utgåvorna har samma regler med samma nummer. Alla språk finns i [README.md](README.md#languages).
 
 Regler, lektioner och kontrollverktyg följer samma konventioner för ord, stavning och skiljetecken i varje utgåva. Läs om [källorna](SOURCES.md) och om [filerna från andra projekt](THIRD-PARTY.md).
 

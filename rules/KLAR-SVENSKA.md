@@ -2,7 +2,7 @@
 
 Klar svenska är ett sätt att skriva fakta med vanliga ord. Den som läser förstår texten vid första läsningen, även utan kunskaper i ämnet och även med svenska som andraspråk. Varje mening anger ett faktum som du kan kontrollera i en källa.
 
-Reglerna har samma nummer och samma innebörd som [Simple English](SIMPLE-ENGLISH.md) och de andra utgåvorna i [LANGUAGES.md](../LANGUAGES.md). Regel 19 och 20 är olika för varje språk.
+Reglerna har samma nummer och samma innebörd som [Simple English](SIMPLE-ENGLISH.md) och de andra utgåvorna i [README.md](../README.md#languages). Regel 19 och 20 är olika för varje språk.
 
 Klar svenska följer svensk standard som den skrivs i Sverige. Den bygger på klarspråk, det vill säga svenska myndigheters arbete för en tydlig svenska. Enligt 11 § i språklagen ska språket i offentlig verksamhet vara ”vårdat, enkelt och begripligt”. Skrivreglerna följer främst Myndigheternas skrivregler från Språkrådet. Källorna finns i [SOURCES.md](../SOURCES.md).
 

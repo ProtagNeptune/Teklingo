@@ -5,7 +5,7 @@
 Teklingo er eit kurs i å finne fakta i ei kjelde og skrive dei med vanlege ord. Teknika er ferdigheita for KI-agentar. Kurset og ferdigheita brukar dei same 20 reglane.
 
 - **Klarspråk på nynorsk** følgjer offisiell nynorsk rettskriving og Språkrådet sine [skriveråd på nynorsk](https://sprakradet.no/klarsprak/om-skriving/generelle-skriverad-nynorsk/).
-- [Dei andre utgåvene](LANGUAGES.md) har dei same regelnummera. Regel 19 og 20 følgjer språket i kvar utgåve.
+- [Dei andre utgåvene](README.md#languages) har dei same regelnummera. Regel 19 og 20 følgjer språket i kvar utgåve.
 
 ## Start her
 

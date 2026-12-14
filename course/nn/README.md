@@ -2,7 +2,7 @@
 
 Kurset lærer deg å finne fakta i ei kjelde og skrive dei slik at lesaren kan sjekke dei. Kvar leksjon tek om lag 20 minutt. Etter åtte leksjonar kan du halde fram med den daglege øvinga.
 
-Bruk [reglane for nynorsk](../../rules/KLARSPRAK-PA-NYNORSK.md) når du øver. Du finn dei same leksjonane i [Simple English](../en/) og dei andre utgåvene i [LANGUAGES.md](../../LANGUAGES.md).
+Bruk [reglane for nynorsk](../../rules/KLARSPRAK-PA-NYNORSK.md) når du øver. Du finn dei same leksjonane i [Simple English](../en/) og dei andre utgåvene i [README.md](../../README.md#languages).
 
 | Leksjon | Emne | Reglar |
 |---|---|---|

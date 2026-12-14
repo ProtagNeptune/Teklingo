@@ -2,7 +2,7 @@
 
 Klarspråk på nynorsk er Teklingo sin stil for å skrive om fakta på nynorsk. Skriv slik at lesaren kan få tak i fakta ved første gjennomlesing.
 
-Reglane har same nummer som i [Simple English](SIMPLE-ENGLISH.md) og dei andre utgåvene i [LANGUAGES.md](../LANGUAGES.md). Regel 19 og 20 gjeld denne utgåva.
+Reglane har same nummer som i [Simple English](SIMPLE-ENGLISH.md) og dei andre utgåvene i [README.md](../README.md#languages). Regel 19 og 20 gjeld denne utgåva.
 
 Bruk reglane på teksten du skriv sjølv. Siter ordrett. Behald personnamn, titlar og namn på utgivarar slik dei står i kjelda.
 

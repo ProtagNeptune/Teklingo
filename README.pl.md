@@ -12,7 +12,7 @@
 - **Einfaches Deutsch** (niemiecki europejski, oparty na stylu *Einfache Sprache*)
 - **Italiano Chiaro** (włoski europejski, oparty na włoskiej dyrektywie z 2002 roku o jasnym języku w administracji publicznej)
 
-Pozostałe wersje wymienia plik [LANGUAGES.md](LANGUAGES.md). Każdy styl stosuje europejską odmianę języka. Dzięki temu zasady, lekcje i narzędzie sprawdzające mają spójną pisownię, słownictwo i interpunkcję. Zobacz [źródła](SOURCES.md) i [pliki stron trzecich](THIRD-PARTY.md).
+Pozostałe wersje wymienia plik [README.md](README.md#languages). Każdy styl stosuje europejską odmianę języka. Dzięki temu zasady, lekcje i narzędzie sprawdzające mają spójną pisownię, słownictwo i interpunkcję. Zobacz [źródła](SOURCES.md) i [pliki stron trzecich](THIRD-PARTY.md).
 
 ## Od czego zacząć
 
