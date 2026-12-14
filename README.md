@@ -40,6 +40,7 @@ Each style has the same 20 rules and the same eight lessons. Rules 19 and 20 dif
 | Norwegian Nynorsk | Klarspråk på nynorsk | Nynorsk (Norway), based on the Language Council of Norway’s writing advice | [rules](rules/KLARSPRAK-PA-NYNORSK.md) | [course](course/nn/) | [README](README.nn.md) |
 | Polish | Prosta Polszczyzna | Polish (Poland), based on the Ministry of Digital Affairs’ plain-language guide | [rules](rules/PROSTA-POLSZCZYZNA.md) | [course](course/pl/) | [README](README.pl.md) |
 | Portuguese | Português Claro | European Portuguese, based on LabX’s guide to plain language | [rules](rules/PORTUGUES-CLARO.md) | [course](course/pt/) | [README](README.pt.md) |
+| Romanian | Română Clară | Standard Romanian (Romania), based on the European Commission’s guide to clear writing in Romanian | [rules](rules/ROMANA-CLARA.md) | [course](course/ro/) | [README](README.ro.md) |
 | Slovak | Zrozumiteľná slovenčina | Standard Slovak, based on the European Commission’s guide to clear writing in Slovak | [rules](rules/ZROZUMITELNA-SLOVENCINA.md) | [course](course/sk/) | [README](README.sk.md) |
 | Spanish | Español Claro | European Spanish, based on Madrid’s *Comunicación Clara* guide | [rules](rules/ESPANOL-CLARO.md) | [course](course/es/) | [README](README.es.md) |
 | Swedish | Klar svenska | Swedish (Sweden), based on the Swedish government agencies’ writing rules | [rules](rules/KLAR-SVENSKA.md) | [course](course/sv/) | [README](README.sv.md) |
