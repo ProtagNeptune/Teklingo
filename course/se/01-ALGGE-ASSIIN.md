@@ -4,7 +4,7 @@ Njuolggadusat 1, 2 ja 3.
 
 Ovdamearkkaid ja bargobihtáid áššit, logut, beaivemearit ja gáldut leat hutkojuvvon.
 
-## Ovddal go čálát
+## Ovdal go čálát
 
 Jeara iežat vihtta gažaldaga.
 
@@ -14,21 +14,21 @@ Jeara iežat vihtta gažaldaga.
 4. **Man olu?** Lohku, jus gáldu addá logu.
 5. **Gean mielde?** Gáldu mii duođašta ášši.
 
-Ohca vástádusaid gáldus. Čále daid mielde ja atte lohkái saji árvvoštallat ášši.
+Ohca vástádusaid gáldus. Čále daid mielde ja atte lohkkái saji árvvoštallat ášši.
 
 ## Ovdamearkkat
 
 | Árvvoštallan | Ášši |
 |---|---|
 | Plána lihkostuvai hirbmat bures. | Bargoaddiid raportta mielde 740 olbmo ožžo barggu jagi 2025 plána bokte. | <!-- teklingo-lint ignore -->
-| Bargoheapmevuohta lea menddo alla. | Statistihkkakantuvrra mielde bargoheapmevuohta lei 8,4 % jagi 2025. | <!-- teklingo-lint ignore -->
-| Suohkanoivi háliidii mielahit jienasteaddjiid. | Gieldda beavdegirjji mielde gielddastivra vuolidii vearu 2 % jagi 2024. | <!-- teklingo-lint ignore -->
+| Bargguhisvuohta lea menddo alla. | Statistihkkakantuvrra mielde bargguhisvuohta lei 8,4 % jagi 2025. | <!-- teklingo-lint ignore -->
+| Sátnejođiheaddji háliidii duhtadit jienasteaddjiid. | Gieldda beavdegirjji mielde gielddastivra vuolidii vearu 2 % jagi 2024. | <!-- teklingo-lint ignore -->
 
-Maŋimuš ovdamearkkas gáldu muitala geat vulidedje vearu. Gáldu ii muital siva.
+Maŋimuš ovdamearkkas gáldu muitala geat vuolidedje vearu. Gáldu ii muital siva.
 
 ## Bargobihtát
 
-Čále juohke cealkaga ođđasit. Hutkka gáldu ja lohku ovdamearkan jus dat váiluba. Merke daid hutkojuvvon áššin.
+Čále juohke cealkaga ođđasit. Hutkka gáldu ja logu ovdamearkan jus dat váiluba. Merke daid hutkojuvvon áššin.
 
 1. Ođđa girjerádju rahppui menddo maŋŋit. <!-- teklingo-lint ignore -->
 2. Gávpi njiejai beare ollu diibmá. <!-- teklingo-lint ignore -->

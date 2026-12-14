@@ -8,9 +8,9 @@ Ovdamearkkaid ja bargobihtáid áššit, logut, beaivemearit ja gáldut leat hut
 
 **Namut dahkki.** Čále ”Gielddastivra dohkkehii plána” jus gáldu muitala geat dohkkehedje dan. Jus gáldu ii namat dahkki, sáhtát čállit ”Plána dohkkehuvvui”.
 
-**Vállje vearbba áiggi.** Čále ”Gielddastivra dohkkehii plána 2025-03-12” go muitalat loahpahuvvon dáhpáhusa. Čále ”Plánas lea mihttomearri” go muitalat ášši mii gusto dál. Dola perfekta jus dat čájeha ovddeš dáhpáhusa oktavuođa dálá dillái.
+**Vállje vearbba áiggi.** Čále ”Gielddastivra dohkkehii plána 2025-03-12” go muitalat loahpahuvvon dáhpáhusa. Čále ”Plánas lea mihttomearri” go muitalat ášši mii gusto dál. Doala perfeavtta jus dat čájeha ovddeš dáhpáhusa oktavuođa dálá dillái.
 
-**Čále njuolga lohkái.** Čále ”Don fertet deavdit skovi” dahje ”Deavdde skovi”.
+**Čále njuolga lohkkái.** Čále ”Don fertet deavdit skovi” dahje ”Deavdde skovi”.
 
 **Čále olles beaivemeari ISO-vuogi mielde.** Jagi maŋis boahtá mánnu ja dasto beaivi. Ovdamearka lea 2025-03-12.
 

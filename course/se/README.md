@@ -1,8 +1,8 @@
-# Oahpa Čielga Davvisámegiela
+# Oahpa Čielga davvisámegiela
 
-Dán kurssas hárjehalat čállit duohta áššiid birra. Bargga ovtta oahppoosi beaivái. Juohke oahppooasis lea bargu sullii 20 minuhttii. Oahppooasis 8 lea beaivválaš hárjehallan.
+Dán kurssas hárjehalat čállit duohta áššiid birra. Bargga ovtta oahppooasi beaivái. Juohke oahppooasis lea bargu sullii 20 minuhttii. Oahppooasis 8 lea beaivválaš hárjehallan.
 
-Loga [Čielga Davvisámegiela njuolggadusaid](../../rules/CIELGA-DAVVISAMEGIELLA.md). Seamma oahppoosat leat [eaŋgalasgillii](../en/). [README.md](../../README.md#languages) čájeha buot veršuvnnaid.
+Loga [Čielga davvisámegiela njuolggadusaid](../../rules/CIELGA-DAVVISAMEGIELLA.md). Seamma oahppooasit leat [eaŋgalasgillii](../en/). [README.md](../../README.md#languages) čájeha buot veršuvnnaid.
 
 | Oahppooassi | Ášši | Njuolggadusat |
 |---|---|---|
@@ -17,6 +17,6 @@ Loga [Čielga Davvisámegiela njuolggadusaid](../../rules/CIELGA-DAVVISAMEGIELLA
 
 ## Nu barggat
 
-1. Loga oahppoosi ja ovdamearkkaid.
-2. Bargga bargobihtáid báhpiris dahje teavstafiillas.
+1. Loga oahppooasi ja ovdamearkkaid.
+2. Bargga bargobihtáid báhpiris dahje teakstafiillas.
 3. Loga vástádusaid maŋŋel. Dárkkis čuovvu go du vástádus njuolggadusaid. Sáhtát geavahit eará sániid jus ášši seailu seammán.

@@ -11,8 +11,8 @@ Vearba sáhttá muitalit maid olmmoš dagai ja seammás árvvoštallat dan. ”D
 | Árvvoštallan | Neutrála teaksta |
 |---|---|
 | Ministtar čuoččuhii ahte bargu lea jođus. | Ministtar dajai ahte bargu lea jođus. | <!-- teklingo-lint ignore -->
-| Gielda filtii. | Gielda ii olahan mihttomeari. | <!-- teklingo-lint ignore -->
-| Gieldda skandála. | Dárkkistanraportta mielde gielda máksii seamma rehkega guovtti geardde. | <!-- teklingo-lint ignore -->
+| Gielda eahpelihkostuvai. | Gielda ii olahan mihttomeari. | <!-- teklingo-lint ignore -->
+| Gieldda skandála. | Dárkkistanraportta mielde gielda mávssii seamma rehkega guovtti geardde. | <!-- teklingo-lint ignore -->
 | Dušše 3 % oassálaste. | Kantuvrra mielde 3 % bovdejuvvon olbmuin oassálaste. | <!-- teklingo-lint ignore -->
 
 Sátni sáhttá heivet muhtin oktavuođas. Jus gáldu gohčoda logu rekordan, sáhtát doallat dan sáni go namahat gáldu ja logu.
@@ -30,7 +30,7 @@ Sátni sáhttá heivet muhtin oktavuođas. Jus gáldu gohčoda logu rekordan, s�
 
 1. Ministtar dajai ahte bušeahtas lei meattáhus.
 2. Bellodat almmuhii prográmma 2025-04-10. Dat lei dieđihan beaivemearrin 2025-01-15.
-3. Raportta mielde huksejuvvojedje 18 000 viesu. Raportta mielde mihttomearri lei 24 000 viesu. Geavat passiivva jus gáldu ii muital gii hukse viesuid.
+3. Raportta mielde huksejuvvojedje 18 000 viesu. Raportta mielde mihttomearri lei 24 000 viesu. Geavat passiivva jus gáldu ii muital gii huksii viesuid.
 4. Fitnodat dajai ahte 2,1 miljovnna evro vuoitu lei dan rekorda jagi 2025.
 
 [Boahtte oahppooassi](04-OAHPES-SANIT.md)
