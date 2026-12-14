@@ -22,7 +22,7 @@ This skill is not legal advice. The rules support a legal defence. They are not 
 
 ## Checking a draft
 
-Run `python3 tools/teklingo_lint.py --legal --lang fr texte.md` from the repository root. Replace the code and path for your edition. In all 48 editions, selected phrases about accusations or verdicts trigger a warning under rule L6. Check the source, the response and the stage of the case against rules 1, 2, 5 and 6 below. A correct report can also trigger a warning. The linter skips quoted wording and cannot tell whether an allegation is true or a report is lawful. Check quotations, headlines, restrictions and omissions yourself.
+Run `python3 tools/teklingo_lint.py --legal --lang fr texte.md` from the repository root. Replace the code and path for your edition. In all 48 editions, selected phrases about accusations or verdicts trigger a warning under rule L6. Check the source, the response and the stage of the case against rules 1, 2, 5 and 6 below. A correct report can also trigger a warning. The linter skips quotations it recognises. It can miss a quotation boundary and cannot tell whether an allegation is true or a report is lawful. Check quotations, headlines, restrictions and omissions yourself.
 
 ## General rules
 
@@ -72,14 +72,14 @@ The sections follow the order of the Languages table in the root README. Each gi
 **Law:**
 - [Ley Orgánica 10/1995, del Código Penal, arts. 205 to 210](https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a205): Defines criminal *calumnia* (imputing a crime knowingly falsely or with reckless disregard for truth, exempt if proved true under art. 207) and serious criminal *injuria* (injury to dignity, noting art. 173.4, where factual imputations are serious only if made knowingly falsely or with reckless disregard for truth, and truth is a defence under art. 210 for public officials acting in office or administrative offences).
 - [Ley Orgánica 1/1982, de protección civil del derecho al honor, art. 7.7](https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196): Treats factual imputations or value judgements that injure a person's dignity by damaging reputation or attacking self-esteem as unlawful civil interference with the right to honour.
-- [Ley Orgánica 2/1984, reguladora del derecho de rectificación, arts. 1 to 3](https://www.boe.es/buscar/act.php?id=BOE-A-1984-7248): Gives any natural or legal person the right to demand publication of a rectification within three days when a media outlet reports inaccurate facts about them that may cause harm, without added commentary.
+- For the right of correction under [Ley Orgánica 2/1984, arts. 1 to 3](https://www.boe.es/buscar/act.php?id=BOE-A-1984-7248), see the [Spanish section](#español-claro-es). The seven-calendar-day period for sending a correction runs from publication. The usual three-day publication period runs from receipt, with special rules for infrequent publications and broadcasts.
 - [Tribunal Constitucional, STC 171/2004, FFJJ 2 to 4](https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/5176): Applies constitutional freedom of information alongside European Convention on Human Rights art. 10.1, requires public interest and diligent prior verification against objective data (excluding mere rumours or unverified insinuations), and defines neutral reporting (*reportaje neutral*) as faithfully transmitting identified third-party statements without altering their weight or re-elaborating them.
 
 **Writing rules:**
 - Verify every factual claim against objective data before publishing, and never present rumours, speculation or unverified accusations as facts. Builds on Teknika rules 1, 4. Adds: Under Código Penal arts. 205 and 208 and STC 171/2004 FJ 4, reckless disregard for truth or lack of prior verification removes constitutional protection.
 - When reporting a third party's accusation, name the speaker explicitly and reproduce the statement faithfully without adding editorial weight or reworking it into your own claim. Builds on Teknika rules 1, 5, 6. Adds: Spanish constitutional doctrine (*reportaje neutral*, STC 171/2004 FJ 3) protects reporting third-party accusations only when the speaker is named and the publisher acts as a faithful transmitter.
 - Avoid insulting expressions, judging adjectives and value judgements that attack a person's dignity. Builds on Teknika rules 2, 6, 7. Adds: Both Código Penal art. 208 and LO 1/1982 art. 7.7 protect dignity against degrading expressions as well as false factual imputations.
-- Keep factual claims strictly accurate and be ready to publish a prompt, unannotated correction if a named person or body exercises the statutory right of rectification. Builds on Teknika rules 1, 5. Adds: LO 2/1984 gives any affected natural or legal person a short-deadline statutory right to rectify inaccurate factual reports.
+- Send requests to the editor promptly and preserve the original wording. Builds on Teknika rules 1, 5. Adds: a person or body may seek to correct reported facts about them that they consider inaccurate and whose disclosure could harm them. Check the Spanish deadlines above.
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in Spain before you publish.
 
@@ -310,6 +310,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 **Law:**
 - [Faroese Penal Code (*Revsilógin*, *Løgtingslógarkunngerð nr. 8 frá 20.02.2024 um revsing*), §§ 267 to 271](https://logir.fo/Logtingslogarkunngerd/8-fra-20-02-2024-um-revsing-Revsilogin): Faroese Act penalising degrading words or allegations liable to harm public reputation (§ 267) and allegations made against better knowledge or without reasonable grounds (§ 268), exempting allegations proved true or made in good faith under a duty to speak or to protect an evident public, own or third-party interest (§ 269), penalising improperly degrading wording or groundless offensive remarks even if truth is proved (§ 270), and barring proof of a criminal act after a final acquittal (§ 271).
 - [Danish Royal Decree extending the Liability in Damages Act to the Faroe Islands (*Anordning nr. 582 af 23. juni 2008 om ikrafttræden for Færøerne af lov om erstatningsansvar*), § 26](https://logir.fo/Anordning/582-fra-23-06-2008-om-ikrafttraeden-for-Faeroerne-af-lov-om-erstatningsansvar): Danish law in force in the Faroe Islands requiring anyone responsible for an unlawful infringement of another person's honour, privacy, liberty or person to pay compensation for non-pecuniary harm (*tort*).
+- [Faroese Media Liability Act, 45/2006, §§ 34 and 36 to 40](https://logir.fo/Logtingslog/45-fra-16-05-2006-um-fjolmidlaabyrgd-sum-broytt-vid-logtingslog-nr-30-fra-30-april) requires good media practice. In covered media, the person concerned may request a reply to factual information that could cause substantial financial or other harm. This right does not apply if the information is accurate beyond doubt. Send the written request to the editor within four weeks of publication. Separate rules apply to broadcast advertising.
 
 **Writing rules:**
 - Never make or spread a reputation-damaging accusation unless you can prove it true or have reasonable grounds to believe it true at publication. Builds on Teknika rules 1, 4, 5. Adds: *Revsilógin* § 268 raises penalties when an allegation is spread against better knowledge or without reasonable grounds.
@@ -320,7 +321,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in the Faroe Islands before you publish.
 
-**Checked:** 2026-12-14. Opened *Revsilógin* (Løgtingslógarkunngerð nr. 8/2024) and *Anordning nr. 582/2008* on `logir.fo`. Could not open the Faroese Media Liability Act (*Løgtingslóg nr. 45/2006 um fjølmiðlaábyrgd*, covering media ethics and right of reply) on `logir.fo` (page path resolved to LawNotFound) or `retsinformation.dk` (JavaScript required).
+**Checked:** 2026-12-14. Opened *Revsilógin* (8/2024), *Anordning nr. 582/2008* and *Løgtingslóg nr. 45/2006 um fjølmiðlaábyrgd* as amended in 2021 on `logir.fo`.
 
 <!-- section: fi -->
 
@@ -330,7 +331,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 **Law:**
 - [Criminal Code, 39/1889, ch. 24 §§ 8–10](https://www.finlex.fi/fi/lainsaadanto/1889/39-001#chp_24): It penalises harmful false information or insinuation, other disparagement and certain disclosures of private life, with exceptions for specified public-interest expression.
-- [Act on the Exercise of Freedom of Expression in Mass Media, 460/2003, §§ 8–11](https://www.finlex.fi/fi/lainsaadanto/2003/460/muutoshistoria/20250410): It gives individuals a right of reply to offensive coverage on reasonable grounds and provides correction rights for inaccurate information.
+- [Act 460/2003 on freedom of expression in mass media, §§ 8 to 11](https://www.finlex.fi/fi/lainsaadanto/2003/460/muutoshistoria/20250410) covers replies and corrections. Individuals with reasonable grounds to feel offended can reply in specified media. Individuals, organisations, foundations and authorities can seek correction of inaccurate information about them or their activities. An exception applies if the error is so minor that correction is clearly unnecessary. Submit either request to the responsible editor within 14 days of publication in the form required by § 11.
 
 **Writing rules:**
 - Check the facts and what the headline, caption or juxtaposition implies. Builds on Teknika rules 1, 4, 5. Adds: A false insinuation can be defamatory even without an explicit accusation.
@@ -402,8 +403,9 @@ The sections follow the order of the Languages table in the root README. Each gi
 - [Strafgesetzbuch (StGB), § 185 Beleidigung](https://www.gesetze-im-internet.de/stgb/__185.html): insult is a criminal offence, with a higher penalty when it is public or spread as content.
 - [StGB, § 186 Üble Nachrede](https://www.gesetze-im-internet.de/stgb/__186.html): asserting or spreading a fact about another person that can bring them into contempt is punishable "wenn nicht diese Tatsache erweislich wahr ist".
 - [StGB, § 187 Verleumdung](https://www.gesetze-im-internet.de/stgb/__187.html): asserting or spreading an untrue fact against better knowledge carries a higher penalty.
-- [StGB, § 188](https://www.gesetze-im-internet.de/stgb/__188.html): higher penalties apply to these offences against a person in political life, down to local level.
+- [StGB, § 188](https://www.gesetze-im-internet.de/stgb/__188.html) increases penalties for qualifying public, assembly or disseminated offences against a political figure, including at local level. The motive must relate to the person’s public position and the act must be capable of substantially hindering their public work.
 - [StGB, § 190 Wahrheitsbeweis durch Strafurteil](https://www.gesetze-im-internet.de/stgb/__190.html): a final conviction proves the truth of an alleged offence. A final acquittal before the statement excludes the proof of truth.
+- [StGB, § 192](https://www.gesetze-im-internet.de/stgb/__192.html) allows punishment under § 185 even for a proven fact if the wording or circumstances amount to an insult.
 - [StGB, § 193 Wahrnehmung berechtigter Interessen](https://www.gesetze-im-internet.de/stgb/__193.html): statements made to safeguard legitimate interests are punishable only if the form or the circumstances show an insult.
 - [Bundesverfassungsgericht, Beschluss vom 10. November 1998, 1 BvR 1531/96](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1998/11/rs19981110_1bvr153196.html), paragraphs 52 to 56: a person who states negative facts about others has duties of care ("Sorgfaltspflichten"). The duties are stricter for the media than for private persons. If the duties were met, a claim later found untrue is lawful at the time it was made. A person who cannot support a claim with facts ("Belegtatsachen") is treated as if the claim were untrue.
 - [Bundesgerichtshof, Urteil vom 20. Juni 2023, VI ZR 262/21](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VI_ZS/2021/VI_ZR_262-21.pdf?__blob=publicationFile&v=1) (ECLI:DE:BGH:2023:200623UVIZR262.21.0), headnote: reporting a suspicion about an identifiable person needs a minimum of evidence. It must not present the person as already proven guilty ("Vorverurteilung"). A statement of the person must normally be requested before publication.
@@ -417,7 +419,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in Germany before you publish.
 
-**Checked:** 2026-12-14. Opened gesetze-im-internet.de for §§ 185, 186, 187, 188, 190, 193 and 194 StGB. Opened the decision of the Bundesverfassungsgericht on its own site and the judgment of the Bundesgerichtshof on its own site. Not opened: § 192 StGB, and the press laws of the Länder, which set the right of reply ("Gegendarstellung"). They are not listed.
+**Checked:** 2026-12-14. Opened gesetze-im-internet.de for §§ 185, 186, 187, 188, 190, 192, 193 and 194 StGB. Opened the decision of the Bundesverfassungsgericht on its own site and the judgment of the Bundesgerichtshof on its own site. Not opened: the press laws of the Länder, which set the right of reply ("Gegendarstellung"). They are not listed.
 
 <!-- section: el -->
 
@@ -683,13 +685,14 @@ The sections follow the order of the Languages table in the root README. Each gi
 **Where:** Norway, Sweden and Finland (the shared written Northern Sámi standard used in all three countries, as `README.se.md` states).
 
 **Law:**
-- **Norway:**
+- **Norway:** See also the [Bokmål section](#klarspråk-på-bokmål-nb).
   - [Tort Liability Act (*Lov om skadeserstatning*, LOV-1969-06-13-26), § 3-6 a](https://lovdata.no/dokument/NL/lov/1969-06-13-26/KAPITTEL_3#%C2%A73-6a): Sets civil liability for negligently making a statement liable to harm another person's honour or reputation, and exempts a statement justified on a freedom-of-expression balance weighing adequate factual basis, degree of harm, opportunity to respond, public interest or other good reason, and diligent good faith.
   - [Supreme Court of Norway (*Høyesteretts ankeutvalg*), HR-2025-1005-U (2025-05-30), paras. 21 and 37](https://www.domstol.no/globalassets/upload/hret/avgjorelser/2025/juni/hr-2025-1005-u.pdf#page=4): Confirms that the balance under § 3-6 a follows Supreme Court precedent and European Convention on Human Rights arts. 8 and 10, weighing factual basis, severity, identification of named people and opportunity to respond (the dissent quotes § 3-6 a(2) in para. 37).
 - **Sweden:**
-  - [Swedish Criminal Code (*Brottsbalk*, SFS 1962:700), ch. 5 §§ 1 to 3](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/#K5P1): Penalises defamation (*förtal*, § 1) and gross defamation (*grovt förtal*, § 2) for pointing someone out as criminal or blameworthy or giving information liable to expose them to others' contempt, exempting a statement only if the speaker had a duty to speak or disclosure was defensible in the circumstances and proves truth or reasonable grounds (§ 1(2)), and penalises direct insult (*förolämpning*, § 3, amended by Lag 2026:1318).
+  - [Swedish Criminal Code, ch. 5 §§ 1 to 3](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/#K5P1) covers defamation, gross defamation and insult. Under § 1, the speaker must have a duty or defensible reason to disclose the information and show truth or reasonable grounds. Section 3 on insult was amended by Lag 2026:1318. For press and broadcast rules see the [Swedish section](#klar-svenska-sv).
 - **Finland:**
   - [Criminal Code of Finland (*Rikoslaki*, 39/1889), ch. 24 §§ 8 to 10 (Finlex official English translation)](https://www.finlex.fi/api/media/statute-foreign-language-translation/893995/mainPdf/main.pdf?timestamp=2025-12-04T06%3A17%3A49.000Z#page=151): Penalises spreading private-life information causing damage or contempt (§ 8), defamation by false information, false insinuation or other disparagement (§ 9), and aggravated defamation (§ 10), while exempting criticism of political, business, public, scientific or artistic activity and public-interest reporting that do not clearly exceed acceptable bounds (§§ 8 to 9).
+  - For reply and correction rights under Act 460/2003, §§ 8 to 11, see the [Finnish section](#selkeä-suomi-fi).
 
 **Writing rules:**
 - Back every reputation-damaging claim with an adequate factual basis before publishing, and name the source. Builds on Teknika rules 1, 4, 5. Adds: Norway's § 3-6 a requires an adequate factual basis and diligent good faith, Sweden's ch. 5 § 1 requires proof of truth or reasonable grounds, and Finland's ch. 24 § 9 penalises false information or insinuations.
@@ -700,7 +703,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in Norway, Sweden or Finland before you publish.
 
-**Checked:** 2026-12-14. Opened Norway's *Skadeserstatningsloven* § 3-6 a on `lovdata.no`, Supreme Court decision HR-2025-1005-U on `domstol.no`, Sweden's *Brottsbalk* ch. 5 §§ 1 to 3 on `riksdagen.se`, and Finland's *Rikoslaki* ch. 24 §§ 8 to 10 (pp. 151 to 152) on `finlex.fi`. Could not open Finland's Act on the Exercise of Freedom of Expression in Mass Media (460/2003, right of reply and correction) at its legacy Finlex PDF URL (HTTP 404).
+**Checked:** 2026-12-14. Opened Norway's *Skadeserstatningsloven* § 3-6 a on `lovdata.no`, Supreme Court decision HR-2025-1005-U on `domstol.no`, Sweden's *Brottsbalk* ch. 5 §§ 1 to 3 on `riksdagen.se`, and Finland's *Rikoslaki* ch. 24 §§ 8 to 10 (pp. 151 to 152) on `finlex.fi`. Also checked §§ 8 to 11 of Act 460/2003 on Finlex.
 
 <!-- section: nb -->
 
@@ -982,7 +985,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 - [Código Penal, artículos 208 to 210 (De la injuria)](https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a208): an insult harms a person's dignity. An insult that imputes facts is serious only when made with knowledge of falsity or reckless disregard for the truth. Truth is a defence for facts about public officials in their duties.
 - [Código Penal, artículos 211 and 214](https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a211): calumny and insult through the press or similar media count as public. A retraction before the court lowers the penalty and can be published in the same medium.
 - [Ley Orgánica 1/1982, artículo séptimo, apartado 7](https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196#aseptimo): the imputation of facts or value judgements that harm a person's dignity is an unlawful intrusion under civil law.
-- [Ley Orgánica 2/1984, artículo primero](https://www.boe.es/buscar/act.php?id=BOE-A-1984-7248#aprimero): every person has the right to correct information about facts that concern them and that they consider inaccurate.
+- [Ley Orgánica 2/1984, arts. 1 to 3](https://www.boe.es/buscar/act.php?id=BOE-A-1984-7248) covers media reports of facts about a person or body that they consider inaccurate and whose disclosure could harm them. They must send the written correction to the outlet’s director within seven calendar days following publication or broadcast. For a valid request, the outlet normally has three days following receipt to publish the correction in full, with similar prominence and no comment. If publication frequency prevents that, it must appear in the next issue. For radio or television, the requester can demand a comparable slot within the three days if the original programme cannot meet the deadline.
 - [Tribunal Constitucional, Sentencia 6/1988, de 21 de enero](https://www.boe.es/boe/dias/1988/02/05/pdfs/T00019-00027.pdf), fundamento jurídico 5: truthful information does not mean proven truth. It requires a specific diligence: what is transmitted as facts must be checked first against objective data. The Constitution does not protect a person who communicates "como hechos simples rumores o, peor aún, meras invenciones o insinuaciones insidiosas".
 
 **Writing rules:**
@@ -990,7 +993,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 - Never present a rumour, an invention or an insinuation as a fact. If a rumour is the only source, leave the fact out. Builds on Teknika rule 4. Adds: the Constitutional Court excludes rumours presented as facts from protection.
 - Never write that a person committed a crime unless a final judgment says so. Write who accuses them and the stage of the case. Builds on Teknika rules 1, 4 and 5. Adds: imputing a crime with reckless disregard for the truth is calumny, and the Constitution guarantees the presumption of innocence.
 - Use no value judgements about the person. Builds on Teknika rules 6 and 7. Adds: civil law treats a value judgement that harms a person's dignity as an unlawful intrusion.
-- Report the person's correction or reply next to the statement it answers. Builds on Teknika rule 1. Adds: the law gives every person the right to correct inaccurate facts about them.
+- Send requests to the editor promptly and preserve the original wording. Builds on Teknika rules 1, 5. Adds: a person or body may seek to correct reported facts about them that they consider inaccurate and whose disclosure could harm them. Check the deadlines above.
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in Spain before you publish.
 
@@ -1075,10 +1078,10 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 **Writing rules:**
 - Hold documented proof of every damaging factual claim before you publish, never relying on evidence found later. Builds on Teknika rules 1, 4, 5. Adds: In ECLI:NL:HR:2023:275, the Supreme Court held that good faith under art. 261(3) Sr is judged at the time of publication, so later documents do not establish it.
-- Publish a reputation-damaging allegation only when you have good-faith grounds both that it is true and that the public interest requires stating it. Builds on Teknika rules 1, 3, 4. Adds: Art. 261(3) Sr requires both good-faith belief in truth and public-interest necessity.
+- Document the grounds for believing the allegation and why the public interest requires disclosure. Builds on Teknika rules 1, 3, 4. Adds: under art. 261(3) Sr this good-faith route is separate from necessary defence. See the [Dutch section](#helder-nederlands-nl) for the codes and the separate civil remedy of court-ordered correction.
 - Never publish or repeat a damaging factual claim you know is false. Builds on Teknika rules 1, 4. Adds: Art. 262(1) Sr penalises knowing falsehood as *laster* with higher penalties than *smaad*.
 - Use neutral, non-abusive wording about named people and legal entities, and attribute disputed claims to their named source. Builds on Teknika rules 1, 6, 7. Adds: Dutch defamation law protects both individuals and legal entities (as in ECLI:NL:HR:2023:275) against intentional attacks on honour or good name.
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in the Netherlands before you publish.
 
-**Checked:** 2026-12-14. Opened both official Rechtspraak XML decisions (`ECLI:NL:HR:2023:275` and `ECLI:NL:RBDHA:2021:17294`) on `data.rechtspraak.nl`. Could not open `wetten.overheid.nl` (`BWBR0001854` for *Wetboek van Strafrecht* arts. 261, 262, 266 and 267, and `BWBR0005289` for *Burgerlijk Wetboek* Book 6 arts. 162 and 167) because the portal presented an Anubis proof-of-work challenge.
+**Checked:** 2026-12-14. Opened both official Rechtspraak XML decisions on `data.rechtspraak.nl` and the official consolidated codes linked in the Dutch section.
