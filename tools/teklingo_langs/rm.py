@@ -6,6 +6,11 @@ import re
 CODE = "rm"
 RULES_FILENAME = "RUMANTSCH-SIMPEL"
 
+LEGAL_REVIEW = (
+    ("accusà", "accusada", "sentenzià", "sentenziada"),
+    "Controllai la funtauna, la resposta ed il stadi da la procedura.",
+)
+
 WORDS = [
     ("4", r"(?:ins di|i vegn ditg)(?=\s+ch(?:e\b|[’']))",
      "inditgai tgi che ha fatg l’affirmaziun"),

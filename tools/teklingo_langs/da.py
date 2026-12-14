@@ -17,6 +17,11 @@ import re
 CODE = "da"
 RULES_FILENAME = "DANSK-KLARSPROG"
 
+LEGAL_REVIEW = (
+    ("sigtet for", "tiltalt for", "dømt for"),
+    "Tjek kilden, svaret og sagens status.",
+)
+
 MONTHS = "januar|februar|marts|april|maj|juni|juli|august|september|oktober|november|december"
 
 # "Skal/skulle have" with a participle can report hearsay ("skal have modtaget").

@@ -8,6 +8,12 @@
 CODE = "sv"                       # as in course/sv/ and README.sv.md
 RULES_FILENAME = "KLAR-SVENSKA"  # rules/KLAR-SVENSKA.md, without .md
 
+# Optional literal phrases for --legal and the local warning. Use whole words.
+LEGAL_REVIEW = (
+    ("åtalad för", "dömd för"),
+    "Kontrollera källan, svaret och hur långt ärendet har kommit.",
+)
+
 # Word lists, checked as warnings, case-insensitive, at word boundaries.
 # (rule number, regex alternation, message in the language)
 WORDS = [

@@ -18,6 +18,11 @@ import re
 CODE = "fi"
 RULES_FILENAME = "SELKEA-SUOMI"
 
+LEGAL_REVIEW = (
+    ("syytetään", "syytettynä", "tuomittiin", "syyllistyi"),
+    "Tarkista lähde, vastaus ja asian käsittelyvaihe.",
+)
+
 MONTH_STEMS = "tammi|helmi|maalis|huhti|touko|kesä|heinä|elo|syys|loka|marras|joulu"
 
 WORDS = [

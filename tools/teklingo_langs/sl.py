@@ -14,6 +14,11 @@ import re
 CODE = "sl"
 RULES_FILENAME = "JASNA-SLOVENSCINA"
 
+LEGAL_REVIEW = (
+    ("obtožen", "obtožena", "obsojen", "obsojena"),
+    "Preverite vir, odziv in fazo postopka.",
+)
+
 MID_SENTENCE = r"(?<=[^\s.!?:]\s)(?<![.!?][«“”]\s)"
 
 WORDS = [

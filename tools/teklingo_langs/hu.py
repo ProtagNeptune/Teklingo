@@ -21,6 +21,11 @@ import re
 CODE = "hu"
 RULES_FILENAME = "KOZERTHETO-MAGYAR"
 
+LEGAL_REVIEW = (
+    ("vádat emeltek", "elítélték", "bűnösnek találták"),
+    "Ellenőrizze a forrást, a választ és az eljárás szakaszát.",
+)
+
 # "végre" means "finally", but it is also the verbal prefix of "végrehajt"
 # when it stands after the verb: "hajtotta végre" (carried out). Fixed-width
 # look-behinds skip the forms of "hajt" before it.

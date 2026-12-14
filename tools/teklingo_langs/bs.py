@@ -8,6 +8,11 @@ import re
 CODE = "bs"
 RULES_FILENAME = "JASAN-BOSANSKI"
 
+LEGAL_REVIEW = (
+    ("optužen", "optužena", "osuđen", "osuđena"),
+    "Provjerite izvor, odgovor i fazu postupka.",
+)
+
 WORDS = [
     ("4", r"navodno|navodn(?:i|a|e|og|oga|om|ome|oj|im|ima|ih|u)|priča se da|kako se priča|prema neslužbenim informacijama",
      "provjerite ima li tvrdnja izvor ili je izostavite"),

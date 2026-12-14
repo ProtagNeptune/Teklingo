@@ -10,6 +10,11 @@ import re
 CODE = "cs"
 RULES_FILENAME = "SROZUMITELNA-CESTINA"
 
+LEGAL_REVIEW = (
+    ("obviněn", "obviněna", "obžalován", "obžalována", "odsouzen", "odsouzena"),
+    "Ověřte zdroj, vyjádření a fázi řízení.",
+)
+
 WORDS = [
     ("4", r"prý|údajně|říká se, že|proslýchá se|podle zákulisních informací",
      "Ověřte zprávu a uveďte její zdroj."),

@@ -12,6 +12,11 @@ service (aspect, numerals). See .handoff/pl.md.
 CODE = "pl"
 RULES_FILENAME = "PROSTA-POLSZCZYZNA"
 
+LEGAL_REVIEW = (
+    ("oskarżony o", "oskarżona o", "skazany za", "skazana za"),
+    "Sprawdź źródło, odpowiedź i etap postępowania.",
+)
+
 PAST = r"(?:ł|ła|ło|ły|li)"  # past-tense endings: przyjął is not covered, przyjmował is
 INFINITIVE = r"(?:\w+ć|(?:po)?móc|biec|piec|strzec)"
 MID_SENTENCE = r"(?<=[^\s.!?:]\s)"  # a capital letter that does not start a sentence

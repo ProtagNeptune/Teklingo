@@ -14,6 +14,11 @@ import re
 CODE = "hr"
 RULES_FILENAME = "JASAN-HRVATSKI"
 
+LEGAL_REVIEW = (
+    ("optužen", "optužena", "osuđen", "osuđena"),
+    "Provjerite izvor, odgovor i fazu postupka.",
+)
+
 MID_SENTENCE = r"(?<=[^\s.!?:]\s)"  # a capital letter that does not start a sentence
 
 WORDS = [

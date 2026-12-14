@@ -8,6 +8,11 @@ import re
 CODE = "cnr"
 RULES_FILENAME = "JASAN-CRNOGORSKI"
 
+LEGAL_REVIEW = (
+    ("optužen", "optužena", "osuđen", "osuđena", "оптужен", "оптужена", "осуђен", "осуђена"),
+    "Provjerite izvor, odgovor i fazu postupka.",
+)
+
 MONTHS = (
     r"januar(?:a)?|februar(?:a)?|mart(?:a)?|april(?:a)?|maj(?:a)?|jun(?:a)?"
     r"|jul(?:a)?|avgust(?:a)?|septemb(?:ar|ra)|oktob(?:ar|ra)|novemb(?:ar|ra)|decemb(?:ar|ra)"

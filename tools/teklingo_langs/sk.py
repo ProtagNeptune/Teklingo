@@ -11,6 +11,11 @@ import re
 CODE = "sk"
 RULES_FILENAME = "ZROZUMITELNA-SLOVENCINA"
 
+LEGAL_REVIEW = (
+    ("obvinený", "obvinená", "obžalovaný", "obžalovaná", "odsúdený", "odsúdená"),
+    "Overte zdroj, vyjadrenie a štádium konania.",
+)
+
 WORDS = [
     ("4", r"vraj|údajne|hovorí sa, že",
      "overte tvrdenie, uveďte jeho zdroj alebo ho vynechajte"),

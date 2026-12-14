@@ -14,6 +14,11 @@ import re
 CODE = "mk"
 RULES_FILENAME = "JASEN-MAKEDONSKI"
 
+LEGAL_REVIEW = (
+    ("обвинет", "обвинета", "осуден", "осудена"),
+    "Проверете ги изворот, одговорот и фазата на постапката.",
+)
+
 WORDS = [
     # Rule 4: explicit hearsay markers. Reported future-in-the-past is checked in extra_checks.
     ("4", r"наводно|наводен|наводна(?:та)?|наводни(?:от|те)?|наводното|божем\w*"

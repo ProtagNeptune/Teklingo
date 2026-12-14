@@ -11,6 +11,11 @@ import re
 CODE = "ro"
 RULES_FILENAME = "ROMANA-CLARA"
 
+LEGAL_REVIEW = (
+    ("acuzat de", "acuzată de", "condamnat pentru", "condamnată pentru"),
+    "Verificați sursa, răspunsul și etapa procedurii.",
+)
+
 WORDS = [
     ("4", r"se (?:zvonește|spune) că|din câte se pare|potrivit unor surse neoficiale",
      "verificați informația și numiți sursa. Scoateți zvonul dacă nu aveți o sursă"),

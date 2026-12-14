@@ -11,6 +11,11 @@ import re
 CODE = "fo"
 RULES_FILENAME = "GREITT-FOROYSKT"
 
+LEGAL_REVIEW = (
+    ("ákærdur", "ákærd", "dømdur fyri", "dømd fyri"),
+    "Kanna kelduna, svarið og hvar málið stendur.",
+)
+
 WORDS = [
     ("4", r"tað\s+(?:sigst|frættist),?\s+at",
      "Kanna, hvør sigur tað. Nevn kelduna ella tak setningin burtur."),

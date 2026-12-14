@@ -14,6 +14,11 @@ import re
 CODE = "sv"
 RULES_FILENAME = "KLAR-SVENSKA"
 
+LEGAL_REVIEW = (
+    ("åtalad för", "åtalades för", "dömd för", "dömdes för"),
+    "Kontrollera källan, svaret och hur långt ärendet har kommit.",
+)
+
 MONTHS = "januari|februari|mars|april|maj|juni|juli|augusti|september|oktober|november|december"
 
 # A supine (fått, gjort, betalat, skrivit) after "ha" or "har", but not a

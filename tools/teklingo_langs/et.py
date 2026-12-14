@@ -10,6 +10,11 @@ import re
 CODE = "et"
 RULES_FILENAME = "SELGE-EESTI-KEEL"
 
+LEGAL_REVIEW = (
+    ("süüdistatakse", "süüdi mõistetud"),
+    "Kontrolli allikat, vastust ja menetluse etappi.",
+)
+
 WORDS = [
     ("4", r"väidetavalt|kuuldavasti|kuulduste\s+kohaselt|räägitakse,?\s+et|polevat"
           r"|olevat\s+(?:\w+\s+){0,3}\w+(?:nud|tud|dud)",

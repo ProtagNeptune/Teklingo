@@ -14,6 +14,11 @@ import re
 CODE = "gl"
 RULES_FILENAME = "GALEGO-CLARO"
 
+LEGAL_REVIEW = (
+    ("acusado de", "acusada de", "condenado por", "condenada por", "culpable"),
+    "Comprobe a fonte, a resposta e a fase do proceso.",
+)
+
 WORDS = [
     (
         "4",

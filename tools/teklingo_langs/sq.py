@@ -14,6 +14,11 @@ import re
 CODE = "sq"
 RULES_FILENAME = "SHQIPE-E-QARTE"
 
+LEGAL_REVIEW = (
+    ("akuzohet për", "u dënua për", "fajtor për", "fajtore për"),
+    "Kontrolloni burimin, përgjigjen dhe fazën e procedurës.",
+)
+
 MID_SENTENCE = r"(?<=[^\s.!?:]\s)"  # a capital letter that does not start a sentence
 
 WORDS = [

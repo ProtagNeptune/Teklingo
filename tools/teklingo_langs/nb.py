@@ -6,6 +6,11 @@ import re
 CODE = "nb"
 RULES_FILENAME = "KLARSPRAK-PA-BOKMAL"
 
+LEGAL_REVIEW = (
+    ("siktet for", "tiltalt for", "dømt for"),
+    "Sjekk kilden, svaret og hvor langt saken har kommet.",
+)
+
 WORDS = [
     ("4", r"etter sigende|ifølge rykter|det sies at|skal ha (?:(?:blitt|vært) )?(?:skjult|mottatt|sendt|gjort|sagt|gitt|betalt)",
      "sjekk hvem som oppgir dette, og ta med kilden"),

@@ -11,6 +11,11 @@ import re
 CODE = "oc-provenc-grclass"
 RULES_FILENAME = "PROVENCAU-CLAR"
 
+LEGAL_REVIEW = (
+    ("acusat de", "acusada de", "condamnat", "condamnada"),
+    "Verificatz la fònt, la respònsa e l’estat de l’afaire.",
+)
+
 WORDS = [
     (
         "4",

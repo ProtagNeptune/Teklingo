@@ -12,6 +12,11 @@ import re
 CODE = "fy"
 RULES_FILENAME = "DUDLIK-FRYSK"
 
+LEGAL_REVIEW = (
+    ("beskuldige fan", "feroardiele foar", "skuldich oan"),
+    "Kontrolearje de boarne, de reaksje en de stân fan de saak.",
+)
+
 MONTHS = (
     "jannewaris|febrewaris|maart|april|maaie|juny|july|augustus|"
     "septimber|oktober|novimber|desimber"

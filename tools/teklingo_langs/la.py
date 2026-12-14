@@ -19,6 +19,11 @@ import re
 CODE = "la"
 RULES_FILENAME = "LATINA-PLANA"
 
+LEGAL_REVIEW = (
+    ("accusatus est", "accusata est", "damnatus est", "damnata est"),
+    "Fontem, responsum et statum causae inspice.",
+)
+
 # (rule, pattern, message). Case-insensitive, whole words, outside quotes.
 WORDS = [
     # Hearsay. "dicitur" can also mean "is called": the warning asks to check.

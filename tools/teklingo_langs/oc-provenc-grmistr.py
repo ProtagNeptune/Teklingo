@@ -4,6 +4,11 @@ import re
 CODE = "oc-provenc-grmistr"
 RULES_FILENAME = "PROUVENCAU-CLAR"
 
+LEGAL_REVIEW = (
+    ("acusa de", "acusado de", "coundana", "coundanado"),
+    "Verificas la font, la responso e l’estat de l’afaire.",
+)
+
 WORDS = [
     (
         "4",

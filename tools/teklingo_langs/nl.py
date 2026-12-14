@@ -23,6 +23,11 @@ import re
 CODE = "nl"
 RULES_FILENAME = "HELDER-NEDERLANDS"
 
+LEGAL_REVIEW = (
+    ("beschuldigd van", "veroordeeld voor", "schuldig aan"),
+    "Controleer de bron, de reactie en de stand van de zaak.",
+)
+
 MONTHS = "januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december"
 
 WORDS = [

@@ -6,6 +6,11 @@ import re
 CODE = "nn"
 RULES_FILENAME = "KLARSPRAK-PA-NYNORSK"
 
+LEGAL_REVIEW = (
+    ("sikta for", "tiltalt for", "dømd for"),
+    "Sjekk kjelda, svaret og kor langt saka har kome.",
+)
+
 WORDS = [
     ("4", r"etter seiande|det blir sagt at|det vert sagt at|skal ha (?:(?:blitt|vorte) )?(?:halde att|gøymt|motteke|sendt|gjort|sagt|gjeve|gitt|betalt)",
      "sjekk kven som oppgir dette, og ta med kjelda"),

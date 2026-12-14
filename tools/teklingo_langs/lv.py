@@ -10,6 +10,11 @@ import re
 CODE = "lv"
 RULES_FILENAME = "SKAIDRA-LATVIESU-VALODA"
 
+LEGAL_REVIEW = (
+    ("apsūdzēts", "apsūdzēta", "notiesāts", "notiesāta"),
+    "Pārbaudiet avotu, atbildi un procesa stadiju.",
+)
+
 WORDS = [
     ("4", r"kā\s+runā(?=\s*[,.])|runā,\s+ka|(?<!tā,\s)it\s+kā",
      "pārbaudiet, vai avots apstiprina apgalvojumu, un nosauciet avotu"),

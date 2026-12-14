@@ -4,6 +4,11 @@ import re
 CODE = "ca"
 RULES_FILENAME = "CATALA-PLANER"
 
+LEGAL_REVIEW = (
+    ("acusat de", "acusada de", "condemnat per", "condemnada per", "culpable"),
+    "Comproveu la font, la resposta i la fase del procediment.",
+)
+
 WORDS = [
     (
         "4",

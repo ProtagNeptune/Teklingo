@@ -20,6 +20,10 @@ Load [Teknika](../teknika/SKILL.md) first. Its 20 rules still apply. The add-on 
 
 This skill is not legal advice. The rules support a legal defence. They are not a defence on their own. Before publication, ask a lawyer in the place where the text is published.
 
+## Checking a draft
+
+Run `python3 tools/teklingo_lint.py --legal --lang fr texte.md` from the repository root. Replace the code and path for your edition. In all 48 editions, selected phrases about accusations or verdicts trigger a warning under rule L6. Check the source, the response and the stage of the case against rules 1, 2, 5 and 6 below. A correct report can also trigger a warning. The linter skips quoted wording and cannot tell whether an allegation is true or a report is lawful. Check quotations, headlines, restrictions and omissions yourself.
+
 ## General rules
 
 These rules hold in every section. Each one names the Teknika rules it builds on.

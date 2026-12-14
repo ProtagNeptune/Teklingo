@@ -11,6 +11,11 @@ import re
 CODE = "sr"
 RULES_FILENAME = "JASAN-SRPSKI"
 
+LEGAL_REVIEW = (
+    ("оптужен", "оптужена", "осуђен", "осуђена", "optužen", "optužena", "osuđen", "osuđena"),
+    "Проверите извор, одговор и фазу поступка.",
+)
+
 WORDS = [
     ("4", r"наводно|navodno|прича\s+се\s+да|priča\s+se\s+da|говори\s+се\s+да|govori\s+se\s+da",
      "проверите извор. Наведите ко је то рекао или изоставите тврдњу"),

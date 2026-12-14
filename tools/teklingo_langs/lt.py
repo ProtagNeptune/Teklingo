@@ -10,6 +10,11 @@ import re
 CODE = "lt"
 RULES_FILENAME = "AISKI-LIETUVIU-KALBA"
 
+LEGAL_REVIEW = (
+    ("kaltinamas", "kaltinama", "nuteistas", "nuteista"),
+    "Patikrinkite šaltinį, atsakymą ir proceso etapą.",
+)
+
 WORDS = [
     ("4", r"esą|neva|girdėti,?\s+kad|kalbama,?\s+kad",
      "patikrinkite teiginį ir nurodykite šaltinį"),

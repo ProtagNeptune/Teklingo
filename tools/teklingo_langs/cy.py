@@ -10,6 +10,11 @@ import re
 CODE = "cy"
 RULES_FILENAME = "CYMRAEG-CLIR"
 
+LEGAL_REVIEW = (
+    ("cyhuddwyd", "euog o", "wedi ei gyhuddo", "wedi ei chyhuddo"),
+    "Gwiriwch y ffynhonnell, yr ymateb a cham yr achos.",
+)
+
 # The shared linter masks double quotes. Run these patterns in extra_checks
 # so the same words and abbreviations can also be masked in single quotes.
 WORDS = []

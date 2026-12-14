@@ -6,6 +6,11 @@ import re
 CODE = "se"
 RULES_FILENAME = "CIELGA-DAVVISAMEGIELLA"
 
+LEGAL_REVIEW = (
+    ("dubmejuvvon", "sivalaš"),
+    "Dárkkis gáldu, vástádusa ja ášši dili.",
+)
+
 WORDS = [
     ("4", r"daddjojuvv(?:o|ui)\s+ahte",
      "dárkkis gii dan dajai ja namut gáldu"),

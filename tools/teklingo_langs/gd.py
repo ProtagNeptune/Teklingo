@@ -8,6 +8,11 @@ import re
 CODE = "gd"
 RULES_FILENAME = "GAIDHLIG-SHIMPLIDH"
 
+LEGAL_REVIEW = (
+    ("fo chasaid", "ciontach de", "chaidh a dhìteadh"),
+    "Thoir sùil air an tùs, an fhreagairt agus ìre na cùise.",
+)
+
 WORDS = [
     ("4", r"thathar ag ràdh|a rèir (?:fathannan|na sgeòil)",
      "ainmichibh an tùs ma ghabhas an aithris a dhearbhadh"),

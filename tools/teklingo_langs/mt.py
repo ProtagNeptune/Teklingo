@@ -10,6 +10,11 @@ import re
 CODE = "mt"
 RULES_FILENAME = "MALTI-CAR"
 
+LEGAL_REVIEW = (
+    ("akkużat", "akkużata", "instab ħati", "instabet ħatja"),
+    "Iċċekkja s-sors, it-tweġiba u l-istadju tal-każ.",
+)
+
 WORDS = [
     ("4", r"jingħad li|skont ix-xnigħat",
      "semmi s-sors. Jekk ma ssibx sors, ħalli l-istqarrija barra"),

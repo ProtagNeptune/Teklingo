@@ -6,6 +6,11 @@ import re
 CODE = "sco"
 RULES_FILENAME = "PLAIN-SCOTS"
 
+LEGAL_REVIEW = (
+    ("accused o", "chairged wi", "convictit o", "guilty o"),
+    "Check the soorce, the reply an the stage o the case.",
+)
+
 WORDS = [
     ("4", r"supposedly|allegedly|reportedly|folk say that",
      "check wha says this an name the soorce"),

@@ -5,6 +5,11 @@ import re
 CODE = "br"
 RULES_FILENAME = "BREZHONEG-SKLAER"
 
+LEGAL_REVIEW = (
+    ("tamallet", "kondaonet"),
+    "Gwiriit ar vammenn, ar respont ha stad an afer.",
+)
+
 WORDS = [
     (
         "4",

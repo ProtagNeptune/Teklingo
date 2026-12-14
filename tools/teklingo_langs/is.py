@@ -11,6 +11,11 @@ import re
 CODE = "is"
 RULES_FILENAME = "SKYR-ISLENSKA"
 
+LEGAL_REVIEW = (
+    ("ákærður fyrir", "ákærð fyrir", "dæmdur fyrir", "dæmd fyrir"),
+    "Athugaðu heimildina, svarið og stöðu málsins.",
+)
+
 WORDS = [
     (
         "4",

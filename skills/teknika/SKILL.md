@@ -172,4 +172,4 @@ The course has one folder for each edition, such as `course/en/` and `course/fr/
 
 These rules are for facts, explanations and instructions. They remove persuasion, so they do not fit marketing copy, literature or speeches. Say so, and offer them for the factual parts.
 
-For factual writing that must hold up in law, such as statements about named people or bodies, also load the legal add-on, [skills/teknika-addon/SKILL.md](../teknika-addon/SKILL.md).
+For factual writing that must hold up in law, such as statements about named people or bodies, also load the [legal add-on](../teknika-addon/SKILL.md). Use `--legal` for extra warnings about accusations and verdicts.

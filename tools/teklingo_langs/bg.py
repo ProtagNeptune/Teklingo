@@ -14,6 +14,11 @@ import re
 CODE = "bg"
 RULES_FILENAME = "YASEN-BALGARSKI"
 
+LEGAL_REVIEW = (
+    ("обвинен", "обвинена", "осъден", "осъдена"),
+    "Проверете източника, отговора и етапа на производството.",
+)
+
 WORDS = [
     # Rule 4: explicit hearsay words. Unattributed renarrative forms are checked in extra_checks.
     ("4", r"уж|ужким|предполагаемо|според\s+слухове\w*|по\s+слухове"

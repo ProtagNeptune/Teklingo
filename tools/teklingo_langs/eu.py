@@ -11,6 +11,11 @@ import re
 CODE = "eu"
 RULES_FILENAME = "EUSKARA-ARGIA"
 
+LEGAL_REVIEW = (
+    ("akusatu dute", "kondenatu dute", "errudun"),
+    "Egiaztatu iturria, erantzuna eta prozeduraren fasea.",
+)
+
 WORDS = [
     (
         "4",

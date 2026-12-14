@@ -28,6 +28,11 @@ import re
 CODE = "ga"
 RULES_FILENAME = "GAEILGE-SHOILEIR"
 
+LEGAL_REVIEW = (
+    ("cúisíodh", "ciontach i", "ciontaíodh"),
+    "Seiceáil an fhoinse, an freagra agus céim an cháis.",
+)
+
 VOWELS = "aeiouáéíóú"
 MUTATIONS = {
     "b": "(?:b|bh|mb)", "c": "(?:c|ch|gc)", "d": "(?:d|dh|nd)", "f": "(?:f|fh|bhf)", "g": "(?:g|gh|ng)",

@@ -14,7 +14,7 @@ The other rules (1, 2, 3, 5, 9, 10, 11, 12 and 14, and some of the rules for
 one language) need a person or an agent.
 
 Usage:
-    python3 tools/teklingo_lint.py [--lang CODE] [--errors-only] FILE...
+    python3 tools/teklingo_lint.py [--lang CODE] [--legal] [--errors-only] FILE...
     python3 tools/teklingo_lint.py --self-test
 
 Without --lang, the linter uses a language suffix such as .fr.md, a rules
@@ -29,6 +29,8 @@ only the typography is checked inside them (French spaces, and for Spanish,
 Portuguese, German and Italian the style of the quote marks). Single quotes
 (‘…’) and quotes inside quotes are quotes too, but an apostrophe is not. Italic text is
 checked, but a problem inside it is only a warning, because it is often a title.
+With --legal, selected words about accusations and court decisions prompt a
+review of the source, reply and stage of proceedings (Teknika legal add-on).
 The exit status is 1 when there is at least one error.
 
 Standard library only. MIT licence, like the rest of Teklingo.
@@ -137,6 +139,33 @@ WORD_CHECKS = {
     lang: [(rule, words(pattern, lang), message) for rule, pattern, message in checks]
     for lang, checks in (("en", EN_WORDS), ("fr", FR_WORDS), ("es", ES_WORDS),
                          ("pt", PT_WORDS), ("de", DE_WORDS), ("it", IT_WORDS))
+}
+# Literal phrases prompt review under the add-on. They cannot establish guilt.
+LEGAL_REVIEW = {
+    "en": (
+        ("accused of", "charged with", "convicted of", "guilty of"),
+        "Check the source, the response and the stage of the case.",
+    ),
+    "fr": (
+        ("accusé de", "accusée de", "mis en examen", "mise en examen", "coupable", "condamné pour", "condamnée pour"),
+        "Vérifiez la source, la réponse et le stade de la procédure.",
+    ),
+    "de": (
+        ("angeklagt", "verurteilt", "schuldig"),
+        "Prüfen Sie die Quelle, die Stellungnahme und den Verfahrensstand.",
+    ),
+    "es": (
+        ("acusado de", "acusada de", "condenado por", "condenada por", "culpable"),
+        "Compruebe la fuente, la respuesta y la fase del proceso.",
+    ),
+    "it": (
+        ("accusato di", "accusata di", "condannato per", "condannata per", "colpevole"),
+        "Verifica la fonte, la risposta e la fase del procedimento.",
+    ),
+    "pt": (
+        ("acusado de", "acusada de", "condenado por", "condenada por", "culpado", "culpada"),
+        "Verifique a fonte, a resposta e a fase do processo.",
+    ),
 }
 # Spelling is matched in lower case only: a capitalised word is usually a name
 # ("World Health Organization", "GNU General Public License"), which keeps its spelling.
@@ -316,6 +345,8 @@ def load_languages():
         if code in WORD_CHECKS:
             raise SystemExit(f"{path}: language {code} is already defined")
         LANGUAGE_MODULES[code] = mod
+        if getattr(mod, "LEGAL_REVIEW", None):
+            LEGAL_REVIEW[code] = mod.LEGAL_REVIEW
         WORD_CHECKS[code] = [(rule, words(pattern, code), message) for rule, pattern, message in mod.WORDS]
         ABBREVIATIONS[code] = re.compile(r"(?<!\w)(?:" + mod.ABBREVIATIONS + r")(?!\w)") if mod.ABBREVIATIONS else None
         DATES[code] = [re.compile(rx, re.I) for rx in mod.DATES]
@@ -611,7 +642,7 @@ def check_typography(line, prose, lang, add):
             add("warning", "20", message, prose, m)
 
 
-def lint_text(text, lang):
+def lint_text(text, lang, *, legal=False):
     """Return a list of (line, level, rule, message, excerpt)."""
     out = []
     fence = None  # the opening fence, while inside a code block
@@ -620,6 +651,7 @@ def lint_text(text, lang):
     openings = 0
     closing = None  # the closing marks of a quote still open from an earlier line
     semicolon_message, dash_message, abbreviation_message, date_message = RULE_MESSAGES[lang]
+    legal_check = LEGAL_CHECKS.get(lang) if legal else None
     for n, raw in enumerate(text.split("\n"), 1):
         stripped = raw.strip()
         if lang == "es" and (not stripped or re.match(r"^(?:#{1,6}\s|[>*+-]\s|\d+\.\s|\|)", stripped)):
@@ -661,6 +693,11 @@ def lint_text(text, lang):
             if any(a <= m.start() < b for a, b in italics):
                 level, msg = "warning", msg + ITALIC_NOTE[lang]
             out.append((n, level, rule, msg, excerpt(line, m)))
+
+        if legal_check:
+            pattern, message = legal_check
+            for match in pattern.finditer(prose):
+                add("warning", "L6", message, prose, match)
 
         # Rule 13: long sentences (quoted text counts as one word).
         ends = SENTENCE_END if SENTENCE_PUNCT.get(lang, ".!?") == ".!?" else re.compile(
@@ -750,6 +787,10 @@ RULE_FILENAMES = {
 
 
 load_languages()
+LEGAL_CHECKS = {
+    lang: (words("|".join(re.escape(term).replace(r"\ ", r"\s+") for term in terms), lang), message)
+    for lang, (terms, message) in LEGAL_REVIEW.items()
+}
 
 
 def guess_lang(path):
@@ -765,6 +806,14 @@ def guess_lang(path):
 
 
 def self_test():
+    for code, (terms, message) in LEGAL_REVIEW.items():
+        for term in terms:
+            findings = lint_text(term, code, legal=True)
+            assert any(row[1:4] == ("warning", "L6", message) for row in findings), (code, term)
+    assert not lint_text("She was charged with fraud.", "en")
+    assert not lint_text('She said “He was charged with fraud.”', "en", legal=True)
+    assert not lint_text("The battery was charged overnight.", "en", legal=True)
+    assert lint_text("Elle a été mise en examen.", "fr", legal=True)[0][1:3] == ("warning", "L6")
     bad_en = ("The minister reportedly said it's a disaster; the plan, e.g. the new one, failed. "
               "The organization met on 12/03/2024.")
     found = {(lvl, r) for _, lvl, r, _, _ in lint_text(bad_en, "en")}
@@ -966,6 +1015,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Check a text against the Teklingo plain-language rules.")
     ap.add_argument("files", nargs="*")
     ap.add_argument("--lang", choices=tuple(WORD_CHECKS), help="language of the files (default: guessed from the path)")
+    ap.add_argument("--legal", action="store_true", help="flag accusation and verdict wording for review (warnings only)")
     ap.add_argument("--errors-only", action="store_true", help="show errors only, not warnings")
     ap.add_argument("--self-test", action="store_true")
     args = ap.parse_args(argv)
@@ -986,7 +1036,7 @@ def main(argv=None):
             print(f"{path}: cannot read: {e.strerror}", file=sys.stderr)
             return 2
         lang = args.lang or guess_lang(path)
-        for n, level, rule, msg, ex in lint_text(text, lang):
+        for n, level, rule, msg, ex in lint_text(text, lang, legal=args.legal):
             if level == "warning":
                 warnings += 1
                 if args.errors_only:

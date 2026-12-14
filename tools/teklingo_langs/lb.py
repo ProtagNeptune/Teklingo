@@ -11,6 +11,11 @@ import re
 CODE = "lb"
 RULES_FILENAME = "KLOERT-LETZEBUERGESCH"
 
+LEGAL_REVIEW = (
+    ("ugeklot", "verurteelt", "schëlleg"),
+    "Préift d’Quell, d’Äntwert an de Stand vun der Prozedur.",
+)
+
 WORDS = [
     (
         "4", r"anscheinend|angee?blech(?:e[nrstm]?)?|et\s+heescht,?\s+(?:datt|dass)",
