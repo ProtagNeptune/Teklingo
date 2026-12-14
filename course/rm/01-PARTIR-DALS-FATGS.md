@@ -21,7 +21,7 @@ Ils fatgs, las cifras, las datas e las funtaunas dals exempels e dals exercizis 
 | Impressiun | Fatg |
 |---|---|
 | La nova lingia da bus è in grond success. | Tenor il rapport da l’interpresa da bus han 3200 persunas duvrà la nova lingia il 2025. | <!-- teklingo-lint ignore -->
-| La vischnanca ha spargnà bler aua. | Tenor l’uffizi d’aua è il consum d’aua da la vischnanca sa reducì per 8 % il 2025. | <!-- teklingo-lint ignore -->
+| La vischnanca ha spargnà blera aua. | Tenor l’uffizi d’aua è il consum d’aua da la vischnanca sa reducì per 8 % il 2025. | <!-- teklingo-lint ignore -->
 | La presidenta vuleva cuntentar ils proprietaris. | Tenor il protocol ha la presidenta proponì il 2025-03-10 da reducir la taxa. | <!-- teklingo-lint ignore -->
 
 Il protocol dal terz exempel inditgescha tge che la presidenta ha proponì. El na dat nagin motiv.

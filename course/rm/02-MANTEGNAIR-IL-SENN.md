@@ -25,7 +25,7 @@ Ils fatgs, las cifras, las datas e las funtaunas da la lecziun èn inventads.
 |---|---|---|
 | la gronda part dal guaud | l’entir guaud | la gronda part dal guaud | <!-- teklingo-lint ignore -->
 | intginas regiuns | tut las regiuns | intginas regiuns | <!-- teklingo-lint ignore -->
-| almain 3 raports | 3 raports | almain 3 raports | <!-- teklingo-lint ignore -->
+| almain 3 rapports | 3 rapports | almain 3 rapports | <!-- teklingo-lint ignore -->
 | fin a 6000 plazzas | 6000 plazzas | fin a 6000 plazzas | <!-- teklingo-lint ignore -->
 | circa 7 % | 7 % | circa 7 % | <!-- teklingo-lint ignore -->
 

@@ -14,7 +14,7 @@ Reglas 19 e 20.
 |---|---|
 | Virgulettas senza spazis interns | Il rapport di «La via è averta». |
 | Apostrof tipografic | l’uffizi, in’offerta, ch’ella |
-| Accents er sin las maiusclas | È la sendetta averta? |
+| Accents er sin las maiusclas | È la senda averta? |
 | Comma per decimals | 2,4 |
 | Spazi senza sigl da lingia tranter gruppas da trais a partir da tschintg cifras | 24 000 francs |
 | Cifras ensemen per onns e numers da referenza | onn 2024, code 5000, tabella 2.4 |

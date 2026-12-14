@@ -30,7 +30,7 @@ Tut las reglas.
 - [ ] Jau dovr la furma activa sche la funtauna di tgi che ha agì.
 - [ ] Jau dovr per regla il perfect per fatgs terminads ed il preschent per quai che vala ussa.
 - [ ] Jau dovr «Vus» cun la segunda persuna dal plural per ma drizzar a la persuna che legia. Jau dovr il format ISO per datas cumplettas.
-- [ ] Ils artitgels e las denominaziuns concordan cun ils nomens. Jau controll ils accents, ils apostrofs, las virgulettas e las cifras.
+- [ ] Ils artitgels e las denominaziuns concordan cun ils nomens. Jau controllesch ils accents, ils apostrofs, las virgulettas e las cifras.
 
 ## Nivels
 

@@ -29,7 +29,7 @@ Dumbrai ils pleds da las trais frasas las pli lungas en Voss text. Empruvai da d
 
 ## Exercizis
 
-Dividi mintga text en frasas curtas.
+Dividai mintga text en frasas curtas.
 
 1. L’uffizi da controlla, che ha examinà 120 projects, ha publitgà il 2025-03-03 in rapport tenor il qual 40 projects eran en retard; il rapport inditgescha er che 15 projects han custà dapli che previs. <!-- teklingo-lint ignore -->
 2. La ministra ha annunzià il plan — che plirs sindicats avevan dumandà tenor ella — ad ina conferenza da stampa ed ha numnà pliras finamiras, p.ex. da stgaffir 24 000 plazzas da furmaziun. <!-- teklingo-lint ignore -->

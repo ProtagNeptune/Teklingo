@@ -9,7 +9,7 @@ RULES_FILENAME = "RUMANTSCH-SIMPEL"
 WORDS = [
     ("4", r"(?:ins di|i vegn ditg)(?=\s+ch(?:e\b|[’']))",
      "inditgai tgi che ha fatg l’affirmaziun"),
-    ("6", r"ha (?:confessà|pretendì|fatg naufragi|fatg ina vieuta)|è sa vantà(?:da)?",
+    ("6", r"(?:ha|han) (?:confessà|pretendì|pretais|fatg naufragi|fatg ina vieuta)|(?:è|èn) sa vant(?:à|ada|ads|adas)",
      "duvrai in verb neutral sche quest verb exprima in giudizi"),
     ("7", r"manzegnas?|tradiments?|scandals?|catastrofas?|uschenumn(?:à|ada|ads|adas)|finalmain",
      "dai il fatg u la cifra sche quest pled exprima in giudizi"),
@@ -48,8 +48,12 @@ TYPOGRAPHY = {
     "group_message": GROUP_MESSAGE,
     "group_min_digits": 5,
     "percent_message": "duvrai in spazi senza sigl da lingia avant %",
-    "reference": r"secziun|chapitel|tabella|artitgel|agiunta|punct|cifra|pagina|figura|versiun|code|numer",
-    "quantity": r"milliuns?|milliardas?|pertschient",
+    "reference": (
+        r"secziuns?|chapitels?|tabellas?|artitgels?|agiuntas?|puncts?|cifras?|"
+        r"paginas?|figuras?|versiuns?|codes?|numers?(?:\s+da\s+referenza)?|"
+        r"paragrafs?|alineas?|reglas?|lecziuns?|illustraziuns?|§"
+    ),
+    "quantity": r"francs?|CHF|euros?|dollars?|milliuns?|milliardas?|pertschient",
 }
 QUOTE_PAIRS = {"«": "»", "“": "”", '"': '"'}
 
@@ -76,7 +80,8 @@ SELF_TESTS = {
         "La via è lunga 2,4\u00a0km. La distanza è da 8000\u00a0m ed il satg paisa 5\u00a0kg. "
         "La vischnanca ha avert la via il 2024.",
         "La secziun 2.4 renviescha a la tabella 1.2. L’onn 2024 stat en la tabella 3.125. "
-        "Il code 12345 stat sin la pagina 1423. Il satg paisa 2,4\u202fkg.",
+        "Il code 12345 stat sin la pagina 1423. Il numer da referenza 54321 stat en ils artitgels 1.2 "
+        "ed en il paragraf 4.2. Il satg paisa 2,4\u202fkg.",
         "È l’uffizi avert? L’aua è clera. In’exposiziun è averta. Quai è in apparat. "
         "L’uffizi ha publitgà il rapport. Il rapport è cumparì la saira. Cura ch’i plova, è la via bletscha.",
         "Il rapport citescha «Ins di ch’i saja in scandal; utilisar, p.ex., è permess a ti». "
@@ -85,6 +90,7 @@ SELF_TESTS = {
     "bad": [
         ("Ins di ch’il directur haja survegnì il rapport.", [("warning", "4")]),
         ("La presidenta ha confessà il sbagl.", [("warning", "6")]),
+        ("L’interpresa è sa vantada d’in gudogn.", [("warning", "6")]),
         ("Il rapport descriva in scandal.", [("warning", "7")]),
         ("Vus pudais utilisar l’entrada.", [("warning", "8")]),
         ("Ti stos trametter il formular.", [("warning", "17")]),
@@ -102,6 +108,7 @@ SELF_TESTS = {
         ('Il rapport di "La via è averta".', [("warning", "20")]),
         ("Il rapport di « La via è averta ».", [("warning", "20")]),
         ("Il satg paisa 2.4 kg.", [("error", "20")]),
+        ("Il plan custa 1.8 francs.", [("error", "20")]),
         ("Il rapport inditgescha 24000 francs.", [("warning", "20")]),
         ("Il rapport inditgescha 24 000 francs.", [("warning", "20")]),
         ("Il rapport inditgescha 24.000 francs.", [("warning", "20")]),

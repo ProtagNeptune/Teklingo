@@ -19,7 +19,7 @@ Ils fatgs, las cifras, las datas e las funtaunas dals exempels èn inventads. Il
 ## Ils pleds
 
 6. **Duvrai verbs neutrals.** Scrivai «ha ditg» u «ha declerà». Evitai «ha confessà», «ha pretendì» e «è sa vantà» sch’els expriman in giudizi. Scrivai «n’ha betg cuntanschì la finamira» empè da «ha fatg naufragi». Scrivai «ha midà sia posiziun» empè da «ha fatg ina vieuta».
-7. **Laschai davent ils pleds che giuditgeschan.** Exempels èn «manzegna», «tradiment», «scandal», «catastrofa», «uschenumnà» e «finalmain». Evitai «mo» sch’il pled giuditgescha ina cifra. Evitai «malgrà» sch’il pled suggerescha nauscha fai. Duvrai «record» sche la funtauna dovra il pled per ina cifra. Dai la cifra u il fatg.
+7. **Laschai davent ils pleds che giuditgeschan.** Exempels èn «manzegna», «tradiment», «scandal», «catastrofa», «uschenumnà» e «finalmain». Evitai «mo» sch’il pled giuditgescha ina cifra. Evitai «malgrà» sch’il pled suggerescha mala fai. Duvrai «record» sche la funtauna dovra il pled per ina cifra. Dai la cifra u il fatg.
 8. **Duvrai pleds dal mintgadi.** Scrivai «duvrar» empè dad «utilisar», «cumenzar» empè da «dar l’entschatta a» e «circa» empè dad «approximativamain». Stritgai formulas sco «igl è da remartgar che». Sche la funtauna dat ina cifra, inditgai ella empè da scriver «in augment considerabel».
 9. **Declerai in term tecnic l’emprima giada.** Duvrai paucs pleds. Vus pudais scriver «in punct procentual (la differenza tranter 2 % e 3 %)». Nums enconuschents na dovran nagina decleraziun.
 10. **Duvrai il medem pled per la medema chaussa.** Sche Vus scrivais «finamira», mantegnai quest pled. «Intent» po far pensar ad in’autra chaussa.
@@ -35,7 +35,7 @@ Ils fatgs, las cifras, las datas e las funtaunas dals exempels èn inventads. Il
 17. **As drizzai directamain a la persuna che legia.** Duvrai la furma da curtaschia «Vus» cun il verb en la segunda persuna dal plural. Vus pudais scriver «Vus duvrais in conto gratuit» u «Tramettai il formular». Scrivai er «As» e «Voss» cun maiuscla en questa furma.
 18. **Duvrai il format ISO per datas cumplettas.** Scrivai l’onn, il mais ed il di en quest urden (AAAA-MM-DD). In exempel è 2026-12-12.
 
-## Regulas per il rumantsch grischun
+## Reglas per il rumantsch grischun
 
 19. **Adattai l’artitgel e l’adjectiv al nomen.** Duvrai «il» e «ils» per il masculin e «la» e «las» per il feminin. Il singular definit avant in vocal ha «l’». Scrivai «in uffizi» ed «in’offerta». Adattai er las denominaziuns che sa cumportan sco adjectivs. Scrivai «il formular approvà», «l’offerta approvada», «ils formulars approvads» e «las offertas approvadas». Ina denominaziun invariabla sco «en lavur» resta la medema.
 20. **Segui las convenziuns d’ortografia e da tipografia da Rumantsch Simpel.** Duvrai las virgulettas «…» senza spazis interns. Duvrai l’apostrof tipografic en «l’uffizi», «in’offerta» e «ch’ella». Mantegnai ils accents er sin las maiusclas, sco en «È la via averta?». Scrivai decimals cun ina comma (2,4). Separai quantitads cun almain tschintg cifras en gruppas da trais, da dretga a sanestra (24 000). Laschai ensemen las cifras d’in onn, d’in code u d’in numer da referenza. Duvrai in spazi senza sigl da lingia tranter las gruppas ed avant in simbol d’unitad u il segn % (2,4 km, 12 %).
