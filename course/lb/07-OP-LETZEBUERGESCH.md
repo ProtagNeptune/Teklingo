@@ -4,7 +4,7 @@ Reegelen 19 an 20.
 
 ## D’Bezeechnungen am Saz
 
-E feste Status ewéi „A Beaarbechtung“ ka bei engem Dossier oder méi Dossiere stoen. Wann en Adjektiv am Saz virun engem Numm steet, ännert sech seng Endung nom Numm. Vergläicht „en neien Dossier“, „eng nei Ufro“ an „e neit Dokument“.
+E feste Status ewéi „A Beaarbechtung“ ka bei engem Dossier oder méi Dossiere stoen. Wann en Adjektiv am Saz virun engem Numm steet, ännert sech seng Endung nom Numm. Vergläicht „en neien Dossier“, „eng nei Ufro“ an „en neit Dokument“.
 
 Bei verschiddene Wierder hänkt de leschten n vum Ufank vum nächste Wuert of. Hie bleift viru Vokalen a virun d, h, n, t an z stoen. Viru Sazzeeche bleift en och stoen. Virun de meeschten anere Konsonante fält en ewech. Vergläicht „den Text“ an „de Bericht“. Bei Friemwierder a Kuerzwierder kann d’Aussprooch vun der Schreifweis ofwäichen. Bei „en Job“ héiert een am Ufank en d-Laut. Et gëtt och Forme mat fakultativem n, zum Beispill „hu si“ an „hunn si“.
 
@@ -31,10 +31,10 @@ Kuckt bei Friemwierder an de Lëtzebuerger Dictionnaire. E puer hu méi wéi eng
 
 1. Verbessert d’Schreifweis. Ass den Bericht fäerdeg ? D'Ufro steet als "A Beaarbechtung" dran. Dem Bericht no läit d’Tax bei 1.8%. De Wee ass dem Bericht no 2.4km laang. <!-- teklingo-lint ignore -->
 2. Setzt d’Bezeechnungen an déi richteg Form. En nei Dossier, eng neit Ufro an e neien Dokument. Gitt allen dräi de Status „A Beaarbechtung“. <!-- teklingo-lint ignore -->
-3. Verbessert d’Gänseféisercher an d’Zuelen. Den Titel vum Abschnitt ass „ Besich “. De Rapport nennt 12,400 Besich am Musee. Dem Rapport no sinn dat 2.5% méi wéi am Joer 2 024. <!-- teklingo-lint ignore -->
+3. Verbessert d’Gänseféisercher an d’Zuelen. Den Titel vum Abschnitt ass „ Visitten “. De Rapport nennt 12,400 Visitten am Musee. Dem Rapport no sinn dat 2.5% méi wéi am Joer 2 024. <!-- teklingo-lint ignore -->
 
 ## Äntwerten
 
 1. Ass de Bericht fäerdeg? D’Ufro steet als „A Beaarbechtung“ dran. Dem Bericht no läit d’Tax bei 1,8 %. De Wee ass dem Bericht no 2,4 km laang.
-2. En neien Dossier, eng nei Ufro an e neit Dokument. Bei allen dräi steet „A Beaarbechtung“.
-3. Den Titel vum Abschnitt ass „Besich“. De Rapport nennt 12 400 Besich am Musée. Dem Rapport no sinn dat 2,5 % méi wéi am Joer 2024. D’Form 12.400 ass och méiglech.
+2. En neien Dossier, eng nei Ufro an en neit Dokument. Bei allen dräi steet „A Beaarbechtung“.
+3. Den Titel vum Abschnitt ass „Visitten“. De Rapport nennt 12 400 Visitten am Musée. Dem Rapport no sinn dat 2,5 % méi wéi am Joer 2024. D’Form 12.400 ass och méiglech.

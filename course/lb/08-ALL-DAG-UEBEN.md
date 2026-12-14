@@ -14,12 +14,12 @@ Dës Lektioun benotzt all d’Reegelen.
 
    Verbessert d’Feeler, déi de Programm fënnt. Bei all Warnung kontrolléiert Dir, ob d’Form am Saz passt. Liest Ären Text nach eng Kéier.
 
-4. **Eemol d’Woch.** Schreift deeselwechten Abschnitt a [Simple English](../en/) ëm. Vergläicht béid Versiounen. Si sollen déi selwecht Fakte mat deene selwechte Prezisiounen a Quelle vermëttelen.
+4. **Eemol d’Woch.** Schreift dee selwechten Abschnitt a [Simple English](../en/) ëm. Vergläicht béid Versiounen. Si sollen déi selwecht Fakte mat deene selwechte Prezisiounen a Quelle vermëttelen.
 
 ## Lëscht fir Ären Text ze kontrolléieren
 
 - [ ] Ech soen, wien eppes gemaach huet, wat, wéini a wéi vill, sou wäit wéi d’Quell dat erlaabt.
-- [ ] All Zuel an all Ausso, déi e Beleg brauch, huet eng Quell. Ech schreiwen der Quell och hir Grënn an Absichten zou.
+- [ ] All Zuel an all Ausso, déi e Beleeg brauch, huet eng Quell. Ech schreiwen der Quell och hir Grënn an Absichten zou.
 - [ ] Ech hunn all Ausso kontrolléiert, hirer Quell zougeschriwwen oder ewechgelooss.
 - [ ] D’Prezisiounen an d’Bedéngungen aus der Quell stinn nach am Text.
 - [ ] Meng Verben an Adjektiver vermëttelen d’Fakten. Ech loosse Bewäertungen ewech.

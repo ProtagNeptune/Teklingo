@@ -1,6 +1,6 @@
 # Lektioun 2. Bei der Quell bleiwen
 
-Reegelen 4 a 5.
+Reegele 4 a 5.
 
 ## D’Iddi
 
@@ -13,12 +13,12 @@ D’Fakten, d’Zuelen, d’Datumer an d’Quelle vun dëser Lektioun sinn erfon
 | Ze wäit gaangen | No bei der Quell |
 |---|---|
 | De Projet gëtt méi deier. | Dem Käschteplang no kéint de Projet méi deier ginn, wann de Präis fir d’Holz klëmmt. | <!-- teklingo-lint ignore -->
-| D’Präisser si 2025 ëm 8 % geklommen. | Dem Statistiksbüro no sinn d’Präisser 2025 an de Stied ëm ongeféier 8 % geklommen. | <!-- teklingo-lint ignore -->
+| D’Präisser sinn 2025 ëm 8 % geklommen. | Dem Statistiksbüro no sinn d’Präisser 2025 an de Stied ëm ongeféier 8 % geklommen. | <!-- teklingo-lint ignore -->
 | De Ministère hätt de Rapport kritt. | De Ministère huet matgedeelt, datt en de Rapport am Mäerz kritt huet. | <!-- teklingo-lint ignore -->
 
 ## Wéi vill?
 
-Wierder ewéi „all“, „déi meescht“, „e puer“ a „keen“ weisen, wéi en Deel vun enger Grupp gemengt ass. Bei enger Zuel markéieren „op d’mannst“, „héchstens“, „ongeféier“ a „bis zu“ de Spillraum. Iwwerhëlt dee Spillraum aus der Quell.
+Wierder ewéi „all“, „déi meescht“, „e puer“ a „keen“ weisen, wéi en Deel vun enger Grupp gemengt ass. Bei enger Zuel markéieren „op d’mannst“, „héchstens“, „ongeféier“ a „bis zu“ de Spillraum. Iwwerhuelt dee Spillraum aus der Quell.
 
 | An der Quell | Ännert de Sënn |
 |---|---|

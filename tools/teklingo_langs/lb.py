@@ -18,11 +18,11 @@ WORDS = [
     ),
     (
         "6", r"behaapt(?:en)?|zouginn|gebretzt|versot",
-        "Préift, ob de Verb eng Bewäertung bäifüügt. Benotzt zum Beispill „huet gesot“.",
+        "Préift, ob d’Verb eng Bewäertung bäifüügt. Benotzt zum Beispill „huet gesot“.",
     ),
     (
-        "7", r"skandal(?:er)?|schändlech(?:e[nrstm]?)?|sougenannt(?:e[nrstm]?)?|endlech"
-             r"|nëmmen(?=\s+\d)|rekord(?:er)?",
+        "7", r"skandal(?:er|en?)?|schändlech(?:e[nrstm]?)?|sougenannt(?:e[nrstm]?)?|endlech"
+             r"|nëmmen?(?=\s+\d)|rekord(?:er|en?)?",
         "Préift, ob d’Wuert eppes bewäert. Nennt de Fakt oder gitt d’Zuel mat hirer Quell.",
     ),
     (
@@ -65,7 +65,7 @@ TYPOGRAPHY = {
     # The ZLS permits a space, a full stop and ungrouped digits. The core
     # accepts dotted and spaced groups with this option and advises on 5+ digits.
     "group_separator": ".",
-    "group_message": "Préift, ob d’Zuel mat Gruppen aus dräi Ziffere méi liicht ze liesen ass (40 000 oder 40.000).",
+    "group_message": "Préift, ob d’Zuel mat Gruppen aus dräi Ziffere méi liicht ze liesen ass (40 000 oder 40.000).",
     "percent_message": "Setzt e Sputt ouni Zeilenëmbroch virum Prozentzeechen (1,9 %).",
     "spelling": [
         (r"\w+['´]\w+|['´][nt]", "Benotzt den typografeschen Apostroph (’), ewéi an „d’Ufro“."),
@@ -120,8 +120,10 @@ SELF_TESTS = {
         ("D’Firma huet versot.", [("warning", "6")]),
         ("Et ass e Skandal.", [("warning", "7")]),
         ("Am Sall stinn nëmmen 80 Still.", [("warning", "7")]),
+        ("Am Sall stinn nëmme 45 Still.", [("warning", "7")]),
         ("D’Gemeng huet de Sall endlech opgemaach.", [("warning", "7")]),
         ("D’Firma nennt e Rekord.", [("warning", "7")]),
+        ("De Bericht nennt Rekorden a Skandalen.", [("warning", "7")]),
         ("Et ass ervirzehiewen, datt de Sall op ass.", [("warning", "8")]),
         ("D’Gemeng wëllt eng Ännerung vum Plang virhuelen.", [("warning", "8")]),
         ("Hie geet dohinner, mam Zil, fir ze hëllefen.", [("warning", "8")]),

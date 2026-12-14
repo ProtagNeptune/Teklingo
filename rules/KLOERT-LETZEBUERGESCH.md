@@ -10,7 +10,7 @@ D’Fakten, d’Zuelen, d’Datumer an d’Quelle vun de Beispiller sinn erfonnt
 
 ## Fakten
 
-1. **Nennt de Fakt a seng Quell.** Sot, wien eppes gemaach huet, wat a wéini. Nennt d’Quell vun all Zuel an all Ausso, déi e Beleg brauch. Schreift zum Beispill „Dem Bericht no“ oder „D’Ministesch huet gesot, datt …“. Wann nëmmen d’Firma selwer Zuelen nennt, schreift „no den Zuele vun der Firma selwer“.
+1. **Nennt de Fakt a seng Quell.** Sot, wien eppes gemaach huet, wat a wéini. Nennt d’Quell vun all Zuel an all Ausso, déi e Beleeg brauch. Schreift zum Beispill „Dem Bericht no“ oder „D’Ministesch huet gesot, datt …“. Wann nëmmen d’Firma selwer Zuelen nennt, schreift „no den Zuele vun der Firma selwer“.
 2. **Gitt d’Zuelen.** Nennt och d’Zil, wann et an der Quell steet. „Dem Bilan no huet d’Gemeng 1,9 Milliounen Euro ausginn. D’Zil louch bei 2 Milliounen Euro.“ Loosst e Wäerturteel ewéi „D’Ausgabe louche wäit ënner dem Zil“ ewech.
 3. **Nennt nëmme Grënn an Absichten, déi an der Quell stinn.** Sot, wien de Grond oder d’Absicht genannt huet. Zum Beispill „D’Ministesch huet gesot, datt de Budget de Grond fir de Retard war“.
 4. **Schreift, wat d’Quelle beleeën.** Ausdréck ewéi „anscheinend“, „angeblech“ an „et heescht, datt“ kënnen en ongepréifte Verdacht weiderginn. Nennt fir all onsécher Ausso d’Persoun oder d’Quell, vun där se kënnt. Loosst d’Ausso ewech, wa keng Quell dofir bekannt ass. Behalt eng Bedéngung oder eng Onsécherheet aus der Quell (Reegel 5). Schreift „Dem Bericht no kéint de Projet méi deier ginn“, wann de Bericht dat seet.
@@ -18,8 +18,8 @@ D’Fakten, d’Zuelen, d’Datumer an d’Quelle vun de Beispiller sinn erfonnt
 
 ## Wierder
 
-6. **Benotzt neutral Verben.** Schreift „huet gesot“ oder „huet matgedeelt“. Préift, ob „huet behaapt“, „huet zouginn“ oder „huet sech gebretzt“ eng Bewäertung bäifüügen. Schreift „huet d’Zil net erreecht“ amplaz vu „huet versot“. Schreift „huet seng Positioun geännert“, wann dat de Fakt ass.
-7. **Loosst Wäerturteeler ewech.** Wierder ewéi „Skandal“, „schändlech“, „sougenannt“ an „endlech“ kënne soen, wéi een e Fakt bewäert. Gitt d’Zuel oder nennt, wat geschitt ass. Préift, ob „nëmmen“ eng Zuel bewäert oder se begrenzt. Iwwerhëlt „Rekord“, wann d’Quell dat Wuert fir eng Zuel benotzt. Nennt d’Quell an d’Zuel.
+6. **Benotzt neutral Verben.** Schreift „huet gesot“ oder „huet matgedeelt“. Préift, ob „huet behaapt“, „huet zouginn“ oder „huet sech gebretzt“ eng Bewäertung bäifügen. Schreift „huet d’Zil net erreecht“ amplaz vu „huet versot“. Schreift „huet seng Positioun geännert“, wann dat de Fakt ass.
+7. **Loosst Wäerturteeler ewech.** Wierder ewéi „Skandal“, „schändlech“, „sougenannt“ an „endlech“ kënne soen, wéi een e Fakt bewäert. Gitt d’Zuel oder nennt, wat geschitt ass. Préift, ob „nëmmen“ eng Zuel bewäert oder se begrenzt. Iwwerhuelt „Rekord“, wann d’Quell dat Wuert fir eng Zuel benotzt. Nennt d’Quell an d’Zuel.
 8. **Benotzt Alldagswierder.** Schreift „fir“ amplaz vu „mam Zil, fir“, „duerno“ amplaz vu „am Uschloss dorun“. Préift, ob „Et ass ervirzehiewen, datt“ eppes bäidréit. Schreift „de Plang änneren“ amplaz vun „eng Ännerung vum Plang virhuelen“.
 9. **Erkläert e Fachbegrëff, wann en déi éischt Kéier virkënnt.** Schreift zum Beispill „en Depot (Suen, déi Dir als Sécherheet hannerleet)“. Bekannt Nimm brauchen normalerweis keng Erklärung.
 10. **Benotzt ee Wuert fir déi selwecht Saach.** Wann Dir „Zil“ schreift, behalt dat Wuert am ganzen Text. Eng nei Bezeechnung kann den Androck ginn, datt et ëm eppes anescht geet.
@@ -37,7 +37,7 @@ D’Fakten, d’Zuelen, d’Datumer an d’Quelle vun de Beispiller sinn erfonnt
 
 ## Op Lëtzebuergesch
 
-19. **Passt d’Form vun der Bezeechnung un de Saz un.** An enger Tabell bleift e feste Status ewéi „A Beaarbechtung“ d’selwecht. Wann en Adjektiv am Saz virun engem Numm steet, passt d’Endung un den Numm un. Zum Beispill „en neien Dossier“, „eng nei Ufro“ an „e neit Dokument“. Bei Wierder, op déi d’n-Reegel zoutrëfft, bleift den n viru Vokalen a virun d, h, n, t an z stoen. Viru Sazzeeche bleift en och stoen. Virun de meeschten anere Konsonante fält en ewech. Schreift zum Beispill „den Dossier“ an „de Plang“. Lauschtert bei Friemwierder a Kuerzwierder op den Ufankslaut. Bei „en Job“ fänkt d’Aussprooch mat engem d-Laut un. Iwwerpréift Ausnamen a Varianten am Reegelwierk.
+19. **Passt d’Form vun der Bezeechnung un de Saz un.** An enger Tabell bleift e feste Status ewéi „A Beaarbechtung“ d’selwecht. Wann en Adjektiv am Saz virun engem Numm steet, passt d’Endung un den Numm un. Zum Beispill „en neien Dossier“, „eng nei Ufro“ an „en neit Dokument“. Bei Wierder, op déi d’n-Reegel zoutrëfft, bleift den n viru Vokalen a virun d, h, n, t an z stoen. Viru Sazzeeche bleift en och stoen. Virun de meeschten anere Konsonante fält en ewech. Schreift zum Beispill „den Dossier“ an „de Plang“. Lauschtert bei Friemwierder a Kuerzwierder op den Ufankslaut. Bei „en Job“ fänkt d’Aussprooch mat engem d-Laut un. Iwwerpréift Ausnamen a Varianten am Reegelwierk.
 20. **Schreift nom offizielle Reegelwierk.** Setzt „?“ um Enn vun enger direkter Fro an „!“ um Enn vun engem Ausruff. Benotzt `„…“` ouni Sputt bannendran a `‚…‘` an engem Zitat dran. Setzt Sazzeechen, déi zum Zitat gehéieren, mat an d’Gänseféisercher. Benotzt den Apostroph `’` fir verkierzte Formen ewéi „d’Ufro“ an „z’änneren“. Schreift d’Akzenter och op grousse Buschtawen, ewéi bei „Äntwert“ an „Éischt“. Bei Friemwierder kuckt, wéi eng Schreifweisen d’Reegelwierk an de Lëtzebuerger Dictionnaire uginn. Schreift zum Beispill „Musée“ oder „Rendez-vous“.
 
 Benotzt e Komma fir Dezimalzuelen (1,9). E Sputt oder e Punkt kann d’Dausender trennen (40 000 oder 40.000). Wann Dir e Sputt benotzt, huelt e Sputt ouni Zeilenëmbroch, fir datt d’Zifferen op enger Zeil bleiwen. Loosst d’Ziffere vu Joren an Nummeren, déi eppes identifizéieren, beieneen. Setzt e Sputt ouni Zeilenëmbroch virun eng Eenheet oder e Prozentzeechen (2,4 km, 3,2 %).
@@ -46,7 +46,7 @@ Am [SOURCES.md](../SOURCES.md) fannt Dir d’Reegelwierk fir d’Orthografie an 
 
 ## Virdrun an duerno
 
-> **Virdrun.** D’Gemeng huet op der ganzer Linn versot; si huet nëmmen 620 Beem geplanzt a behaapt, d’Dréchent hätt alles onméiglech gemaach. <!-- teklingo-lint ignore -->
+> **Virdrun.** D’Gemeng huet op der ganzer Linn versot; si huet nëmme 620 Beem geplanzt a behaapt, d’Dréchent hätt alles onméiglech gemaach. <!-- teklingo-lint ignore -->
 >
 > **Erfonnt Quell.** Dem Bericht no huet d’Gemeng bis den 2025-11-30 am Ganze 620 Beem geplanzt. D’Zil am Bericht louch bei 800 Beem. De Buergermeeschter huet gesot, datt d’Dréchent d’Aarbechte verspéit huet.
 >

@@ -1,6 +1,6 @@
 # Lektioun 3. Neutral Wierder
 
-Reegelen 6 a 7.
+Reegele 6 a 7.
 
 ## D’Iddi
 
@@ -27,7 +27,7 @@ Schreift all Saz mat neutrale Wierder. Benotzt fir d’Zuelen an d’Datumer de 
 
 1. D’Ministesch huet zouginn, datt am Bilan e Feeler stoung. <!-- teklingo-lint ignore -->
 2. D’Partei huet hire Programm endlech erausginn. (Dem Communiqué no war et den 2025-06-05. D’Partei hat de Programm fir den 2025-04-05 ugekënnegt.) <!-- teklingo-lint ignore -->
-3. Nëmmen 450 Wunnenge goufe gebaut, e Skandal. (De Bericht nennt 450 gebaut Wunnengen an en Zil vu 700.) <!-- teklingo-lint ignore -->
+3. Nëmme 450 Wunnenge goufe gebaut, e Skandal. (De Bericht nennt 450 gebaut Wunnengen an en Zil vu 700.) <!-- teklingo-lint ignore -->
 4. D’Firma huet sech mat engem Rekord gebretzt. (Hirem Bilan no war de Gewënn 2025 mat 2,8 Milliounen Euro sou héich wéi nach ni.) <!-- teklingo-lint ignore -->
 
 ## Äntwerten

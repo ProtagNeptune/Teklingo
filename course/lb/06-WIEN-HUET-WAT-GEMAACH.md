@@ -1,6 +1,6 @@
 # Lektioun 6. Wien huet wat gemaach a wéini?
 
-Reegelen 14, 15, 17 an 18.
+Reegele 14, 15, 17 an 18.
 
 ## D’Iddi
 
