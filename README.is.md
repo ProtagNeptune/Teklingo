@@ -1,0 +1,34 @@
+[English](/README.md) [Français](/README.fr.md) [Español](/README.es.md) [Português](/README.pt.md) [Deutsch](/README.de.md) [Italiano](/README.it.md) [Íslenska](/README.is.md)
+
+# Teklingo. Lærðu að skrifa skýrt og byggja á staðreyndum
+
+*Teklingo* er námskeið fyrir fólk. *Teknika* er leiðarvísir fyrir gervigreindarverkfæri. Námskeiðið og leiðarvísirinn nota sömu 20 reglur. Markmiðið er að lesandinn skilji textann í fyrsta lestri.
+
+- **Skýr íslenska** notar staðlað íslenskt ritmál. Stíllinn styðst við [málfarskafla handbókar um stjórnarfrumvörp](https://www.stjornarradid.is/media/forsaetisraduneyti-media/media/einfaldaraisland/handbok_um_stjornarfrumvorp.pdf#page=19).
+- **Simple English** og hinar útgáfurnar nota sömu reglur með sömu númerum. [README.md](README.md#languages) telur upp allar útgáfurnar.
+
+Reglurnar, kennsluefnið og yfirferðarforritið nota sömu venjur um orð, stafsetningu og greinarmerki. Sjá [heimildir](SOURCES.md) og [skrár úr öðrum verkefnum](THIRD-PARTY.md).
+
+## Byrjaðu hér
+
+- **Námskeið.** Byrjaðu á [námskeiðinu í Skýrri íslensku](course/is/). Þar eru átta kaflar. Fyrstu sjö kaflarnir hafa æfingar og svör. Í þeim áttunda er dagleg æfing og gátlisti.
+- **Reglur.** Lestu [reglurnar 20 fyrir Skýra íslensku](rules/SKYR-ISLENSKA.md). Reglur 19 og 20 fjalla um íslensku.
+- **Námskeið á ensku.** Taktu sama námskeið [á ensku](course/en/).
+- **Fyrir gervigreindarverkfæri.** Notaðu [leiðarvísinn Teknika](skills/teknika/SKILL.md). Hann skýrir hvernig á að skrifa texta, fara yfir hann og kenna öðrum. Teknika þarf eintak af verkefninu á tölvunni til að lesa reglurnar og kennsluefnið.
+
+## Skrár verkefnisins
+
+- [course/](course/). Námskeiðið.
+- [rules/](rules/). Reglurnar.
+- [skills/](skills/). Leiðbeiningar fyrir gervigreindarverkfæri.
+- [tools/](tools/). Forrit sem fer yfir texta og forrit sem ber saman lista yfir staðreyndir.
+- [third_party/](third_party/). Skrár úr tveimur verkefnum með MIT-leyfi.
+- [SOURCES.md](SOURCES.md). Heimildir sem má lesa án greiðslu og bækur sem má kaupa eða fá að láni.
+
+## Leyfi
+
+Teklingo er gefið út með [MIT-leyfi](LICENSE). Verkefnið notar skrár úr [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Bæði verkefnin eru með MIT-leyfi. Tilkynningar um höfundarrétt þeirra eru í [third_party/](third_party/) og [LICENSE](LICENSE).
+
+## Bækur sem njóta höfundarréttar
+
+Teklingo geymir engin eintök af slíkum bókum og sækir hvorki né tengir á eintök af þeim. [SOURCES.md](SOURCES.md) nefnir bækurnar. Þú getur keypt þær eða fengið þær að láni.
