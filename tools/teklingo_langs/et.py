@@ -20,16 +20,17 @@ WORDS = [
     ("7", r"skandaal\w*|katastroof\w*|häbiväär\w*|niinimetatu\w*|lõpuks|tohut\w*"
           r"|dramaatil\w*|rekord\w*|hoolimata|(?:vaid|kõigest)(?=\s+\d)",
      "kontrolli, kas sõna annab hinnangu. Esita arv või kirjuta, mida allikas ütleb"),
-    ("8", r"teost(?:ama|ab|as|ati|anud)\s+(?:kontroll\w*|mõõtmis\w*)"
-          r"|vi(?:ib|ia|is|inud)\s+läbi\s+(?:kontroll\w*|mõõtmis\w*)"
+    ("8", r"teosta\w*\s+(?:kontroll\w*|mõõtmis\w*|järelevalve\w*)"
+          r"|vi(?:i\w*|ia|is\w*|inud)\s+läbi\s+(?:kontroll\w*|mõõtmis\w*)"
           r"|ligikaudselt|olgu\s+märgitud,?\s+et|väärib\s+märkimist,?\s+et",
      "eelista tavalist sõna või jäta tarbetu väljend välja"),
     ("17", r"(?:taotlejal|kasutajal)\s+on\s+kohustus|taotlejal\s+palutakse",
      "kui annad juhise ühele lugejale, pöördu otse tema poole"),
 ]
 
-# The shared boundary also matches after a hyphen, so exclude case endings.
-ABBREVIATIONS = r"(?<!-)(?:[nN]t|[sS]t|[jJ]ne|[jJ]ms)\.?"
+# The shared boundary also matches after a hyphen or an apostrophe, so exclude
+# case endings such as 5-st and François’st.
+ABBREVIATIONS = r"(?<![-’'])(?:[nN]t|[sS]t|[jJ]ne|[jJ]ms)\.?"
 
 MONTHS = (
     r"jaanuar|veebruar|märts|aprill|mai|juuni|juuli|august"
@@ -54,7 +55,7 @@ TYPOGRAPHY = {
     "quote_message": "kasuta selles väljaandes jutumärke „…“",
     "quote_space_message": "jäta jutumärkide seest tühikud välja",
     "decimal_message": "kasuta kümnendmurrus koma, näiteks 2,4",
-    "group_message": "kui see on vähemalt viiekohaline kogus, rühmita numbrid tühikuga (24 500)",
+    "group_message": "kui see on vähemalt viiekohaline kogus, rühmita numbrid püsitühikuga (U+00A0): 24\u00a0500",
     "group_min_digits": 5,
     # The shared linter warns on the attached form too. See .handoff/et.md.
     "percent_message": "kirjuta protsendimärk arvu külge, ilma tühikuta: 2,4%",
@@ -99,6 +100,7 @@ SELF_TESTS = {
         "Kott kaalub 2,5 kg. Eelarve oli 4800 eurot. 5-st kohast oli vaba kaks.",
         "Kasuta käibel olevat nime.",
         "Kontrolli andmeid KOV-ilt või KOVilt. Saada kirjeldus Riin Mõrevile ja Blacke’ile.",
+        "Saada kiri François’le. François’st pole teateid. Viis kohta 5-st oli vaba.",
         "Kapis on šabloon, žetoon, õun, käpik, köis ja süsi.",
         "Minister ütles „See oli väidetavalt skandaal; nt eile“. Hiljem saatis ta kirja.",
         "Teates seisab „See olevat\nväidetavalt skandaal“. Komisjon luges teadet.",
@@ -111,6 +113,10 @@ SELF_TESTS = {
         ("Direktor väitis, et nõukogu tegi kannapöörde.", [("warning", "6")]),
         ("Aruandes seisab „ootel“. Lõpuks valmis vaid 12 korterit.", [("warning", "7")]),
         ("Vald teostas mõõtmisi. Olgu märgitud, et mõõtmised lõppesid.", [("warning", "8")]),
+        ("Amet teostab järelevalvet.", [("warning", "8")]),
+        ("Amet viis läbi kontrolli.", [("warning", "8")]),
+        ("Ligikaudselt pool tööst on tehtud.", [("warning", "8")]),
+        ("Väärib märkimist, et töö lõppes.", [("warning", "8")]),
         ("Taotlejal on kohustus esitada vorm.", [("warning", "17")]),
         ("Sild on lahti; tee on suletud.", [("error", "16")]),
         ("Sild on – aruande järgi – lahti.", [("error", "16")]),

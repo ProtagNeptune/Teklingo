@@ -15,7 +15,7 @@ Kasuta sõnu, mida lugeja tunneb. Kui vaja läheb oskussõna, selgita seda esime
 | täiendavalt kohaldub nõue | nõue kehtib ka | <!-- teklingo-lint ignore -->
 | olgu märgitud, et | jäta see väljend välja | <!-- teklingo-lint ignore -->
 
-Kasuta sama asja kohta sama sõna. Kui nimetad taotluse olekut „Ootel“, kasuta seda nime nii tabelis kui ka teates. Lugeja võib pidada uut nimetust uueks olekuks.
+Kasuta sama asja kohta sama sõna. Kui nimetad taotluse olekut „Ootel“, kasuta seda nimetust nii tabelis kui ka teates. Lugeja võib pidada uut nimetust uueks olekuks.
 
 Kasuta käibel olevat eestikeelset nime, näiteks „Ühendkuningriik“ või „Läänemeremaade Nõukogu (LMN)“. Säilita inimeste nimed ja dokumentide algsed pealkirjad. Vajadusel lisa pealkirja tõlge sulgudesse.
 

@@ -5,7 +5,7 @@ Kõik 20 reeglit.
 ## Päevakava (15 minutit)
 
 1. **Loe viis minutit.** Vali lühike tekst [allikate loendist](../../SOURCES.md) või loe riigiportaali juhist [„Dokumentide vahetamine“](https://www.eesti.ee/et/syndmusteenused/dokumentide-vahetamine).
-2. **Kirjuta viis minutit.** Vali keerulisest tekstist, näiteks aruandest või töökirjast, üks lõik. Kirjuta see selges eesti keeles ümber.
+2. **Kirjuta viis minutit.** Vali keerulisest tekstist, näiteks aruandest või ametikirjast, üks lõik. Kirjuta see selges eesti keeles ümber.
 3. **Kontrolli viis minutit.** Kasuta allolevat kontrollnimekirja. Käivita projekti kaustas ka teksti kontrolliv tööriist.
 
    ```sh

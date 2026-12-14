@@ -43,7 +43,7 @@ Kirjuta iga lause faktina. Vajadusel mõtle välja arv, aeg ja allikas. Märgi n
 
 Kõigi vastuste allikad, arvud ja kuupäevad on välja mõeldud.
 
-1. Ehitusaruande järgi lõpetas ehitaja spordisaali tööd 2025-06-01. Kavandatud lõppkuupäev oli 2025-02-01.
+1. Ehitusaruande järgi lõpetas ehitaja spordisaali ehitustööd 2025-06-01. Kavandatud lõppkuupäev oli 2025-02-01.
 2. Sadama aruande järgi vedas sadam 2025. aastal 18 protsenti vähem kaupa kui 2024. aastal.
 3. Ettevõtte enda andmetel kaotas ettevõte 2025. aastal 40 töökohta. Jäta oletus omanike kohta välja. Kui ettevõte ise põhjuse annab, lisa see koos allikaga.
 4. Linna eelarve täitmise aruande järgi andis linn 2025. aastal koolidele 2 miljonit eurot.

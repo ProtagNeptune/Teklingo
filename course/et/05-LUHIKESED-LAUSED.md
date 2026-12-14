@@ -12,7 +12,7 @@ Kirjuta igasse lausesse üks fakt. Püüa piirduda 25 sõnaga. Jäta koos need l
 2. Vaata, millise tegevuse kohta käivad aeg, allikas ja muud täpsustused.
 3. Jaga tekst lauseteks nii, et iga täpsustus jääb oma fakti juurde.
 
-Kui lauses on semikoolon või mõttekriips, proovi teha kaks lauset. Kirjuta üldised lühendid välja, näiteks „see tähendab“.
+Kui lauses on semikoolon või mõttekriips, proovi teha kaks lauset. Kirjuta üldised lühendid välja. Näiteks kirjuta „see tähendab“, mitte „st“.
 
 ## Näide
 

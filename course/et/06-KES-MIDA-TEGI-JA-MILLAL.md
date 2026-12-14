@@ -23,7 +23,7 @@ Leia igast lausest tegija. Kui teda lauses pole, vaata, kas allikas teda nimetab
 1. Aruande järgi tehti loendamisel vigu. (Aruandes on kirjas, et loendas valimiskomisjon ja et komisjon eksis.) <!-- teklingo-lint ignore -->
 2. Sild on 2025-05-20 liikluseks avatud. (Allikas annab avamispäeva ja jätab avaja nimetamata.) <!-- teklingo-lint ignore -->
 3. Taotlejal on kohustus vorm esitada. (Juhis on ühele lugejale.) <!-- teklingo-lint ignore -->
-4. Protokolli järgi on kava 12.03.2024 kinnitatud. (Volikogu kinnitas kava märtsis 2024. aastal. Protokollis on kuupäev päeva, kuu ja aasta järjekorras.) <!-- teklingo-lint ignore -->
+4. Protokolli järgi on kava 12.03.2024 kinnitatud. (Volikogu kinnitas kava 2024. aasta märtsis. Protokollis on kuupäev päeva, kuu ja aasta järjekorras.) <!-- teklingo-lint ignore -->
 
 ## Vastused
 
