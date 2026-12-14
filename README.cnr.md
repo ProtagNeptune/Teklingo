@@ -2,7 +2,7 @@
 
 # Teklingo. Pišite jasno i krenite od činjenica
 
-*Teklingo* je kurs za ljude. *Teknika* je vodič za agente vještačke inteligencije. Oboje koriste istih 20 pravila za pisanje jasnih tekstova o činjenicama. Cilj je da čitalac razumije tekst pri prvom čitanju.
+*Teklingo* je kurs za ljude. *Teknika* je vodič za agente vještačke inteligencije. Kurs i vodič koriste istih 20 pravila za pisanje jasnih tekstova o činjenicama. Cilj je da čitalac razumije tekst pri prvom čitanju.
 
 - **Jasan crnogorski** koristi standardni crnogorski jezik i latinicu. Za izbor riječi i način pisanja oslanja se na [priručnik Ministarstva evropskih poslova](https://www.gov.me/dokumenta/8bb49403-ff6f-4f7d-9144-8f852cc08e54).
 - **Simple English** i ostala izdanja imaju ista pravila s istim brojevima. [README.md](README.md#languages) navodi sva izdanja.

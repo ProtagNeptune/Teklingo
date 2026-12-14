@@ -43,7 +43,7 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "napišite raspon riječima, kao u „od 2020. do 2024. godine“"
 ITALIC_NOTE = " (zanemarite upozorenje ako je izraz dio naslova)"
-SENTENCE_MESSAGE = "{count} riječi: podijelite rečenicu, osim ako to traži tačnost"  # rule 13
+SENTENCE_MESSAGE = "Broj riječi: {count}. Podijelite rečenicu, osim ako to traži tačnost"  # rule 13
 SUMMARY_MESSAGE = "Greške: {errors}. Upozorenja: {warnings}. Broj nije presuda."
 
 GROUP_MESSAGE = "ako je riječ o količini, odvojite hiljade tačkom (25.000)"

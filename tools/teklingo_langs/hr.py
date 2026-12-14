@@ -94,7 +94,7 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "raspon: napišite „od 2020. do 2024. godine”"
 ITALIC_NOTE = " (kurziv: zanemarite ako je naslov)"
-SENTENCE_MESSAGE = "{count} riječi: podijelite rečenicu, osim ako to traži točnost"  # rule 13
+SENTENCE_MESSAGE = "Broj riječi: {count}. Podijelite rečenicu, osim ako to traži točnost"  # rule 13
 SUMMARY_MESSAGE = "Pogreške: {errors}. Upozorenja: {warnings}. Broj nije presuda."
 
 TYPOGRAPHY = {

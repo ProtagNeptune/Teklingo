@@ -228,7 +228,7 @@ How to read an entry:
 - Rule 15: the past definite perfective (`усвои`) for a finished event, the present for what holds now. The past definite imperfective for a repeated or lasting past act. The past indefinite when the meaning needs it, with the source named.
 - Rule 17: `вие`, the second person plural, in lower case inside a sentence in public texts. `Вие`, `Вас`, `Вам` and `Ваш` with a capital in a polite letter to one person. Not `ти`.
 - Rule 19: short pronouns go before a finite verb (`Го усвоија планот`) and after an imperative or a verbal adverb (`Прочитајте го извештајот`). A definite object is doubled (`Собранието го донесе законот`). Labels agree (`исполнето ветување`, `исполнета цел`). Numerals for men or mixed groups (`двајца министри`).
-- Rule 20: standard Macedonian Cyrillic, with the accent on `ѝ`, `нѐ` and `сѐ`. Quotes `„…“`, inside `‘…’` or `«…»`. Decimal comma: `1,9`. Thousands: a no-break space from four digits, `4 000`. Percent: a no-break space, `32 %`.
+- Rule 20: standard Macedonian Cyrillic, with the accent on `ѝ`, `нѐ` and `сѐ`. Quotes `„…“`, inside `’…‘`. Decimal comma: `1,9`. Thousands: a no-break space from four digits, `4 000`. Percent: a no-break space, `32 %`.
 
 ## Maltese: Malti Ċar (`mt`)
 

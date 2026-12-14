@@ -102,7 +102,7 @@ MESSAGES = (
 )
 RANGE_MESSAGE = "razpon: napišite »od leta 2020 do leta 2024«"
 ITALIC_NOTE = " (ležeče: prezrite, če gre za naslov)"
-SENTENCE_MESSAGE = "{count} besed: razdelite poved, razen če to zahteva natančnost"  # rule 13
+SENTENCE_MESSAGE = "Število besed: {count}. Razdelite poved, razen če to zahteva natančnost"  # rule 13
 SUMMARY_MESSAGE = "Napake: {errors}. Opozorila: {warnings}. Število ni sodba."
 
 TYPOGRAPHY = {
