@@ -83,29 +83,30 @@ ITALIC_NOTE = " (курсив: пропуснете, ако е заглавие)
 
 UNITS = r"км|см|мм|м|кг|мг|г(?!\.)|т|мл|л|дка"
 SHORT_QUANTITIES = r"лв(?=\.)|хил(?=\.)|млн(?=\.)|млрд(?=\.)"
+REFERENCE = (
+    r"раздел\w*|подраздел\w*|глав\w*|точк\w*|подточк\w*|член\w*|алине\w*"
+    r"|параграф\w*|таблиц\w*|фигур\w*|приложени\w*|част\w*|урок\w*|правил\w*"
+    r"|верси\w*|код\w*|номер\w*|страниц\w*|№|§|чл\.|ал\.|т\.|стр\.|табл\.|фиг\."
+)
+QUANTITY = (
+    r"евро|лев\w*|долар\w*|хиляд\w*|милион\w*|милиард\w*|декар\w*|ха|хектар\w*"
+    r"|km|cm|mm|m|kg|mg|g|t|l|ha|" + UNITS + "|" + SHORT_QUANTITIES
+)
 
 TYPOGRAPHY = {
     "quotes": "„“",
     "quote_message": "използвайте българските кавички „…“",
     "quote_space_message": "премахнете интервалите вътре в кавичките",
-    "decimal_message": "използвайте десетична запетая (1,9)",
-    "group_message": "разделяйте групите от три цифри с неделим интервал (40\u00a0000), не с точка. За десетична дроб използвайте запетая",
     "percent_message": "поставете неделим интервал пред % (1,9\u00a0%)",
-    "not_decimal_after": r"ч\.|часа?",
+    # BERON § 109.2 also allows a decimal point. Check quantities as warnings below.
+    "decimal_point": True,
     "spelling": [
         (r"(?-i:й)(?!\.)", "използвайте местоимението „ѝ“ със знак за ударение, а не „й“"),
         (r"в\s+[вф][а-я]{2,}", "пред дума с начално „в“ или „ф“ пишете „във“"),
         (r"с\s+[сз][а-я]{2,}", "пред дума с начално „с“ или „з“ пишете „със“"),
     ],
-    "reference": (
-        r"раздел\w*|подраздел\w*|глав\w*|точк\w*|подточк\w*|член\w*|алине\w*"
-        r"|параграф\w*|таблиц\w*|фигур\w*|приложени\w*|част\w*|урок\w*|правил\w*"
-        r"|верси\w*|код\w*|номер\w*|страниц\w*|№|§|чл\.|ал\.|т\.|стр\.|табл\.|фиг\."
-    ),
-    "quantity": (
-        r"евро|лев\w*|долар\w*|хиляд\w*|милион\w*|милиард\w*|декар\w*|ха|хектар\w*|"
-        + UNITS + "|" + SHORT_QUANTITIES
-    ),
+    "reference": REFERENCE,
+    "quantity": QUANTITY,
 }
 
 # Standard Bulgarian quotes open with „ and close with “. A ” also closes the
@@ -119,11 +120,16 @@ RENARRATIVE = re.compile(
     re.I,
 )
 AUX_BEFORE = re.compile(
-    r"(?<![\w-])(?:съм|си|е|сме|сте|са|бе|беше|бях|бяхме|бяхте|бяха"
-    r"|би|бих|бихме|бихте|биха|ще|да)(?:\s+(?:не|се|си|го|я|ги|му|ѝ|им|вече|още|и|би|бил|била|било|били)){0,3}\s+$",
+    r"(?<![\w-])(?:съм|си|е|сме|сте|са|бе|беше|бях|бяхме|бяхте|бяха|би|бих|бихме|бихте|биха)"
+    r"(?:\s+(?:не|се|си|ме|те|го|я|ни|ви|ги|ми|ти|му|ѝ|им|вече|още|и|би|бил|била|било|били"
+    r"|[а-я]+но|[а-я]+чески)){0,3}\s+$",
     re.I,
 )
-AUX_AFTER = re.compile(r"^\s+(?:съм|си|е|сме|сте|са)(?![\w-])", re.I)
+AUX_AFTER = re.compile(
+    r"^\s+(?:(?:се|ме|те|го|я|ни|ви|ги|ми|ти|му|ѝ|им)\s+){0,2}"
+    r"(?:съм|си|е|сме|сте|са)(?![\w-])",
+    re.I,
+)
 
 # Rule 18: no "г." after an ISO date.
 ISO_DATE_G = re.compile(r"\b\d{4}-\d{2}-\d{2}\s+г\.")
@@ -138,9 +144,20 @@ PREP_FULL_ARTICLE = re.compile(
 
 # Rule 20: non-breaking space before units/short quantities, and no space before ? or !.
 UNIT_SPACE = re.compile(
-    r"(?<=\d)[ \u2009\t]*(?:(?:км|см|мм|кг|мг|мл|дка|л)(?!\w)|(?:м|г|т)(?!\w|\.)|" + SHORT_QUANTITIES + r")"
+    r"(?<=\d)[ \u2009\t]*(?:(?:км|см|мм|кг|мг|мл|дка|л|евро|лева)(?!\w)"
+    r"|(?:м|г|т)(?!\w|\.)|" + SHORT_QUANTITIES + r")"
 )
 END_SPACE = re.compile(r"(?<=[\w“”)])[ \u00a0\u202f]+(?=[?!])")
+
+# Rule 20: keep dots in references and clocks. Warn on dotted quantities and
+# numbers which look like incorrectly grouped thousands.
+REFERENCE_BEFORE = re.compile(r"(?<!\w)(?:" + REFERENCE + r")\s+$", re.I)
+QUANTITY_AFTER = re.compile(r"\s*(?:[%€$£°]|(?:" + QUANTITY + r")\b)", re.I)
+DOTTED_NUMBER = re.compile(r"(?<![\w.,/-])[-−]?\d+(?:\.\d+)+(?!\d|[.,/-]\d)")
+DOTTED_GROUP = re.compile(r"[-−]?[1-9]\d{0,2}(?:\.\d{3})+")
+SPACE_GROUP = re.compile(r"(?<![\w.,/-])[-−]?\d{1,3}(?:[ \u2009\u00a0\u202f]\d{3})+(?!\w|[./-]\d)")
+UNGROUPED_QUANTITY = re.compile(r"(?<![\w.,/-])[-−]?\d{5,}(?:,\d+)?(?!\d|[.,/-]\d)")
+GROUP_MESSAGE = "разделяйте групите от три цифри с неделим интервал (40\u00a0000)"
 
 
 def extra_checks(line, prose, add):
@@ -157,6 +174,20 @@ def extra_checks(line, prose, add):
         add("warning", "20", "поставете неделим интервал пред мерната единица или съкращението", prose, match)
     for match in END_SPACE.finditer(prose):
         add("warning", "20", "премахнете интервала пред въпросителния или удивителния знак", prose, match)
+    for match in DOTTED_NUMBER.finditer(prose):
+        if REFERENCE_BEFORE.search(prose, 0, match.start()):
+            continue
+        if DOTTED_GROUP.fullmatch(match.group()) and not re.match(r"\w", prose[match.end():]):
+            add("warning", "20", GROUP_MESSAGE + ". За десетична дроб използвайте запетая", prose, match)
+        elif match.group().count(".") == 1 and QUANTITY_AFTER.match(prose, match.end()):
+            add("warning", "20", "използвайте десетична запетая (1,9)", prose, match)
+    for match in SPACE_GROUP.finditer(prose):
+        number = match.group()
+        if sum(char.isdigit() for char in number) >= 5 and (" " in number or "\u2009" in number):
+            add("warning", "20", GROUP_MESSAGE, prose, match)
+    for match in UNGROUPED_QUANTITY.finditer(prose):
+        if QUANTITY_AFTER.match(prose, match.end()) and not REFERENCE_BEFORE.search(prose, 0, match.start()):
+            add("warning", "20", GROUP_MESSAGE, prose, match)
 
 
 NB = "\u00a0"
@@ -168,15 +199,17 @@ SELF_TESTS = {
         # Valid uncertainty stated by a source, and valid indicative/perfect/conditional participles.
         "Според доклада планът може да струва повече. Той би забавил строежа, ако бюджетът не стигне.",
         "Министерството съобщи, че министърът е получил доклада. Получил е и двете приложения.",
+        "Съветът е единодушно одобрил плана за ремонта. Получил го е вчера.",
         "Те са приели плана. Вие сте одобрили проекта. Този срок не е бил променян.",
         "Съветът беше обещал нова библиотека. Планът е приет през 2024 г.",
         # Quotations: no word check inside quotes, nested quotes, wrapped multi-line quotes.
         "Министърът каза: „Уж това е скандал; построени били само 3%, напр. в Варна“.",
-        "Докладът посочва: „В таблицата пише «Изпълнена» за 5 цели и ‘В ход’ за 2“.",
+        "Докладът посочва: „В таблицата пише „Изпълнена“ за 5 цели“.",
         "Съобщението гласи: „Най-накрая планът е готов.\nСъветът го прие през май“. Новата фаза започва на 2025-06-02.",
         # Units next to words, money, four- and five-digit numbers, times.
         "Отсечката е дълга 1,9" + NB + "км. Чувалът тежи 2" + NB + "кг. Общината вложи 40" + NB + "000" + NB + "евро и 5000" + NB + "лв.",
         "Бюджетът е 1,9" + NB + "млн. евро и 12" + NB + "500" + NB + "лв. Срещата започва в 14.30 ч.",
+        "Автобусите тръгват в 6.00 и в 7.30.",
         "Скоростта нарасна с 2" + NB + "км/ч. Масата е 500" + NB + "г.",
         # Years, ranges written out, section and table numbers.
         "През 2024 г. общината построи 2 училища. От 2020 до 2024 г. броят на учениците нарасна.",
@@ -219,11 +252,14 @@ SELF_TESTS = {
         ('Министърът каза "да".', [("warning", "20")]),
         ("Съветът отговори „не”.", [("warning", "20")]),
         ("Съветът отговори „ не “.", [("warning", "20")]),
-        ("Дялът е 1.9" + NB + "%.", [("error", "20")]),
+        ("Дялът е 1.9" + NB + "%.", [("warning", "20")]),
         ("Ръстът е 5%.", [("warning", "20")]),
-        ("Чувалът тежи 1.5" + NB + "кг.", [("error", "20")]),
+        ("Чувалът тежи 1.5" + NB + "кг.", [("warning", "20")]),
+        ("Чувалът тежи 1.5кг.", [("warning", "20")]),
         ("Отсечката е 2км.", [("warning", "20")]),
         ("Цената е 20 лв.", [("warning", "20")]),
+        ("Цената е 20 евро.", [("warning", "20")]),
+        ("Цената е 12500" + NB + "евро.", [("warning", "20")]),
         ("Общината има 40.000 жители.", [("warning", "20")]),
         ("Общината има 40 000 дървета.", [("warning", "20")]),
         ("Работата й завърши.", [("warning", "20")]),
