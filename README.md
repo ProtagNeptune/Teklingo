@@ -2,7 +2,10 @@
 
 # Teklingo: learn to think in plain, factual language
 
-*Teklingo* is a course for people. *Teknika* is its skill for AI agents. They share 20 rules for thinking and writing in plain, factual styles, one for each language in the [Languages](#languages) table below. The goal is to make each text clear on the first read.
+*Teklingo* is a course for people. *Teknika* is its skill for AI agents. They share 20 rules for thinking and writing in plain, factual styles. The goal is to make each text clear on the first read.
+
+- **Simple English** (European English, based on ASD-STE100 with British spelling)
+- See the other editions in the [Languages](#languages) table.
 
 Each style uses one written variety of its language. This keeps spelling, vocabulary and punctuation consistent across the rules, lessons and linter. See [Sources](SOURCES.md) and [Third-party files](THIRD-PARTY.md).
 

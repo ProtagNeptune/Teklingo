@@ -4,7 +4,7 @@ Einfaches Deutsch ist der klare, sachliche Stil von Teklingo. Er folgt Grundsät
 
 Auch Menschen mit wenig Fachwissen oder Deutsch als weiterer Sprache sollen einen Text beim ersten Lesen verstehen. Jeder Satz gibt eine Information, die eine Quelle stützt.
 
-Die Regeln haben dieselben Nummern wie in [Simple English](SIMPLE-ENGLISH.md), [Français Simple](FRANCAIS-SIMPLE.md), [Español Claro](ESPANOL-CLARO.md), [Português Claro](PORTUGUES-CLARO.md) und [Italiano Chiaro](ITALIANO-CHIARO.md). Die Regeln 19 und 20 gelten jeweils für eine Sprache.
+Die Regeln haben in allen Ausgaben dieselben Nummern. Die [Sprachübersicht](../README.md#languages) führt alle Ausgaben auf. Die Regeln 19 und 20 gelten jeweils für eine Sprache.
 
 Die Regeln gelten für Ihre eigenen Texte. Geben Sie Zitate Wort für Wort wieder. Übernehmen Sie Namen von Personen, Titel und Namen von Verlagen so, wie sie veröffentlicht sind.
 

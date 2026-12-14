@@ -2,7 +2,7 @@
 
 Este curso le enseña a pensar y a escribir en Español Claro. Cada lección dura unos 20 minutos. Haga una lección al día y luego siga la práctica diaria de la lección 8.
 
-Consulte las [reglas de Español Claro](../../rules/ESPANOL-CLARO.md). Las mismas lecciones están en [Simple English](../en/), [Français Simple](../fr/), [Português Claro](../pt/), [Einfaches Deutsch](../de/) e [Italiano Chiaro](../it/).
+Consulte las [reglas de Español Claro](../../rules/ESPANOL-CLARO.md). Las mismas lecciones están en el [curso en inglés](../en/). Consulte las demás ediciones en la [tabla de idiomas](../../README.md#languages).
 
 | Lección | Tema | Reglas |
 |---|---|---|

@@ -2,7 +2,7 @@
 
 Simple English is plain, factual English. A reader who is not an expert, or whose first language is not English, understands each text on one read. Each sentence states one fact, and a source supports it.
 
-These rules come from plain-language practice, and they take some ideas from ASD-STE100 (the controlled English of aircraft manuals). The same rules, with the same numbers, exist in [Français Simple](FRANCAIS-SIMPLE.md), [Español Claro](ESPANOL-CLARO.md), [Português Claro](PORTUGUES-CLARO.md), [Einfaches Deutsch](EINFACHES-DEUTSCH.md) and [Italiano Chiaro](ITALIANO-CHIARO.md). Rules 19 and 20 are different in each language.
+These rules come from plain-language practice, and they take some ideas from ASD-STE100 (the controlled English of aircraft manuals). The rules have the same numbers in all editions. See the [Languages](../README.md#languages) table. Rules 19 and 20 are different in each language.
 
 The rules are for the texts that you write. They do not apply to text that is not yours: a quote stays word for word, and the names of people, titles and publishers stay as published.
 

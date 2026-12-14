@@ -2,33 +2,29 @@
 
 # Teklingo. Aprenda a pensar con un lenguaje claro y basado en hechos
 
-*Teklingo* es un curso para personas. *Teknika* es su habilidad para agentes de IA. Comparten 20 reglas para pensar y escribir en seis estilos claros y basados en hechos. El objetivo es que cada texto sea claro desde la primera lectura. Estos son los seis estilos.
+*Teklingo* es un curso para personas. *Teknika* es su habilidad para agentes de IA. Comparten 20 reglas para pensar y escribir con claridad y a partir de hechos. El objetivo es que cada texto sea claro desde la primera lectura.
 
 - **Español Claro** (español europeo, basado en la guía de Comunicación Clara del Ayuntamiento de Madrid)
-- **Simple English** (inglés europeo, basado en ASD-STE100, con ortografía británica)
-- **Français Simple** (francés europeo, basado en la guía de francés racionalizado del GIFAS)
-- **Português Claro** (portugués europeo, basado en la guía de lenguaje claro de LabX)
-- **Einfaches Deutsch** (alemán europeo, basado en el estilo Einfache Sprache)
-- **Italiano Chiaro** (italiano europeo, basado en la directiva italiana de 2002 sobre lenguaje claro en la administración pública)
+- Consulte las demás ediciones en la [tabla de idiomas](README.md#languages).
 
-Cada estilo sigue una variedad europea. Así, las reglas, las lecciones y el corrector usan las mismas convenciones de vocabulario, ortografía y puntuación. Consulte las [fuentes](SOURCES.md) y los [archivos de terceros](THIRD-PARTY.md).
+Cada estilo usa una variedad escrita de su idioma. Así, las reglas, las lecciones y el corrector usan las mismas convenciones de vocabulario, ortografía y puntuación. Consulte las [fuentes](SOURCES.md) y los [archivos de terceros](THIRD-PARTY.md).
 
 ## Por dónde empezar
 
 - **Para personas.** Empiece el [curso de Español Claro](course/es/). Haga una lección al día. Las lecciones 1 a 7 tienen ejercicios y sus respuestas. La lección 8 ofrece una práctica diaria y una lista de comprobación.
-- **Para agentes de IA.** Cargue Teknika, la habilidad de [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Indica cómo escribir, revisar y enseñar los seis estilos. Necesita una copia local del repositorio porque lee las reglas y el curso.
+- **Para agentes de IA.** Cargue Teknika, la habilidad de [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Indica cómo escribir, revisar y enseñar los estilos. Necesita una copia local del repositorio porque lee las reglas y el curso.
 - **Reglas.** Consulte las [20 reglas del Español Claro](rules/ESPANOL-CLARO.md). Las reglas 19 y 20 son específicas del español.
 
 ## Organización del repositorio
 
 - [course/](course/). El curso, con 8 lecciones en cada idioma.
-- [rules/](rules/). Las 20 reglas en seis idiomas.
+- [rules/](rules/). Las 20 reglas en cada idioma.
 - [skills/](skills/). Teknika, la habilidad para agentes de IA.
 - [third_party/](third_party/). Archivos de dos proyectos con licencia MIT. La carpeta incluye las licencias de esos proyectos.
 - [tools/](tools/). La herramienta Teklingo que revisa un texto y la herramienta que revisa las listas de hechos de Teknika.
 - [LICENSE](LICENSE). La licencia MIT de este repositorio.
 - [README.es.md](README.es.md). Este archivo.
-- [README.de.md](README.de.md), [README.fr.md](README.fr.md), [README.it.md](README.it.md), [README.md](README.md) y [README.pt.md](README.pt.md). Este archivo en los otros cinco estilos.
+- [Tabla de idiomas](README.md#languages). Este archivo en las demás ediciones.
 - [SOURCES.md](SOURCES.md). Fuentes de acceso gratuito y libros que puede comprar o pedir prestados.
 - [THIRD-PARTY.md](THIRD-PARTY.md). El origen de cada archivo de terceros.
 
