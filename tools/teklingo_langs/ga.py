@@ -56,7 +56,7 @@ WORDS = [
      "seiceáil an dtugann an briathar breithiúnas: scríobh “dúirt”, “níor bhain … an sprioc amach”, “d’athraigh … a sheasamh”"),
     ("7", mut("bréag") + r"\w*|" + mut("feall") + r"\w*|\w*scannal\w*|" + mut("tubaiste") + r"\w*|náir\w*"
           r"|mar\s+dhea|faoi\s+dheireadh\s+thiar|faoi\s+dheireadh(?=\s*[,.!?:]|\s*$)"
-          r"|ach(?=\s+(?:thart\s+ar\s+)?\d)|in\s+ainneoin|d['’]ainneoin|" + mut("ollmhór") + r"\w*"
+          r"|(?<=\w\s)ach(?=\s+(?:thart\s+ar\s+)?\d)|in\s+ainneoin|d['’]ainneoin|" + mut("ollmhór") + r"\w*"
           r"|" + mut("drámatúil") + r"|" + mut("curiarracht") + r"\w*|" + mut("uafásach"),
      "seiceáil an dtugann an focal breithiúnas: tabhair an figiúr nó an fhíric"),
     ("8", r"leas\s+a\s+bhaint\s+as|ag\s+baint\s+leasa\s+as|tionscain|thionscain|dtionscain|tionscnaíodh|tionscnóidh"
@@ -64,20 +64,16 @@ WORDS = [
           + r"|" + mut("ríthábhachtach") + r"|is\s+fiú\s+a\s+(?:lua|thabhairt\s+faoi\s+deara)\s+(?:go|gur|nach|nár)"
           r"|ba\s+(?:cheart|chóir)\s+a\s+thabhairt\s+faoi\s+deara",
      "úsáid focal laethúil"),
-    ("17", r"le\s+do\s+thoil|más\s+é\s+do\s+thoil\s+é|an\s+t-iarratasóir",
-     "labhair leis an léitheoir le “tú”, gan “le do thoil”"),
+    ("17", r"(?:le\s+|más\s+é\s+)(?:do\s+thoil|bhur\s+dtoil)|ní\s+mór\s+don\s+iarratasóir",
+     "má tá treoir don léitheoir anseo, labhair go díreach leis an léitheoir"),
 ]
 
-# Rule 15: "tá" or "bhí" with a verbal adjective and a past year (bhí an
-# tseirbhís bunaithe in 1990). Write the past tense: bunaíodh an tseirbhís.
-PERFECT = re.compile(
-    r"(?<![\w-])(?:tá|bhí)\s+(?:[^\s.!?]+\s+){0,5}?(\w{2,}(?:ithe|aithe|the|tha|te|ta|fa|fe))(?![\w’'-])"
-    r"((?:\s+[^\s.!?]+){0,6}?)\s+(?:in\s+|sa\s+bhliain\s+|an\s+(?=\d{4}-\d{2}-\d{2}))(?:19|20)\d{2}(?!\d)", re.I)
+# Rule 15: check whether a date just after the verb gives the time of the action.
+# A verbal adjective with bí can give a state in a year, so leave that to the reader.
 PERFECT_AFTER = re.compile(
-    r"(?<![\w-])(?:tá|bhí)\s+(?:[^\s.!?]+\s+){1,4}?tar\s+éis\s+[^.!?]{0,60}?\s+"
+    r"(?<![\w-])(?:tá|bhí)\s+(?:[^\s.!?]+\s+){1,4}?tar\s+éis\s+[^.!?]{0,60}?\ba\s+\w+\s+"
     r"(?:in\s+|sa\s+bhliain\s+|an\s+(?=\d{4}-\d{2}-\d{2}))(?:19|20)\d{2}(?!\d)", re.I)
-NOT_VERBAL = {"sláinte", "beatha", "cearta", "eile", "uile", "ceathrú", "fáilte", "tuatha", "flatha", "aimsire"}
-PERFECT_MESSAGE = "aimsir chaite le dáta: scríobh “bunaíodh an tseirbhís in 1990”, ní “bhí an tseirbhís bunaithe in 1990”"
+PERFECT_MESSAGE = "má thugann an dáta am an ghnímh, úsáid an aimsir chaite"
 
 # Rule 20, warnings. Case-sensitive: an upper-case letter matters here.
 REFERENCE_WORDS = (r"alt|ailt|roinn|cuid|caibidil|caibidle|tábla|táblaí|riail|rialacha|ceacht|leagan"
@@ -88,13 +84,15 @@ SPELLING = [
      "ná cuir fleiscín roimh cheannlitir: “an tAthair”, “na nÉireannach”"),
     (re.compile(r"(?<![\w-])h-[aeiouáéíóúAEIOUÁÉÍÓÚ]"),
      "ná cuir fleiscín i ndiaidh h: “na hÉireann”, “a hiníon”"),
-    (re.compile(r"(?<![\w-])(?:Mb|Gc|Nd|Bhf|Ng|Bp|Dt)[a-záéíóú]"),
+    # Match known place-name forms because an unknown name can begin with Ng or Mb.
+    (re.compile(r"\b[iI]\s+(?:Mbaile(?=\s+[A-ZÁÉÍÓÚ])|Mbéal(?=\s+Átha)|Ngaillimh\b|Ndoire\b)"),
      "scríobh litir an urú i gcás íochtair: “i mBaile Átha Cliath”, “i nGaillimh”"),
     (re.compile(r"(?<![\w-])[hn]?Eir(?:e|inn|eann(?:ach\w*)?)(?!\w)"),
      "coinnigh an síneadh fada ar an gceannlitir: “Éire”, “na hÉireann”"),
-    (re.compile(r"(?<=\w)'(?=\w)"),
+    (re.compile(r"(?<![\w-])(?:[bmd]'(?=[fFaeiouáéíóúAEIOUÁÉÍÓÚ])|[BMD]'(?=[faeiouáéíóú]))"),
      "úsáid an uaschamóg chló: “d’fhoilsigh”, “b’fhéidir”"),
-    (re.compile(r"(?<![\w.,/-])\d+\.\d+\s+(?:mh|bh|ch|dh|fh|gh|ph|th|sh|mb|gc|nd|bhf|ng|bp|dt|n-)[a-záéíóú]"),
+    (re.compile(r"(?<![\w.,/-])\d+\.\d+\s+(?:mhilliún|bhilliún|mhéadar|chileagram|chiliméadar|thona|"
+                r"mbilliún|gcileagram|gciliméadar|dtona)\b", re.I),
      "ná cuir athrú tosaigh ar an ainmfhocal i ndiaidh uimhir dheachúlach: “1.5 milliún”, “6.3 méadar”"),
 ]
 DECIMAL_COMMA = re.compile(r"(?<![\w.,/-])\d+,\d{1,2}(?![\d,])")
@@ -107,8 +105,10 @@ SINGLE_QUOTE = re.compile(r"‘(?:[^‘’\n]|’(?=\w))+’(?!\w)")
 SINGLE_QUOTE_MESSAGE = "úsáid comharthaí athfhriotail dúbailte “…”, agus ‘…’ laistigh d’athfhriotal amháin"
 
 
-# Rule 16: always errors. Case-sensitive: [mM] matches both.
-ABBREVIATIONS = r"[mM]\.\s*sh\.|[eE]\.\s*g\.|[iI]\.\s*e\.|\.i\.|[sS]rl\.|[eE]tc\."
+# Rule 16: source guides use some of these abbreviations. The course spells them out.
+ABBREVIATIONS = None
+PROSE_ABBREVIATIONS = re.compile(r"(?<!\w)(?:m\.\s*sh\.|e\.\s*g\.|i\.\s*e\.|\.i\.|srl\.|etc\.)(?!\w)", re.I)
+ABBREVIATION_MESSAGE = "scríobh na focail ina n-iomláine, mar shampla “mar shampla” nó “is é sin”"
 
 # Rule 18: dates that are not ISO.
 DATES = [
@@ -116,11 +116,12 @@ DATES = [
     r"\b\d{1,2}/\d{1,2}/\d{2}\b",
     r"\b\d{1,2}(?:ú)?\s+(?:lá\s+de\s+)?(?:" + MONTHS + r")\s+\d{4}\b",
 ]
+DATE_PREPOSITION = re.compile(r"\bar\s+\d{4}-\d{2}-\d{2}\b", re.I)
 
 MESSAGES = (
     "leathstad: scríobh dhá abairt",
     "dais mar phoncaíocht: scríobh dhá abairt nó úsáid camóg",
-    "giorrúchán: scríobh na focail ina n-iomláine, mar shampla “mar shampla” nó “is é sin”",
+    ABBREVIATION_MESSAGE,
     "dáta cruinn: scríobh BBBB-MM-LL",
 )
 RANGE_MESSAGE = "réimse: scríobh “ó 2020 go 2024”"
@@ -144,13 +145,12 @@ QUOTE_PAIRS = {"“": "”"}
 
 
 def extra_checks(line, prose, add):
-    for m in PERFECT.finditer(prose):
-        verbal, after = m.group(1).lower(), m.group(2).split()
-        if verbal in NOT_VERBAL or (after and after[0].lower() == "ar"):
-            continue  # "bunaithe ar" means "based on"
-        add("warning", "15", PERFECT_MESSAGE, prose, m)
     for m in PERFECT_AFTER.finditer(prose):
         add("warning", "15", PERFECT_MESSAGE, prose, m)
+    for m in PROSE_ABBREVIATIONS.finditer(prose):
+        add("warning", "16", ABBREVIATION_MESSAGE, prose, m)
+    for m in DATE_PREPOSITION.finditer(prose):
+        add("warning", "18", "scríobh “an” roimh an dáta, gan “ar”", prose, m)
     for rx, message in SPELLING:
         for m in rx.finditer(prose):
             add("warning", "20", message, prose, m)
@@ -189,7 +189,14 @@ SELF_TESTS = {
         "Bunaíodh an tseirbhís in 1990. Tá an plean bunaithe ar shonraí ó 2023. ÁBHAR: na n-éan agus an tAthair.",
         # Words that look like a listed word but are not one.
         "Tá an plean réidh, ach níl an buiséad réidh. Críochnóidh an obair faoi dheireadh na bliana.",
-        "Seol an fhoirm chugainn. Is féidir leat litir a chur chugainn freisin.",
+        "Seol an fhoirm chugainn. Is féidir leat an freagra a fháil ar ríomhphost.",
+        # A state in a past year need not be the date of the action.
+        "Bhí an doras dúnta in 2024.",
+        "Bhí 40" + NB + "000 duine fostaithe in 2024.",
+        "Tá an gléas ag obair ag brú 6.5" + NB + "mbar.",
+        "D’fhoilsigh Ngozi Byrne an tuarascáil an 2024-06-07. Chuir Liam O'Connor a ainm léi.",
+        "Níl an t-iarratasóir sa seomra fós.",
+        "Tháinig an bus isteach, ach 3 nóiméad ina dhiaidh sin d’imigh sé arís.",
     ],
     "bad": [
         ("Deirtear go bhfuair an tAire an tuarascáil. Líomhnaítear gur chaill an chomhairle an t-airgead.", [("warning", "4")]),
@@ -199,16 +206,36 @@ SELF_TESTS = {
         ("Ba thubaiste é don rialtas.", [("warning", "7")]),
         ("Rinneadh é d’fhonn leas a bhaint as an gciste. Bhí ardú suntasach ann.", [("warning", "8")]),
         ("Ná déan dearmad an fhoirm a sheoladh, le do thoil.", [("warning", "17")]),
-        ("Bhí an tseirbhís bunaithe in 1990.", [("warning", "15")]),
-        ("Tá an rialtas tar éis an plean a ghlacadh in 2024.", [("warning", "15")]),
-        ("Tá an plean i bhfeidhm; m.sh. do scoileanna, srl.", [("error", "16")]),
+        ("Níor tógadh ach 3 theach.", [("warning", "7")]),
+        ("Ní mór don iarratasóir an fhoirm a sheoladh.", [("warning", "17")]),
+        ("Tá an rialtas tar éis an plean a cheadú in 2024.", [("warning", "15")]),
+        ("Tá an plean i bhfeidhm; cuirfidh an scoil i bhfeidhm é.", [("error", "16")]),
+        ("Baineann an plean le roinnt seirbhísí, m.sh. seirbhísí oiliúna.", [("warning", "16")]),
+        ("Tá roinnt seirbhísí ann, e.g. seirbhísí oiliúna.", [("warning", "16")]),
+        ("Baineann an plean le scoileanna, ionaid oiliúna, etc.", [("warning", "16")]),
+        ("Seo an tagairt, .i. uimhir an ailt.", [("warning", "16")]),
+        ("Baineann sé le scoileanna, srl.", [("warning", "16")]),
+        ("Seo an fhoinse, i.e. tuarascáil an chiste.", [("warning", "16")]),
         ("Tá an plean i bhfeidhm – dar leis an Aire – do chách.", [("error", "16")]),
         ("Bhí an plean i bhfeidhm 2020–2024.", [("warning", "16")]),
-        ("Ritheadh an dlí an 12 Márta 2024 agus beidh sé i bhfeidhm ón 1/7/2024.", [("warning", "18")]),
+        ("Ritheadh an dlí an 12 Márta 2024.", [("warning", "18")]),
+        ("Tiocfaidh an plean i bhfeidhm ón 1/7/2024.", [("warning", "18")]),
+        ("Ritheadh an dlí an 12.3.2024.", [("warning", "18")]),
+        ("Ritheadh an dlí an 12/03/24.", [("warning", "18")]),
         ("Ritheadh an dlí an 12ú lá de Mhárta 2024.", [("warning", "18")]),
-        ("Bhí an ráta 25%. Tá sé sin fíor do 40000 teaghlach agus 40 000 duine.", [("warning", "20")]),
-        ('Dúirt an tAire "tá". Dúirt sí ‘níl’. Dúirt sé “ b’fhéidir ”.', [("warning", "20")]),
-        ("Tá muintir na h-Éireann agus an t-Aontas i Mbaile Átha Cliath.", [("warning", "20")]),
-        ("Ba é 1,9 an ráta. Fuair sé 1.5 mhilliún. Tá sé in Eirinn. Dúirt sé d'fhéadfadh.", [("warning", "20")]),
+        ("Shínigh siad an comhaontú ar 2024-03-12.", [("warning", "18")]),
+        ("Bhí an ráta 25%.", [("warning", "20")]),
+        ("Bhí 40000 teaghlach ann.", [("warning", "20")]),
+        ("Bhí 40 000 duine ann.", [("warning", "20")]),
+        ('Dúirt an tAire "tá".', [("warning", "20")]),
+        ("Dúirt sí ‘níl’.", [("warning", "20")]),
+        ("Dúirt sé “ b’fhéidir ”.", [("warning", "20")]),
+        ("Tá muintir na h-Éireann anseo.", [("warning", "20")]),
+        ("Tá an t-Aontas i mbun oibre.", [("warning", "20")]),
+        ("Tá sé i Mbaile Átha Cliath.", [("warning", "20")]),
+        ("Ba é 1,9 an ráta.", [("warning", "20")]),
+        ("Fuair sé 1.5 mhilliún euro.", [("warning", "20")]),
+        ("Tá sé in Eirinn.", [("warning", "20")]),
+        ("D'fhoilsigh sí an plean.", [("warning", "20")]),
     ],
 }

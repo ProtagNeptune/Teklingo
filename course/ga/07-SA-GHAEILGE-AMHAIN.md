@@ -11,7 +11,7 @@ Tá na figiúirí agus na foinsí sna samplaí agus sna cleachtaí cumtha.
 | Athrú | Samplaí |
 |---|---|
 | Séimhiú | trí bhád, sa bhosca, an Fhrainc |
-| Urú | seacht mbád, ar an mbord, i nGaillimh |
+| Urú | seacht mbád, ar an mbord, i nGaillimh, na n-éan |
 | h roimh ghuta | na hÉireann, a hiníon |
 | t roimh ghuta nó roimh s | an t-ainm, an tAontas Eorpach, an tseirbhís |
 
@@ -37,6 +37,7 @@ Míníonn An Caighdeán Oifigiúil an séimhiú ar an aidiacht in alt 10.3. Tá 
 | Ó 20 ar aghaidh, an Córas Simplithe | 21 bád, 44 fuinneog |
 | Gan athrú i ndiaidh uimhir dheachúlach | 1.5 milliún, 6.3 méadar |
 | Mílte | 40 000 teach |
+| Figiúr agus siombail aonaid tomhais | 10 km |
 | Céatadán | 1.9 %, in 18 %, i 21 % |
 
 **Litriú agus clóghrafaíocht na Gaeilge.**
@@ -57,14 +58,14 @@ Míníonn An Caighdeán Oifigiúil an séimhiú ar an aidiacht in alt 10.3. Tá 
 | Spás crua roimh % | 32 % |
 | An t-am le stad | ar 10.30 |
 
-Coinníonn spás crua (U+00A0) na figiúirí agus an comhartha ar an líne chéanna. Tagann na rialacha ó threoir stíle an Aontais Eorpaigh agus ón gCaighdeán Oifigiúil. Tá na naisc in [SOURCES.md](../../SOURCES.md).
+Coinníonn spás crua (U+00A0) na figiúirí agus an comhartha ar an líne chéanna. Tá tuilleadh eolais i [dtreoir stíle an Aontais Eorpaigh](https://style-guide.europa.eu/ga/content/-/isg/topic?identifier=10-house-rules-text-preparation) agus sa Chaighdeán Oifigiúil.
 
 ## Cleachtaí
 
-1. Ceartaigh an téacs. Is aonad iniúchta cumtha é AIC. De réir tuarascáil AIC, fuair an tionscadal an lipéad "Comhlíonta". Ba é 1,9% den OTI an sciar. Chuaigh an tacaíocht chuig 40000 teaghlach ar fud na h-Éireann agus i Mbaile Átha Cliath. <!-- teklingo-lint ignore -->
-2. Cuir na lipéid in oiriúint do na hainmfhocail. Trí ghealltanas (comhlíonta), sprioc amháin (cealaithe), dhá sprioc (ar siúl). <!-- teklingo-lint ignore -->
+1. Ceartaigh an téacs. Is comhlacht cumtha é Aonad Iniúchta an Chiste (AIC). De réir na tuarascála ó AIC, fuair an tionscadal an lipéad "Comhlíonta". Ba é 1,9% den olltáirgeacht intíre an sciar. Chuaigh an tacaíocht chuig 40000 teaghlach ar fud na h-Éireann, i Mbaile Átha Cliath san áireamh. <!-- teklingo-lint ignore -->
+2. Cuir na lipéid in oiriúint do na hainmfhocail. Trí ghealltanas comhlíonta, sprioc cealaithe amháin agus dhá sprioc ar siúl. <!-- teklingo-lint ignore -->
 
 ## Freagraí
 
-1. De réir tuarascáil AIC, fuair an tionscadal an lipéad “Comhlíonta”. Deir an tuarascáil gurbh é 1.9 % den olltáirgeacht intíre an sciar. Is é sin luach gach a dtáirgeann tír in aon bhliain amháin. De réir na tuarascála céanna, chuaigh an tacaíocht chuig 40 000 teaghlach ar fud na hÉireann agus i mBaile Átha Cliath. Seiceáil na comharthaí athfhriotail, an pointe deachúlach, an spás crua, an fleiscín agus litir an urú.
+1. De réir na tuarascála ó AIC, fuair an tionscadal an lipéad “Comhlíonta”. Deir an tuarascáil gurbh é 1.9 % den olltáirgeacht intíre an sciar. Is é sin luach na n-earraí agus na seirbhísí deiridh a tháirgtear sa tír i dtréimhse ar leith. De réir na tuarascála céanna, chuaigh an tacaíocht chuig 40 000 teaghlach ar fud na hÉireann, i mBaile Átha Cliath san áireamh. Seiceáil na comharthaí athfhriotail, an pointe deachúlach, an spás crua, an fleiscín agus litir an urú.
 2. Trí ghealltanas chomhlíonta, sprioc chealaithe amháin agus dhá sprioc ar siúl. I ndiaidh “trí”, tá an lipéad san iolra agus faoi shéimhiú. Tá “sprioc” baininscneach, mar sin tá séimhiú ar “chealaithe”. Ní athraíonn an lipéad “ar siúl”.

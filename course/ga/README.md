@@ -1,4 +1,4 @@
-# Foghlaim smaoineamh i nGaeilge Shoiléir
+# Foghlaim conas smaoineamh i nGaeilge Shoiléir
 
 Múineann an cúrsa seo duit smaoineamh agus scríobh i nGaeilge Shoiléir. Tógann gach ceacht thart ar 20 nóiméad. Déan ceacht amháin in aghaidh an lae. Ansin lean an cleachtadh laethúil i gceacht 8.
 

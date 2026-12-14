@@ -4,7 +4,7 @@ Na rialacha go léir.
 
 ## Cleachtadh laethúil (15 nóiméad)
 
-1. **Léigh (5 nóiméad).** Léigh téacs gearr atá scríofa i nGaeilge shoiléir. Tugann an liosta in [SOURCES.md](../../SOURCES.md) foinsí saor in aisce, mar shampla leathanaigh Ghaeilge [citizensinformation.ie](https://www.citizensinformation.ie/ga/).
+1. **Léigh (5 nóiméad).** Léigh téacs gearr atá scríofa i nGaeilge shoiléir. Roghnaigh alt as [Achoimre ar chóras oideachais na hÉireann](https://www.citizensinformation.ie/ga/education/the-irish-education-system/overview-of-the-irish-education-system/), nó téacs eile as [SOURCES.md](../../SOURCES.md).
 2. **Athscríobh (5 nóiméad).** Tóg alt as téacs casta, ar nós alt nuachta, tuarascáil oifigiúil nó ríomhphost ón obair. Athscríobh an t-alt i nGaeilge Shoiléir.
 3. **Seiceáil (5 nóiméad).** Úsáid an seicliosta thíos. Ansin rith an t-ordú.
 

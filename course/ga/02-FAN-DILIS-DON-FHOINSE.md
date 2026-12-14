@@ -27,7 +27,7 @@ Léiríonn focail ar nós “gach”, “an chuid is mó”, “roinnt” agus �
 |---|---|---|
 | an chuid is mó den tuaisceart | an tuaisceart | an chuid is mó den tuaisceart |
 | roinnt réigiún | na réigiúin | roinnt réigiún |
-| 3 dhuine marbh ar a laghad | 3 dhuine marbh | 3 dhuine marbh ar a laghad |
+| triúr marbh ar a laghad | triúr marbh | triúr marbh ar a laghad |
 | suas le 5000 post | 5000 post | suas le 5000 post |
 | thart ar 10 % | 10 % | thart ar 10 % |
 
@@ -45,7 +45,7 @@ Ceartaigh gach abairt. Tá focail na foinse idir lúibíní. Tá na foinsí sa c
 
 1. Dhún an mhonarcha. (Deir an fhoinse “Dhún an mhonarcha dhá líne de na trí líne táirgthe a bhí aici”.) <!-- teklingo-lint ignore -->
 2. Líomhnaítear gur cheil an príomhfheidhmeannach na caillteanais. <!-- teklingo-lint ignore -->
-3. Téann gach leanbh ar scoil anois. (Deir an fhoinse “Bhí 97 % de na leanaí idir 6 agus 11 bliana d’aois ar scoil in 2024”.) <!-- teklingo-lint ignore -->
+3. Téann gach leanbh ar scoil anois. (Deir tuarascáil ón aireacht “Bhí 97 % de na leanaí idir 6 agus 11 bliana d’aois ar scoil in 2024”.) <!-- teklingo-lint ignore -->
 4. Deirtear go sáraíonn an dlí an Bunreacht. <!-- teklingo-lint ignore -->
 5. Thit an dífhostaíocht i ngach réigiún. (Deir an oifig staidrimh “Thit an dífhostaíocht in 9 gcinn de na 13 réigiún”.) <!-- teklingo-lint ignore -->
 6. Níor bhain an rialtas aon sprioc dá chuid amach. (Deir tuarascáil iniúchta “Níor bhain an rialtas a 5 sprioc go léir amach. Bhain sé 2 cheann amach”.) <!-- teklingo-lint ignore -->
@@ -54,7 +54,7 @@ Ceartaigh gach abairt. Tá focail na foinse idir lúibíní. Tá na foinsí sa c
 
 1. Dhún an mhonarcha dhá líne de na trí líne táirgthe a bhí aici.
 2. Fág an abairt ar lár, mura ndeimhníonn foinse ainmnithe fíric. Sa chás sin, luaigh an fhoinse. Is féidir leat “Thosaigh an t-ionchúisitheoir imscrúdú an 2025-03-04 chun a fháil amach ar cheil an príomhfheidhmeannach na caillteanais” a scríobh. Tá an sampla cumtha.
-3. In 2024, bhí 97 % de na leanaí idir 6 agus 11 bliana d’aois ar scoil.
+3. De réir na tuarascála ón aireacht, bhí 97 % de na leanaí idir 6 agus 11 bliana d’aois ar scoil in 2024.
 4. Luaigh cé a deir é. Is féidir leat “D’iarr seasca comhalta den Pharlaimint ar an gcúirt an dlí a scrúdú” a scríobh. Tá an sampla cumtha. Is féidir leat an abairt a fhágáil ar lár freisin. Ní cinneadh é iarratas ar scrúdú. Ná scríobh go sáraíonn an dlí an Bunreacht sula ndéanann an chúirt cinneadh.
 5. De réir na hoifige staidrimh, thit an dífhostaíocht in 9 gcinn de na 13 réigiún. Rinne an focal “gach” an ráiteas níos mó ná an fhoinse.
 6. De réir na tuarascála iniúchta, bhain an rialtas 2 cheann de na 5 sprioc a bhí aige amach. Ciallaíonn “Níor bhain an rialtas a spriocanna go léir amach” gur chaill an rialtas sprioc amháin ar a laghad. Ní chiallaíonn sé “Níor bhain an rialtas aon sprioc amach”.

@@ -35,15 +35,15 @@ Nuair a léann tú scéal nuachta an tseachtain seo, roghnaigh abairt agus cuir 
 Athscríobh gach abairt ionas go dtugann sí fíric. Cum figiúr agus foinse réasúnta más gá. Scríobh gur cumadh iad.
 
 1. Críochnaíodh an t-ospidéal nua thar a bheith déanach. <!-- teklingo-lint ignore -->
-2. Thit an easpórtáil go tubaisteach anuraidh. <!-- teklingo-lint ignore -->
-3. Ghearr an chuideachta an fhoireann chun na scairshealbhóirí a shásamh. <!-- teklingo-lint ignore -->
-4. Rinne an tUachtarán infheistíocht ollmhór sna scoileanna. <!-- teklingo-lint ignore -->
+2. Thit luach na n-onnmhairí go tubaisteach in 2025. <!-- teklingo-lint ignore -->
+3. Laghdaigh an chuideachta líon na mball foirne chun na scairshealbhóirí a shásamh. <!-- teklingo-lint ignore -->
+4. Rinne an ciste oideachais infheistíocht ollmhór sna scoileanna. <!-- teklingo-lint ignore -->
 
 ## Freagraí
 
 Tá na foinsí, na dátaí agus na figiúirí sna freagraí cumtha.
 
 1. De réir na tuarascála tógála, críochnaíodh an t-ospidéal nua an 2025-06-01. Deir an tuarascáil go raibh sé le críochnú an 2022-01-01. Is é sin 3 bliana agus 5 mhí níos déanaí ná an plean.
-2. De réir na n-údarás custaim, tháinig laghdú 18 % ar an easpórtáil in 2025.
+2. De réir na n-údarás custaim, bhí luach na n-onnmhairí 18 % níos ísle in 2025 ná in 2024.
 3. Dúirt an chuideachta gur chuir sí deireadh le 400 post in 2025. Bain “chun na scairshealbhóirí a shásamh” den abairt, mar ní thugann aon fhoinse an chúis sin. Má thug an chuideachta cúis, luaigh cé a thug í. Is féidir leat “Dúirt an chuideachta go laghdaíonn an t-athrú na costais” a scríobh.
-4. De réir na tuarascála caiteachais, d’infheistigh an tUachtarán 2 bhilliún euro sna scoileanna in 2025. Tugann “ollmhór” breithiúnas. Ligeann an figiúr don léitheoir an infheistíocht a mheas.
+4. De réir na tuarascála caiteachais, d’infheistigh an ciste oideachais 2 bhilliún euro sna scoileanna in 2025. Tugann “ollmhór” breithiúnas. Ligeann an figiúr don léitheoir an infheistíocht a mheas.

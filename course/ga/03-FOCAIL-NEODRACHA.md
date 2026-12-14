@@ -12,7 +12,7 @@ Tá na figiúirí, na dátaí agus na foinsí sa cheacht seo cumtha.
 |---|---|
 | mhaígh, d’áitigh | dúirt, luaigh | <!-- teklingo-lint ignore -->
 | d’admhaigh, ghéill | dúirt, dheimhnigh | <!-- teklingo-lint ignore -->
-| rinne gaisce | dúirt | <!-- teklingo-lint ignore -->
+| rinne gaisce as an toradh | dúirt cén toradh a fuair sé | <!-- teklingo-lint ignore -->
 | theip air | níor bhain sé an sprioc amach | <!-- teklingo-lint ignore -->
 | rinne U-chasadh | d’athraigh a sheasamh | <!-- teklingo-lint ignore -->
 | scannal | na fíricí, le dátaí agus figiúirí | <!-- teklingo-lint ignore -->
@@ -28,13 +28,13 @@ Léigh an abairt amhail is gur tusa an duine a bhfuil sí faoi. An ndéarfadh an
 Déan gach abairt neodrach.
 
 1. D’admhaigh an tAire go raibh an buiséad mícheart. <!-- teklingo-lint ignore -->
-2. D’fhoilsigh an páirtí a chlár faoi dheireadh, roinnt míonna go déanach. <!-- teklingo-lint ignore -->
-3. Níor tógadh ach 30 000 teach, tubaiste don rialtas. <!-- teklingo-lint ignore -->
-4. Rinne an chuideachta gaisce faoi bhrabús a bhí ina churiarracht. <!-- teklingo-lint ignore -->
+2. D’fhoilsigh an páirtí a chlár faoi dheireadh, roinnt míonna go déanach. (Gheall an páirtí an clár faoin 2025-01-15 agus d’fhoilsigh sé é an 2025-04-10.) <!-- teklingo-lint ignore -->
+3. Níor tógadh ach 30 000 teach, tubaiste don rialtas. (Luann an tuarascáil 30 000 teach agus sprioc 100 000 teach.) <!-- teklingo-lint ignore -->
+4. Rinne an chuideachta gaisce as an mbrabús a rinne sí in 2025. (Deir an chuideachta gur bhain sí brabús 2.1 billiún euro amach agus gurbh é an brabús ab airde a rinne sí riamh é.) <!-- teklingo-lint ignore -->
 
 ## Freagraí
 
 1. Dúirt an tAire go raibh earráid sa bhuiséad.
 2. D’fhoilsigh an páirtí a chlár an 2025-04-10. Gheall an páirtí an clár faoin 2025-01-15.
 3. De réir na tuarascála, tógadh 30 000 teach ar fad. Luann an tuarascáil sprioc 100 000 teach. Tabhair an sprioc má thugann an fhoinse í. Ní deir an abairt cé a thóg na tithe, mar sin fanann an saorbhriathar.
-4. Dúirt an chuideachta gurbh é a brabús in 2025 an brabús ab airde ina stair. De réir figiúirí na cuideachta féin, ba é 2.1 billiún euro an brabús. Is féidir an focal “curiarracht” a choinneáil má úsáideann an fhoinse é faoi fhigiúr. Luaigh an fhoinse agus an figiúr sa chás sin.
+4. De réir figiúirí na cuideachta féin, bhain sí brabús 2.1 billiún euro amach in 2025. Dúirt an chuideachta gurbh é sin an brabús ab airde a rinne sí riamh. Is féidir an focal “curiarracht” a choinneáil má úsáideann an fhoinse é faoi fhigiúr. Luaigh an fhoinse agus an figiúr sa chás sin.
