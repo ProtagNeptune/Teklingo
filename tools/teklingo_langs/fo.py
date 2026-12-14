@@ -46,6 +46,7 @@ SENTENCE_MESSAGE = "Setningurin hevur {count} orð. Být hann sundur, um neyvlei
 SUMMARY_MESSAGE = "Feilir: {errors}. Ávaringar: {warnings}. Eitt tal er ikki ein dómur."
 
 TYPOGRAPHY = {
+    "semicolon_level": "warning",  # Málráðið permits it. Teklingo prefers two sentences.
     "quotes": "“”",
     "quote_message": "Brúka gásareyguni “…” í hesum sniðinum.",
     "quote_space_message": "Tak gloppið innan fyri gásareyguni burtur.",
@@ -117,7 +118,7 @@ SELF_TESTS = {
         ("Vert er at nevna, at gjaldið er hækkað.", [("warning", "8")]),
         ("Umsøkjarin skal senda oyðublaðið.", [("warning", "17")]),
         ("Tygum kunnu senda oyðublaðið.", [("warning", "17")]),
-        ("Roknskapurin er liðugur; hann er tøkur.", [("error", "16")]),
+        ("Roknskapurin er liðugur; hann er tøkur.", [("warning", "16")]),
         ("Ætlanin – sambært nevndini – er liðug.", [("error", "16")]),
         ("Ætlanin var í gildi 2020–2024.", [("warning", "16")]),
         ("T.d. stendur tað í frágreiðingini.", [("error", "16")]),

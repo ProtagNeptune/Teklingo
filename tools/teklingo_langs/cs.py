@@ -75,6 +75,7 @@ TYPOGRAPHY = {
                  r"|č\.|obráz\w*|obr\.|pravidl\w*|lekc\w*",
     # A time of day such as 7.45 h is not a decimal, nor are both times of
     # "od 8.00 do 16.00". "2.5 h" is still checked. A bare "v 7.45" stays a warning.
+    "time_before": r"v|ve|od|do",
     "time_after": r"h|hod\.|hod|hodin",
     "time_from": r"od",
     "time_to": r"do",

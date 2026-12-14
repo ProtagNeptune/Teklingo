@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Teklingo linter: check a text against the rules that a program can check.
 
-The rules in rules/ cover English, French, Spanish (Spain), Portuguese
-(Portugal), German (Germany) and Italian (Italy).
+The six original editions are built in. Other editions load their rules
+from tools/teklingo_langs/. Use --help for the available language codes.
 
 - An error breaks a rule for certain: a semicolon, a contraction, a missing
   non-breaking space in French.
@@ -14,12 +14,11 @@ The other rules (1, 2, 3, 5, 9, 10, 11, 12 and 14, and some of the rules for
 one language) need a person or an agent.
 
 Usage:
-    python3 tools/teklingo_lint.py [--lang en|fr|es|pt|de|it] [--errors-only] FILE...
+    python3 tools/teklingo_lint.py [--lang CODE] [--errors-only] FILE...
     python3 tools/teklingo_lint.py --self-test
 
-Without --lang, the linter uses a language folder (fr, es, pt, de or it), a
-language suffix such as .fr.md, or the rules filename (FRANCAIS,
-ESPANOL-CLARO, PORTUGUES-CLARO, EINFACHES-DEUTSCH or ITALIANO-CHIARO).
+Without --lang, the linter uses a language suffix such as .fr.md, a rules
+filename or the nearest language folder (for example course/sv/).
 Otherwise it uses English. A FILE can be a pattern such as course/fr/*.md.
 A line that is only <!-- teklingo-lint off --> starts a region that is
 skipped, and a line that is only <!-- teklingo-lint on --> ends it. A line
@@ -260,7 +259,7 @@ TYPOGRAPHY["pt"]["list_join"] = r"e|ou"
 TYPOGRAPHY["de"]["list_join"] = r"und|oder|bis"
 TYPOGRAPHY["it"]["list_join"] = r"e|ed|o"
 # A clock time: H.MM or HH.MM, with minutes 00 to 59.
-CLOCK = r"(?<![\w.,/-])(?:[01]?\d|2[0-4])\.[0-5]\d(?!\d|[.,/-]\d)"
+CLOCK = r"(?<![\w.,/-])(?:(?:[01]?\d|2[0-3])\.[0-5]\d|24\.00)(?!\d|[.,/-]\d)"
 # A number in a list after a reference word: 2, 2.1 or 2.1. (dots only, so that a comma always joins).
 LIST_NUMBER = r"\d+(?:\.\d+)*\.?"
 
@@ -425,7 +424,7 @@ def quote_marks(lang):
     return marks
 
 
-def quote_spans(line, marks):
+def quote_spans(line, marks, lang="en"):
     """The outermost quotes of a line, as (opening, closing) positions, and the
     quotes still open at the end, outermost first, as (position, closing marks).
     Inner quotes are nested: „… „…“ …“, „… ’…‘ …“, «… “…” …»."""
@@ -434,6 +433,11 @@ def quote_spans(line, marks):
         single = c in "‘’‚‹›"
         before = line[i - 1] if i else " "
         after = line[i + 1] if i + 1 < len(line) else " "
+        # Maltese elisions can also end a word inside a quotation.
+        if (lang == "mt" and c == "’" and stack and after.isspace()
+                and re.search(r"\b(?:jista|seta|ta|ma|sa|ra|sema)$", line[:i], re.I)
+                and re.search(r"^[^‘]*’(?!\w)", line[i + 1:])):
+            continue
         # A mark closes the innermost open quote it can close. Inner quotes that never closed are dropped.
         depth = next((d for d in range(len(stack) - 1, -1, -1) if c in stack[d][1]), None)
         if depth is not None and not (single and (before.isspace() or after.isalnum())):
@@ -442,6 +446,8 @@ def quote_spans(line, marks):
             if not stack:
                 spans.append((start, i))
             continue
+        if c == "‘" and re.match(r"\d{2}s\b", line[i + 1:]) and line[i + 4:i + 5] != "’":
+            continue  # A shortened decade such as ‘90s.
         if c in marks and not (single and (before.isalnum() or after.isspace())):
             stack.append((i, marks[c]))
     return spans, stack
@@ -456,7 +462,7 @@ def mask_quotes(line, lang="en", spans=None):
     opening marks does not see half a pair."""
     punctuation = "." if lang == "es" else ".!?"
     out = list(line)
-    for a, b in quote_spans(line, quote_marks(lang))[0] if spans is None else spans:
+    for a, b in quote_spans(line, quote_marks(lang), lang)[0] if spans is None else spans:
         inner = line[a + 1:b]
         end = len(inner.rstrip())
         stop = end - 1 if end and inner[end - 1] in punctuation else end
@@ -484,7 +490,7 @@ def mask_wrapped_quotes(line, lang, closing):
                     break
         else:
             return "_" * len(line), closing
-    spans, still_open = quote_spans(line[head:], quote_marks(lang))
+    spans, still_open = quote_spans(line[head:], quote_marks(lang), lang)
     prose = "_" * head + mask_quotes(line[head:], lang, spans)
     for i, _ in still_open:  # the outermost quote that wraps onto the next line
         i += head
@@ -527,6 +533,9 @@ def clock_times(prose, style):
     found = set()
     for rx in style["times"]:
         for m in rx.finditer(prose):
+            # A lone "h" can mean a duration. Look for an independent clock cue.
+            if not m.group(2) and prose[m.end(1):m.end()].strip().lower() == "h":
+                continue
             # A unit after the last number makes the range a quantity: od 1.20 do 2.50 zł.
             if not style["quantity"].match(prose, m.end(2) if m.group(2) else m.end(1)):
                 found.update(m.start(g) for g in (1, 2) if m.group(g))
@@ -668,7 +677,8 @@ def lint_text(text, lang):
         # Rule 16: semicolons, dashes, abbreviations.
         if semicolon_message:  # in Greek, ";" is the question mark
             for m in re.finditer(r";", prose):
-                add("error", "16", semicolon_message, prose, m)
+                level = TYPOGRAPHY.get(lang, {}).get("semicolon_level", "error")
+                add(level, "16", semicolon_message, prose, m)
         for m in DASH.finditer(prose):
             # Between two numbers, a short dash can be a minus or a range,
             # and an em dash alone can stand for a missing value.
@@ -902,7 +912,7 @@ def self_test():
         assert [x[2] for x in lint_text(text, "it")] == [rule] * len(lint_text(text, "it")) != [], (text, lint_text(text, "it"))
     # Core options for the language modules (tools/teklingo_langs/README.md).
     style = {"decimal_message": "d", "group_message": "g", "reference": r"sections?", "quantity": r"euros?",
-             "list_join": r"and", "time_after": r"h", "time_from": r"from", "time_to": r"to",
+             "list_join": r"and", "time_after": r"h", "time_before": r"at", "time_from": r"from", "time_to": r"to",
              "reference_after": r"code", "number_exempt": r"tel\. \d+", "decimal_unit_level": "warning"}
     compile_style(style, "en")
 
@@ -911,11 +921,16 @@ def self_test():
         check_comma_numbers(text, style, lambda level, rule, msg, src, m: found.append((level, m.group())))
         return found
     assert numbers("Open from 8.00 to 16.00, closed at 7.45 h, from 9.30 to 11.00 h.") == []
+    assert numbers("It takes 1.50 h.") == [("warning", "1.50")]
+    assert numbers("At 24.00 h and at 24.30 h.") == [("warning", "24.30")]
     assert numbers("It takes 2.5 h. It opens 09.05.") == [("warning", "2.5"), ("warning", "09.05")]
     assert numbers("See sections 2.1 and 2.2, section 3.1, 3.2 and 4.1. Send 12345 code. Call tel. 12345678.") == []
     assert numbers("It costs from 1.20 to 2.50 euros.") == [("warning", "1.20"), ("warning", "2.50")]
     assert numbers("Section 3 and 4.5 euros.") == [("warning", "4.5")]
     # Single and nested quotes are masked. An apostrophe never opens or closes a quote.
+    assert ";" in mask_quotes("In the ‘90s; the users’ data was public.")
+    assert ";" not in mask_quotes("‘Jista’ jkun; iva’", "mt")
+    assert ";" in mask_quotes("‘Iva’ jista’ jkun; le.", "mt")
     assert lint_text("She wrote ‘the plan failed; it is a disaster’ in the report.", "en") == []
     assert lint_text("He said: “They wrote ‘we failed; it is a disaster’ and left.”", "en") == []
     assert [x[1:3] for x in lint_text("O’Brien said it’s fine; the users’ data is safe.", "en")] == [

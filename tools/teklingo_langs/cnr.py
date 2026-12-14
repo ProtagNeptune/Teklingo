@@ -93,6 +93,7 @@ TYPOGRAPHY = {
         r"|kilomet(?:ar|ra|ara)|километ(?:ар|ра|ара)|км|цм|мм|м|кг|мг|г|т|л|ха"
     ),
     # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_before": r"u|od|do|у|од|до",
     "time_after": r"čas(?:ova|a)?|sat(?:i|a)?|час(?:ова|а)?|сат(?:и|а)?|h",
     "time_from": r"od|од",
     "time_to": r"do|до",
@@ -104,6 +105,10 @@ TYPOGRAPHY = {
 # Mask both standard typesetting variants as well as straight quotes.
 QUOTE_PAIRS = {"„": "“”", "«": "»", '"': '"'}
 
+CAPITAL_ADDRESS = re.compile(
+    r"(?<=[a-zčćđšžа-яјљњћђџ0-9,] )(?:Vi|Vas|Vam(?:a)?|Vaš(?:a|e|i|u|eg|ega|em|emu|oj|om|ih|im|ima)?"
+    r"|Ви|Вас|Вам(?:а)?|Ваш(?:а|е|и|у|ег|ега|ем|ему|ој|ом|их|им|има)?)(?![\w’-])"
+)
 STRAIGHT_APOSTROPHE = re.compile(r"(?<=\w)'(?:\w)?")
 SPACED_GROUP = re.compile(r"(?<![\w.,/-])\d{1,3}(?:[ \u00a0\u2009\u202f]\d{3})+(?!\w|[./-]\d)")
 ATTACHED_UNIT = re.compile(r"(?<=\d)(?:km|cm|mm|kg|mg|ha|m|g|l|L|°C|км|цм|мм|кг|мг|ха|м|г|л)(?!\w)")
@@ -111,6 +116,8 @@ SPACE_BEFORE_MARK = re.compile(r"(?<=[\w%)“”»])[^\S\n]+[?!]")
 
 
 def extra_checks(line, prose, add):
+    for match in CAPITAL_ADDRESS.finditer(prose):
+        add("warning", "17", "u tekstu za javnost pišite „vi“ i „vaš“ malim slovom", prose, match)
     for match in STRAIGHT_APOSTROPHE.finditer(prose):
         add("warning", "20", "za apostrof koristite znak ’. Sačuvajte izvorni oblik imena", prose, match)
     for match in SPACED_GROUP.finditer(prose):
@@ -129,8 +136,8 @@ SELF_TESTS = {
         "Општина је усвојила план 2024-03-12. План важи још двије године. Пошаљите образац.",
         "Treba vam besplatan nalog. Upišite vaš broj. Vi i vaše komšije možete pogledati raspored.",
         "Треба вам бесплатан налог. Упишите ваш број. Ви и ваше комшије можете погледати распоред.",
-        "Molim Vas da mi odgovorite. Ti zakoni važe od 2024. godine.",
-        "Молим Вас да ми одговорите. Ти закони важе од 2024. године. Ко зна ко ће доћи.",
+        "Molim vas da mi odgovorite. Ti zakoni važe od 2024. godine.",
+        "Молим вас да ми одговорите. Ти закони важе од 2024. године. Ко зна ко ће доћи.",
         "U poruci piše „Pošalji mi tvoj broj. Treba ti nalog“. Poruka je stigla u petak.",
         "Prema izvještaju, radovi mogu trajati duže ako poraste nivo rijeke.",
         "Према извјештају, радови могу трајати дуже ако порасте ниво ријеке.",
@@ -163,6 +170,8 @@ SELF_TESTS = {
         ("Предлажу имплементацију плана.", [("warning", "8")]),
         ("Mole se podnosioci da pošalju obrazac.", [("warning", "17")]),
         ("Моле се подносиоци да пошаљу образац.", [("warning", "17")]),
+        ("Molim Vas da mi odgovorite.", [("warning", "17")]),
+        ("Молим Вас да ми одговорите.", [("warning", "17")]),
         ("Treba ti besplatan nalog.", [("warning", "17")]),
         ("Треба ти бесплатан налог.", [("warning", "17")]),
         ("Upiši tvoj broj u obrazac.", [("warning", "17")]),

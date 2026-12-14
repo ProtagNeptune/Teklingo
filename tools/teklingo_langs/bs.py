@@ -56,11 +56,12 @@ TYPOGRAPHY = {
     "percent_message": "pišite znak % odmah iza broja (2,4%)",
     "percent_attached": True,
     # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_before": r"u|od|do",
     "time_after": r"sat(?:i|a)?|h|časova?",
     "time_from": r"od",
     "time_to": r"do",
-    # A postal code before a place name (71000 Sarajevo) is not a quantity.
-    "reference_after": r"(?<=(?<!\d)[78]\d{4}[ \u00a0\u202f])(?-i:[A-ZČĆĐŠŽ][a-zčćđšž]+)",
+    # Require an address boundary. A capital can also start a demonym (70000 Bošnjaka).
+    "number_exempt": r"(?:^|,|:)\s*[78]\d{4}(?=\s+[A-ZČĆĐŠŽ][a-zčćđšž]+(?:\s+[A-ZČĆĐŠŽ][a-zčćđšž]+)*[.,]?$)",
     "spelling": [(r"kur'(?:an(?:a|u|om)?|ansk\w*)",
                   "u ovom izdanju koristite apostrof ’ u riječi Kur’an i njenim oblicima")],
     "reference": REFERENCES,
@@ -101,12 +102,13 @@ SELF_TESTS = {
         "Služba radi od 2024. godine. Pogledajte tabelu 2026.",
         "U čitaonici su izdanja Kur’ana i časopisa. Građa uključuje i članke o džematu.",
         "Vi možete poslati i sken. Služba će vam odgovoriti.",
-        "Voz polazi u 14.30 sati. Ured radi od 8.00 h.",
+        "Voz polazi u 14.30 sati. Ured radi od 8.00 h. Voz polazi u 14.30.",
         "Ovo izdanje koristi navodnike „…“ i navodnik u paru.",
         "Ured je rekao „navodno“. U zapisniku stoji „Priznala je grešku; bila je to katastrofa.“",
         "U izvještaju piše „Navodno su\npriznali grešku.“ Služba je objavila izvještaj.",
     ],
     "bad": [
+        ("U gradu živi 70000 Bošnjaka.", [("warning", "20")]),
         ("Radovi navodno kasne.", [("warning", "4")]),
         ("Navodni prekršaj nije dokazan.", [("warning", "4")]),
         ("Uprava je priznala grešku.", [("warning", "6")]),
@@ -134,7 +136,7 @@ SELF_TESTS = {
         ("Grupa je sakupila 25 000 potpisa.", [("warning", "20")]),
         ("U pakovanju ima 2,4kg šećera.", [("warning", "20")]),
         ("Put je dug 12km.", [("warning", "20")]),
-        ("Voz polazi u 14.30.", [("warning", "20")]),
+        ("Polazak: 14.30.", [("warning", "20")]),
         ("U čitaonici je izdanje Kur'ana.", [("warning", "20")]),
     ],
 }

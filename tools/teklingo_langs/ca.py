@@ -94,6 +94,7 @@ TYPOGRAPHY = {
     "quote_space_message": "treu els espais dins les cometes",
     "decimal_message": "usa la coma per als decimals",
     # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_before": r"a les|a la",
     "time_after": r"h(?:ores)?",
     "time_from": r"de|des\s+de|entre",
     "time_to": r"a|fins\s+a|i",

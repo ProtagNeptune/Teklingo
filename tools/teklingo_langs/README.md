@@ -6,7 +6,7 @@
 
 ```python
 CODE = "sv"                       # as in course/sv/ and README.sv.md
-RULES_FILENAME = "SVENSKA-KLARSPRAK"  # rules/SVENSKA-KLARSPRAK.md, without .md
+RULES_FILENAME = "KLAR-SVENSKA"  # rules/KLAR-SVENSKA.md, without .md
 
 # Word lists, checked as warnings, case-insensitive, at word boundaries.
 # (rule number, regex alternation, message in the language)
@@ -102,15 +102,15 @@ The linter loads every module. While other modules are being written, set `TEKLI
 
 ```sh
 TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --self-test
-TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --lang sv README.sv.md rules/SVENSKA-KLARSPRAK.md course/sv/*.md
+TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --lang sv README.sv.md rules/KLAR-SVENSKA.md course/sv/*.md
 ```
 
 ## Optional `TYPOGRAPHY` keys for numbers
 
 - `"group_separator": "."` when the language groups thousands with a full stop (Danish and Dutch 40.000). The core then accepts dotted groups and leaves spaced groups to the module's `extra_checks`.
 - `"list_join"`: the words that join numbers in a list, such as `r"og|eða"`. A reference word then covers every number of the list: in "köflum 2.1 og 2.2", both numbers are references. Commas and dashes always join. A number before a unit is still checked: in "Artikel 3 und 4.5 Millionen", 4.5 is a quantity.
-- `"reference_after"`: words after a number that make it a code or a reference, such as `r"(?:posta-)?kode\w*"` (Basque 20018 kodea). The number then gets no decimal or grouping finding. The pattern is case-insensitive. It can start with a fixed-width lookbehind to limit the numbers it covers, and use `(?-i:...)` for a capital letter: the Bosnian module covers a postal code before a place name (71000 Sarajevo) this way.
-- Clock times. A clock time is H.MM or HH.MM, with minutes from 00 to 59. Only such a number is skipped, so a real decimal such as "2.5 h" is still checked.
+- `"reference_after"`: words after a number that make it a code or a reference, such as `r"(?:posta-)?kode\w*"` (Basque 20018 kodea). The number then gets no decimal or grouping finding. The pattern is case-insensitive. Use `number_exempt` for whole addresses or telephone numbers.
+- Clock times. A clock time is H.MM or HH.MM, with minutes from 00 to 59. A lone "h" can also mark a duration. For "1.50 h" to count as a clock time, give a time word before it or use a range.
   - `"time_after"`: words after a clock time (Dutch `r"uur"`: 14.00 uur).
   - `"time_before"`: words before a clock time (Norwegian `r"kl\.|klokka|klokken"`: kl. 8.30).
   - `"time_to"`: words between the two times of a range (Dutch `r"tot|en"`). A dash always joins a range. Both times of "van 9.30 tot 11.00 uur" and "pulksten 8.00 līdz 16.00" are skipped.
@@ -121,7 +121,8 @@ TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --lang sv README.sv.md rules/SVE
 
 ## Severity for one language
 
-Some checks give an error that a language's own sources allow. These keys lower the error to a warning for one language. The rule still teaches the same thing.
+Some language guides allow forms that Teklingo asks writers to avoid. These keys lower the error to a warning for one language. The rule still teaches the same thing.
 
+- `"semicolon_level": "warning"` keeps the recommendation to split the sentence when a local guide permits semicolons, as in Faroese.
 - `"en_dash_level": "warning"`: a spaced en dash (` – `) used as punctuation is a warning. Swedish sets it, because *Myndigheternas skrivregler* (§ 13.8.1) allows an en dash around a clause. An em dash and a spaced hyphen stay errors.
 - `"decimal_unit_level": "warning"`: a decimal point before a unit (1.5 kg) is a warning. Catalan sets it, because the University of Barcelona's style guide allows a decimal point where a system cannot write a comma.

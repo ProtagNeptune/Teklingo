@@ -67,6 +67,7 @@ TYPOGRAPHY = {
                 r"|(?:kilo)?metr(?:a|e|ov|om|ami|och)|(?:kilo)?meter|litr(?:a|e|ov|om|ami|och)|liter"
                 r"|percent(?:o|a|á)?|percente|minút\w*|hodín|hodin\w*|kus\w*|miest|obyvateľ(?:a|ov|om|och|mi)?|ľudí",
     # A full stop is usual in clock times, for example "o 10.30 hod.".
+    "time_before": r"o|od|do",
     "time_after": r"hod\.|h",
     "time_from": r"od",
     "time_to": r"do",

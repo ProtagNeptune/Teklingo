@@ -104,6 +104,7 @@ TYPOGRAPHY = {
     "group_min_digits": 5,
     "percent_message": "ispred % stavite nedjeljivi razmak (32 %)",
     # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_before": r"u|od|do",
     "time_after": r"sat(?:i|a)?|h",
     "time_from": r"od",
     "time_to": r"do",

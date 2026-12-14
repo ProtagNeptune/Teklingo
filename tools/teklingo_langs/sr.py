@@ -70,6 +70,7 @@ TYPOGRAPHY = {
         r"|табел[аеуи]|tabel[aeui]|тачк[аеуи]|tačk[aeui]|верзиј[аеуи]|verzij[aeui]"
     ),
     # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
+    "time_before": r"u|od|do|у|од|до",
     "time_after": r"час(?:а|ова)?|čas(?:a|ova)?|сат(?:а|и)?|sat(?:a|i)?|h",
     "time_from": r"од|od",
     "time_to": r"до|do",
