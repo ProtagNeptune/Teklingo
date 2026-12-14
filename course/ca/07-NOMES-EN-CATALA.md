@@ -14,7 +14,7 @@ Regles 19 i 20.
 | Cometes baixes enganxades al text | «El pla és a punt». |
 | Cometes altes dins les baixes i simples al tercer nivell | «L’informe diu “La dada ‘Complerta’ surt a la taula”». |
 | Coma per als decimals | 1,9 |
-| Espai inseparable entre grups de tres xifres, des de quatre xifres | 5 000 places, 40 000 habitatges |
+| Espai inseparable entre grups de tres a partir de quatre xifres (convenció del curs) | 5 000 places, 40 000 habitatges |
 | Xifres dels anys i dels identificadors totes seguides | any 2024, codi 5000 |
 | Espai inseparable abans de símbols com % i kg | 32 %, 2,5 kg |
 | Punt volat (`·`) en la ela geminada (`l·l`) | sol·licitud, col·legi, il·legal |
