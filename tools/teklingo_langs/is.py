@@ -14,13 +14,15 @@ RULES_FILENAME = "SKYR-ISLENSKA"
 WORDS = [
     (
         "4",
-        r"hermt er að|sagt er að|sögusagnir herma|að sögn ónafngreindra heimildarmanna",
+        r"hermt er að|sagt er að|sögusagnir herma|að sögn ónafngreindra heimildarmanna"
+        r"|munu? hafa(?!\s+(?:samband|samráð|áhrif|eftirlit|umsjón|forgang|í huga))",
         "Athugaðu hvort þetta sé orðrómur. Nefndu hver segir frá eða slepptu fullyrðingunni.",
     ),
     (
         "6",
-        r"fullyrti(?:r|ðu)?|viðurkenndi(?:r|ðu)?|montaði(?:r)? sig|montuðu sig"
-        r"|mistókst gjörsamlega|kúventi(?:r|u)?",
+        r"fullyrt(?:i|ir|irðu|u)|fullyrðir|viðurkenndi(?:r|rðu)?|viðurkennir"
+        r"|montaði(?:r|rðu)? sig|montuðu sig|montar sig|mistókst gjörsamlega"
+        r"|kúvent(?:i|ir|irðu|u)|kúvendir",
         "Athugaðu hvort sögnin feli í sér mat. Lýstu því sem gerðist.",
     ),
     (
@@ -85,6 +87,8 @@ TYPOGRAPHY = {
         r"kafl(?:i|a|ar|anum)|grein(?:in|ar|inni)?|gr\."
         r"|t(?:afl(?:a|an)|öfl(?:u|unni|ur|um))|mynd(?:in|inni|ir)?"
         r"|regl(?:a|u|ur)|lið(?:ur|num|ir)?|útgáf(?:a|u|an|ur)|nr\.|kóði|auðkenni|kl\.|klukkan|§"
+        r"|köfl(?:um|unum)|kafl(?:ana|anna|arnir)|greinum|töflum|liðum|myndum"
+        r"|kt\.|kennitöl(?:u|una)|kennitala|sím(?:i|a|anúmer(?:i|ið)?)|reikningsnúmer(?:i|ið)?"
     ),
     "quantity": (
         r"kr(?:ón(?:a|ur|u|um|na))?|evr(?:a|u|ur)|milljón(?:ir|um|a)?"
@@ -124,8 +128,10 @@ SELF_TESTS = {
         "Kafli 4.3 og tafla 1.2 sýna mælinguna. Í töflu 2.4 er sama tala. Húsið opnar kl. 8.30.",
         "Árið 2024 var vegurinn 1,9 km. Skammturinn vegur 2,5 kg og hitinn mælist 4 °C. Hlutfallið er 2,4%.",
         "Kóði 5000 á við. Á milli stöðva eru 3,5 km. Einingin er metrar.",
+        "Í köflum 2.1 og töflum 3.4 er fjallað um gjöldin. Sími 5451000 og kt. 5501692829 eiga við.",
         "Þú þarft að skrá þig. Sendu eyðublaðið. Ég þakka þér.",
         "Skrifstofan svaraði tveim beiðnum og sendi tveimur teymum afrit.",
+        "Skrifstofan mun hafa samband við þig. Nefndin mun hafa samráð við íbúa.",
         "Þjóð, þjóð, ÆFING, ÖFLUN og skráning. Talan ’86 merkir stytt ártal. O’Neil er nafn.",
         "Hvað sagði nefndin? Komdu inn! Dagsetningin var 1842 (?).",
         "„Sagt er að áætlunin hafi loksins verið samþykkt; hún var kynnt t.d. í gær,“ sagði ráðherrann.",
@@ -134,6 +140,8 @@ SELF_TESTS = {
     "bad": [
         ("Hermt er að brúnni hafi verið lokað.", [("warning", "4")]),
         ("Ráðherrann viðurkenndi villuna.", [("warning", "6")]),
+        ("Þingmennirnir fullyrtu að tillagan væri tilbúin.", [("warning", "6")]),
+        ("Ráðherrann mun hafa fengið skýrsluna.", [("warning", "4")]),
         ("Loksins var áætlunin samþykkt.", [("warning", "7")]),
         ("Nefndin kom saman í því skyni að ræða tillöguna.", [("warning", "8")]),
         ("Umsækjendum er gert að senda eyðublaðið.", [("warning", "17")]),

@@ -34,5 +34,5 @@ Sama gerð gæsalappa má afmarka beina ræðu inni í beinni ræðu. Fullar dag
 
 ## Svör
 
-1. Samkvæmt skýrslunni var umsóknin „samþykkt“. Samkvæmt skýrslunni fékk þjóðgarðurinn 5.000 gesti. Þar segir að gönguleiðin sé 1,9 km. Samkvæmt sömu skýrslu hækkuðu gjöldin um 2,4%.
-2. Samkvæmt skránni bárust þrjár beiðnir. Samkvæmt skránni svaraði skrifstofan tveimur beiðnum. „Beiðnir“ er í nefnifalli og „beiðnum“ í þágufalli eftir sögnina „svara“. Þú getur líka skrifað „tveim beiðnum“.
+1. Samkvæmt skýrslunni var staða umsóknarinnar „samþykkt“. Þjóðgarðurinn fékk 5.000 gesti. Gönguleiðin er 1,9 km. Gjöld hækkuðu um 2,4%. „Samþykkt“ er í kvenkyni eins og „staða“ og „umsókn“.
+2. Samkvæmt skránni bárust þrjár beiðnir. Skrifstofan svaraði tveimur beiðnum. „Beiðnir“ er í nefnifalli og „beiðnum“ í þágufalli eftir sögnina „svara“. Þú getur líka skrifað „tveim beiðnum“.

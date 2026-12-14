@@ -31,4 +31,4 @@ Teklingo er gefið út með [MIT-leyfi](LICENSE). Verkefnið notar skrár úr [A
 
 ## Bækur sem njóta höfundarréttar
 
-Teklingo geymir engin eintök af slíkum bókum og sækir hvorki né tengir á eintök af þeim. [SOURCES.md](SOURCES.md) nefnir bækurnar. Þú getur keypt þær eða fengið þær að láni.
+Teklingo tengir á útgáfur sem útgefendur hafa sjálfir gert aðgengilegar án greiðslu. Teklingo geymir engin óleyfileg eintök og tengir ekki á þau. [SOURCES.md](SOURCES.md) nefnir líka bækur sem þú getur keypt eða fengið að láni.

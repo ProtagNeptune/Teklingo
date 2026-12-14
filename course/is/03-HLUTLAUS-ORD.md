@@ -34,5 +34,5 @@ Endurskrifaðu setningarnar með hlutlausum orðum. Notaðu tilbúnu heimildirna
 
 1. Ráðherrann sagði að villa hefði verið í talningunni.
 2. Samkvæmt fundargerð birti stjórnin áætlunina 2025-04-10. Samkvæmt sömu fundargerð var ætlaður útgáfudagur 2025-01-15.
-3. Samkvæmt skýrslunni voru 3.000 tré gróðursett. Skýrslan gefur upp markmið um 5.000 tré.
-4. Samkvæmt eigin ársreikningi var hagnaður fyrirtækisins 21 milljón króna árið 2025. Fyrirtækið sagði að þetta væri mesti hagnaður þess til þessa.
+3. Samkvæmt skýrslunni voru 3.000 tré gróðursett. Samkvæmt sömu skýrslu var markmiðið 5.000 tré.
+4. Samkvæmt ársreikningi fyrirtækisins sjálfs var hagnaður þess 21 milljón króna árið 2025. Fyrirtækið sagði að þetta væri mesti hagnaður þess til þessa.

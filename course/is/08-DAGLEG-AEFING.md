@@ -20,12 +20,12 @@ Allar reglurnar.
 
 - [ ] Ég segi hver gerði hvað og hvenær, eftir því sem heimildin leyfir. Ég gef töluna ef heimildin gefur hana.
 - [ ] Ég nefni heimild talna og fullyrðinga sem þarf að staðfesta. Ég tek fram ef tölurnar eru frá þeim sem þær fjalla um.
-- [ ] Ég tilgreini hver nefnir ástæðu eða ásetning.
+- [ ] Ég nefni enga ástæðu eða ásetning sem heimildin nefnir ekki. Ég segi hver nefndi ástæðuna.
 - [ ] Ég sleppi orðrómi og held óvissu, skilyrðum og öðrum fyrirvörum sem heimildin nefnir.
-- [ ] Ég vel hlutlausar sagnir. Ég gef staðreyndir sem lesandinn getur metið sjálfur.
+- [ ] Ég vel hlutlausar sagnir og sleppi orðum sem leggja mat á atvik. Ég gef staðreyndir sem lesandinn getur metið sjálfur.
 - [ ] Ég nota algeng orð og skýri fagorð þegar þau koma fyrst fyrir.
 - [ ] Ég nota sömu orð um sama atriðið og held sömu stöðuheitum.
-- [ ] Ég nota viðtekin íslensk heiti og þýði ekki nöfn fólks. Ég held heitum skjala eins og þau birtust.
+- [ ] Ég nota viðtekin íslensk heiti og þýði ekki nöfn fólks. Ég held heitum skjala eins og útgefandinn ritar þau.
 - [ ] Ég skrifa eitt atriði í hverri setningu. Ég fer yfir 25 orð ef merkingin krefst þess.
 - [ ] Ég nota germynd þegar heimildin nefnir þann sem gerði verkið.
 - [ ] Ég nota einfalda þátíð um liðna atburði og nútíð um það sem gildir nú.

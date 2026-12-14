@@ -11,16 +11,16 @@ Atvik, tölur, dagsetningar og heimildir í dæmunum eru tilbúin. Raunveruleg h
 ## Staðreyndir
 
 1. **Segðu frá staðreyndum og nefndu heimildina.** Segðu hver gerði hvað og hvenær. Nefndu heimild hverrar tölu og hverrar fullyrðingar sem þarf að staðfesta. Skrifaðu til dæmis „Samkvæmt skýrslu nefndarinnar …“. Ef talan kemur úr eigin gögnum fyrirtækisins skaltu taka það fram.
-2. **Gefðu töluna.** Ef heimildin gefur líka viðmið skaltu birta það. Skrifaðu „Samkvæmt skýrslunni voru útgjöld 1,9% af tekjum. Markmiðið var 2%.“ Þannig getur lesandinn sjálfur séð muninn.
-3. **Tilgreindu hver nefnir ástæðu eða ásetning.** Greindu frá ástæðu eða ásetningi þegar heimildin tekur það fram. Skrifaðu til dæmis „Ráðherrann sagði að fjárskortur hefði tafið verkið“.
-4. **Byggðu á því sem heimildir staðfesta.** Orðalag á borð við „að sögn ónafngreindra heimildarmanna“, „hermt er að“ og „sagt er að“ getur látið orðróm líta út eins og staðreynd. Nefndu hver setti fram fullyrðingu sem þarf að staðfesta eða slepptu henni. Haltu óvissu eða skilyrði sem heimildin sjálf setur fram. Skrifaðu „Skýrslan segir að verkið gæti kostað meira“ ef skýrslan nefnir þann möguleika.
+2. **Gefðu tölur í stað lýsingarorða.** Ef heimildin gefur líka viðmið skaltu birta það. Skrifaðu „Samkvæmt skýrslunni voru útgjöld 1,9% af tekjum. Markmiðið var 2%.“ Skrifaðu ekki mat eins og „Útgjöldin voru langt frá markmiðinu“. Þannig getur lesandinn sjálfur séð muninn.
+3. **Nefndu aldrei ástæðu eða ásetning sem heimildin nefnir ekki.** Ef heimildin nefnir ástæðu eða ásetning skaltu segja hver tók það fram. Skrifaðu til dæmis „Ráðherrann sagði að fjárskortur hefði tafið verkið“.
+4. **Byggðu á því sem heimildir staðfesta.** Orðalag á borð við „að sögn ónafngreindra heimildarmanna“, „hermt er að“ og „sagt er að“ getur látið orðróm líta út eins og staðreynd. Sama gildir um „mun hafa“ í setningu eins og „Ráðherrann mun hafa fengið skýrsluna“. Nefndu hver setti fram fullyrðingu sem þarf að staðfesta eða slepptu henni. Haltu óvissu eða skilyrði sem heimildin sjálf setur fram. Skrifaðu „Skýrslan segir að verkið gæti kostað meira“ ef skýrslan nefnir þann möguleika.
 5. **Haltu öllum fyrirvörum og afmörkunum.** Haltu orðalagi á borð við „um það bil“, „að minnsta kosti“, „árið 2023“ eða „á þeim svæðum sem það ræður yfir“. Athugaðu líka hvað orð eins og „sumir“, „flestir“ og „ekki“ ná yfir.
 
 ## Orð
 
-6. **Notaðu hlutlausar sagnir.** „Sagði“ og „tók fram“ segja frá því sem kom fram. Athugaðu hvort „fullyrti“, „viðurkenndi“ eða „montaði sig“ bæti við mati. Skrifaðu „náði ekki markmiðinu“ og „skipti um afstöðu“ til að lýsa því sem gerðist.
-7. **Slepptu orðum sem leggja mat á atvik.** Skoðaðu orð á borð við „hneyksli“, „hörmung“, „svívirðilegur“, „svokallaður“ og „loksins“. Athugaðu hvort „aðeins“ eða „einungis“ lýsi mati á tölu. Gefðu töluna eða lýstu atvikinu. Haltu „met“ ef heimildin notar orðið um töluna.
-8. **Notaðu algeng orð.** Skrifaðu „nota“, „byrja“, „nálægt“ eða „um“ eftir því sem við á. Skiptu „í því skyni að“ út fyrir „til að“. Taktu út fylliorð og orðasambönd á borð við „rétt er að geta þess“.
+6. **Notaðu hlutlausar sagnir.** Skrifaðu „sagði“ eða „tók fram“, ekki „fullyrti“, „viðurkenndi“ eða „montaði sig“. Skrifaðu „náði ekki markmiðinu“, ekki „mistókst“. Skrifaðu „skipti um afstöðu“, ekki „kúventi“.
+7. **Slepptu orðum sem leggja mat á atvik.** Slepptu orðum á borð við „lygi“, „svik“, „hneyksli“, „hörmung“, „svívirðilegur“, „svokallaður“ og „loksins“. Slepptu „aðeins“ og „einungis“ þegar orðin leggja mat á tölu. Notaðu „met“ aðeins ef heimildin notar orðið um töluna. Gefðu töluna eða lýstu atvikinu.
+8. **Notaðu algeng orð.** Skrifaðu „byrja að nota“ frekar en „hefja innleiðingu“ og „greina“ frekar en „framkvæma greiningu á“. Skiptu „í því skyni að“ út fyrir „til að“. Taktu út fylliorð og orðasambönd á borð við „rétt er að geta þess“.
 9. **Skýrðu fagorð í fyrsta skipti sem það kemur fyrir.** Skýrðu það í fáum orðum, til dæmis „úrkomumælir (tæki sem mælir hve mikil úrkoma fellur)“. Algeng heiti mega standa ein.
 10. **Notaðu sama orðið um sama atriðið.** Ef þú kallar eitthvað „markmið“ skaltu nota sama orðið út textann. Nýtt orð getur gefið til kynna að þú eigir við annað atriði.
 11. **Veldu föst heiti.** Veldu eitt heiti fyrir hverja stöðu, hvern flokk og hvert stig. Notaðu sömu heiti í öllum textum.
@@ -29,7 +29,7 @@ Atvik, tölur, dagsetningar og heimildir í dæmunum eru tilbúin. Raunveruleg h
 ## Setningar
 
 13. **Skrifaðu eitt atriði í hverri setningu.** Hafðu í mesta lagi 25 orð í setningu. Skrifaðu styttra þegar það er hægt. Farðu yfir mörkin ef merkingin breytist við að færa fyrirvara í aðra setningu.
-14. **Notaðu germynd og nefndu hver gerði verkið.** Skrifaðu til dæmis „Nefndin samþykkti tillöguna 2024-03-12.“ Notaðu þolmynd þegar heimildin segir ekki hver vann verkið.
+14. **Notaðu germynd og nefndu hver gerði verkið.** Skrifaðu til dæmis „Nefndin samþykkti tillöguna 2024-03-12.“ Notaðu þolmynd aðeins þegar heimildin segir ekki hver vann verkið.
 15. **Veldu tíð eftir merkingu.** Notaðu yfirleitt einfalda þátíð um liðinn atburð. Skrifaðu til dæmis „Bæjarráðið samþykkti áætlunina árið 2024.“ Notaðu nútíð um það sem gildir nú. Notaðu aðra tíð þegar merkingin krefst þess. „Safnið hefur verið opið frá 2024“ segir til dæmis að safnið sé enn opið.
 16. **Hafðu greinarmerki og skammstafanir einföld.** Slepptu semíkommu og striki sem skilur að setningarliði. Skrifaðu tvær setningar eða tengdu þær með orðum. Skrifaðu „til dæmis“, „það er að segja“, „og svo framvegis“, „eða þess háttar“ og „að minnsta kosti“ fullum stöfum.
 17. **Notaðu „þú“ þegar þú ávarpar lesandann.** Notaðu aðra persónu eintölu og samsvarandi föll, til dæmis „Þú þarft að skrá þig“. Í fyrirmælum getur boðháttur dugað, til dæmis „Sendu eyðublaðið“.

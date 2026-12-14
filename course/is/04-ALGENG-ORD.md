@@ -33,7 +33,7 @@ Lýstu efninu upphátt eins og þú værir að tala við manneskju sem er að ky
 
 ## Svör
 
-1. Ráðuneytið tilkynnti að það myndi taka áætlunina í notkun síðar.
+1. Ráðuneytið tilkynnti að það myndi síðan byrja að vinna eftir áætluninni.
 2. Samkvæmt áætluninni er markmiðið að stytta biðina í 14 daga. Samkvæmt sömu áætlun var markmiðið sett árið 2024.
 3. Ráðuneytið sagði að breytingin hefði hjálpað til við að stytta biðina úr 40 dögum í 25.
 4. Samkvæmt tilkynningunni hækkaði seðlabankinn meginvexti sína um 0,25 prósentustig. Prósentustig mælir mun á tveimur prósentutölum. Hækkun úr 2% í 2,25% er 0,25 prósentustig.
