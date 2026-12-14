@@ -4,7 +4,7 @@
 
 *Teklingo* este un curs pentru oameni. *Teknika* este ghidul său pentru agenții de inteligență artificială. Ambele folosesc 20 de reguli pentru a scrie texte pe care le puteți înțelege de la prima lectură.
 
-- **Română Clară** folosește româna scrisă standard din România. Pornește de la [Mic ghid de redactare clară](https://op.europa.eu/ro/publication-detail/-/publication/725b7eb0-d92e-11e5-8fea-01aa75ed71a1) al Comisiei Europene.
+- **Română Clară** folosește româna scrisă standard din România. Pornește de la ghidul Comisiei Europene [Mic ghid de redactare clară](https://op.europa.eu/ro/publication-detail/-/publication/725b7eb0-d92e-11e5-8fea-01aa75ed71a1).
 - **Simple English** și celelalte ediții au aceleași reguli, cu aceleași numere. Le găsiți pe toate în [README.md](README.md#languages).
 
 ## De unde să începeți

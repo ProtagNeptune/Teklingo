@@ -6,7 +6,7 @@ Toate regulile.
 
 1. **Citiți 5 minute.** Încercați [pliantul despre programarea pentru pașaport](https://pasapoarte.mai.gov.ro/wp-content/uploads/2024/03/pliant-programare.pdf#page=1). Alte lecturi gratuite sunt în [SOURCES.md](../../SOURCES.md).
 2. **Rescrieți 5 minute.** Alegeți un paragraf greu de citit dintr-o știre, un raport sau un mesaj de la serviciu. Rescrieți-l în Română Clară.
-3. **Verificați 5 minute.** Folosiți lista de mai jos. Apoi rulați comanda următoare din dosarul proiectului.
+3. **Verificați 5 minute.** Folosiți lista de mai jos. Apoi rulați comanda următoare din folderul proiectului.
 
    ```sh
    python tools/teklingo_lint.py --lang ro textul-meu.md
@@ -19,7 +19,7 @@ Toate regulile.
 ## Lista de verificare
 
 - [ ] Spun cine a făcut ce și când. Dau cifre și numesc sursa.
-- [ ] Păstrez motivele și intențiile pe care le dă sursa. Spun cine le-a exprimat.
+- [ ] Dau un motiv sau o intenție numai dacă sursa le menționează. Spun cine le-a exprimat.
 - [ ] Verific faptele. Atribui afirmațiile celor care le fac și elimin zvonurile fără sursă.
 - [ ] Păstrez condițiile, îndoielile și precizările din sursă, precum „circa”, „cel puțin” și „în 2023”.
 - [ ] Folosesc cuvinte neutre. Dau cifra sau faptul.
@@ -36,7 +36,7 @@ Toate regulile.
 | Nivelul | Ce puteți face |
 |---|---|
 | 1. Începător | Găsiți problemele dintr-un text cu ajutorul listei. |
-| 2. De bază | Rescrieți în 10 minute un paragraf care respectă lista. |
+| 2. De bază | Rescrieți un paragraf în 10 minute, astfel încât să respecte lista. |
 | 3. Intermediar | Scrieți o primă versiune care are nevoie de una sau două corecturi. |
 | 4. Avansat | Rescrieți un text oficial greu de citit. Păstrați fiecare precizare și redați aceleași fapte în Română Clară și în Simple English. |
 

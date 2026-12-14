@@ -26,7 +26,7 @@ Rescrieți fiecare propoziție cu cuvinte neutre. Folosiți datele din paranteze
 
 1. Ministra a recunoscut că bugetul conținea o eroare. (Nota ministerului redă declarația ministrei.) <!-- teklingo-lint ignore -->
 2. Consiliul a deschis în sfârșit piața, cu luni de întârziere. (Raportul de lucrări indică deschiderea la 2025-08-03 și termenul 2025-05-03.) <!-- teklingo-lint ignore -->
-3. S-au reparat doar 18 școli, un dezastru pentru program. (Raportul de control dă ținta de 30 de școli.) <!-- teklingo-lint ignore -->
+3. S-au reparat doar 18 școli, un dezastru pentru program. (Raportul de control arată că s-au reparat 18 școli. Raportul dă ținta de 30 de școli.) <!-- teklingo-lint ignore -->
 4. Compania s-a lăudat cu un profit record. (Compania a spus că profitul din 2025 a fost de 2,1 milioane de lei, cel mai mare până atunci.) <!-- teklingo-lint ignore -->
 
 ## Răspunsuri

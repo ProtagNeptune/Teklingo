@@ -16,7 +16,7 @@ Faptele, cifrele, datele și sursele din această lecție sunt inventate. Numele
 | a proceda la verificarea | a verifica | <!-- teklingo-lint ignore -->
 | o creștere semnificativă | o creștere de 30 %, dacă sursa dă cifra | <!-- teklingo-lint ignore -->
 
-Folosiți patru reguli și după ce ați ales cuvintele obișnuite.
+După ce ați ales cuvintele obișnuite, aplicați încă patru reguli.
 
 - **Explicați termenul tehnic la prima apariție.** Puteți scrie „un acvifer (un strat de rocă sau de pietriș în care se găsește apă)”.
 - **Păstrați un singur cuvânt pentru același lucru.** Dacă îi spuneți „țintă” la început, folosiți „țintă” și mai târziu.

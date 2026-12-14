@@ -12,7 +12,7 @@ Pentru a scurta un text, urmați acești pași.
 2. Scrieți câte o propoziție pentru fiecare fapt.
 3. Puneți propozițiile în ordinea timpului sau a importanței.
 4. Înlocuiți punctul și virgula și linia de pauză cu un punct sau cu un cuvânt de legătură ca „pentru că” ori „de aceea”.
-5. Scrieți întregi formule ca „de exemplu” și „adică”.
+5. Scrieți „de exemplu” și „adică” în loc de prescurtări.
 
 Puteți trece de 25 de cuvinte dacă separarea unei precizări schimbă sensul.
 
@@ -33,7 +33,7 @@ Numărați cuvintele din cele mai lungi trei propoziții ale unui text pe care l
 Împărțiți textele în propoziții scurte.
 
 1. Echipa de control, care a verificat 80 de cereri, a publicat luni un raport care arată că 14 aveau acte lipsă; raportul mai spune că 6 au sosit după termen. <!-- teklingo-lint ignore -->
-2. Potrivit comunicatului, ministra a prezentat planul — cerut de mai multe sindicate, după cum a spus ministra — și a dat o țintă, de ex. 8 000 de locuri la cursuri. <!-- teklingo-lint ignore -->
+2. Potrivit comunicatului, ministra a prezentat planul — cerut de mai multe sindicate, după cum a spus ministra — și a dat mai multe ținte, de ex. 8 000 de locuri la cursuri. <!-- teklingo-lint ignore -->
 
 ## Răspunsuri
 

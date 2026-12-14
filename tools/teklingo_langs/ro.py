@@ -14,7 +14,7 @@ RULES_FILENAME = "ROMANA-CLARA"
 WORDS = [
     ("4", r"se (?:zvonește|spune) că|din câte se pare|potrivit unor surse neoficiale",
      "verificați informația și numiți sursa. Scoateți zvonul dacă nu aveți o sursă"),
-    ("6", r"(?:a|au) (?:pretins|recunoscut)(?=\s+|,)|s-(?:a|au) lăudat|(?:a|au) eșuat"
+    ("6", r"(?:a|au) pretins(?=\s+că|,)|(?:a|au) recunoscut|s-(?:a|au) lăudat|(?:a|au) eșuat"
           r"|(?:a|au) făcut cale întoarsă",
      "verificați dacă verbul adaugă o judecată. Puteți scrie „a spus” sau „nu a atins ținta”"),
     ("7", r"minciun\w*|scandal\w*|dezastr\w*|rușino(?:s|a[șs])\w*|așa-zi[șs]\w*"
@@ -60,7 +60,8 @@ TYPOGRAPHY = {
     "group_min_digits": 4,
     "year_before": r"în|din|până în|după|an|anul|anului|pentru anul",
     "percent_message": "puneți înainte de % un spațiu care împiedică trecerea la alt rând (1,9 %)",
-    "reference": r"art\.|articol\w*|alineat\w*|alin\.|capitol\w*|cod\w*|dosar\w*|figur\w*|lecți\w*"
+    # "ora" keeps a time such as 14.30 from the decimal check.
+    "reference": r"art\.|articol\w*|alineat\w*|alin\.|capitol\w*|cod\w*|dosar\w*|figur\w*|lecți\w*|or(?:a|ele)|poștal"
                  r"|număr\w*|nr\.|pag\.|pagin\w*|paragraf\w*|punct\w*|regul\w*|secți\w*"
                  r"|subsecți\w*|tabel\w*|versiun\w*|§",
     "quantity": r"lei|RON|euro|milio(?:n|an)\w*|miliard\w*|mi[ei]|procente?"
@@ -103,12 +104,15 @@ SELF_TESTS = {
         "Numele tipărit era O’Dorin. Nota folosește forma ’89 pentru anul 1989.",
         "Ministra a spus „În sfârșit; s-a terminat, de ex. în ultimul sat”.",
         "Ministra a spus „Ni s-a vorbit despre «scandal», dar ar fi doar 3%”.",
+        "Ședința începe la ora 14.30. Codul poștal 400001 este al primăriei.",
+        "Instanța a judecat cererea, iar firma a pretins despăgubiri.",
         "Raportul spune „Se zvonește că primăria a eșuat.\nA demarat planul, în sfârșit”. Consiliul a citit raportul.",
     ],
     "bad": [
         ("Se zvonește că primarul a plecat.", [("warning", "4")]),
         ("Ministrul a pretins că planul este gata.", [("warning", "6")]),
         ("Compania s-a lăudat cu rezultatul.", [("warning", "6")]),
+        ("Ministra a recunoscut eroarea.", [("warning", "6")]),
         ("A fost un dezastru.", [("warning", "7")]),
         ("Au venit doar 8 persoane.", [("warning", "7")]),
         ("Primăria a demarat programul.", [("warning", "8")]),
