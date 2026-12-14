@@ -22,14 +22,14 @@ Wszystkie zasady.
 - [ ] Tekst nie podaje motywu, którego nie podaje źródło.
 - [ ] Tekst nie zawiera pogłosek, jak „podobno”, „rzekomo” albo „miał otrzymać”.
 - [ ] Każde „około”, „co najmniej” i „w 2023 roku” ze źródła zostało w tekście.
-- [ ] Żaden czasownik ani przymiotnik nie ocenia, jak „twierdzi”, „przyznał się”, „skandal” albo „wreszcie”.
+- [ ] Tekst używa neutralnych słów. Unika ocen takich jak „skandal” albo „wreszcie”.
 - [ ] Słowa są zwykłe. Każdy termin techniczny ma wyjaśnienie przy pierwszym użyciu.
 - [ ] Jedna rzecz ma jedną nazwę od początku do końca.
 - [ ] Etykiety są wybrane raz i używane tak samo. Nazwy są przyjęte w polszczyźnie. Imiona i nazwiska nie są tłumaczone.
 - [ ] Każde zdanie podaje jeden fakt i ma najwyżej 25 słów, chyba że dokładność wymaga więcej.
 - [ ] Tekst nie ma średników, myślników jako znaków interpunkcyjnych ani skrótów takich jak `np.`, `tj.` i `itd.`.
 - [ ] Zdania są w stronie czynnej, chyba że źródło nie podaje wykonawcy.
-- [ ] Zakończone zdarzenia z datą mają aspekt dokonany. To, co jest prawdą teraz, ma czas teraźniejszy.
+- [ ] Przeszłe zdarzenia opisuję w czasie przeszłym. Używam aspektu dokonanego, gdy źródło potwierdza zakończenie działania. To, co jest prawdą teraz, opisuję w czasie teraźniejszym.
 - [ ] Do czytelnika piszę na „ty”. Dokładne daty mają format ISO.
 - [ ] Etykiety zgadzają się z rzeczownikiem w rodzaju, liczbie i przypadku. Pisownia i typografia są polskie.
 

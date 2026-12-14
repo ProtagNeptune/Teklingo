@@ -2,17 +2,12 @@
 
 # Teklingo. Naucz się myśleć jasnym językiem opartym na faktach
 
-*Teklingo* to kurs dla ludzi. *Teknika* to jego umiejętność (skill) dla agentów AI. Kurs i umiejętność mają 20 wspólnych zasad myślenia i pisania jasnym stylem opartym na faktach. Chodzi o to, aby każdy tekst był zrozumiały po pierwszej lekturze. Oto style:
+*Teklingo* to kurs dla ludzi. *Teknika* to jego umiejętność (skill) dla agentów AI. Kurs i umiejętność mają 20 wspólnych zasad myślenia i pisania jasnym stylem opartym na faktach. Chodzi o to, aby każdy tekst był zrozumiały po pierwszej lekturze.
 
-- **Prosta Polszczyzna** (polszczyzna używana w Polsce, oparta na zasadach prostego języka Ministerstwa Cyfryzacji)
-- **Simple English** (angielski europejski, oparty na normie ASD-STE100, z pisownią brytyjską)
-- **Français Simple** (francuski europejski, oparty na przewodniku GIFAS po *français rationalisé*)
-- **Español Claro** (hiszpański europejski, oparty na przewodniku *Comunicación Clara* władz Madrytu)
-- **Português Claro** (portugalski europejski, oparty na przewodniku LabX po jasnym języku)
-- **Einfaches Deutsch** (niemiecki europejski, oparty na stylu *Einfache Sprache*)
-- **Italiano Chiaro** (włoski europejski, oparty na włoskiej dyrektywie z 2002 roku o jasnym języku w administracji publicznej)
+- **Prosta Polszczyzna** korzysta ze standardowej polszczyzny używanej w Polsce. Opiera się na [zasadach prostego języka Ministerstwa Cyfryzacji](https://www.gov.pl/web/cyfryzacja/prosty-jezyk).
+- Pozostałe wersje znajdziesz na [liście języków](README.md#languages).
 
-Pozostałe wersje wymienia plik [README.md](README.md#languages). Każdy styl stosuje europejską odmianę języka. Dzięki temu zasady, lekcje i narzędzie sprawdzające mają spójną pisownię, słownictwo i interpunkcję. Zobacz [źródła](SOURCES.md) i [pliki stron trzecich](THIRD-PARTY.md).
+Zobacz [źródła](SOURCES.md) i [pliki stron trzecich](THIRD-PARTY.md).
 
 ## Od czego zacząć
 
@@ -30,7 +25,6 @@ Pozostałe wersje wymienia plik [README.md](README.md#languages). Każdy styl st
 - [tools/](tools/). Narzędzie Teklingo, które sprawdza tekst, i narzędzie, które sprawdza listy faktów Tekniki.
 - [LICENSE](LICENSE). Licencja MIT tego repozytorium.
 - [README.pl.md](README.pl.md). Ten plik.
-- [README.md](README.md), [README.de.md](README.de.md), [README.es.md](README.es.md), [README.fr.md](README.fr.md), [README.it.md](README.it.md) i [README.pt.md](README.pt.md). Ten plik w innych stylach.
 - [SOURCES.md](SOURCES.md). Bezpłatne źródła oraz książki do kupienia lub wypożyczenia.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Pochodzenie każdego pliku stron trzecich.
 

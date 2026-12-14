@@ -17,10 +17,10 @@ Zasady znajdziesz w pliku [rules/PROSTA-POLSZCZYZNA.md](../../rules/PROSTA-POLSZ
 
 ## Jak działa lekcja
 
-1. Przeczytaj ideę i przykłady.
+1. Przeczytaj wyjaśnienie i przykłady.
 2. Zrób ćwiczenia na papierze albo w pliku tekstowym. Nie patrz najpierw na odpowiedzi.
-3. Porównaj swój tekst z odpowiedziami na końcu lekcji. Odpowiedź może się różnić od twojej i nadal być dobra. Sprawdź ją według zasad, a nie według dokładnych słów.
+3. Porównaj swój tekst z odpowiedziami na końcu lekcji. Twoja odpowiedź może brzmieć inaczej i nadal być dobra. Sprawdź, czy spełnia zasady.
 
 ## Co znaczy myśleć Prostą Polszczyzną
 
-Gdy piszesz w skomplikowanym stylu, najpierw myślisz o wrażeniu („to była porażka”), a potem szukasz słów. Gdy myślisz Prostą Polszczyzną, zaczynasz od faktów: kto, co zrobił, kiedy, ile, według kogo. Słowa przychodzą na końcu. To najprostsze słowa, które przenoszą te fakty. Po kilku tygodniach twoja pierwsza myśl ma już taki kształt.
+Gdy myślisz Prostą Polszczyzną, zaczynasz od faktów. Ustal, kto co zrobił, kiedy i co podaje źródło. Potem wybierz zwykłe słowa, żeby opisać te fakty.

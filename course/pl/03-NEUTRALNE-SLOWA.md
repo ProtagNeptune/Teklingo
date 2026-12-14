@@ -4,9 +4,9 @@ Zasady 6 i 7.
 
 ## Idea
 
-Niektóre czasowniki i przymiotniki niosą ocenę. „Twierdzi” sugeruje, że osoba, która mówi, prawdopodobnie się myli. „Przyznał się” sugeruje, że ktoś zrobił coś złego. „Wreszcie” sugeruje, że coś trwało za długo. Tekst neutralny używa słów, które relacjonują i nie oceniają.
+Niektóre słowa mogą sugerować ocenę. Słowo „twierdzi” może podważać czyjąś wypowiedź. „Przyznał się” może sugerować, że ktoś zrobił coś złego. „Wreszcie” może sugerować, że coś trwało za długo. Tekst neutralny podaje to, co się stało.
 
-Liczby, daty i źródła w tej lekcji są zmyślone.
+Sytuacje, liczby, daty i źródła w tej lekcji są zmyślone.
 
 | Ocenia | Neutralnie |
 |---|---|
@@ -28,13 +28,13 @@ Przeczytaj swoje zdanie oczami osoby, której dotyczy. Czy uznałaby je za uczci
 Napisz każde zdanie neutralnie.
 
 1. Minister przyznał, że budżet był błędny. <!-- teklingo-lint ignore -->
-2. Partia wreszcie opublikowała program, z wielomiesięcznym opóźnieniem. <!-- teklingo-lint ignore -->
-3. Zbudowano tylko 30 000 mieszkań, co jest katastrofą dla rządu. <!-- teklingo-lint ignore -->
-4. Firma pochwaliła się rekordowym zyskiem. <!-- teklingo-lint ignore -->
+2. Partia wreszcie opublikowała program. (Partia opublikowała program 2025-04-10. Wcześniej zapowiedziała publikację na 2025-01-15.) <!-- teklingo-lint ignore -->
+3. Zbudowano tylko 30 000 mieszkań, co jest katastrofą dla rządu. (Raport podaje, że zbudowano 30 000 mieszkań, a celem było 100 000.) <!-- teklingo-lint ignore -->
+4. Firma pochwaliła się rekordowym zyskiem. (Według danych firmy zysk wyniósł 2,1 mld zł w 2025 roku. Był to jej najwyższy roczny zysk.) <!-- teklingo-lint ignore -->
 
 ## Odpowiedzi
 
-1. Minister powiedział, że budżet zawierał błąd.
+1. Minister powiedział, że budżet był błędny.
 2. Partia opublikowała program 2025-04-10. Wcześniej zapowiedziała go na 2025-01-15.
-3. Według raportu zbudowano 30 000 mieszkań. Raport podaje cel: 100 000 mieszkań. Podaj cel, jeśli źródło go podaje. Usuń „tylko” i „katastrofą”. Zdanie nie mówi, kto zbudował mieszkania, więc forma bezosobowa zostaje.
-4. Firma podała: „Zysk w 2025 roku był rekordowy”. Według danych firmy zysk wyniósł 2,1 mld zł. Słowo „rekordowy” może zostać, jeśli źródło używa go o liczbie. Przypisz je źródłu i podaj liczbę.
+3. Według raportu zbudowano 30 000 mieszkań. Celem było 100 000 mieszkań, jak podaje raport. Raport nie wskazuje wykonawcy, więc forma bezosobowa zostaje.
+4. Według danych firmy zysk wyniósł 2,1 mld zł w 2025 roku. Firma podała, że był to jej najwyższy roczny zysk. Słowo „rekordowy” może zostać, jeśli źródło tak określa liczbę.

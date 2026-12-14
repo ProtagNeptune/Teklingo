@@ -21,9 +21,9 @@ Dokładność jest jednak najważniejsza. Jeśli zastrzeżenia nie da się przen
 
 Fakty, daty, liczby i źródła w tej lekcji są zmyślone.
 
-> **Przed.** Rada miasta, która w programie z 2020 roku obiecała zbudować nową bibliotekę przed końcem kadencji, otworzyła budynek w 2024 roku; otwarcie nastąpiło jednak z dwuletnim opóźnieniem, a koszt wyniósł 14 mln zł zamiast planowanych 9 mln zł. <!-- teklingo-lint ignore -->
+> **Przed.** Według raportu z budowy rada miasta otworzyła w 2024 roku bibliotekę, którą w programie z 2020 roku obiecała zbudować przed końcem kadencji; otwarcie nastąpiło jednak z dwuletnim opóźnieniem, a koszt wyniósł 14 mln zł zamiast planowanych 9 mln zł. <!-- teklingo-lint ignore -->
 >
-> **Po.** W programie z 2020 roku rada miasta obiecała zbudować nową bibliotekę przed końcem kadencji. Według raportu z budowy rada otworzyła bibliotekę w 2024 roku. Raport podaje, że otwarcie nastąpiło dwa lata po terminie. Biblioteka kosztowała 14 mln zł. Planowany koszt to 9 mln zł.
+> **Po.** W programie z 2020 roku rada miasta obiecała zbudować bibliotekę przed końcem kadencji. Według raportu z budowy rada otworzyła bibliotekę w 2024 roku. Raport podaje, że otwarcie nastąpiło dwa lata po terminie. Według raportu biblioteka kosztowała 14 mln zł. Na budowę planowano wydać 9 mln zł, jak podaje raport.
 
 ## Do przemyślenia
 
@@ -34,9 +34,9 @@ Za każdym razem policz słowa w trzech najdłuższych zdaniach. Po dwóch tygod
 Podziel każdy tekst na krótkie zdania.
 
 1. Raport opublikowany w poniedziałek przez urząd kontroli, który zbadał 120 projektów, wykazał, że 40 z nich było opóźnionych; podał też, że 15 kosztowało więcej, niż planowano. <!-- teklingo-lint ignore -->
-2. Minister ogłosił plan — o który prosiło kilka związków zawodowych — na konferencji prasowej, podając np. cel 50 000 miejsc szkoleniowych itd. <!-- teklingo-lint ignore -->
+2. Minister ogłosił na konferencji prasowej plan — o który prosiło kilka związków zawodowych — i podał np. cel utworzenia 50 000 miejsc szkoleniowych. <!-- teklingo-lint ignore -->
 
 ## Odpowiedzi
 
 1. Urząd kontroli opublikował raport w poniedziałek. Urząd zbadał 120 projektów. Według raportu 40 projektów było opóźnionych. Raport podaje też, że 15 projektów kosztowało więcej, niż planowano.
-2. Minister ogłosił plan na konferencji prasowej. Kilka związków zawodowych prosiło o ten plan. Jeden z celów planu to 50 000 miejsc szkoleniowych. Skróty „np.” i „itd.” ukrywały inne cele. Jeśli źródło je wymienia, podaj wszystkie.
+2. Minister ogłosił plan na konferencji prasowej. Kilka związków zawodowych prosiło o ten plan. Minister podał między innymi cel utworzenia 50 000 miejsc szkoleniowych.

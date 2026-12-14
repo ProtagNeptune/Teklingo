@@ -53,8 +53,8 @@ Popraw każde zdanie. Słowa źródła są w nawiasie. Źródła w tej lekcji s�
 ## Odpowiedzi
 
 1. Według źródła z ćwiczenia fabryka zamknęła dwie z trzech linii produkcyjnych.
-2. Pomiń to zdanie, chyba że źródło, które możesz nazwać, potwierdza fakt. Wtedy przypisz fakt temu źródłu. Możesz napisać „Prokuratura podała, że 2025-03-04 wszczęła śledztwo w sprawie ukrycia strat przez prezesa” (przykład zmyślony).
+2. Pomiń to zdanie, jeśli masz tylko pogłoskę. Jeśli prokuratura ogłosiła śledztwo, podaj tę informację i wskaż źródło. Możesz napisać „Prokuratura podała, że 2025-03-04 wszczęła śledztwo w sprawie możliwego ukrycia strat przez prezesa” (przykład zmyślony).
 3. Według źródła z ćwiczenia w 2024 roku do szkoły chodziło 97 % dzieci w wieku od 6 do 11 lat.
-4. Podaj, kto tak mówi, jeśli wskazuje to źródło. Możesz napisać „Według komunikatu grupa posłów złożyła wniosek o zbadanie, czy ustawa jest zgodna z konstytucją” (przykład zmyślony). Wniosek nie jest wyrokiem. Nie pisz, że ustawa jest niezgodna z konstytucją, zanim zapadnie wyrok.
+4. Podaj, kto tak mówi, jeśli wskazuje to źródło. Jeśli źródło podaje tylko, że złożono wniosek, opisz sam wniosek. Możesz napisać „Według komunikatu grupa posłów złożyła wniosek o zbadanie, czy ustawa jest zgodna z konstytucją” (przykład zmyślony).
 5. Według urzędu statystycznego bezrobocie spadło w 9 z 13 regionów. Słowo „wszystkich” rozszerzało informację poza to, co podaje źródło.
 6. Według raportu z kontroli rząd osiągnął 2 z 5 celów. Zdanie „nie osiągnął wszystkich” znaczy, że nie osiągnął co najmniej jednego. Nie znaczy „żadnego”.

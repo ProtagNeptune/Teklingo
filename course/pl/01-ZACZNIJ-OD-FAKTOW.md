@@ -16,15 +16,15 @@ Zdanie, które odpowiada na te pytania na podstawie źródła, podaje fakt. Wyra
 
 ## Przykłady
 
-Przykłady i ich źródła są zmyślone.
+Przykłady, ćwiczenia i ich źródła są zmyślone.
 
 | Wrażenie | Fakt |
 |---|---|
 | Plan okazał się wielkim sukcesem. | Według ministerstwa w 2025 roku 12 000 osób znalazło pracę dzięki planowi. | <!-- teklingo-lint ignore -->
 | Bezrobocie jest bardzo wysokie. | Według urzędu statystycznego w 2025 roku stopa bezrobocia wyniosła 9,4 %. | <!-- teklingo-lint ignore -->
-| Burmistrzyni chciała przypodobać się wyborcom. | Według budżetu gminy burmistrzyni obniżyła podatek lokalny o 2 % w 2024 roku. | <!-- teklingo-lint ignore -->
+| Rada gminy chciała przypodobać się wyborcom. | Według uchwały rada gminy obniżyła stawkę podatku lokalnego o 2 % w 2024 roku. | <!-- teklingo-lint ignore -->
 
-W trzecim przykładzie źródło mówi, co zrobiła burmistrzyni. Nie mówi, dlaczego to zrobiła. Dlatego zdanie nie podaje motywu (zasada 3).
+W trzecim przykładzie źródło mówi, co zrobiła rada gminy. Nie podaje powodu. Dlatego zdanie nie podaje motywu (zasada 3).
 
 ## Do przemyślenia
 
@@ -35,7 +35,7 @@ Gdy czytasz wiadomość, wybierz jedno zdanie i zadaj pięć pytań. Na które p
 Przepisz każde zdanie tak, aby podawało fakt. Jeśli potrzebujesz liczby i źródła, wymyśl wiarygodne. Zaznacz każdą zmyśloną informację.
 
 1. Nowy szpital oddano do użytku z niewiarygodnym opóźnieniem. <!-- teklingo-lint ignore -->
-2. Eksport załamał się w zeszłym roku. <!-- teklingo-lint ignore -->
+2. Eksport załamał się w 2025 roku. <!-- teklingo-lint ignore -->
 3. Firma zwolniła pracowników, żeby zadowolić akcjonariuszy. <!-- teklingo-lint ignore -->
 4. Prezydent zainwestował gigantyczne pieniądze w szkoły. <!-- teklingo-lint ignore -->
 
@@ -43,7 +43,7 @@ Przepisz każde zdanie tak, aby podawało fakt. Jeśli potrzebujesz liczby i źr
 
 Źródła, daty i liczby w odpowiedziach są zmyślone.
 
-1. Według raportu z budowy prace przy nowym szpitalu zakończyły się 2025-06-01. Raport podaje, że planowany termin to 2022-01-01. Różnica to 3 lata i 5 miesięcy.
+1. Według raportu nowy szpital oddano do użytku 2025-06-01. Planowany termin oddania to według raportu 2022-01-01. Różnica to 3 lata i 5 miesięcy.
 2. Według urzędu celnego w 2025 roku eksport spadł o 18 %.
 3. Firma podała, że w 2025 roku zwolniła 400 osób. Usuń motyw o akcjonariuszach, jeśli źródło go nie podaje. Jeśli firma podała powód, przypisz go firmie. Możesz napisać „Firma powiedziała, że zwolnienia obniżają jej koszty”.
 4. Według raportu o wydatkach prezydent zainwestował w szkoły 2 mld zł w 2025 roku. Liczba pozwala czytelnikowi samemu ocenić inwestycję.
