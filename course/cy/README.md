@@ -12,7 +12,7 @@ Darllenwch [reolau Cymraeg Clir](../../rules/CYMRAEG-CLIR.md). Gallwch hefyd ddi
 | [4](04-GEIRIAU-CYFARWYDD.md) | Geiriau cyfarwydd | 8, 9, 10, 11, 12 |
 | [5](05-BRAWDDEGAU-BYR.md) | Brawddegau byr | 13, 16 |
 | [6](06-PWY-WNAETH-BETH-A-PHRYD.md) | Pwy wnaeth beth a phryd | 14, 15, 17, 18 |
-| [7](07-YSCRIFENNU-YN-GYMRAEG.md) | Ysgrifennu yn Gymraeg | 19, 20 |
+| [7](07-YSGRIFENNU-YN-GYMRAEG.md) | Ysgrifennu yn Gymraeg | 19, 20 |
 | [8](08-YMARFER-BOB-DYDD.md) | Ymarfer bob dydd | Pob rheol |
 
 ## Sut i wneud gwers

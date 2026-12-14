@@ -19,7 +19,7 @@ Defnyddiwch yr atebion y mae’r ffynhonnell yn eu rhoi. Rhowch unrhyw reswm y m
 | Argraff | Beth mae’r ffynhonnell yn ei ddweud |
 |---|---|
 | Bu’r cynllun yn llwyddiant ysgubol. | Yn ôl adroddiad y cyngor, cafodd 1,200 o bobl le ar gwrs drwy’r cynllun yn 2025. | <!-- teklingo-lint ignore -->
-| Roedd y gost yn uchel iawn. | Yn ôl y cyfrifon, costiodd y gwaith £2.4 miliwn. Y gyllideb oedd £2 filiwn. | <!-- teklingo-lint ignore -->
+| Roedd y gost yn uchel iawn. | Yn ôl y cyfrifon, costiodd y gwaith £2.4 miliwn. Y gyllideb oedd £2 miliwn. | <!-- teklingo-lint ignore -->
 | Newidiodd y cyngor yr oriau i ennill pleidleisiau. | Yn ôl cofnod y cyngor, estynnodd y cyngor oriau’r llyfrgell ar 2025-03-01. | <!-- teklingo-lint ignore -->
 
 Yn yr enghraifft olaf, mae’r cofnod yn nodi’r newid a’r dyddiad. Mae’r rheswm yn y golofn gyntaf yn ddyfaliad.

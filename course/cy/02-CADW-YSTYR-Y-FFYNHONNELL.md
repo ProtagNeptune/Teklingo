@@ -18,7 +18,7 @@ Ysgrifennwch yr hyn y mae’r ffynhonnell yn ei ddweud. Os yw’r ffynhonnell yn
 |---|---|
 | y rhan fwyaf o’r tir | Cadwch ‘y rhan fwyaf o’. |
 | rhai ardaloedd | Cadwch ‘rhai’. |
-| o leiaf dri diwrnod | Cadwch ‘o leiaf’. |
+| o leiaf tri diwrnod | Cadwch ‘o leiaf’. |
 | hyd at 5,000 o docynnau | Cadwch ‘hyd at’. |
 
 Mae ‘rhai’ yn wahanol i ‘pob un’. Mae ‘heb gyrraedd pob targed’ yn golygu bod o leiaf un targed heb ei gyrraedd. Gall y corff fod wedi cyrraedd rhai targedau.
