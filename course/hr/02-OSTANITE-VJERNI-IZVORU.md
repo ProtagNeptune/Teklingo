@@ -55,6 +55,6 @@ Ispravite svaku rečenicu. Riječi izvora nalaze se u zagradama.
 1. Prema izvoru iz vježbe, tvornica je zatvorila dvije od svojih triju proizvodnih linija.
 2. Izostavite tvrdnju ako imenovani izvor ne potvrđuje činjenicu. Ako izvor postoji, navedite ga: „Državno odvjetništvo objavilo je 2025-03-04 da je otvorilo istragu protiv direktora zbog sumnje u skrivanje gubitaka.”
 3. Prema izvoru iz vježbe, 2024. godine u školu je išlo 97 % djece u dobi od 6 do 11 godina.
-4. Navedite tko je pokrenuo provjeru zakona: „Prema sudu, skupina zastupnika zatražila je ocjenu ustavnosti zakona.” Odluku pričekajte prije nego što napišete da je zakon protuustavan.
+4. Izostavite tvrdnju ako nema izvora. Ako je sud objavio da je primio zahtjev, možete napisati „Prema sudu, skupina zastupnika zatražila je ocjenu ustavnosti zakona.” Ishod postupka navedite tek kad sud objavi odluku.
 5. Prema zavodu za statistiku, nezaposlenost je pala u 9 od 13 županija. Riječ „svim” proširila je tvrdnju preko granica izvora.
 6. Prema revizijskomu izvješću, vlada je ostvarila 2 od 5 ciljeva. „Nije ostvarila sve” ne znači „nije ostvarila nijedan”.

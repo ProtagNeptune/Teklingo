@@ -18,8 +18,8 @@ Sva pravila.
 
 ## Kontrolni popis
 
-- [ ] Svaka rečenica odgovara na pitanja na koja izvor daje odgovor: tko, što je učinio, kada, koliko, prema kome?
-- [ ] Nijedan motiv ili namjera nisu navedeni bez izvora.
+- [ ] Za svaku tvrdnju provjerite što izvor navodi o tome tko je što učinio, kada i u kojoj mjeri.
+- [ ] Svaki navedeni motiv i svaka navedena namjera imaju izvor.
 - [ ] Nema neprovjerenih tvrdnji („navodno”, „tobože”, „priča se da”).
 - [ ] Svaka ograda iz izvora („otprilike”, „najmanje”, „2023. godine”) sačuvana je.
 - [ ] Nema glagola ni pridjeva koji sude („tvrditi” sa sumnjom, „priznati”, „skandal”, „katastrofa”, „napokon”).
@@ -28,9 +28,9 @@ Sva pravila.
 - [ ] Jedna činjenica po rečenici. Nijedna rečenica nema više od 25 riječi, osim kad točnost to zahtijeva.
 - [ ] Nema točke sa zarezom, crtice kao rečeničnoga znaka ni kratica `npr.`, `tj.`, `itd.`, `i sl.`.
 - [ ] Rečenice su u aktivu, osim kad izvor ne navodi vršitelja. Nema izraza „od strane” uz poznatoga vršitelja.
-- [ ] Za završene događaje s datumom rabi se perfekt svršenoga glagola, a za sadašnje stanje prezent.
+- [ ] Za završene događaje rabite perfekt glagola koji pokazuje da je radnja završila. Za ono što vrijedi sada rabite prezent.
 - [ ] Čitatelju se obraćate malim „vi”. Točni datumi zapisani su u ISO obliku GGGG-MM-DD.
-- [ ] Oznake se slažu s imenicama u rodu, broju i padežu. Pokrate se sklanjaju sa spojnicom (`EU-a`).
+- [ ] Oznake se slažu s imenicama u rodu, broju i padežu. Kad se pokrata sklanja, njezin nastavak odvojite spojnicom (`EU-a`).
 - [ ] Tekst slijedi hrvatski pravopis i tipografiju (`„…”`, decimalni zarez, nedjeljivi razmak u tisućicama od pet znamenaka i ispred `%`, točno `č` i `ć`).
 
 ## Razine

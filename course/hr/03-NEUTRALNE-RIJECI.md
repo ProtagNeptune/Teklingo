@@ -28,13 +28,13 @@ Pročitajte rečenicu kao osoba o kojoj govori. Bi li ta osoba rekla da je opis 
 Prepišite svaku rečenicu neutralnim riječima.
 
 1. Ministar je priznao da je proračun bio pogrešan. <!-- teklingo-lint ignore -->
-2. Stranka je napokon objavila svoj program, s mjesecima kašnjenja. <!-- teklingo-lint ignore -->
-3. Izgrađeno je samo 30 000 stanova, što je katastrofa za vladu. <!-- teklingo-lint ignore -->
-4. Tvrtka se hvalila rekordnom dobiti. <!-- teklingo-lint ignore -->
+2. Stranka je napokon objavila svoj program, s mjesecima kašnjenja. Prema priopćenju stranke, program je objavljen 2025-04-10. Najavljeni datum objave bio je 2025-01-15. <!-- teklingo-lint ignore -->
+3. Izgrađeno je samo 30 000 stanova, što je katastrofa za vladu. Prema izvješću o gradnji, izgrađeno je 30 000 stanova, a cilj je bio 100 000. <!-- teklingo-lint ignore -->
+4. Tvrtka se hvalila rekordnom dobiti. U izvješću navodi da joj je dobit od 2,1 milijarde eura u 2025. bila najveća do tada. <!-- teklingo-lint ignore -->
 
 ## Rješenja
 
 1. Ministar je rekao da je proračun sadržavao pogrešku.
-2. Stranka je objavila svoj program 2025-04-10. Prethodno je najavila objavu za 2025-01-15.
+2. Prema priopćenju stranke, stranka je objavila program 2025-04-10. Prethodno je najavila objavu za 2025-01-15.
 3. Prema izvješću, izgrađeno je 30 000 stanova. Izvješće navodi cilj od 100 000 stanova. Pasiv ostaje jer izvor ne kaže tko je stanove izgradio.
-4. Tvrtka je izjavila da je dobit u 2025. godini bila rekordna i da je iznosila 2,1 milijardu eura. Riječ „rekordna” može ostati kad je izvor veže uz broj, uz navođenje izvora i broja.
+4. Prema izvješću tvrtke, dobit je 2025. iznosila 2,1 milijardu eura. Tvrtka navodi da joj je to najveća dobit do tada. Riječ „rekordna” također je prihvatljiva jer izvor uz nju navodi iznos.

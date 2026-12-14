@@ -21,7 +21,7 @@ Rabite riječi koje većina ljudi poznaje. Dugačka ili rijetka riječ tekst ne 
 
 Još četiri navike pomažu jasnoći.
 
-- **Objasnite stručni pojam pri prvoj uporabi.** Možete napisati „BDP (vrijednost svih dobara i usluga koje država proizvede u jednoj godini)”.
+- **Objasnite stručni pojam pri prvoj uporabi.** Možete napisati „BDP (bruto domaći proizvod, mjera vrijednosti proizvodnje u nekoj zemlji)”.
 - **Jedna riječ, jedno značenje.** Ako stvar nazovete „cilj”, zadržite riječ „cilj” do kraja. Čitatelj može pomisliti da nova riječ znači novu stvar.
 - **Odaberite oznake jednom.** Za svaki status, kategoriju ili razinu odaberite jednu oznaku i rabite je u svakome tekstu.
 - **Rabite ustaljeni hrvatski naziv** za države, organizacije i stranke, na primjer „Ujedinjena Kraljevina”. Imena osoba nikada ne prevodite.
@@ -32,14 +32,14 @@ Objasnite rečenicu naglas četrnaestogodišnjaku. Riječi koje promijenite u go
 
 ## Vježbe
 
-1. Vlada će naknadno otpočeti implementaciju programa. <!-- teklingo-lint ignore -->
-2. Svrha je smanjiti emisije. Cilj je postavljen 2020. godine. Zadaća iznosi 55 %. <!-- teklingo-lint ignore -->
-3. Mjera je rezultirala značajnim smanjenjem vremena čekanja. <!-- teklingo-lint ignore -->
-4. Prepišite za općega čitatelja: „Središnja banka podigla je referentnu kamatnu stopu za 25 baznih bodova.” <!-- teklingo-lint ignore -->
+1. Prema priopćenju, vlada će naknadno otpočeti implementaciju programa. <!-- teklingo-lint ignore -->
+2. Prema planu, svrha je smanjiti emisije. Cilj je postavljen 2020. godine. Zadaća iznosi 55 %. <!-- teklingo-lint ignore -->
+3. Prema ministarstvu, mjera je rezultirala značajnim smanjenjem vremena čekanja. Izvješće ministarstva navodi da se čekanje skratilo s 40 na 25 dana. <!-- teklingo-lint ignore -->
+4. Objasnite stručne pojmove. Prema priopćenju središnje banke, banka je povisila referentnu kamatnu stopu za 25 baznih bodova. <!-- teklingo-lint ignore -->
 
 ## Rješenja
 
-1. Vlada je rekla da će program početi kasnije. Ako izvor daje datum, dodajte ga: „Vlada je rekla da će program početi 2027. godine.”
+1. Prema priopćenju, vlada će početi provoditi program kasnije.
 2. Prema planu, cilj je smanjiti emisije za 55 %. Taj je cilj postavljen 2020. godine. Pasiv ostaje jer rečenica ne kaže tko je postavio cilj.
-3. Ministarstvo je reklo da je mjera skratila vrijeme čekanja s 40 na 25 dana.
-4. Središnja banka objavila je da je svoju glavnu kamatnu stopu podigla za 0,25 postotnih bodova. Primjer takve promjene jest rast s 2 % na 2,25 %.
+3. Prema izvješću ministarstva, mjera je skratila vrijeme čekanja s 40 na 25 dana.
+4. Središnja banka objavila je da je referentnu kamatnu stopu povisila za 0,25 postotnih bodova. Referentna stopa služi kao mjerilo za druge kamatne stope. Primjer takve promjene jest rast s 2 % na 2,25 %.

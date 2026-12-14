@@ -23,4 +23,4 @@ Pravila su u datoteci [rules/JASAN-HRVATSKI.md](../../rules/JASAN-HRVATSKI.md). 
 
 ## Što znači razmišljati na Jasnome hrvatskom
 
-Kad pišete složenim stilom, prvo mislite na dojam („to je bio neuspjeh”), a onda tražite riječi. Kad razmišljate na Jasnome hrvatskom, polazite od činjenica: tko, što je učinio, kada, koliko i prema kome. Riječi dolaze na kraju, i to najjednostavnije riječi koje prenose te činjenice. Nakon nekoliko tjedana vaša prva misao već ima taj oblik.
+Prije pisanja utvrdite tko je što učinio i kada. Provjerite što izvor kaže i navodi li broj. Zatim odaberite najjednostavnije riječi koje prenose te činjenice.

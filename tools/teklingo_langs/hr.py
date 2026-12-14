@@ -22,8 +22,8 @@ WORDS = [
           r"|prema\s+neslužbenim\s+(?:informacijama|izvorima|podatcima|podacima)"
           r"|iz\s+neslužbenih\s+izvora|neslužbeno\s+se\s+doznaje",
      "provjerite je li riječ o glasini: navedite imenovani izvor ili izostavite tvrdnju"),
-    # Rule 6: verbs that judge. "potvrditi" is neutral and does not match.
-    ("6", r"tvrdi(?:o|la|lo|li|le|ti|m|š|mo|te)?|tvrde(?:ći)?"
+    # Rule 6: verbs that judge. "Tvrdi" and "tvrde" can also be adjectives.
+    ("6", r"tvrdi(?:o|la|lo|li|le|ti|m|š|mo|te)|tvrdeći|(?:tvrdi|tvrde)(?=\s+(?:da|kako)\b)"
           r"|prizna(?:o|la|lo|li|le|ti|je|ju|jemo|jete|jem|ješ)?"
           r"|se\s+(?:po)?hvali(?:o|la|lo|li|le|ti|m|š|mo|te)?|se\s+hval(?:i|e)"
           r"|(?:po)?hvali(?:o|la|lo|li|le|ti)?\s+se|hval(?:i|e)\s+se"
@@ -33,7 +33,8 @@ WORDS = [
      "provjerite izriče li glagol sud: napišite „rekao je”, „nije ostvario cilj” ili „promijenio je stajalište”"),
     # Rule 7: words that judge. "samo" and "tek" only before a figure.
     ("7", r"laž(?:i|u|ima|an|n\w*)?|lagao|lagala|lagali|lažac|lažljiv\w*"
-          r"|izdaj\w*|skandal\w*|afer\w*|katastrof\w*|fijask\w*|sramot\w*|takozvan\w*"
+          r"|izdaj(?:a|i|om|ama|nik\w*|nič\w*)|za\s+izdaju"
+          r"|skandal\w*|afer\w*|katastrof\w*|fijask\w*|sramot\w*|takozvan\w*"
           r"|napokon|konačno|(?:samo|tek)(?=\s+(?:otprilike\s+|oko\s+|do\s+)?\d)"
           r"|unatoč|usprkos|masovn\w*|ogromn\w*|dramatičn\w*|spektakularn\w*|rekord\w*",
      "provjerite izriče li riječ sud: navedite broj ili činjenicu"),
@@ -50,12 +51,11 @@ WORDS = [
     # Rule 14: passive agent with "od strane" (EU style guide 10.2.2).
     ("14", r"od\s+strane",
      "izbjegavajte „od strane” uz pasiv: napišite rečenicu u aktivu i imenujte vršitelja"),
-    # Rule 15: literary past tenses (aorist/imperfekt), redundant aspect prefixes (EU 10.2.1),
-    # and imperfective past of completed-event verbs.
-    ("15", r"bijaše|bijahu|bješe|bjehu|reče|rekoše|donese|donesoše|usvojiše|potpisaše|objaviše|otvoriše|odlučiše"
-           r"|ispoštova\w*|prokomentira\w*"
-           r"|(?:usvaja|donosi|potpisiva|objavljiva|otvara)(?:o|la|lo|li|le)",
-     "provjerite glagolsko vrijeme i vid: za završeni događaj rabite perfekt svršenoga glagola (usvojio je, donio je)"),
+    # Rule 15: distinctive literary past forms and redundant aspect prefixes (EU 10.2.1).
+    # "Donese" can be present, and an imperfective perfect can describe repeated action.
+    ("15", r"bijaše|bijahu|bješe|bjehu|reče|rekoše|donesoše|usvojiše|potpisaše|objaviše|otvoriše|odlučiše"
+           r"|ispoštova\w*|prokomentira\w*",
+     "provjerite glagolsko vrijeme i vid. Za završeni događaj rabite perfekt (usvojio je, donio je)"),
     # Rule 17: impersonal bureaucratic formulas and informal "ti" forms.
     # Bare "ti" is also the plural demonstrative ("ti zakoni"), so only match it before 2sg verbs.
     ("17", r"potrebno\s+je\s+\w+(?:ti|ći)|dužn[aioe]\s+(?:je|su)\s+\w+(?:ti|ći)"
@@ -105,7 +105,7 @@ TYPOGRAPHY = {
     "spelling": [
         # Common č/ć misspellings (pravopis.hr/pravilo/glas-c/1/ and 2/).
         (r"obeč\w*|izvješč\w*|sljedeč\w*|buduč\w*|moguč\w*|tisuč\w*"
-         r"|opčin(?:a|e|i|u|om|ama|sk\w*)|pomoč(?:i|u|ni\w*)?|kuč(?:a|e|i|u|om|ama|anstv\w*)"
+         r"|opčin(?:a|u|om|ama|sk\w*)|pomoč(?:i|u|ni\w*)?|kuč(?:a|e|i|u|om|ama|anstv\w*)"
          r"|več(?:i|a|eg|ega|em|emu|im|ima|ih|in\w*|oj|om)"
          r"|ćlan(?:ak|ka|ku|kom|ci|aka|cima|ov\w*)|raćun\w*|toćn\w*|toćan|odluć\w*"
          r"|poćet\w*|poćinj\w*|ućin(?:ak|ka|ku|kom|ci|iti|io|ila|ilo|ili|ile|kovit\w*)"
@@ -125,7 +125,8 @@ TYPOGRAPHY = {
     ],
     "reference": r"član(?:ak|ka|ku|kom|ci|aka|cima)?|čl\.|stav(?:ak|ka|ku|kom|ci|aka)?|st\."
                  r"|točk\w*|odjelj\w*|poglavlj\w*|odlom\w*|pravil\w*|lekcij\w*|verzij\w*"
-                 r"|prilo\w*|tablic\w*|slik\w*|sl\.|grafikon\w*|br\.|broj\w*|str\.|stranic\w*|§",
+                 r"|prilo\w*|tablic\w*|slik\w*|sl\.|grafikon\w*|br\.|broj\w*|str\.|stranic\w*"
+                 r"|šifr\w*|oznak\w*|identifikator\w*|OIB|§",
     "quantity": r"eur(?:a|o|ima|om|u)?|dolar\w*|kun\w*|kn|mln|mld|milijun\w*|milijard\w*|postot\w*|posto",
 }
 
@@ -173,6 +174,10 @@ SELF_TESTS = {
         # Croatian letters (č, ć, đ, š, ž), Futur I, conditional, plural nouns ending in -ti.
         "Članak točno navodi obećanje općine i izvješće za sljedeću godinu. Radit ćemo po planu.",
         "Mi bismo željeli provjeriti račun. Rezultati će biti objavljeni u petak.",
+        "Ta priča uvijek opčini djecu. Kad dostavljač donese račun, provjerite iznos.",
+        "Knjižnica je godinama objavljivala popis novih knjiga.",
+        "Na obrascu je upisana šifra 123456.",
+        "Tvrdi sir zrije tri mjeseca. Općina izdaje potvrde radnim danom.",
         # Capital "Vi" at sentence start is normal capitalisation.
         "Vi imate pravo na uvid u podatke. Vaš zahtjev obrađen je 2025-04-10.",
     ],
@@ -184,13 +189,13 @@ SELF_TESTS = {
         ("Tvrtka se hvalila dobiti.", [("warning", "6")]),
         ("Vlada je doživjela neuspjeh i napravila zaokret.", [("warning", "6")]),
         ("To je skandal i katastrofa.", [("warning", "7")]),
+        ("Okrivio ih je za izdaju.", [("warning", "7")]),
         ("Izgrađeno je samo 3000 stanova.", [("warning", "7")]),
         ("Unatoč kašnjenju stranka je napokon objavila program.", [("warning", "7")]),
         ("Vlada će otpočeti implementaciju uslijed novih okolnosti.", [("warning", "8")]),
         ("No međutim, ministar je donio odluku po pitanju plana.", [("warning", "8")]),
         ("Zakon je donesen od strane Sabora.", [("warning", "14")]),
         ("Most otvoriše za promet u svibnju.", [("warning", "15")]),
-        ("Vlada je usvajala plan 2024. godine.", [("warning", "15")]),
         ("Ured je ispoštovao rok.", [("warning", "15")]),
         ("Potrebno je dostaviti obrazac. Podnositelj je dužan platiti pristojbu.", [("warning", "17")]),
         ("Pošalji svoj obrazac jer tvoj zahtjev čeka.", [("warning", "17")]),
@@ -211,9 +216,12 @@ SELF_TESTS = {
         ("Rast iznosi 5%.", [("warning", "20")]),
         ("Paket teži 1.5kg.", [("error", "20")]),
         ("Općina ima 40.000 stanovnika i 40 000 stabala.", [("warning", "20")]),
+        ("Grad ima 40000 stanovnika.", [("warning", "20")]),
         ("Izvješče opčine navodi obečanje za sljedeču godinu.", [("warning", "20")]),
         ("Ćlanak navodi toćan raćun i ćinjenice.", [("warning", "20")]),
-        ("Rezultate obavijestiti ćemo uskoro. Mi bi željeli znati.", [("warning", "20")]),
+        ("O rezultatima obavijestiti ćemo vas uskoro.", [("warning", "20")]),
+        ("Mi bi željeli znati.", [("warning", "20")]),
+        ("Pogledajte sljedeci primjer.", [("warning", "20")]),
         # In italics (often a title), an error becomes a warning.
         ("Ministar *napokon; navodno* čita izvješće.", [("warning", "16"), ("warning", "7"), ("warning", "4")]),
     ],
