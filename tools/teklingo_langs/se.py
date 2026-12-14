@@ -56,9 +56,10 @@ TYPOGRAPHY = {
     "group_min_digits": 5,
     "percent_message": "bija gaskka mii doallá logu ja proseantamearkka seamma linnjás",
     "reference": (
-        r"oassi|oasis|tabealla|tabeallas|tabeallaid|kapihtal|kapihttalis|"
-        r"čuokkis|čuoggás|paragráfa|paragráfas|§|veršuvdna|nummar|nummir|koda"
+        r"oassi|oasi|oasis|tabealla|tabeallas|tabeallaid|kapihtal|kapihttala|kapihttalis|"
+        r"čuokkis|čuoggá|čuoggás|paragráfa|paragráfas|§|veršuvdna|veršuvnna|nummara?|nummira?|koda"
     ),
+    "time_before": r"diibmu",
     "list_join": r"ja|dahje",  # a reference word covers a list: 2.1 ja 2.2
     "quantity": (
         r"evro(?:t|id|s)?|ruv(?:dno|nno|no)(?:t|id|s)?|kr|hl|proseant(?:a|ta|tas|tain)|"

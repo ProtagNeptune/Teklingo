@@ -90,7 +90,6 @@ STYLE_ABBREVIATIONS = re.compile(
     r"|[mM]\.\s*m\.|[eE]tc\.?|[sS]\.\s*k\.|[mM]\.\s*fl\.|[mM]\.\s*a\.\s*o\.|[pP]\.\s*g\.\s*a\.|[pP]ga\.?|[jJ]fr\.?"
     r"|[eE]\.\s*d\.|[oO]\.\s*d\.)(?!\w)"
 )
-SEMICOLONS = re.compile(r";")
 SEMICOLON_MESSAGE = "semikolon: skriv två meningar"
 ABBREVIATION_MESSAGE = "förkortning: skriv ut orden, till exempel ”till exempel” eller ”det vill säga”"
 
@@ -102,7 +101,7 @@ DATES = [
 ]
 
 MESSAGES = (
-    None,
+    SEMICOLON_MESSAGE,
     "tankstreck som skiljetecken: skriv två meningar eller använd komma",
     ABBREVIATION_MESSAGE,
     "exakt datum: skriv ÅÅÅÅ-MM-DD",
@@ -128,6 +127,7 @@ TYPOGRAPHY = {
     "time_from": r"från|mellan",
     "time_to": r"till|och",
     # Myndigheternas skrivregler § 13.8.1 allows an en dash around a clause: a warning.
+    "semicolon_level": "warning",
     "en_dash_level": "warning",
     "list_join": r"och|eller",  # a reference word covers a list: 2.1 och 2.2
     "quantity": r"kr|kronor|krona|miljon(?:er)?|miljard(?:er)?|euro|dollar|procent|procentenheter",
@@ -135,12 +135,10 @@ TYPOGRAPHY = {
 
 
 # A quote can wrap onto the next line of a paragraph.
-QUOTE_PAIRS = {"”": "”"}
+QUOTE_PAIRS = {"”": "”", "»": "»«"}
 
 
 def extra_checks(line, prose, add):
-    for m in SEMICOLONS.finditer(prose):
-        add("warning", "16", SEMICOLON_MESSAGE, prose, m)
     for m in STYLE_ABBREVIATIONS.finditer(prose):
         add("warning", "16", ABBREVIATION_MESSAGE, prose, m)
     for m in POLITE.finditer(prose):

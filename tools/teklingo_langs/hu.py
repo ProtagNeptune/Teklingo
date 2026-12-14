@@ -121,6 +121,7 @@ TYPOGRAPHY = {
     ],
     "reference": r"szakasz\w*|fejezet\w*|pont|pontja|pontban|cikk\w*|bekezdés\w*|lecke|leckében"
                  r"|szabály\w*|táblázat\w*|ábra|ábrán|melléklet\w*|verzió\w*|változat\w*|azonosító\w*|ügyiratszám\w*|§",
+    "time_after": r"órakor",
     "list_join": r"és|vagy",  # a reference word covers a list: 2.1 és 2.2
     "quantity": r"Ft|forint\w*|euró\w*|dollár\w*|millió\w*|milliárd\w*|ezer\w*|százalék\w*"
                 r"|kilométer\w*|méter\w*|kilogramm\w*|tonn\w*|liter\w*|hektár\w*",

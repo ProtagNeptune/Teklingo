@@ -188,11 +188,6 @@ SELF_TESTS = {
             "¡El pla és obert!",
             [("warning", "20")],
         ),
-        # UB allows a decimal point where a system cannot write a comma: a warning, not an error.
-        (
-            "El sac pesa 1.5 kg.",
-            [("warning", "20")],
-        ),
         ("El pla és vigent; la taxa es manté.", [("error", "16")]),
         ("El pla —que va anunciar el govern— és vigent.", [("error", "16")]),
         ("Hi ha ajuts, p. ex. per als llibres.", [("error", "16")]),

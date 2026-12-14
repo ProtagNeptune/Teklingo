@@ -98,7 +98,7 @@ TYPOGRAPHY = {
 }
 
 # A quote can wrap onto the next line of a paragraph.
-QUOTE_PAIRS = {"”": "”"}
+QUOTE_PAIRS = {"”": "”", "»": "»«"}
 
 # Rule 4: the conditional perfect (ministeri olisi saanut) can report hearsay.
 # A condition can come before or after the conditional verb.

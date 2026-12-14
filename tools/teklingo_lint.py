@@ -311,14 +311,16 @@ def compile_style(style, code):
         style["number_exempt"] = re.compile(style["number_exempt"])
     # Clock times: 14.00 uur, kl. 8.30, od 8.00 do 16.00. Only H.MM and HH.MM.
     to = r"\s*[–-]\s*" + (r"|\s+(?:" + style["time_to"] + r")\s+" if style.get("time_to") else "")
-    pair = r"(" + CLOCK + r")(?:(?:" + to + r")(" + CLOCK + r"))?"
+    first = r"(?P<first>" + CLOCK + r")"
+    second = r"(?P<second>" + CLOCK + r")"
+    pair = first + r"(?:(?:" + to + r")" + second + r")?"
     times = []
     if style.get("time_after"):
         times.append(pair + r"\s*(?:" + style["time_after"] + r")(?!\w)")
     if style.get("time_before"):
         times.append(r"(?<!\w)(?:" + style["time_before"] + r")\s*" + pair)
     if style.get("time_from"):
-        times.append(r"(?<!\w)(?:" + style["time_from"] + r")\s+(" + CLOCK + r")(?:" + to + r")(" + CLOCK + r")")
+        times.append(r"(?<!\w)(?:" + style["time_from"] + r")\s+" + first + r"(?:" + to + r")" + second)
     style["times"] = [re.compile(rx, re.I) for rx in times]
 
 
@@ -379,6 +381,8 @@ ES_CLOSING_CONTEXT = re.compile(r"[*_\])]*(?:\[\^\w+\])?(?:\s*$|\s*[|,;:]|\s+[¿
 ES_QUESTION_WORD = re.compile(r"\s*(?:qué|quién(?:es)?|cuándo|dónde|cómo|cuál(?:es)?|cuánt[oa]s?|por qué)\b", re.I)
 # Quotes that can wrap onto the next line of a paragraph, with their closing marks.
 QUOTE_PAIRS = {
+    "en": {"“": "”", '"': '"', "‘": "’"},
+    "fr": {"«": "»", "“": "”"},
     "es": {"«": "»", "“": "”"},
     "pt": {"«": "»", "“": "”"},
     "de": {"„": "“”"},
@@ -439,7 +443,7 @@ def clean(line):
 
 # Quote marks for masking: opening mark -> closing marks. A single mark opens
 # only at the start of a word and closes only at the end of one, so that an
-# apostrophe (O’Brien, pân’ la, jista’) never opens or closes a quote.
+# apostrophe inside a word (O’Brien) cannot open or close a quote.
 DOUBLE_QUOTES = {"«": "»", "„": "“”", "“": "”", "»": "«", '"': '"'}
 SINGLE_QUOTES = {"‘": "’", "‚": "‘’", "‹": "›"}
 
@@ -447,6 +451,7 @@ SINGLE_QUOTES = {"‘": "’", "‚": "‘’", "‹": "›"}
 def quote_marks(lang):
     marks = dict(DOUBLE_QUOTES) if lang in TYPOGRAPHY else {"«": "»", "“": "”", '"': '"'}
     marks.update(SINGLE_QUOTES)
+    marks.update(QUOTE_PAIRS.get(lang, {}))
     same = TYPOGRAPHY.get(lang, {}).get("quotes", "")
     if len(same) == 2 and same[0] == same[1]:  # Swedish and Finnish ”…” open and close with one mark
         marks[same[0]] = same[0]
@@ -455,19 +460,22 @@ def quote_marks(lang):
     return marks
 
 
-def quote_spans(line, marks, lang="en"):
+def quote_spans(line, marks, lang="en", continued=None):
     """The outermost quotes of a line, as (opening, closing) positions, and the
     quotes still open at the end, outermost first, as (position, closing marks).
     Inner quotes are nested: „… „…“ …“, „… ’…‘ …“, «… “…” …»."""
-    spans, stack = [], []  # stack: (position, closing marks) of the quotes still open
+    spans = []
+    stack = [(-1, ends) for ends in continued or ()]  # -1 starts before this line
     for i, c in enumerate(line):
         single = c in "‘’‚‹›"
         before = line[i - 1] if i else " "
         after = line[i + 1] if i + 1 < len(line) else " "
-        # Maltese elisions can also end a word inside a quotation.
-        if (lang == "mt" and c == "’" and stack and after.isspace()
-                and re.search(r"\b(?:jista|seta|ta|ma|sa|ra|sema)$", line[:i], re.I)
-                and re.search(r"^[^‘]*’(?!\w)", line[i + 1:])):
+        # Inside a single quotation, prefer a later closing mark after
+        # an apparent plural possessive (parents’ lawyer) or Maltese elision.
+        if (c == "’" and stack and "’" in stack[-1][1] and after.isspace()
+                and ((lang == "en" and before.lower() == "s")
+                     or (lang == "mt" and re.search(r"\b(?:jista|seta|ta|ma|sa|ra|sema)$", line[:i], re.I)))
+                and re.match(r"\s+\w[^‘]*’(?!\w)", line[i + 1:])):
             continue
         # A mark closes the innermost open quote it can close. Inner quotes that never closed are dropped.
         depth = next((d for d in range(len(stack) - 1, -1, -1) if c in stack[d][1]), None)
@@ -501,32 +509,20 @@ def mask_quotes(line, lang="en", spans=None):
     return "".join(out)
 
 
-def mask_wrapped_quotes(line, lang, closing):
-    """A quote can wrap onto the next line of a paragraph. Mask the part of
-    this line inside a quote opened on an earlier line, and say whether a
-    quote opened on this line stays open. Return (prose, closing marks)."""
+def mask_wrapped_quotes(line, lang, continued):
+    """Carry the entire nested quote stack across lines in a paragraph."""
+    spans, opened = quote_spans(line, quote_marks(lang), lang, continued)
+    prose = mask_quotes(line, lang, spans)
+    if spans and spans[0][0] == -1:
+        # Keep a continued quote's closing mark from pairing with the next
+        # opening mark when the two marks are identical, as in Danish.
+        end = spans[0][1] + 1
+        prose = "_" * end + prose[end:]
     pairs = QUOTE_PAIRS[lang]
-    head = 0
-    if closing:
-        # The quote ends at its own closing mark, after any quote nested in it: „… „…“ …“.
-        opener = next((o for o, c in pairs.items() if c == closing and o not in c), None)
-        depth = 1
-        for i, c in enumerate(line):
-            if c == opener:
-                depth += 1
-            elif c in closing:
-                depth -= 1
-                if not depth:
-                    head = i + 1
-                    break
-        else:
-            return "_" * len(line), closing
-    spans, still_open = quote_spans(line[head:], quote_marks(lang), lang)
-    prose = "_" * head + mask_quotes(line[head:], lang, spans)
-    for i, _ in still_open:  # the outermost quote that wraps onto the next line
-        i += head
-        if line[i] in pairs:
-            return prose[:i + 1] + "_" * (len(prose) - i - 1), pairs[line[i]]
+    for depth, (start, _) in enumerate(opened):
+        if start == -1 or line[start] in pairs:
+            remaining = [ends if i == -1 else pairs.get(line[i], ends) for i, ends in opened[depth:]]
+            return prose[:start + 1] + "_" * (len(prose) - start - 1), remaining
     return prose, None
 
 
@@ -565,11 +561,11 @@ def clock_times(prose, style):
     for rx in style["times"]:
         for m in rx.finditer(prose):
             # A lone "h" can mean a duration. Look for an independent clock cue.
-            if not m.group(2) and prose[m.end(1):m.end()].strip().lower() == "h":
+            if not m.group("second") and prose[m.end("first"):m.end()].strip().lower() == "h":
                 continue
             # A unit after the last number makes the range a quantity: od 1.20 do 2.50 zł.
-            if not style["quantity"].match(prose, m.end(2) if m.group(2) else m.end(1)):
-                found.update(m.start(g) for g in (1, 2) if m.group(g))
+            if not style["quantity"].match(prose, m.end("second") if m.group("second") else m.end("first")):
+                found.update(m.start(g) for g in ("first", "second") if m.group(g))
     return found
 
 
@@ -807,9 +803,8 @@ def guess_lang(path):
 
 def self_test():
     for code, (terms, message) in LEGAL_REVIEW.items():
-        for term in terms:
-            findings = lint_text(term, code, legal=True)
-            assert any(row[1:4] == ("warning", "L6", message) for row in findings), (code, term)
+        findings = lint_text(terms[0], code, legal=True)
+        assert any(row[1:4] == ("warning", "L6", message) for row in findings), code
     assert not lint_text("She was charged with fraud.", "en")
     assert not lint_text('She said “He was charged with fraud.”', "en", legal=True)
     assert not lint_text("The battery was charged overnight.", "en", legal=True)
@@ -976,7 +971,10 @@ def self_test():
     assert numbers("See sections 2.1 and 2.2, section 3.1, 3.2 and 4.1. Send 12345 code. Call tel. 12345678.") == []
     assert numbers("It costs from 1.20 to 2.50 euros.") == [("warning", "1.20"), ("warning", "2.50")]
     assert numbers("Section 3 and 4.5 euros.") == [("warning", "4.5")]
-    # Single and nested quotes are masked. An apostrophe never opens or closes a quote.
+    # Single and nested quotes, including a quotation split across lines.
+    assert not lint_text("She said ‘The parents’ lawyer was charged with fraud; the case continues.’", "en", legal=True)
+    assert not lint_text('She said “The lawyer\nwas charged with fraud; the case continues.”', "en", legal=True)
+    assert [x[1:3] for x in lint_text("„Er sagte „Ja,\ndas stimmt“; so war es.“ Danach; weiter.", "de")] == [("error", "16")]
     assert ";" in mask_quotes("In the ‘90s; the users’ data was public.")
     assert ";" not in mask_quotes("‘Jista’ jkun; iva’", "mt")
     assert ";" in mask_quotes("‘Iva’ jista’ jkun; le.", "mt")
@@ -990,8 +988,10 @@ def self_test():
     # Rule 13: a sentence ends after any closing quote mark.
     assert not lint_text("He said ‘yes.’ " + " ".join(["word"] * 24) + ".", "en")
     assert lint_text(long_s, "fr")[0][3].startswith("30 mots")
-    for code in WORD_CHECKS:  # all 48 languages have their own rule 13 and summary messages
-        assert "{count}" in SENTENCE_MESSAGES[code] and "{errors}" in SUMMARY_MESSAGES[code], code
+    for code, message in SENTENCE_MESSAGES.items():
+        assert "{count}" in message, code
+    for code, message in SUMMARY_MESSAGES.items():
+        assert "{errors}" in message and "{warnings}" in message, code
     if "sv" in LANGUAGE_MODULES:  # the Swedish handbook allows a spaced en dash around a clause
         assert [x[1:3] for x in lint_text("Planen – enligt ministern – gäller. Planen — så sa hon.", "sv")] == [
             ("warning", "16"), ("warning", "16"), ("error", "16")

@@ -134,8 +134,8 @@ TYPOGRAPHY = {
     # Clock times (H.MM, HH.MM): a time word after or before them, or a range.
     "time_after": r"π\.μ\.|μ\.μ\.|΄",
     "time_before": r"ώρα|στις|(?:ώρα|αναχώρηση|άφιξη|έναρξη|λήξη)\s+είναι",
-    "time_from": r"από",
-    "time_to": r"έως|ως|μέχρι",
+    "time_from": r"από(?:\s+τις)?",
+    "time_to": r"(?:έως|ως|μέχρι)(?:\s+τις)?",
     "percent_message": "ελέγξτε το σταθερό διάστημα πριν από το % (32\u00a0%)",
     "spelling": [
         (

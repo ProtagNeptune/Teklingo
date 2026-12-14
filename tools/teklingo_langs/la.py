@@ -9,8 +9,7 @@ No modern authority fixes Latin typography. Teklingo chose “…” quotes (as
 Vatican News uses in its Latin bulletin), a decimal comma, groups of three
 digits with a no-break space from five digits, and a no-break space before %.
 Because no source states these number conventions for Latin, every number
-check here is a warning. The core decimal and thousands checks are switched
-off ("decimal_point": True) so that a decimal point is never an error.
+check here is a warning. The shared checks use warning severity even before units.
 
 Standard library only. MIT licence, like the rest of Teklingo.
 """
@@ -89,7 +88,12 @@ TYPOGRAPHY = {
     "quotes": "“”",
     "quote_message": "verba aliena inter “…” pone, intra ea ‘…’",
     "quote_space_message": "spatia intra signa “…” dele",
-    "decimal_point": True,  # Latin number checks run in extra_checks, as warnings only
+    "decimal_unit_level": "warning",
+    "four_digits_message": "numerum quattuor notarum sine spatio scribe: 5000",
+    "list_join": r"et|aut|vel",
+    "time_before": r"hora",
+    "time_from": r"ab?\s+hora",
+    "time_to": r"ad(?:\s+horam)?",
     "decimal_message": DECIMAL_MESSAGE,
     "group_message": GROUP_MESSAGE,
     "percent_message": "ante % spatium non frangibile pone: 1,9 %",
@@ -100,13 +104,8 @@ TYPOGRAPHY = {
 # A quote can wrap onto the next line of a paragraph.
 QUOTE_PAIRS = {"“": "”"}
 
-REFERENCE_BEFORE = re.compile(r"(?<!\w)(?:" + REFERENCE + r")\s+$", re.I)
-DOTTED = re.compile(r"(?<![\w.,/-])[-−]?\d+\.\d+(?!\d|[.,/-]\d)")
-# A single comma can introduce three decimal places (12,375 km).
-GROUPED_WRONG = re.compile(r"(?<![\w.,/-])\d{1,3}(?:(?:\.\d{3})+|(?:,\d{3}){2,})(?![\w.,/-]?\d)")
-LONG_NUMBER = re.compile(r"(?<![\w.,/-])\d{5,}(?![\w.,/-]?\d)")
-SPACE_GROUP = re.compile(r"(?<![\w.,/-])\d{1,3}(?:[  ]\d{3})+(?!\w|[./-]\d)")
-FOUR_SPACED = re.compile(r"(?<![\w.,/-])\d[    ]\d{3}(?![\w.,/-]?\d|[    ]\d)")
+# Repeated commas mark a group, but a single comma can introduce three decimal places.
+COMMA_GROUPS = re.compile(r"(?<![\w.,/-])\d{1,3}(?:,\d{3}){2,}(?![\w.,/-]?\d)")
 
 # Rule 20 spelling: warnings. Lower-case j (names such as Jacob keep their spelling).
 J_LETTER = re.compile(r"(?<![\w'’-])[a-z]*j[a-z]*(?![\w'’])")
@@ -120,21 +119,8 @@ CAPITAL_J = re.compile(r"(?<![\w'’-])J(?:am|us|ure|uris|udex|udices|udici\w*|a
 
 
 def extra_checks(line, prose, add):
-    # Numbers: warnings only, because no source fixes Latin number style.
-    for m in DOTTED.finditer(prose):
-        if REFERENCE_BEFORE.search(prose[:m.start()]) or GROUPED_WRONG.fullmatch(m.group()):
-            continue
-        if not re.match(r"\w", prose[m.end():]):
-            add("warning", "20", DECIMAL_MESSAGE, prose, m)
-    for rx in (GROUPED_WRONG, LONG_NUMBER, SPACE_GROUP):
-        for m in rx.finditer(prose):
-            if REFERENCE_BEFORE.search(prose[:m.start()]):
-                continue
-            if rx is SPACE_GROUP and sum(c.isdigit() for c in m.group()) < 5:
-                continue
-            add("warning", "20", GROUP_MESSAGE, prose, m)
-    for m in FOUR_SPACED.finditer(prose):
-        add("warning", "20", "numerum quattuor notarum sine spatio scribe: 5000", prose, m)
+    for m in COMMA_GROUPS.finditer(prose):
+        add("warning", "20", GROUP_MESSAGE, prose, m)
     # Spelling.
     for rx in (J_LETTER, CAPITAL_J):
         for m in rx.finditer(prose):

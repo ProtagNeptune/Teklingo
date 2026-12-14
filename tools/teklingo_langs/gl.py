@@ -107,8 +107,15 @@ TYPOGRAPHY = {
     "quotes": "«»",
     "quote_message": "use comiñas angulares «…» para as citas de primeiro nivel",
     "quote_space_message": "retire os espazos dentro das comiñas",
-    # Check numbers below so that a permitted decimal point gives a warning.
-    "decimal_point": True,
+    "decimal_unit_level": "warning",
+    "decimal_message": "use a coma para os decimais",
+    "group_message": "separe os milleiros cun espazo inseparable (40\u00a0000). Se é un decimal, use a coma",
+    "four_digits_message": "escriba sen separador as cantidades de catro cifras (5000)",
+    "list_join": r"e|ou",
+    "time_before": r"ás|dende as|desde as",
+    "time_from": r"de|das|desde as|dende as",
+    "time_to": r"a|ás|ata as",
+    "time_after": r"h",
     "percent_message": "comprobe o espazo inseparable antes de %",
     "spelling": [
         (r"esto|eso|aquelo", "use as formas normativas «isto», «iso» ou «aquilo»"),
@@ -123,15 +130,6 @@ TYPOGRAPHY = {
 
 QUOTE_PAIRS = {"«": "»", "“": "”"}
 
-NUMBER_FORMAT = re.compile(
-    r"(?<![\w.,/+-])[-+−]?(?:"
-    r"(?P<grouped>[1-9]\d{0,2}(?:[. \u2009\u00a0\u202f]\d{3})+)(?:,\d+)?"
-    r"|(?P<decimal>\d+\.\d+)|(?P<ungrouped>\d{5,})(?:,\d+)?"
-    r")(?!\w|[.,/-]\d)"
-)
-NUMBER_REFERENCE = re.compile(r"\b(?:" + REFERENCE_WORDS + r")\s+$", re.I)
-CLOCK_HOUR = re.compile(r"(?:[01]?\d|2[0-3])\.[0-5]\d")
-HOUR_SYMBOL = re.compile(r"\s+h\b")
 OPENING_MARKS = re.compile(r"[¿¡]")
 ACRONYM_PLURAL = re.compile(r"(?<![\w'’])[A-ZÁÉÍÓÚÑ]{2,}['’]s(?![\w'’])")
 STRAIGHT_APOSTROPHE = re.compile(r"(?<![A-ZÁÉÍÓÚÑ]{2})\b\w+'\w+")
@@ -149,22 +147,6 @@ BAD_ENCLISIS = re.compile(
 
 
 def extra_checks(line, prose, add):
-    for m in NUMBER_FORMAT.finditer(prose):
-        if NUMBER_REFERENCE.search(prose[:m.start()]):
-            continue
-        if m["decimal"]:
-            if not (CLOCK_HOUR.fullmatch(m["decimal"]) and HOUR_SYMBOL.match(prose, m.end())):
-                add("warning", "20", "use a coma para os decimais", prose, m)
-            continue
-        grouped = m["grouped"]
-        if grouped and sum(char.isdigit() for char in grouped) == 4:
-            add("warning", "20", "escriba sen separador as cantidades de catro cifras (5000)", prose, m)
-        elif not grouped or any(separator in grouped for separator in ". \u2009"):
-            add(
-                "warning", "20",
-                "separe os milleiros cun espazo inseparable (40\u00a0000). Se é un decimal, use a coma",
-                prose, m,
-            )
     for m in OPENING_MARKS.finditer(prose):
         add(
             "warning",

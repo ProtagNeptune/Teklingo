@@ -58,6 +58,9 @@ REFERENCE_LABELS = (
     r"apakšpunkt\w*|tabul\w*|pielikum\w*|versij\w*|redakcij\w*"
 )
 TYPOGRAPHY = {
+    # VVC, pp. 94–95, allows semicolons and a spaced en dash in some contexts.
+    "semicolon_level": "warning",
+    "en_dash_level": "warning",
     "quotes": "“”",
     "quote_message": "šajā izdevumā lietojiet pēdiņas “…”",
     "quote_space_message": "rakstiet pēdiņas bez iekšējām atstarpēm",
@@ -131,8 +134,8 @@ SELF_TESTS = {
         ("Nodaļa plāno veikt mērījumus.", [("warning", "8")]),
         ("Pārvalde ar mērķi samazināt rindas pagarināja darba laiku.", [("warning", "8")]),
         ("Pieteikuma iesniedzējam ir pienākums norādīt adresi.", [("warning", "17")]),
-        ("Ceļš ir vaļā; tilts ir slēgts.", [("error", "16")]),
-        ("Ceļš ir – pēc pārskata datiem – vaļā.", [("error", "16")]),
+        ("Ceļš ir vaļā; tilts ir slēgts.", [("warning", "16")]),
+        ("Ceļš ir – pēc pārskata datiem – vaļā.", [("warning", "16")]),
         ("Nodarbības notika 2020–2024.", [("warning", "16")]),
         ("Izvēlieties, piem., zilu pildspalvu.", [("error", "16")]),
         ("Aile rāda datumu, t. i., dienu, kad plāns stājās spēkā.", [("error", "16")]),

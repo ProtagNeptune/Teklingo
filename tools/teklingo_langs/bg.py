@@ -105,8 +105,15 @@ TYPOGRAPHY = {
     "quote_message": "използвайте българските кавички „…“",
     "quote_space_message": "премахнете интервалите вътре в кавичките",
     "percent_message": "поставете неделим интервал пред % (1,9\u00a0%)",
-    # BERON § 109.2 also allows a decimal point. Check quantities as warnings below.
-    "decimal_point": True,
+    # BERON § 109.2 also allows a decimal point.
+    "decimal_unit_level": "warning",
+    "decimal_message": "използвайте десетична запетая (1,9)",
+    "group_message": "разделяйте групите от три цифри с неделим интервал (40\u00a0000)",
+    "list_join": r"и|или",
+    "time_before": r"в|във",
+    "time_after": r"ч\.",
+    "time_from": r"от",
+    "time_to": r"до",
     "spelling": [
         (r"(?-i:й)(?!\.)", "използвайте местоимението „ѝ“ със знак за ударение, а не „й“"),
         (r"в\s+[вф][а-я]{2,}", "пред дума с начално „в“ или „ф“ пишете „във“"),
@@ -156,17 +163,6 @@ UNIT_SPACE = re.compile(
 )
 END_SPACE = re.compile(r"(?<=[\w“”)])[ \u00a0\u202f]+(?=[?!])")
 
-# Rule 20: keep dots in references and clocks. Warn on dotted quantities and
-# numbers which look like incorrectly grouped thousands.
-REFERENCE_BEFORE = re.compile(r"(?<!\w)(?:" + REFERENCE + r")\s+$", re.I)
-QUANTITY_AFTER = re.compile(r"\s*(?:[%€$£°]|(?:" + QUANTITY + r")\b)", re.I)
-DOTTED_NUMBER = re.compile(r"(?<![\w.,/-])[-−]?\d+(?:\.\d+)+(?!\d|[.,/-]\d)")
-DOTTED_GROUP = re.compile(r"[-−]?[1-9]\d{0,2}(?:\.\d{3})+")
-SPACE_GROUP = re.compile(r"(?<![\w.,/-])[-−]?\d{1,3}(?:[ \u2009\u00a0\u202f]\d{3})+(?!\w|[./-]\d)")
-UNGROUPED_QUANTITY = re.compile(r"(?<![\w.,/-])[-−]?\d{5,}(?:,\d+)?(?!\d|[.,/-]\d)")
-GROUP_MESSAGE = "разделяйте групите от три цифри с неделим интервал (40\u00a0000)"
-
-
 def extra_checks(line, prose, add):
     for match in RENARRATIVE.finditer(prose):
         before = prose[max(0, match.start() - 45):match.start()]
@@ -181,20 +177,7 @@ def extra_checks(line, prose, add):
         add("warning", "20", "поставете неделим интервал пред мерната единица или съкращението", prose, match)
     for match in END_SPACE.finditer(prose):
         add("warning", "20", "премахнете интервала пред въпросителния или удивителния знак", prose, match)
-    for match in DOTTED_NUMBER.finditer(prose):
-        if REFERENCE_BEFORE.search(prose, 0, match.start()):
-            continue
-        if DOTTED_GROUP.fullmatch(match.group()) and not re.match(r"\w", prose[match.end():]):
-            add("warning", "20", GROUP_MESSAGE + ". За десетична дроб използвайте запетая", prose, match)
-        elif match.group().count(".") == 1 and QUANTITY_AFTER.match(prose, match.end()):
-            add("warning", "20", "използвайте десетична запетая (1,9)", prose, match)
-    for match in SPACE_GROUP.finditer(prose):
-        number = match.group()
-        if sum(char.isdigit() for char in number) >= 5 and (" " in number or "\u2009" in number):
-            add("warning", "20", GROUP_MESSAGE, prose, match)
-    for match in UNGROUPED_QUANTITY.finditer(prose):
-        if QUANTITY_AFTER.match(prose, match.end()) and not REFERENCE_BEFORE.search(prose, 0, match.start()):
-            add("warning", "20", GROUP_MESSAGE, prose, match)
+
 
 
 NB = "\u00a0"
