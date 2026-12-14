@@ -3,7 +3,7 @@ name: teknika-addon
 description: Use alongside Teknika to review factual writing about identifiable people or organisations, including allegations, investigations and court reports. Gives editorial safeguards, jurisdiction-specific legal sources and their limits.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   requires: teknika
 ---
 
@@ -22,7 +22,7 @@ This skill is not legal advice. The rules support a legal defence. They are not 
 
 ## Checking a draft
 
-Run `python3 tools/teklingo_lint.py --legal --lang fr texte.md` from the repository root. Replace the code and path for your edition. In all 48 editions, selected phrases about accusations or verdicts trigger a warning under rule L6. Check the source, the response and the stage of the case against rules 1, 2, 5 and 6 below. A correct report can also trigger a warning. The linter skips quotations it recognises. It can miss a quotation boundary and cannot tell whether an allegation is true or a report is lawful. Check quotations, headlines, restrictions and omissions yourself.
+Run `python3 tools/teklingo_lint.py --legal --lang fr texte.md` from the repository root. Replace the code and path for your edition. In all 48 editions, selected phrases about accusations or verdicts trigger a warning under rule L6. Check the source, the response and the stage of the case against rules 1, 2, 5 and 6 below. A correct report can also trigger a warning. The linter skips quotations it recognises. It can miss a quotation boundary and cannot tell whether an allegation is true or a report is lawful. Check quotations, headlines, restrictions and omissions yourself. The linter does not check rule 8. Search for the words of uncertainty in your language ("may", "could", « pourrait », « devrait ») and check that each sentence names its source.
 
 ## General rules
 
@@ -35,6 +35,7 @@ These rules hold in every section. Each one names the Teknika rules it builds on
 5. **Keep the reply with the accusation.** Attribute each side’s account separately. Include any denial or response in the source. Say you sought comment and received no reply only when you can verify both points. Builds on Teknika rules 1 and 13.
 6. **Respect the presumption of innocence.** Until a final judgment, write the stage of the case: investigated, arrested, charged, on trial, convicted at first instance, appeal pending. Builds on Teknika rules 1, 5 and 18. Adds: the stage of the case is a qualifier that must stay with the person's name.
 7. **In the fact list, an accusation sits inside `said(…)` or `according_to(…)`.** Write `said(prosecutor, committed(x, fraud))`, never `committed(x, fraud)` on its own (see "Facts as statements" in Teknika). Builds on Teknika rules 1 and 4. Adds: when the two lists are compared, a dropped attribution on an accusation is a legal risk, not only an accuracy problem.
+8. **Give the source of every uncertainty.** Teknika rule 4 keeps a condition, a risk or a forecast that the source states ("may", "could", "is expected to"). This add-on also requires that the same sentence names the source. Write "The audit office said that the plan may cost more." Never write "The plan may cost more." with no source. A "may" or a conditional verb with no source can suggest a fact that nobody has checked. In the fact list, `may(…)` and `if(…)` sit inside `said(…)` or `according_to(…)`. Builds on Teknika rules 1, 4 and 5. Adds: in Teknika, a stated uncertainty can stand alone. Here it never does.
 
 ## Languages
 
