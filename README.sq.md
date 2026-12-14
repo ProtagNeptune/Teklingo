@@ -4,15 +4,15 @@
 
 *Teklingo* është një kurs për njerëzit. *Teknika* është aftësia (skill) e tij për agjentët e IA-së. Të dy përdorin të njëjtat 20 rregulla për të menduar dhe për të shkruar në mënyrë të qartë e faktike. Synimi është që çdo tekst të kuptohet që në leximin e parë.
 
-- **Shqipe e Qartë** (gjuha standarde shqipe). Ky stil mbështetet në udhëzuesin e komunikimit të Drejtorisë së Ndihmës Juridike Falas dhe në drejtshkrimin standard të shqipes.
-- **Simple English** dhe botimet e tjera kanë të njëjtat rregulla me të njëjtët numra. Të gjitha gjuhët gjenden në [README.md](README.md#languages).
+- **Shqipe e qartë** (gjuha standarde shqipe). Ky stil mbështetet në udhëzuesin e komunikimit të Drejtorisë së Ndihmës Juridike Falas dhe në drejtshkrimin standard të shqipes.
+- [Botimet në gjuhë të tjera](README.md#languages) kanë të njëjtat rregulla me të njëjtët numra.
 
 Rregullat, mësimet dhe mjeti i kontrollit ndjekin të njëjtat konvencione për fjalët, drejtshkrimin dhe pikësimin në çdo botim. Shihni [burimet](SOURCES.md) dhe [skedarët e palëve të treta](THIRD-PARTY.md).
 
 ## Filloni këtu
 
-- **Për nxënësit.** Filloni [kursin e Shqipes së Qartë](course/sq/). Bëni një mësim në ditë. Mësimet 1 deri në 7 kanë ushtrime dhe përgjigje. Mësimi 8 jep një praktikë të përditshme dhe një listë kontrolli.
-- **Rregullat.** Lexoni [20 rregullat e Shqipes së Qartë](rules/SHQIPE-E-QARTE.md). Rregullat 19 dhe 20 vlejnë posaçërisht për shqipen.
+- **Për nxënësit.** Filloni [kursin e Shqipes së qartë](course/sq/). Bëni një mësim në ditë. Mësimet 1 deri në 7 kanë ushtrime dhe përgjigje. Mësimi 8 jep një praktikë të përditshme dhe një listë kontrolli.
+- **Rregullat.** Lexoni [20 rregullat e Shqipes së qartë](rules/SHQIPE-E-QARTE.md). Rregullat 19 dhe 20 vlejnë posaçërisht për shqipen.
 - **Në anglisht.** I njëjti kurs gjendet edhe në anglisht në [course/en/](course/en/).
 - **Për agjentët e IA-së.** Ngarkoni Teknika-n, aftësinë në [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ajo shpjegon si të shkruani, të kontrolloni dhe të mësoni stilet. Teknika ka nevojë për një kopje vendore të depos, sepse lexon rregullat dhe kursin.
 

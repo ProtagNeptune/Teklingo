@@ -4,8 +4,8 @@ Të gjitha rregullat.
 
 ## Praktika e përditshme (15 minuta)
 
-1. **Lexoni (5 minuta).** Lexoni një tekst të shkurtër në shqipe të qartë. Lista në [SOURCES.md](../../SOURCES.md) jep burime falas.
-2. **Rishkruani (5 minuta).** Zgjidhni një paragraf të ndërlikuar nga një lajm, një raport zyrtar ose një mesazh pune. Rishkruajeni në Shqipe të Qartë.
+1. **Lexoni (5 minuta).** Lexoni si i drejtohet lexuesit [formulari i ankesës](https://www.avokatipopullit.gov.al/sq/complaint/create) i Avokatit të Popullit. Mund të lexoni edhe si të [kërkoni ndihmë juridike parësore](https://ndihmajuridike.gov.al/index.php/ndihma-juridike-paresore/).
+2. **Rishkruani (5 minuta).** Zgjidhni një paragraf të ndërlikuar nga një lajm, një raport zyrtar ose një mesazh pune. Rishkruajeni në Shqipe të qartë.
 3. **Kontrolloni (5 minuta).** Përdorni listën e kontrollit më poshtë. Pastaj ekzekutoni mjetin e kontrollit:
 
    ```sh
@@ -29,7 +29,7 @@ Të gjitha rregullat.
 - [ ] Një fakt për fjali. Asnjë fjali mbi 25 fjalë, përveç kur saktësia e kërkon.
 - [ ] Pa pikëpresje, pa viza si shenja pikësimi, pa `p.sh.`, `d.m.th.` ose `etj.`.
 - [ ] Forma veprore, përveç kur burimi nuk e emërton vepruesin. E kryera e thjeshtë ose e tashmja, përveç kur kuptimi kërkon kohë tjetër.
-- [ ] “Ju” me shkronjë të vogël për lexuesin. Data ISO kur data duhet të jetë e saktë.
+- [ ] Drejtim me “ju” për lexuesin. Shkronjë e vogël në mes të fjalisë. Data ISO kur data duhet të jetë e saktë.
 - [ ] Etiketat përshtaten me emrat. Trajtat e shkurtra (`t’i`, `t’u`, `ta`), shkurtimet (`BE-ja`), shkronjat `ë` dhe `ç` dhe tipografia ndjekin normën shqipe.
 
 ## Nivelet
@@ -39,6 +39,6 @@ Të gjitha rregullat.
 | 1. Fillestar | Gjeni problemet në një tekst kur përdorni listën e kontrollit. |
 | 2. Shkrues | Rishkruani një paragraf pa asnjë problem të listës brenda 10 minutash. |
 | 3. Mendimtar | Shkruani një draft të parë që kalon listën me një ose dy ndreqje. |
-| 4. Mjeshtër | Rishkruani një tekst zyrtar të ndërlikuar, ruani çdo saktësim dhe merrni të njëjtat fakte në Shqipe të Qartë dhe në Simple English. |
+| 4. Mjeshtër | Rishkruani një tekst zyrtar të ndërlikuar, ruani çdo saktësim dhe merrni të njëjtat fakte në Shqipe të qartë dhe në Simple English. |
 
 Një provë e mirë për nivelin 4: jepjani versionin tuaj dhe origjinalin një personi tjetër. Mund t’ia jepni edhe një agjenti të IA-së me aftësinë [Teknika](../../skills/teknika/). Kërkoni një listë të fakteve për secilin tekst. Dy listat duhet të përputhen.

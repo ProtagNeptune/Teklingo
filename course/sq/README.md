@@ -1,8 +1,8 @@
-# Mësoni të mendoni në Shqipe të Qartë
+# Mësoni të mendoni në Shqipe të qartë
 
-Ky kurs ju mëson të mendoni dhe të shkruani në Shqipe të Qartë. Çdo mësim zgjat rreth 20 minuta. Bëni një mësim në ditë. Pastaj ndiqni praktikën e përditshme të mësimit 8.
+Ky kurs ju mëson të mendoni dhe të shkruani në Shqipe të qartë. Çdo mësim zgjat rreth 20 minuta. Bëni një mësim në ditë. Pastaj ndiqni praktikën e përditshme të mësimit 8.
 
-Lexoni [20 rregullat e Shqipes së Qartë](../../rules/SHQIPE-E-QARTE.md). Të njëjtat mësime gjenden në [Simple English](../en/) dhe në botimet e tjera të renditura në [README.md](../../README.md#languages).
+Lexoni [20 rregullat e Shqipes së qartë](../../rules/SHQIPE-E-QARTE.md). Të njëjtat mësime gjenden në [Simple English](../en/) dhe në botimet e tjera të renditura në [README.md](../../README.md#languages).
 
 | Mësimi | Tema | Rregullat |
 |---|---|---|
@@ -21,6 +21,6 @@ Lexoni [20 rregullat e Shqipes së Qartë](../../rules/SHQIPE-E-QARTE.md). Të n
 2. Bëni ushtrimet në letër ose në një skedar teksti. Mos i shikoni përgjigjet më parë.
 3. Krahasoni tekstin tuaj me përgjigjet në fund të mësimit. Një përgjigje mund të ndryshojë nga e juaja dhe prapë të jetë e saktë. Kontrollojeni sipas rregullave, jo fjalë për fjalë.
 
-## Çfarë do të thotë të mendoni në Shqipe të Qartë
+## Çfarë do të thotë të mendoni në Shqipe të qartë
 
-Kur shkruani në stil të ndërlikuar, filloni me një përshtypje (“ky ishte një dështim”) dhe pastaj kërkoni fjalë. Kur mendoni në Shqipe të Qartë, filloni nga faktet: kush, bëri çfarë, kur, sa, sipas kujt. Fjalët vijnë të fundit, dhe janë fjalët më të thjeshta që bartin këto fakte. Pas disa javësh, mendimi juaj i parë merr vetë këtë formë.
+Kur shkruani në stil të ndërlikuar, filloni me një përshtypje (“ky ishte një dështim”) dhe pastaj kërkoni fjalë. Në Shqipe të qartë niseni nga faktet. Pyesni kush bëri çfarë, kur, sa dhe sipas kujt. Pastaj zgjidhni fjalët më të thjeshta që i shprehin me saktësi këto fakte.

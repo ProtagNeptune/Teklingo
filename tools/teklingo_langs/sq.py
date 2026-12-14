@@ -1,4 +1,4 @@
-"""Shqipe e Qartë (sq): standard written Albanian.
+"""Shqipe e qartë (sq): standard written Albanian.
 
 The word lists and checks follow rules/SHQIPE-E-QARTE.md. The sources are the
 Albanian Directorate of Free Legal Aid communication guide (Udhëzues për
@@ -53,8 +53,8 @@ WORDS = [
            r"|kërkohet\s+që\s+(?:aplikanti|përdoruesi|qytetari)|luteni\s+të",
      "drejtojuni lexuesit drejtpërdrejt me “ju” me shkronjë të vogël (“ju nevojitet”, “dërgoni”)"),
     # Rule 19: short pronouns with missing apostrophe, wrong apostrophe in "ta", and contracted "s'".
-    ("19", r"(?:për|do|mund|duhet)\s+(?:ti|tu|tia|tua|tju|tjua)(?=\s+[a-zçë]{2,})",
-     "përdorni apostrofin tipografik te trajtat e shkurtra: “t’i”, “t’u”, “t’ia”, “t’ua”, “t’ju”, “t’jua”"),
+    ("19", r"(?:për|do|mund|duhet)\s+(?:ti|tu|tia|tiu|tua|tju|tjua)(?=\s+[a-zçë]{2,})",
+     "përdorni apostrofin tipografik te trajtat e shkurtra: “t’i”, “t’u”, “t’ia”, “t’iu”, “t’ua”, “t’ju”, “t’jua”"),
     ("19", r"t['’]a",
      "shkruani “ta” (të + e) njësh pa apostrof (“për ta kuptuar”)"),
     ("19", r"s['’](?:ka|është|janë|mund|duhet|bën|di|kam|keni|kemi)",
@@ -93,8 +93,8 @@ TYPOGRAPHY = {
     "not_decimal_after": r"or[eë]s?",
     "spelling": [
         # Straight apostrophe in Albanian contractions.
-        (r"(?:t|ç|m|s)'(?:i|u|ia|ua|ju|jua|është|bëhet|ka)",
-         "përdorni apostrofin tipografik (’): t’i, t’u, t’ia, t’ua, t’ju, ç’është"),
+        (r"(?:t|ç|m|s)'(?:i|u|ia|iu|ua|ju|jua|është|bëhet|ka)",
+         "përdorni apostrofin tipografik (’): t’i, t’u, t’ia, t’iu, t’ua, t’ju, ç’është"),
         # Common hypercorrections with ç or ë (Fjalor i Gjuhës Shqipe, ASHSH 2006).
         (r"proçedur\w*|proçes\w*|proçedim\w*|cëno\w*|cënu\w*|cënim\w*",
          "kontrolloni drejtshkrimin standard: “procedurë”, “proces”, “procedim”, “cenoj”"),
@@ -111,7 +111,9 @@ TYPOGRAPHY = {
     "reference": r"nen(?:i|in|it|et|eve)?|pik(?:a|ën|ës|at|ave)?|paragraf(?:i|in|it|et)?|kapitull(?:i|in|it)?"
                  r"|kreu(?:n|t)?|seksion(?:i|in|it)?|rregull(?:i|in|it|at)?|mësim(?:i|in|it)?"
                  r"|version(?:i|in|it)?|shtojc(?:a|ën|ës)?|tabel(?:a|ën|ës)?|figur(?:a|ën|ës)?"
-                 r"|ligj(?:i|in|it)?|nr\.|faq(?:ja|en|es)?|f\.|or(?:a|ën|ës)|§",
+                 r"|ligj(?:i|in|it)?|nr\.|faq(?:ja|en|es)?|f\.|§"
+                 # The second clock time can omit “orën”: nga ora 8.30 deri në 16.30.
+                 r"|or(?:a|ën|ës)(?:\s+(?:[01]?\d|2[0-3])\.[0-5]\d\s+deri\s+në)?",
     "quantity": r"euro\w*|lek[eë]\w*|dollar[eë]\w*|milion[eë]?\w*|miliard[eë]?\w*"
                 r"|për\s+qind|pikë\s+përqindjeje|banesa\w*|persona\w*|ton\w*|metra\w*",
 }
@@ -141,7 +143,7 @@ NB = "\u00a0"
 SELF_TESTS = {
     "good": [
         # Rules 14, 15, 17, 18: active voice, simple past, present, lowercase ju, ISO date.
-        "Kuvendi miratoi ligjin më 2024-03-12. Ligji vendos një objektiv prej 32" + NB + "%. Ju nevojitet një llogari falas.",
+        "Këshilli miratoi planin më 2024-03-12. Plani vendos një objektiv prej 32" + NB + "%. Ju nevojitet një llogari falas.",
         "Dërgoni formularin para afatit. Kontrolloni të dhënat tuaja. Ju keni të drejtë të merrni përgjigje.",
         # Quotations: no word check inside quotes, nested quotes, wrapped quotes.
         "Ministri tha: “Gjoja paska qenë një skandal; u ndërtuan vetëm 3%, p.sh. në qytet.”",
@@ -153,13 +155,16 @@ SELF_TESTS = {
         # Units next to words, money, 4- and 5-digit numbers, times.
         "Rruga është e gjatë 12,5" + NB + "km. Pakoja peshon 1,5" + NB + "kg. Bashkia shpenzoi 40" + NB + "000 euro dhe 5000 lekë.",
         "Mbledhja nis në orën 11.00. Buxheti është 2 miliardë euro. Norma u rrit me 0,25 pikë përqindjeje.",
+        "Biblioteka është e hapur nga ora 8.30 deri në 16.30. Bileta kushton 2,50 euro.",
         # Years, written ranges, section/table/law numbers, titles.
         "Në vitin 2024 bashkia hapi 2 shkolla. Nga viti 2020 deri në vitin 2024 numri i nxënësve u rrit.",
         "Shihni pikën 6.5 dhe tabelën 1.2. Versioni 2.0 shpjegohet te neni 4.3 i ligjit nr. 7895.",
+        "Vendimi nr. 12035 vlen për të gjitha sallat e qendrës.",
         "Raportin e shkroi dr. Ana Hoxha. Vendimi i BE-së dhe i NATO-s vlen për vendet anëtare.",
         # Albanian letters ë and ç, typographic apostrophe, short pronouns, ta, për qind.
         "Çështja shqyrtohet me procedurë të rregullt, përveç rasteve të veçanta, për t’i ndihmuar dhe për ta kuptuar. Rritja ishte 5 për qind.",
         "Drejtoria punon për t’u siguruar dhe për t’ua lehtësuar punën qytetarëve. Ç’është ky dokument?",
+        "Për t’iu përgjigjur pyetjeve, punonjësja hapi një fletore të re.",
         # Neutral "vetëm" not before a figure; foreign surname Jane/Kane not flagged.
         "Vetëm emrat zyrtarë mbeten në listë. Raportin e hartoi Jane Smith.",
     ],
@@ -173,14 +178,17 @@ SELF_TESTS = {
         ("Qeveria do të implementojë planin përafërsisht me qëllim që të kryejë zbatimin e masës.", [("warning", "8")]),
         ("Vlen të përmendet se kjo është një rritje domethënëse pas ezaurimit të procedurave.", [("warning", "8")]),
         ("Aplikantët janë të detyruar të dorëzojnë formularin. Luteni të prisni.", [("warning", "17")]),
-        ("Ti ke nevojë për dokumentin tënd. Ne ju kërkojmë Ju të dërgoni formularin Tuaj.", [("warning", "17")]),
+        ("Ti ke nevojë për dokumentin tënd.", [("warning", "17")]),
+        ("Ju lutemi ta dërgoni formularin Tuaj.", [("warning", "17")]),
         ("Plani vlen për shkollat, p.sh. fillore, d.m.th. publike, etj.", [("error", "16")]),
         ("Khs. raportin e kaluar, e.g. pjesën e parë.", [("error", "16")]),
         ("Plani është gati; raporti pret.", [("error", "16")]),
         ("Plani — sipas ministrit — nis në qershor.", [("error", "16")]),
         ("Programi zgjati 2020–2024.", [("warning", "16")]),
         ("Mbledhja u mbajt më 12.03.2024, 12/03/2024 dhe 20 maj 2025.", [("warning", "18")]),
-        ("Kjo u bë për ti ndihmuar dhe për t’a kuptuar. Ai s’ka ardhur.", [("warning", "19")]),
+        ("Punonjësja hapi një fletore për tiu përgjigjur pyetjeve.", [("warning", "19")]),
+        ("Kjo u bë për t’a kuptuar raportin.", [("warning", "19")]),
+        ("Ai s’ka ardhur.", [("warning", "19")]),
         ("Vendimi i BEsë dhe NATOja u botuan dje.", [("warning", "19")]),
         ('Ministri tha "po". Këshilli shkroi «jo» dhe „ndoshta“.', [("warning", "20")]),
         ("Këshilli shkroi “ jo ”.", [("warning", "20")]),
@@ -188,8 +196,11 @@ SELF_TESTS = {
         ("Rritja ishte 5%.", [("warning", "20")]),
         ("Pakoja peshon 1.5kg.", [("error", "20")]),
         ("Bashkia ka 40.000 banorë dhe 40 000 pemë dhe 40000 euro.", [("warning", "20")]),
-        ("Kjo u bë për t'i ndihmuar. Proçedura cënon ligjin me 5 përqind.", [("warning", "20")]),
-        ("Cfare ceshtje eshte kjo? Ata jane dhe kane bere pergjigje pervec kesaj.", [("warning", "20")]),
+        ("Kjo u bë për t'iu përgjigjur pyetjeve.", [("warning", "20")]),
+        ("Proçedura cënon të drejtat e punonjësve.", [("warning", "20")]),
+        ("Shpenzimet u rritën me 5 përqind.", [("warning", "20")]),
+        ("Cfare ceshtje është kjo?", [("warning", "20")]),
+        ("Ata jane përgjigjur.", [("warning", "20")]),
         # In italics (often a title), an error becomes a warning.
         ("Ministri *më në fund; gjoja* lexon raportin.", [("warning", "16"), ("warning", "7"), ("warning", "4")]),
     ],

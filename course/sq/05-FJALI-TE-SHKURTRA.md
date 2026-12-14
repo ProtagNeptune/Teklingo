@@ -6,7 +6,7 @@ Rregullat 13 dhe 16.
 
 Një fakt, një fjali. Ky kurs vendos kufirin e 25 fjalëve për fjali. Në një fjali më të gjatë, lexuesi mund ta humbasë fillimin para se të arrijë në fund.
 
-Një folje mund të zëvendësojë një varg emrash. Për shembull, ndryshoni “kryerja e rishikimit të planit” në “rishikimi i planit” ose “rishikoni planin”.
+Një folje mund të zëvendësojë një varg emrash. Për shembull, shkruani “Komisioni rishikoi planin” në vend të “Komisioni u mor me kryerjen e rishikimit të planit”.
 
 Si të ndani një fjali të gjatë:
 
@@ -21,9 +21,9 @@ Saktësia vjen e para. Nëse një saktësim nuk mund të kalojë në një fjali 
 
 Faktet, datat, shifrat dhe burimet e këtij mësimi janë të shpikura.
 
-> **Para (41 fjalë).** Këshilli, i cili në programin e tij të vitit 2020 kishte premtuar të ndërtonte një bibliotekë të re para fundit të mandatit, e hapi ndërtesën në vitin 2024; megjithatë, hapja erdhi me dy vjet vonesë dhe kostoja arriti 14 milionë euro në vend të 9 milionë eurove. <!-- teklingo-lint ignore -->
+> **Para.** Këshilli, i cili në programin e tij të vitit 2020 kishte premtuar të ndërtonte një bibliotekë të re para përfundimit të mandatit, e hapi ndërtesën në vitin 2024; sipas raportit të punimeve, hapja u vonua me dy vjet dhe biblioteka kushtoi 14 milionë euro, ndërsa kostoja e planifikuar ishte 9 milionë euro. <!-- teklingo-lint ignore -->
 >
-> **Pas.** Në programin e vitit 2020, këshilli premtoi të ndërtonte një bibliotekë të re para fundit të mandatit. Këshilli e hapi bibliotekën në vitin 2024. Sipas raportit të punimeve, hapja erdhi me dy vjet vonesë. Raporti tregon se biblioteka kushtoi 14 milionë euro. Kostoja e planifikuar ishte 9 milionë euro, sipas të njëjtit raport.
+> **Pas.** Në programin e vitit 2020, këshilli premtoi të ndërtonte një bibliotekë të re para përfundimit të mandatit. Këshilli e hapi bibliotekën në vitin 2024. Sipas raportit të punimeve, hapja u vonua me dy vjet. Raporti tregon se biblioteka kushtoi 14 milionë euro. Kostoja e planifikuar ishte 9 milionë euro, sipas të njëjtit raport.
 
 ## Për të menduar
 
@@ -34,9 +34,9 @@ Numëroni fjalët e tri fjalive tuaja më të gjata, çdo herë që shkruani. Pa
 Ndajeni çdo tekst në fjali të shkurtra.
 
 1. Zyra e kontrollit, e cila shqyrtoi 120 projekte, botoi të hënën një raport ku gjeti se 40 prej tyre ishin me vonesë; raporti tha gjithashtu se 15 kushtuan më shumë seç ishte planifikuar. <!-- teklingo-lint ignore -->
-2. Ministri njoftoi planin — të cilin e kishin kërkuar disa sindikata — në një konferencë për shtyp, p.sh. me një objektiv prej 50 000 vendesh trajnimi, etj. <!-- teklingo-lint ignore -->
+2. Në një konferencë për shtyp, ministri njoftoi planin — të cilin, sipas tij, e kishin kërkuar disa sindikata — dhe përmendi një nga objektivat, p.sh. krijimin e 50 000 vendeve të trajnimit. <!-- teklingo-lint ignore -->
 
 ## Përgjigje
 
 1. Zyra e kontrollit shqyrtoi 120 projekte. Zyra botoi një raport të hënën. Sipas raportit, 40 projekte ishin me vonesë. Raporti tregoi gjithashtu se 15 projekte kushtuan më shumë seç ishte planifikuar.
-2. Ministri njoftoi planin në një konferencë për shtyp. Sipas ministrit, disa sindikata e kishin kërkuar planin. Një nga objektivat e tij është 50 000 vende trajnimi. Shkurtesat `p.sh.` dhe `etj.` fshehin objektivat e tjerë. Nëse burimi i rendit të gjithë, jepini të gjithë.
+2. Ministri njoftoi planin në një konferencë për shtyp. Sipas ministrit, disa sindikata e kishin kërkuar planin. Ministri tha se një nga objektivat e planit ishte të krijonte 50 000 vende trajnimi.

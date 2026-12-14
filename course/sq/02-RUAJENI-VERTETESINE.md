@@ -4,7 +4,7 @@ Rregullat 4 dhe 5.
 
 ## Ideja
 
-E thjeshta nuk do të thotë më e shkurtër me çdo çmim. Dy gabime e bëjnë një tekst të thjeshtë të pasaktë.
+Kur thjeshtoni një tekst, ruani kuptimin. Dy gabime e bëjnë një tekst të thjeshtë të pasaktë.
 
 - **Shtimi i diçkaje të paverifikuar.** Shprehje si “thuhet se”, “flitet se” dhe “gjoja”, si dhe mënyra habitore (“Ministri paska marrë raportin”), fusin një thashethem në mendjen e lexuesit. Ose një burim e provon faktin dhe ia atribuoni atij, ose e lini jashtë.
 - **Heqja e saktësimit që e bën fjalinë të vërtetë.** Fjalë si “rreth”, “të paktën”, “në vitin 2023” ose “në zonat që kontrollon” janë të shkurtra. Ato bëjnë dallimin mes një fjalie të saktë dhe një fjalie të gabuar. Ruajini.
@@ -48,13 +48,13 @@ Ndreqni çdo fjali. Fjalët e burimit gjenden në kllapa.
 3. Tani të gjithë fëmijët shkojnë në shkollë. (Burimi: “Në vitin 2024, 97 % e fëmijëve të moshës 6 deri në 11 vjeç shkuan në shkollë.”) <!-- teklingo-lint ignore -->
 4. Thuhet se ligji është antikushtetues. <!-- teklingo-lint ignore -->
 5. Papunësia ra në të gjitha qarqet. (Zyra e statistikave: “Papunësia ra në 9 nga 13 qarqet.”) <!-- teklingo-lint ignore -->
-6. Qeveria nuk arriti asnjë nga objektivat e saj. (Raporti i kontrollit: “Qeveria nuk i arriti të gjithë 5 objektivat e saj. Ajo arriti 2.”) <!-- teklingo-lint ignore -->
+6. Qeveria nuk arriti asnjë nga objektivat e saj. (Raporti i kontrollit: “Qeveria kishte pesë objektiva. Ajo arriti dy.”) <!-- teklingo-lint ignore -->
 
 ## Përgjigje
 
 1. Sipas burimit të ushtrimit, fabrika mbylli dy nga tri linjat e saj të prodhimit.
-2. Lëreni jashtë, nëse një burim i emërtuar nuk provon një fakt. Pastaj atribuojani burimit: “Më 2025-03-04, prokuroria hapi një hetim ndaj drejtorit për të verifikuar nëse ai fshehu humbjet.”
+2. Lëreni fjalinë jashtë. Nëse më vonë prokuroria njofton se ka hapur një hetim, shkruani çfarë njoftoi. Hapja e një hetimi nuk provon se drejtori fshehu humbjet.
 3. Sipas burimit të ushtrimit, në vitin 2024, 97 % e fëmijëve të moshës 6 deri në 11 vjeç shkuan në shkollë.
-4. Emërtoni kush e thotë, nëse ka burim: “Sipas gjykatës, një grup deputetësh kërkoi shqyrtimin e ligjit.” Ose lëreni jashtë. Një kërkesë për shqyrtim nuk është vendim. Mos shkruani se ligji është antikushtetues para vendimit të gjykatës.
+4. Lëreni fjalinë jashtë. Nëse gjykata njofton se ka marrë një kërkesë për shqyrtimin e ligjit, mund të raportoni kërkesën me burimin e saj. Një kërkesë për shqyrtim nuk është vendim.
 5. Sipas zyrës së statistikave, papunësia ra në 9 nga 13 qarqet. “Të gjitha” e zmadhoi faktin përtej burimit.
 6. Sipas raportit të kontrollit, qeveria arriti 2 nga 5 objektivat e saj. “Nuk i arriti të gjithë” do të thotë se la pa arritur të paktën një, jo asnjë.

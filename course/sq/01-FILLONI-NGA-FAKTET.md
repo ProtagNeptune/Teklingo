@@ -12,7 +12,7 @@ Para se të shkruani një fjali, përgjigjuni pesë pyetjeve në mendje.
 4. **Sa?** Një shifër, nëse ekziston.
 5. **Sipas kujt?** Burimi.
 
-Një fjali që u përgjigjet këtyre pyetjeve nga një burim jep një fakt. Një fjali që jep një përshtypje (“sukses i madh”, “rezultat i dobët”) jep një gjykim. Shqipja e Qartë jep faktet dhe ia lë gjykimin lexuesit.
+Përgjigjuni këtyre pyetjeve me faktet që jep burimi. Një fjali që jep një përshtypje (“sukses i madh”, “rezultat i dobët”) jep një gjykim. Shqipja e qartë jep faktet dhe ia lë gjykimin lexuesit.
 
 ## Shembuj
 
@@ -22,7 +22,7 @@ Shembujt, shifrat, datat dhe burimet në këtë mësim janë të shpikura.
 |---|---|
 | Plani ishte një sukses i madh. | Sipas ministrisë, 12 000 persona gjetën punë përmes planit në vitin 2025. | <!-- teklingo-lint ignore -->
 | Papunësia është shumë e lartë. | Në vitin 2025, papunësia ishte 9,4 %, sipas zyrës së statistikave. | <!-- teklingo-lint ignore -->
-| Kryetarja e bashkisë donte t’u pëlqente votuesve. | Sipas buxhetit të bashkisë, kryetarja uli taksën vendore me 2 % në vitin 2024. | <!-- teklingo-lint ignore -->
+| Kryetarja e bashkisë uli taksën vendore për t’u pëlqyer votuesve. | Sipas njoftimit të bashkisë, kryetarja uli taksën vendore me 2 % në vitin 2024. | <!-- teklingo-lint ignore -->
 
 Shembulli i tretë heq motivin (rregulli 3). Burimi tregoi çfarë bëri kryetarja. Burimi nuk tregoi pse e bëri.
 
