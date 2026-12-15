@@ -157,7 +157,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 **Law:**
 - [Bulgarian Criminal Code, arts. 146–148a](https://justice.government.bg/home/normdoc/1589654529) ([Wayback](https://web.archive.org/web/20261026144250/https://justice.government.bg/home/normdoc/1589654529 "Captured 2026-10-26")): It punishes insult and defamation, exempts a defendant who proves the disclosed fact or accusation true, and covers use of unlawfully obtained Interior Ministry archive information.
-- [Obligations and Contracts Act, art. 45](https://portal.justice.government.bg/home/normdoc/2121934337) ([History](https://web.archive.org/web/*/https://portal.justice.government.bg/home/normdoc/2121934337 "Search the Wayback Machine for captures")): It requires compensation for harm caused by fault and presumes fault until the contrary is proved.
+- [Obligations and Contracts Act, art. 45](https://portal.justice.government.bg/home/normdoc/2121934337) ([Wayback](https://web.archive.org/web/20261215123931/https://portal.justice.government.bg/home/normdoc/2121934337 "Captured 2026-12-15")): It requires compensation for harm caused by fault and presumes fault until the contrary is proved.
 - [Constitutional Court, Decision No. 7 of 1996, case No. 1/1996](https://www.constcourt.bg/bg/act-1816) ([Wayback](https://web.archive.org/web/20260613160841/https://www.constcourt.bg/bg/act-1816 "Captured 2026-06-13")): The court holds that constitutional protection of expression allows limits to protect honour and good name while preserving public criticism.
 
 **Writing rules:**
