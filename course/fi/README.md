@@ -2,7 +2,7 @@
 
 Tämä kurssi opettaa sinut ajattelemaan ja kirjoittamaan selkeällä suomella. Jokainen oppitunti kestää noin 20 minuuttia. Tee yksi oppitunti päivässä. Jatka sitten oppitunnin 8 päivittäisellä harjoituksella.
 
-Säännöt ovat tiedostossa [Selkeä suomi. 20 sääntöä](../../rules/SELKEA-SUOMI.md). Samat oppitunnit ovat englanniksi kurssilla [Simple English](../en/). Kaikki kielet on lueteltu [kielitaulukossa](../../README.md#languages).
+Säännöt ovat tiedostossa [Selkeä suomi. 20 sääntöä](../../rules/SELKEA-SUOMI.md). Samat oppitunnit ovat englanniksi kurssilla [Simple English](../en/). Kaikki kielet on lueteltu [kieliluettelossa](../../README.md#languages).
 
 | Oppitunti | Aihe | Säännöt |
 |---|---|---|

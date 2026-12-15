@@ -5,7 +5,7 @@
 *Teklingo* è un corso per le persone. *Teknika* è la sua competenza (skill) per gli agenti di IA. Condividono 20 regole per pensare e scrivere con chiarezza e a partire dai fatti. L’obiettivo è rendere ogni testo chiaro dalla prima lettura.
 
 - **Italiano Chiaro** (italiano europeo, basato sulla direttiva italiana del 2002 sul linguaggio chiaro nella pubblica amministrazione)
-- Consulta le altre edizioni nella [tabella delle lingue](README.md#languages).
+- Consulta le altre edizioni nella [lista delle lingue](README.md#languages).
 
 Teklingo usa le varietà europee delle lingue per valorizzare il patrimonio linguistico dell’Europa. Le regole, le lezioni e lo strumento di controllo seguono così le stesse convenzioni per le parole, l’ortografia e la punteggiatura. Vedi le [fonti](SOURCES.md) e i [file di terze parti](THIRD-PARTY.md).
 
@@ -25,7 +25,7 @@ Teklingo usa le varietà europee delle lingue per valorizzare il patrimonio ling
 - [tools/](tools/). Lo strumento Teklingo che controlla un testo e lo strumento che controlla le liste di fatti di Teknika.
 - [LICENSE](LICENSE). La licenza MIT di questo repository.
 - [README.it.md](README.it.md). Questo file.
-- [Tabella delle lingue](README.md#languages). Questo file nelle altre edizioni.
+- [Lista delle lingue](README.md#languages). Questo file nelle altre edizioni.
 - [SOURCES.md](SOURCES.md). Fonti ad accesso gratuito e libri che puoi comprare o prendere in prestito.
 - [THIRD-PARTY.md](THIRD-PARTY.md). L’origine di ogni file di terzi.
 

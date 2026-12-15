@@ -61,7 +61,7 @@ Checked on 2026-12-15 against the GDPR text published by CNIL, UK legislation an
 
 ## Languages
 
-The sections follow the order of the Languages table in the root README. Each gives the jurisdiction, sources, editorial guidance and limits. Read the check notes for gaps and indirect sources.
+The sections follow the order of the language list in the root README. Each gives the jurisdiction, sources, editorial guidance and limits. Read the check notes for gaps and indirect sources.
 
 <!-- section: sq -->
 

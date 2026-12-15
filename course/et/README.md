@@ -1,6 +1,6 @@
 # Õpi mõtlema ja kirjutama selges eesti keeles
 
-Õpi esitama fakte nii, et lugeja leiab vajaliku teabe esimesel lugemisel. Kursus järgib [selge eesti keele 20 reeglit](../../rules/SELGE-EESTI-KEEL.md). Sama kursus on [inglise keeles](../en/). Väljaannete loend on [keelte tabelis](../../README.md#languages).
+Õpi esitama fakte nii, et lugeja leiab vajaliku teabe esimesel lugemisel. Kursus järgib [selge eesti keele 20 reeglit](../../rules/SELGE-EESTI-KEEL.md). Sama kursus on [inglise keeles](../en/). Kõik väljaanded leiad [keelte loendist](../../README.md#languages).
 
 | Tund | Teema | Reeglid |
 |---|---|---|

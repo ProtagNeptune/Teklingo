@@ -2,7 +2,7 @@
 
 Múineann an cúrsa seo duit smaoineamh agus scríobh i nGaeilge Shoiléir. Tógann gach ceacht thart ar 20 nóiméad. Déan ceacht amháin in aghaidh an lae. Ansin lean an cleachtadh laethúil i gceacht 8.
 
-Tá na rialacha in [Gaeilge Shoiléir. Na 20 riail](../../rules/GAEILGE-SHOILEIR.md). Tá na ceachtanna céanna i mBéarla in [Simple English](../en/). Tá liosta de na teangacha go léir sa [tábla teangacha](../../README.md#languages).
+Tá na rialacha in [Gaeilge Shoiléir. Na 20 riail](../../rules/GAEILGE-SHOILEIR.md). Tá na ceachtanna céanna i mBéarla in [Simple English](../en/). Féach ar [liosta na dteangacha](../../README.md#languages).
 
 | Ceacht | Ábhar | Rialacha |
 |---|---|---|

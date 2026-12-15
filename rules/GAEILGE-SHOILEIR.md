@@ -2,7 +2,7 @@
 
 Is stíl í Gaeilge Shoiléir a thugann fíricí le focail choitianta. Tuigeann an léitheoir an téacs ar an gcéad léamh, fiú gan eolas ar an ábhar agus fiú más dara teanga dó nó di an Ghaeilge. Tugann gach abairt fíric is féidir leat a sheiceáil i bhfoinse.
 
-Tá na huimhreacha céanna agus an bhrí chéanna ag na rialacha agus atá ag [Simple English](SIMPLE-ENGLISH.md) agus ag na heagráin eile sa [tábla teangacha](../README.md#languages). Bíonn rialacha 19 agus 20 difriúil i ngach teanga.
+Tá na huimhreacha céanna agus an bhrí chéanna ag na rialacha agus atá ag [Simple English](SIMPLE-ENGLISH.md) agus ag na heagráin eile ar [liosta na dteangacha](../README.md#languages). Bíonn rialacha 19 agus 20 difriúil i ngach teanga.
 
 Leanann Gaeilge Shoiléir [An Caighdeán Oifigiúil (2017)](https://data.oireachtas.ie/ie/oireachtas/caighdeanOifigiul/2017/2017-08-03_an-caighdean-oifigiuil-2017_ga.pdf). Tá sí bunaithe ar [Treoir maidir le Gaeilge Shoiléir a Scríobh](https://data.oireachtas.ie/ie/oireachtas/caighdeanOifigiul/2023/2023-03-16_a-guide-to-writing-in-plain-irish_en.pdf), a d’fhoilsigh Rannóg an Aistriúcháin i dTithe an Oireachtais in 2023. De réir na treorach, cuireann téacs soiléir an teachtaireacht chéanna in iúl ar bhealach is fusa a léamh. Úsáideann na samplaí an Córas Lárnach (Caibidil 1 den Chaighdeán Oifigiúil), mar a dhéanann Tithe an Oireachtais.
 

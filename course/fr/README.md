@@ -2,7 +2,7 @@
 
 Ce cours vous apprend à penser, et pas seulement à écrire, en Français Simple. Chaque leçon dure environ 20 minutes. Faites une leçon par jour, puis suivez l'entraînement quotidien de la leçon 8.
 
-Les règles sont dans [rules/FRANCAIS-SIMPLE.md](../../rules/FRANCAIS-SIMPLE.md). Vous trouverez les mêmes leçons dans le [cours en anglais](../en/). Le [tableau des langues](../../README.md#languages) indique les autres éditions.
+Les règles sont dans [rules/FRANCAIS-SIMPLE.md](../../rules/FRANCAIS-SIMPLE.md). Vous trouverez les mêmes leçons dans le [cours en anglais](../en/). La [liste des langues](../../README.md#languages) indique les autres éditions.
 
 | Leçon | Sujet | Règles |
 |---|---|---|

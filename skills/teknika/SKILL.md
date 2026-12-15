@@ -16,9 +16,9 @@ Write for readers who may be unfamiliar with the subject or the language. Aim fo
 
 ## Choose an edition
 
-1. Open the [language index](../../README.md#languages) in the repository root. Find the requested variety and spelling. Use the exact style name and code from its row.
-2. Follow the **Rules** link in that row before your first text in the edition in each session. Read the full rules and examples. Check rule 15 for tenses, 17 for address, and 19 and 20 for grammar, spelling and typography.
-3. For teaching, follow the **Course** link in the same row. The **README** link opens the introduction in that language.
+1. Open the [language index](../../README.md#languages) in the repository root. Find the requested variety and spelling. Use the exact style name and code from its entry.
+2. Follow the **Rules** link in that entry before your first text in the edition in each session. Read the full rules and examples. Check rule 15 for tenses, 17 for address, and 19 and 20 for grammar, spelling and typography.
+3. For teaching, follow the **Course** link in the same entry. The **README** link opens the introduction in that language.
 
 The 48 editions share the same 20 rule numbers. The edition’s rules file takes precedence over the short rules below. Open the file before citing a rule number.
 

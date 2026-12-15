@@ -5,7 +5,7 @@
 Is cúrsa do dhaoine é *Teklingo*. Is í *Teknika* scil (skill) an chúrsa do ghníomhairí intleachta saorga. Úsáideann an dá cheann na 20 riail chéanna chun smaoineamh agus scríobh go soiléir agus go fíriciúil. Is é an aidhm go dtuigfear gach téacs ar an gcéad léamh.
 
 - **Gaeilge Shoiléir** (Gaeilge na hEorpa). Leanann an t-eagrán seo An Caighdeán Oifigiúil. Tá Gaeilge Shoiléir bunaithe ar *Treoir maidir le Gaeilge Shoiléir a Scríobh*, a d’fhoilsigh Rannóg an Aistriúcháin i dTithe an Oireachtais in 2023.
-- Tá na rialacha céanna, leis na huimhreacha céanna, ag **Simple English** agus ag na heagráin eile. Tá liosta de na teangacha go léir sa [tábla teangacha](README.md#languages).
+- Tá na rialacha céanna, leis na huimhreacha céanna, ag **Simple English** agus ag na heagráin eile. Féach ar [liosta na dteangacha](README.md#languages).
 
 I ngach eagrán, leanann na rialacha, na ceachtanna agus na huirlisí seiceála nósanna na teanga sin. Léigh faoi na [foinsí](SOURCES.md) agus faoi na [comhaid ó thionscadail eile](THIRD-PARTY.md).
 

@@ -2,7 +2,7 @@
 
 Este curso ensina a pensar e a escrever em Português Claro. Cada lição demora cerca de 20 minutos. Faça uma lição por dia. Depois, siga a prática diária da lição 8.
 
-Consulte as [20 regras do Português Claro](../../rules/PORTUGUES-CLARO.md). Pode fazer as mesmas lições no [curso em inglês](../en/). Consulte as outras edições na [tabela de línguas](../../README.md#languages).
+Consulte as [20 regras do Português Claro](../../rules/PORTUGUES-CLARO.md). Pode fazer as mesmas lições no [curso em inglês](../en/). Consulte as outras edições na [lista de línguas](../../README.md#languages).
 
 | Lição | Tema | Regras |
 |---|---|---|

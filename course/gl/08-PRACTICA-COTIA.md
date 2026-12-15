@@ -14,7 +14,7 @@ Todas as regras.
 
    Corrixa todos os erros que indique a ferramenta. En cada aviso, decida se a palabra ou a forma encaixa na frase. Unha conta non é un veredicto: relea sempre o texto.
 
-4. **Unha vez á semana,** escriba o mesmo parágrafo en [Simple English](../en/) ou noutra lingua da [táboa de linguas](../../README.md#languages). Compare as dúas versións. Deben dicir exactamente os mesmos feitos, coas mesmas precisións e fontes.
+4. **Unha vez á semana,** escriba o mesmo parágrafo en [Simple English](../en/) ou noutra lingua da [lista de linguas](../../README.md#languages). Compare as dúas versións. Deben dicir exactamente os mesmos feitos, coas mesmas precisións e fontes.
 
 ## Lista de control
 
