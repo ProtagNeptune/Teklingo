@@ -374,7 +374,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 ### Français Simple (`fr`)
 
-**Where:** France. The README gives the variety as European French. For other jurisdictions see [Swiss federal law](#rumantsch-simpel-rm) and [Luxembourg](#kloert-lëtzebuergesch-lb).
+**Where:** France. This edition uses European French. This section does not cover the laws of other French-speaking countries. See also [Swiss federal law](#rumantsch-simpel-rm) and [Luxembourg](#kloert-lëtzebuergesch-lb).
 
 **Law:**
 - [Loi du 29 juillet 1881, art. 29](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006419790) defines *diffamation* as alleging a fact that harms a person’s or body’s honour or reputation. Repeating it, expressing doubt or omitting the name can still expose the writer to liability if readers can identify the subject. An abusive expression imputing no fact can be *injure*. [Articles 30–33](https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006070722) cover public offences. [Code pénal, arts. R621-1 and R621-2](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006165410) cover non-public defamation and unprovoked non-public insult.
@@ -426,7 +426,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 ### Einfaches Deutsch (`de`)
 
-**Where:** Germany. The README gives the variety as German (Germany). See also [Swiss federal law](#rumantsch-simpel-rm) and [Luxembourg](#kloert-lëtzebuergesch-lb).
+**Where:** Germany. This edition uses European German. This section does not cover the laws of other German-speaking countries. See also [Swiss federal law](#rumantsch-simpel-rm) and [Luxembourg](#kloert-lëtzebuergesch-lb).
 
 **Law:**
 - [Strafgesetzbuch (StGB), § 185 Beleidigung](https://www.gesetze-im-internet.de/stgb/__185.html): insult is a criminal offence, with a higher penalty when it is public or spread as content.
@@ -438,7 +438,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 - [StGB, § 193 Wahrnehmung berechtigter Interessen](https://www.gesetze-im-internet.de/stgb/__193.html): statements made to safeguard legitimate interests are punishable only if the form or the circumstances show an insult.
 - [Bundesverfassungsgericht, Beschluss vom 10. November 1998, 1 BvR 1531/96](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1998/11/rs19981110_1bvr153196.html), paragraphs 52 to 56: a person who states negative facts about others has duties of care ("Sorgfaltspflichten"). The duties are stricter for the media than for private persons. If the duties were met, a claim later found untrue is lawful at the time it was made. A person who cannot support a claim with facts ("Belegtatsachen") is treated as if the claim were untrue.
 - [Bundesgerichtshof, Urteil vom 20. Juni 2023, VI ZR 262/21](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VI_ZS/2021/VI_ZR_262-21.pdf?__blob=publicationFile&v=1) (ECLI:DE:BGH:2023:200623UVIZR262.21.0), headnote: reporting a suspicion about an identifiable person needs a minimum of evidence. It must not present the person as already proven guilty ("Vorverurteilung"). A statement of the person must normally be requested before publication.
-- In [Bundesgerichtshof, VI ZR 87/24, pages 14 and 15](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2024&Gericht=bgh&Seite=13&anz=3648&nr=140416&pos=392#page=14), the public had a legitimate interest in a report about suspected police violence. That interest did not outweigh the officer’s personality rights in the identifiable photograph at that stage.
+- In [Bundesgerichtshof, VI ZR 87/24, pages 14 and 15](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VI_ZS/2024/VI_ZR__87-24.pdf?__blob=publicationFile&v=1#page=14), the public had a legitimate interest in a report about suspected police violence. That interest did not outweigh the officer’s personality rights in the identifiable photograph at that stage.
 
 **Writing rules:**
 - Hold evidence for each negative fact about a person, and name it. Builds on Teknika rules 1 and 2. Adds: a claim that you cannot support with facts is treated as untrue.
@@ -546,7 +546,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 ### Italiano Chiaro (`it`)
 
-**Where:** Italy. The README gives the variety as Italian (Italy). For Switzerland see [Swiss federal law](#rumantsch-simpel-rm).
+**Where:** Italy. This edition uses European Italian. This section does not cover the laws of other Italian-speaking countries. For Switzerland see [Swiss federal law](#rumantsch-simpel-rm).
 
 **Law:**
 - [Codice penale, art. 595](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398:1~art595) covers damage to another’s reputation in communication with several people. Attributing a specific fact and using the press or other means of publicity carry higher penalties.
