@@ -243,7 +243,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 **Where:** Denmark, for standard Danish as written in Denmark.
 
 **Law:**
-- [Criminal Code, consolidation No. 1294 of 2025, §§ 267–271 and 275](https://www.retsinformation.dk/api/pdf/251053#page=60) ([History](https://web.archive.org/web/*/https://www.retsinformation.dk/api/pdf/251053 "Search the Wayback Machine for captures")): It covers statements and other acts capable of harming honour and sets a reasonable-occasion test that weighs truth or factual basis, good faith and a legitimate interest.
+- [Criminal Code, consolidation No. 1294 of 2025, §§ 267–271 and 275](https://www.retsinformation.dk/api/pdf/251053#page=60) ([Wayback](https://web.archive.org/web/20261215124416/https://www.retsinformation.dk/api/pdf/251053#page=60 "Captured 2026-12-15")): It covers statements and other acts capable of harming honour and sets a reasonable-occasion test that weighs truth or factual basis, good faith and a legitimate interest.
 - [Media Liability Act, consolidation No. 914 of 2014, §§ 36–40](https://www.retsinformation.dk/api/pdf/143047#page=7) ([Wayback](https://web.archive.org/web/20230328115316/https://www.retsinformation.dk/api/pdf/143047#page=7 "Captured 2023-03-28")): It requires covered media to carry qualifying replies to factual information capable of causing significant harm unless its accuracy is beyond doubt.
 
 **Writing rules:**
