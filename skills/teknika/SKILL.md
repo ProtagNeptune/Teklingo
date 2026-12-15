@@ -126,7 +126,7 @@ The comparison checks that a text says what its source says. It does not check t
 
 ## Write a pair (two languages)
 
-The two texts say exactly the same thing: same attribution, figures, units, dates and qualifiers. Translate the facts, not the sentences. Then compare the fact lists of the two texts ("Facts as statements", use 3). A French text can need one more sentence to stay under 25 words. Use the established name in each language (rule 12), and apply each language's typography (rule 20 in each edition’s rules file).
+The two texts say exactly the same thing: same attribution, figures, units, dates and qualifiers. Translate the facts, not the sentences. Then compare the fact lists of the two texts ("Facts as statements", use 3). For reporting on identifiable people or organisations, apply [the legal add-on’s general rules](../teknika-addon/SKILL.md#general-rules) in both languages. Check the stage of proceedings and each headline separately (rules 6 and 12 of the add-on). A French text can need one more sentence to stay under 25 words. Use the established name in each language (rule 12), and apply each language's typography (rule 20 in each edition’s rules file).
 
 ## Check a text
 

@@ -39,3 +39,17 @@ python3 -X utf8 third_party/simple-french/tools/fr_lint.py --type descriptive mo
 ```
 
 `-X utf8` makes Python read the file as UTF-8 on every system. `fr_lint.py` otherwise uses the system's default encoding, which can misread French accents on Windows.
+
+## Legal sources
+
+The [Teknika legal add-on](skills/teknika-addon/SKILL.md) links to the publisher first. It also links to [local copies](third_party/legal-sources/) where a public archive could not serve the cited text. We retrieved these documents on 2026-12-15. Check the original for amendments and corrections.
+
+Teklingo's MIT licence does not cover these source files. The text files identify their sources and reproduce the cited passages. We omitted site navigation, scripts and session data. We trimmed surrounding white space. The headings and English notes are ours.
+
+| Publisher | Local copy | Source and reuse |
+|---|---|---|
+| Cour de cassation | [23-16.762, paragraphs 16 to 18](third_party/legal-sources/fr-23-16762.txt) and [25-81.031, paragraphs 9 and 10](third_party/legal-sources/fr-25-81031.txt) | The court publishes both decisions through [Judilibre](https://www.courdecassation.fr/conditions-generales-dutilisation-pour-la-reutilisation-des-donnees-issues-des-decisions-de-justice) under the [Licence Ouverte 2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0). |
+| Bundesgerichtshof | [VI ZR 262/21](third_party/legal-sources/bgh-vi-zr-262-21.pdf) and [VI ZR 87/24](third_party/legal-sources/bgh-vi-zr-87-24.pdf) | The PDFs match the court's [2023 decision](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VI_ZS/2021/VI_ZR_262-21.pdf?__blob=publicationFile&v=1) and [2024 decision](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VI_ZS/2024/VI_ZR__87-24.pdf?__blob=publicationFile&v=1) byte for byte. See [section 5(1) UrhG](https://www.gesetze-im-internet.de/urhg/__5.html). |
+| Areios Pagos | [Decision 594/2025](third_party/legal-sources/gr-594-2025.txt) | The extract covers article 920. See [Greek Law 2121/1993, article 2(5)](https://opi.gr/vivliothiki/nomos-2121-1993/). |
+| Ukrainian courts | [Civil Code article 277](third_party/legal-sources/ua-civil-code-277.txt), [article 302](third_party/legal-sources/ua-civil-code-302.txt) and [Law on Information articles 29 to 31](third_party/legal-sources/ua-information-29-31.txt) | These are statutory extracts from court websites. The older copy of article 277 still includes repealed paragraph 3. See [Law 2811-IX, article 8(1)(3)](https://zakon.rada.gov.ua/laws/show/2811-20#Text). |
+| Supreme Court of Ukraine | [Case 910/14711/24](third_party/legal-sources/ua-910-14711-24.txt) | We quote one sentence from the court's [news report](https://www.supreme.court.gov.ua/press/news/1998629/) to explain the distinction between linking to a report and adopting its contents. The court retains its rights in the report. |
