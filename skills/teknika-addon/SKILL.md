@@ -1,9 +1,9 @@
 ---
 name: teknika-addon
-description: Use alongside Teknika to review factual writing about identifiable people or organisations, including allegations, investigations and court reports. Gives editorial safeguards, jurisdiction-specific legal sources and their limits.
+description: Use alongside Teknika to review factual writing about identifiable people or organisations, including public assessments, allegations, investigations and court reports. Gives editorial safeguards, jurisdiction-specific legal sources and their limits.
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   requires: teknika
 ---
 
@@ -13,29 +13,49 @@ Load [Teknika](../teknika/SKILL.md) first. Its 20 rules still apply. The add-on 
 
 ## How to use
 
-1. Write or check the text with Teknika, as usual.
+1. Before drafting, check whether readers could recognise anyone and whether you can name them (general rule 11).
 2. Identify the jurisdictions relevant to the publication and the people concerned. Language alone cannot determine which law applies. Use [Languages](#languages) to find a section and check its geographic scope. If it does not cover the publication, get local advice.
-3. Apply the general safeguards and the relevant local guidance. Check the current law and any reporting restrictions before publication. Flag gaps for legal review.
-4. When you report a problem, give the rule of the section and the Teknika rule it builds on.
+3. Write or check the text with Teknika. Apply the general safeguards and local guidance. Check current law, reporting restrictions and any election rules. Flag gaps for legal review.
+4. For each problem, cite the relevant general or local rule and the Teknika rule it builds on. Withhold restricted details, including in examples and review notes.
 
-This skill is not legal advice. The rules support a legal defence. They are not a defence on their own. Before publication, ask a lawyer in the place where the text is published.
+This skill is not legal advice. These safeguards can support a legal defence. They cannot establish one on their own. Before publication, ask a lawyer in the place where the text is published.
 
 ## Checking a draft
 
-Run `python3 tools/teklingo_lint.py --legal --lang fr texte.md` from the repository root. Replace the code and path for your edition. In all 48 editions, selected phrases about accusations or verdicts trigger a warning under rule L6. Check the source, the response and the stage of the case against rules 1, 2, 5 and 6 below. A correct report can also trigger a warning. The linter skips quotations it recognises. It can miss a quotation boundary and cannot tell whether an allegation is true or a report is lawful. Check quotations, headlines, restrictions and omissions yourself. The linter does not check rule 8. Search for the words of uncertainty in your language ("may", "could", « pourrait », « devrait ») and check that each sentence names its source.
+Run `python3 tools/teklingo_lint.py --legal --lang fr texte.md` from the repository root. Replace the code and path for your edition. In all 48 editions, selected phrases about accusations or verdicts trigger a warning under rule L6. Check the source, the response and the stage of the case against rules 1, 2, 5 and 6 below.
+
+A correct report can trigger a warning. The linter skips quotations it recognises and can miss quotation boundaries. Check quotes, restrictions and omissions yourself. A clean result cannot establish truth or legality.
+
+Check general rule 8 by hand. Look for conditions and forecasts even without a modal verb. Examples include “if”, “likely”, “at risk of”, “on track”, “may”, “could”, « pourrait », « devrait » and « risque de ». Check what each expression means. “May appeal” can describe a legal right. “May win the appeal” predicts a possible outcome.
+
+Build the draft fact list sentence by sentence. For rule 8, never borrow a source from the previous sentence. `tools/facts.py compare` can flag attribution lost between lists. It cannot see sentence boundaries or check the prose.
 
 ## General rules
 
-These rules hold in every section. Each one names the Teknika rules it builds on.
+These editorial safeguards apply across editions. The examples below are invented. Follow legal restrictions first, including anonymity and the required wording of formal replies. Each safeguard builds on the numbered Teknika rules.
 
-1. **Attribute each accusation.** Say who made it, about whom, when and where, as far as the record supports. Cite a public source, such as a court document. Protect confidential sources and anyone whose identity is restricted. If attribution would identify them, pause for review. Builds on Teknika rule 1.
+1. **Attribute each accusation.** Say who made it, about whom, when and where, as far as the evidence allows. Check rule 11 before naming anyone. Cite a verifiable public source when safe. Check the evidence behind the accusation and document the public interest in reporting it. Protect confidential sources and anyone whose identity is restricted. If attribution would identify them, pause for review. Builds on Teknika rule 1.
 2. **Distinguish a charge from a finding of guilt.** Write "The prosecutor charged X with fraud" when that is all the record shows. Identify the authority and its action. An accusation, arrest or investigation alone establishes no guilt. Builds on Teknika rules 1, 4 and 14.
 3. **Keep every qualifier.** Keep the source's "suspected", "at least", "provisional" or "according to the first findings". A statement more absolute than its source says more than the writer can prove. Builds on Teknika rule 5. Adds: take extra care with qualifiers about a person's role or guilt.
 4. **Use neutral verbs and no words that judge the person.** Describe acts, not character. No motive that the source does not state. Builds on Teknika rules 3, 6 and 7. Adds: several sections below treat the wording itself as part of the defence.
-5. **Keep the reply with the accusation.** Attribute each side’s account separately. Include any denial or response in the source. Say you sought comment and received no reply only when you can verify both points. Builds on Teknika rules 1 and 13.
-6. **Respect the presumption of innocence.** Until a final judgment, write the stage of the case: investigated, arrested, charged, on trial, convicted at first instance, appeal pending. Builds on Teknika rules 1, 5 and 18. Adds: the stage of the case is a qualifier that must stay with the person's name.
-7. **In the fact list, an accusation sits inside `said(…)` or `according_to(…)`.** Write `said(prosecutor, committed(x, fraud))`, never `committed(x, fraud)` on its own (see "Facts as statements" in Teknika). Builds on Teknika rules 1 and 4. Adds: when the two lists are compared, a dropped attribution on an accusation is a legal risk, not only an accuracy problem.
-8. **Give the source of every uncertainty.** Teknika rule 4 keeps a condition, a risk or a forecast that the source states ("may", "could", "is expected to"). This add-on also requires that the same sentence names the source. Write "The audit office said that the plan may cost more." Never write "The plan may cost more." with no source. A "may" or a conditional verb with no source can suggest a fact that nobody has checked. In the fact list, `may(…)` and `if(…)` sit inside `said(…)` or `according_to(…)`. Builds on Teknika rules 1, 4 and 5. Adds: in Teknika, a stated uncertainty can stand alone. Here it never does.
+5. **Keep the reply with the accusation.** For a damaging claim, give the subject a fair chance to respond where safe. Note when and how you asked. Attribute each side’s account separately. Include any denial or response in the source. Say you sought comment and received no reply only when you can verify both points. Builds on Teknika rules 1 and 13.
+6. **Respect the presumption of innocence.** Until a final judgment, write the stage of the case: investigated, arrested, charged, on trial, convicted at first instance, appeal pending. Builds on Teknika rules 1, 5 and 18. Keep the stage with any reference to the person, even when you omit the name.
+7. **In the fact list, an accusation sits inside `said(…)` or `according_to(…)`.** Write `said(prosecutor, committed(x, fraud))`, never `committed(x, fraud)` on its own (see "Facts as statements" in Teknika). An unknown source (`?`) cannot substantiate an accusation or a forecast. Builds on Teknika rules 1 and 4. Adds: when the two lists are compared, a dropped attribution on an accusation is a legal risk, not only an accuracy problem.
+8. **Give the source of every uncertainty.** Name the source in the same sentence as its condition, risk or forecast. “The audit office said that the plan may cost more.” Keep the degree of certainty. A possibility is weaker than an expectation. Keep the condition and qualifiers even if the sentence exceeds 25 words. In the fact list, put `may(…)` and `if(…)` inside `said(…)` or `according_to(…)` with a known source. If a statement of uncertainty implies misconduct, apply rules 1 to 7 too. Omit unsupported speculation even when someone else voiced it. Builds on Teknika rules 1, 4, 5 and 13.
+9. **Show how you reached an assessment.** Distinguish the publisher’s rating from the evidence. For a promise, cite the original commitment. Give its author, scope and any deadline. Identify who was responsible for delivery. Distinguish an announcement, funding, a law taking effect and delivery. Explain the criterion. Give the dated evidence and compare figures on the same basis. Flag self-reported figures. Never assign a ministry’s actions to an individual or contractor without evidence. Builds on Teknika rules 1, 2, 5, 11, 14 and 18.
+10. **Describe gaps in the evidence.** Say what you checked, what it covers and when you checked it. “We found no completion report in the register on 2026-12-01” leaves completion unresolved. To say the work remained unfinished, cite evidence of that. Keep `not(recorded(register, completion))` distinct from `not(completed(ministry, project))`. Builds on Teknika rules 1, 4 and 5.
+11. **Decide whether anyone needs to be identified.** Check necessity, public interest and legal authority before naming or linking to a person. Consider what a photo, role, location and other details reveal together. Seek legal review before identifying children, victims, witnesses, suspects before charge and people with spent convictions. Omit identifying details when necessary. Use a safe role or the passive voice if identifying the actor would breach a restriction. Withhold the claim if attribution would still identify a protected person. Builds on Teknika rules 1, 5, 12 and 14.
+12. **Check every version on its own.** Read headlines, captions, table entries, status cards and social previews separately and alongside images. Keep the source, date, stage, response and uncertainty needed to avoid a misleading impression. If they cannot fit, omit the claim. In translation, describe what the authority did. Keep the source language’s legal term in brackets when there is no exact equivalent. Never turn an audit finding into a criminal charge. Quote original words exactly and present translated paraphrases as indirect speech. Builds on Teknika rules 1, 4, 5, 9 and 12.
+13. **Date and revisit the report.** Give an explicit cut-off date such as “as of 2026-12-01” for each status or case stage. Check again before republication. Follow up on delivery, dismissal, acquittal and appeals. Date material updates and distinguish them from corrections. Correct errors promptly and visibly wherever they appeared, including translations and previews. Log formal reply requests on receipt and route them immediately to the responsible editor. Check local deadlines and preserve the submitted wording. Builds on Teknika rules 1, 5, 15 and 18.
+
+### Personal data
+
+Apply general rule 11 when collecting, storing and publishing data. Check the rules for the publisher, purpose and jurisdiction. A public source or a journalism label alone cannot establish an exemption.
+
+- Where the EU GDPR applies, check the [lawful basis, data minimisation and extra conditions for sensitive and criminal data (articles 5, 6, 9 and 10)](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2). Article 10 normally requires official control or legal authorisation with appropriate safeguards for criminal offence data. Check national rules on journalism and freedom of expression under [article 85](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre9).
+- In the UK, check the [conditions for processing criminal offence data](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/criminal-offence-data/what-are-the-conditions-for-processing/). The [Data Protection Act 2018, schedule 2, paragraph 26](https://www.legislation.gov.uk/ukpga/2018/12/schedule/2/paragraph/26) limits the journalism exemption to specified provisions. Check the publication purpose, reasonable belief in the public interest and reasonable belief that compliance would conflict with that purpose.
+
+Checked on 2026-12-15 against the GDPR text published by CNIL, UK legislation and the UK Information Commissioner’s guidance. Ask a local specialist which exceptions apply.
 
 ## Languages
 
@@ -68,19 +88,19 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 ### Euskara Argia (`eu`)
 
-**Where:** Spain (Basque Country and Navarre). Basque is a regional language. This edition follows standard Basque (*euskara batua*) and the clear-language guidance of the Basque Institute of Public Administration (IVAP) as used in the Basque Country and Navarre, so this section covers the law of Spain. Where Basque is published in the French Basque Country, French law applies (see `fr` and `br`).
+**Where:** Spain (Basque Country and Navarre). Basque is a regional language. This edition follows standard Basque (*euskara batua*) and the clear-language guidance of the Basque Institute of Public Administration (IVAP) as used in the Basque Country and Navarre, so this section covers the law of Spain. If French law applies, see the [French section](#français-simple-fr).
 
 **Law:**
 - [Ley Orgánica 10/1995, del Código Penal, arts. 205 to 210](https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a205): Defines criminal *calumnia* (imputing a crime knowingly falsely or with reckless disregard for truth, exempt if proved true under art. 207) and serious criminal *injuria* (injury to dignity, noting art. 173.4, where factual imputations are serious only if made knowingly falsely or with reckless disregard for truth, and truth is a defence under art. 210 for public officials acting in office or administrative offences).
 - [Ley Orgánica 1/1982, de protección civil del derecho al honor, art. 7.7](https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196): Treats factual imputations or value judgements that injure a person's dignity by damaging reputation or attacking self-esteem as unlawful civil interference with the right to honour.
 - For the right of correction under [Ley Orgánica 2/1984, arts. 1 to 3](https://www.boe.es/buscar/act.php?id=BOE-A-1984-7248), see the [Spanish section](#español-claro-es). The seven-calendar-day period for sending a correction runs from publication. The usual three-day publication period runs from receipt, with special rules for infrequent publications and broadcasts.
-- [Tribunal Constitucional, STC 171/2004, FFJJ 2 to 4](https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/5176): Applies constitutional freedom of information alongside European Convention on Human Rights art. 10.1, requires public interest and diligent prior verification against objective data (excluding mere rumours or unverified insinuations), and defines neutral reporting (*reportaje neutral*) as faithfully transmitting identified third-party statements without altering their weight or re-elaborating them.
+- See the [Spanish section](#español-claro-es) for the limits of neutral reporting under STC 171/2004.
 
 **Writing rules:**
 - Verify every factual claim against objective data before publishing, and never present rumours, speculation or unverified accusations as facts. Builds on Teknika rules 1, 4. Adds: Under Código Penal arts. 205 and 208 and STC 171/2004 FJ 4, reckless disregard for truth or lack of prior verification removes constitutional protection.
 - When reporting a third party's accusation, name the speaker explicitly and reproduce the statement faithfully without adding editorial weight or reworking it into your own claim. Builds on Teknika rules 1, 5, 6. Adds: Spanish constitutional doctrine (*reportaje neutral*, STC 171/2004 FJ 3) protects reporting third-party accusations only when the speaker is named and the publisher acts as a faithful transmitter.
 - Avoid insulting expressions, judging adjectives and value judgements that attack a person's dignity. Builds on Teknika rules 2, 6, 7. Adds: Both Código Penal art. 208 and LO 1/1982 art. 7.7 protect dignity against degrading expressions as well as false factual imputations.
-- Send requests to the editor promptly and preserve the original wording. Builds on Teknika rules 1, 5. Adds: a person or body may seek to correct reported facts about them that they consider inaccurate and whose disclosure could harm them. Check the Spanish deadlines above.
+- Forward correction requests immediately to the publication director. Preserve both the challenged text and the request. Builds on Teknika rules 1, 5. Adds: a person or body may seek to correct reported facts about them that they consider inaccurate and whose disclosure could harm them. Check the Spanish deadlines above.
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in Spain before you publish.
 
@@ -121,7 +141,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 **Writing rules:**
 - Preserve who said what, the stage of proceedings and all qualifiers when translating a report. Builds on Teknika rules 1, 4 and 5. Check that the translated headline makes no stronger allegation than the source.
 - Document the public interest and the basis for each claim. Use measured wording and avoid personal attacks. Builds on Teknika rules 1, 3, 6 and 7. Check the full good-faith test in the French section.
-- Include the response and promptly forward formal reply requests to the editor. Builds on Teknika rules 1 and 5. Check the periodical’s deadline under article 13.
+- Include the response and promptly forward formal reply requests to the editor. Builds on Teknika rules 1 and 5. Check the [French section](#français-simple-fr) for separate print and online deadlines.
 
 **Limits:** The writing rules are editorial safeguards. They can support a legal defence but cannot establish it on their own. Ask a lawyer in France before you publish.
 
@@ -152,13 +172,13 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 ### Català Planer (`ca`)
 
-**Where:** Catalonia, Spain, for the Central Catalan standard.
+**Where:** Catalonia, Spain, for the Central Catalan standard. For France see the [French section](#français-simple-fr). This guide does not cover Andorran law.
 
 **Law:**
 - [Spanish Constitution, arts. 20(1)(d), 20(4) and 24(2)](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20): It protects verified information and the presumption of innocence, with limits on freedom of information to protect rights such as honour, privacy and image.
 - [Criminal Code, Organic Law 10/1995, arts. 205, 207, 208 and 210](https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a205): These provisions cover accusations of crime made with knowledge of falsity or reckless disregard for truth, serious insults subject to art. 173(4), and separate truth defences.
 - [Civil Protection of Honour, Organic Law 1/1982, arts. 7(7) and 8](https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196#a7): It protects against statements of fact and judgements that harm dignity through damage to reputation or self-esteem, subject to statutory exceptions.
-- [Right of Correction, Organic Law 2/1984, arts. 1–3](https://www.boe.es/buscar/act.php?id=BOE-A-1984-7248): It allows a person or body to seek correction of published facts about them that they consider inaccurate and potentially harmful.
+- For correction deadlines, exceptions and neutral reporting, follow the [Spanish section](#español-claro-es).
 - [Constitutional Court, STC 6/1988, ground 5](https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/947): The court requires prior checking against objective information and excludes presenting rumours as facts.
 
 **Writing rules:**
@@ -243,6 +263,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 **Law:**
 - [Criminal Code, BWBR0001854, arts. 261–262 and 266–267](https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/2026-07-01_0/xml/BWBR0001854_2026-07-01_0.xml): It defines deliberate defamatory accusation, knowing falsehood and simple insult, with enhanced penalties for specified targets including officials during or in connection with lawful duties.
 - [Civil Code, Book 6, BWBR0005289, arts. 6:162 and 6:167](https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/2026-12-09_0/xml/BWBR0005289_2026-12-09_0.xml): It establishes liability for attributable wrongful acts and allows courts to order correction of inaccurate or misleading factual publications.
+- [Hoge Raad, ECLI:NL:HR:2023:275, paragraph 3.3.2](https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:HR:2023:275) concerned statements about a person and a company. The court assessed good faith at the time of publication. Documents obtained later did not establish it.
 
 **Writing rules:**
 - Verify a specific accusation and record why the public interest requires disclosing it. Builds on Teknika rules 1, 4. Adds: Art. 261(3) recognises necessary defence or both good-faith belief in truth and a public-interest need.
@@ -252,13 +273,13 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in the Netherlands before you publish.
 
-**Checked:** 2026-12-14. Opened the government's consolidated XML for both codes. The reader-facing Criminal and Civil Code pages on wetten.overheid.nl did not expose the statutory text. Court decisions were not reviewed.
+**Checked:** 2026-12-14. Opened the government's consolidated XML for both codes. The reader-facing Criminal and Civil Code pages on wetten.overheid.nl did not expose the statutory text. On 2026-12-15 checked the Supreme Court decision on Rechtspraak.
 
 <!-- section: en -->
 
 ### Simple English (`en`)
 
-**Where:** England and Wales (United Kingdom). The README gives the variety as European English with British spelling. Scotland and Northern Ireland have their own defamation laws (the Scots and Scottish Gaelic sections cover Scotland). Ireland and Malta also have their own laws.
+**Where:** England and Wales (United Kingdom). The README gives the variety as European English with British spelling. Scotland and Northern Ireland have their own defamation laws (the Scots and Scottish Gaelic sections cover Scotland). Ireland and Malta also have their own laws. For statements in or authorised by the Senedd, check the [Welsh section](#cymraeg-clir-cy).
 
 **Law:**
 - [Defamation Act 2013, section 1 (Serious harm)](https://www.legislation.gov.uk/ukpga/2013/26/section/1): a statement is defamatory only if its publication has caused or is likely to cause serious harm to the claimant's reputation. For a body that trades for profit, serious harm means serious financial loss.
@@ -267,7 +288,11 @@ The sections follow the order of the Languages table in the root README. Each gi
 - [Defamation Act 2013, section 4](https://www.legislation.gov.uk/ukpga/2013/26/section/4). The statement must concern a matter of public interest or form part of one that does. The defendant must reasonably have believed publication was in the public interest. The court considers all the circumstances, including the specific rule for disputes below.
 - [Defamation Act 2013, section 17 (Short title, extent and commencement)](https://www.legislation.gov.uk/ukpga/2013/26/section/17): the Act extends to England and Wales only.
 - [Contempt of Court Act 1981, section 2](https://www.legislation.gov.uk/ukpga/1981/49/section/2). Strict liability concerns communications to the public or a section of it while proceedings are active. Publication must create a substantial risk of seriously impeding or prejudicing the course of justice in those proceedings.
-- [Section 4 of the same Act](https://www.legislation.gov.uk/ukpga/1981/49/section/4) protects fair, accurate, contemporaneous reports of public proceedings published in good faith, subject to its conditions. A court may postpone reporting.
+- [Section 4 of the same Act](https://www.legislation.gov.uk/ukpga/1981/49/section/4) concerns strict liability for contempt. It protects fair, accurate, contemporaneous reports of public legal proceedings published in good faith, subject to its conditions. A court may postpone reporting.
+- [Defamation Act 1996, section 14](https://www.legislation.gov.uk/ukpga/1996/31/section/14) gives absolute privilege in defamation to fair, accurate, contemporaneous reports of public proceedings before qualifying courts. After a legally required postponement, publish as soon as practicable once permitted to meet the timing test.
+- In [*Bloomberg LP v ZXC*, 2022 UKSC 5, paragraph 146](https://supremecourt.uk/uploads/uksc_2020_0122_judgment_3c186a67d7.pdf#page=49), the Supreme Court set out a starting point for privacy. Before charge, a person under criminal investigation generally has a reasonable expectation of privacy about that investigation. Assess the circumstances of the case.
+- [Sexual Offences (Amendment) Act 1992, section 1](https://www.legislation.gov.uk/ukpga/1992/34/section/1) applies from the allegation of a covered offence. Subject to exceptions, it bars publication during the complainant’s lifetime of details likely to identify them as the complainant.
+- [Children and Young Persons Act 1933, section 49](https://www.legislation.gov.uk/ukpga/Geo5/23-24/12/section/49) generally protects children involved in youth court proceedings and appeals from identification while under 18. In other covered criminal proceedings, check for [directions under section 45 of the Youth Justice and Criminal Evidence Act 1999](https://www.legislation.gov.uk/ukpga/1999/23/section/45).
 - [Serafin v Malkiewicz and others, 2020 UKSC 23](https://caselaw.nationalarchives.gov.uk/uksc/2020/23), paragraphs 74 to 76. Failing to invite comment can defeat the public-interest defence. The Supreme Court declined to make an invitation a strict requirement.
 
 **Writing rules:**
@@ -277,10 +302,11 @@ The sections follow the order of the Languages table in the root README. Each gi
 - Ask for comment and give the reply alongside the allegation. Record when and how you asked. Builds on Teknika rule 1. This helps show what you did to check the account.
 - Give each side’s account accurately and impartially. Builds on Teknika rules 1 and 6. Section 4(3) concerns a dispute to which the claimant was a party. For a qualifying account, the court disregards omitted verification of the imputation when assessing reasonable belief in the public interest of publication.
 - Check whether proceedings are active and whether any order restricts reporting. Describe the stage reached without implying guilt from a charge. Builds on Teknika rules 1, 4 and 5. This reduces the risk of prejudicing proceedings.
+- Check automatic restrictions as well as court orders. Review pre-charge identification and combinations of details such as school and photograph. Privilege in defamation does not lift reporting restrictions. Builds on Teknika rules 1, 5 and 14.
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in England and Wales before you publish.
 
-**Checked:** 2026-12-14. Read sections 1 to 4 and 17 of the Defamation Act 2013 and sections 2 and 4 of the Contempt of Court Act 1981 on legislation.gov.uk. Checked *Serafin* on Find Case Law.
+**Checked:** 2026-12-14. Read sections 1 to 4 and 17 of the Defamation Act 2013 and sections 2 and 4 of the Contempt of Court Act 1981 on legislation.gov.uk. Checked *Serafin* on Find Case Law. On 2026-12-15 checked the additional statutes linked above, section 4 and the UK Supreme Court judgment in *Bloomberg*.
 
 <!-- section: et -->
 
@@ -348,7 +374,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 ### Français Simple (`fr`)
 
-**Where:** France. The README gives the variety as European French. Other countries where French is written have their own laws, which this section does not cover.
+**Where:** France. The README gives the variety as European French. For other jurisdictions see [Swiss federal law](#rumantsch-simpel-rm) and [Luxembourg](#kloert-lëtzebuergesch-lb).
 
 **Law:**
 - [Loi du 29 juillet 1881, art. 29](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006419790) defines *diffamation* as alleging a fact that harms a person’s or body’s honour or reputation. Repeating it, expressing doubt or omitting the name can still expose the writer to liability if readers can identify the subject. An abusive expression imputing no fact can be *injure*. [Articles 30–33](https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006070722) cover public offences. [Code pénal, arts. R621-1 and R621-2](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006165410) cover non-public defamation and unprovoked non-public insult.
@@ -356,20 +382,22 @@ The sections follow the order of the Languages table in the root README. Each gi
 - [Cour de cassation, 10-11.784](https://www.legifrance.gouv.fr/juri/id/JURITEXT000023741937) distinguishes good faith from proof of truth. Under [22-84.763, para. 12](https://www.legifrance.gouv.fr/juri/id/JURITEXT000048059181) and [25-81.031, paras. 9–10](https://www.legifrance.gouv.fr/juri/id/JURITEXT000054218132), courts first consider public interest and a sufficient factual basis, corresponding to legitimate purpose and serious inquiry. When both are present, they judge restraint in wording and absence of personal animosity less strictly.
 - [Code civil, art. 9-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006419316) allows a judge to order a correction or other measures when someone is publicly presented as guilty before any conviction for acts under investigation or judicial inquiry.
 - [Press law, art. 13](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006419687) requires the publication director to print qualifying replies from people named or identified in a newspaper or periodical. Dailies normally have three days from receipt. During election periods they have 24 hours, with delivery at least six hours before printing. Other periodicals must use the first issue after the second day following receipt. Placement, type and length rules apply.
-- [Conseil constitutionnel, 2011-131 QPC, paras. 5–7](https://www.legifrance.gouv.fr/cons/id/CONSTEXT000024062332) struck down the blanket ban on proving facts more than ten years old.
+- For online services, [Law 2004-575, article 1-1 III](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049568614) gives a named or designated person three months from public availability to request a reply. The publication director must insert a qualifying reply within three days of receipt. The [decree of 2007-10-24, article 1](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006269123) excludes its procedure when the service lets users respond directly to the message concerning them.
+- [Press law, article 39 quinquies](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006419789) prohibits disclosing the identity or identifiable image of a victim of *agression sexuelle* or *atteinte sexuelle* through any medium. This provision does not apply when the victim has given written consent.
+- [Conseil constitutionnel, 2011-131 QPC, paras. 5–7](https://www.legifrance.gouv.fr/cons/id/CONSTEXT000024062332) struck down the blanket ban on proving facts more than ten years old. See also the [Breton section](#brezhoneg-sklaer-br) for civil good faith and online removal decisions.
 
 **Writing rules:**
 - Record the public interest, the evidence for each damaging allegation and what you checked before publication. Builds on Teknika rules 1 and 4. Keep dated copies so an editor can check the full meaning readers will take from the text.
 - Use measured language and avoid personal attacks. Keep the source’s qualifiers and attribute any uncertainty. Builds on Teknika rules 3, 4, 5, 6 and 7. A question, conditional verb or insinuation can still convey a factual accusation.
-- Omit unnecessary identifying or private details. Seek legal review before including intimate facts. Builds on Teknika rules 1 and 5. Even a true allegation may fall within article 35’s private-life restriction.
+- Omit unnecessary identifying or private details. Seek legal review before including intimate facts. Builds on Teknika rules 1 and 5. Even a true allegation may fall within article 35’s private-life restriction. Verify written consent and check other restrictions before disclosing details covered by article 39 quinquies.
 - Give the source and stage of criminal proceedings in both headline and text. Builds on Teknika rules 1, 4, 5 and 18. Distinguish an investigation, a first conviction and a pending appeal.
-- Give the person’s account alongside the allegation. Log any formal reply request and forward it immediately to the publication director. Builds on Teknika rules 1 and 5. Seeking comment before publication is an editorial practice separate from article 13’s right of reply.
+- Give the person’s account alongside the allegation. Log any formal reply request and forward it immediately to the publication director. Builds on Teknika rules 1 and 5. Distinguish pre-publication comment from a formal reply. Check the rules for each medium separately.
 - Cite a source for every statement about the person. Report uncertainty only when a named source states it, as in “selon le rapport, le coût pourrait augmenter”. Never use the journalistic conditional (“le ministre aurait”) to imply an unverified allegation. Builds on Teknika rules 1, 4 and 5.
 - As an editorial safeguard, pass the story to another writer if you have a personal dispute or competing interest. Builds on Teknika rules 3, 6 and 7. The writer’s relationship to the subject can matter when a court assesses good faith.
 
 **Limits:** The writing rules are editorial safeguards. They can support a legal defence but cannot establish it on their own. Ask a lawyer in France before you publish.
 
-**Checked:** 2026-12-14. Read the statutes and decisions on Légifrance.
+**Checked:** 2026-12-14. Read the statutes and decisions on Légifrance. On 2026-12-15 checked article 39 quinquies and the online reply provisions linked above.
 
 <!-- section: gl -->
 
@@ -381,7 +409,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 - [Spanish Constitution, arts. 20(1)(d), 20(4) and 24(2)](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20): It protects verified information and the presumption of innocence, with limits on freedom of information to protect rights such as honour, privacy and image.
 - [Criminal Code, Organic Law 10/1995, arts. 205, 207, 208 and 210](https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a205): These provisions cover accusations of crime made with knowledge of falsity or reckless disregard for truth, serious insults subject to art. 173(4), and separate truth defences.
 - [Civil Protection of Honour, Organic Law 1/1982, arts. 7(7) and 8](https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196#a7): It protects against statements of fact and judgements that harm dignity through damage to reputation or self-esteem, subject to statutory exceptions.
-- [Right of Correction, Organic Law 2/1984, arts. 1–3](https://www.boe.es/buscar/act.php?id=BOE-A-1984-7248): It allows a person or body to seek correction of published facts about them that they consider inaccurate and potentially harmful.
+- For correction deadlines, exceptions and neutral reporting, follow the [Spanish section](#español-claro-es).
 - [Constitutional Court, STC 6/1988, ground 5](https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/947): The court requires prior checking against objective information and excludes presenting rumours as facts.
 
 **Writing rules:**
@@ -398,7 +426,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 ### Einfaches Deutsch (`de`)
 
-**Where:** Germany. The README gives the variety as German (Germany). Other countries where German is written have their own laws, which this section does not cover.
+**Where:** Germany. The README gives the variety as German (Germany). See also [Swiss federal law](#rumantsch-simpel-rm) and [Luxembourg](#kloert-lëtzebuergesch-lb).
 
 **Law:**
 - [Strafgesetzbuch (StGB), § 185 Beleidigung](https://www.gesetze-im-internet.de/stgb/__185.html): insult is a criminal offence, with a higher penalty when it is public or spread as content.
@@ -410,17 +438,19 @@ The sections follow the order of the Languages table in the root README. Each gi
 - [StGB, § 193 Wahrnehmung berechtigter Interessen](https://www.gesetze-im-internet.de/stgb/__193.html): statements made to safeguard legitimate interests are punishable only if the form or the circumstances show an insult.
 - [Bundesverfassungsgericht, Beschluss vom 10. November 1998, 1 BvR 1531/96](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1998/11/rs19981110_1bvr153196.html), paragraphs 52 to 56: a person who states negative facts about others has duties of care ("Sorgfaltspflichten"). The duties are stricter for the media than for private persons. If the duties were met, a claim later found untrue is lawful at the time it was made. A person who cannot support a claim with facts ("Belegtatsachen") is treated as if the claim were untrue.
 - [Bundesgerichtshof, Urteil vom 20. Juni 2023, VI ZR 262/21](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VI_ZS/2021/VI_ZR_262-21.pdf?__blob=publicationFile&v=1) (ECLI:DE:BGH:2023:200623UVIZR262.21.0), headnote: reporting a suspicion about an identifiable person needs a minimum of evidence. It must not present the person as already proven guilty ("Vorverurteilung"). A statement of the person must normally be requested before publication.
+- In [Bundesgerichtshof, VI ZR 87/24, pages 14 and 15](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2024&Gericht=bgh&Seite=13&anz=3648&nr=140416&pos=392#page=14), the public had a legitimate interest in a report about suspected police violence. That interest did not outweigh the officer’s personality rights in the identifiable photograph at that stage.
 
 **Writing rules:**
 - Hold evidence for each negative fact about a person, and name it. Builds on Teknika rules 1 and 2. Adds: a claim that you cannot support with facts is treated as untrue.
 - When you report a suspicion, say that it is a suspicion, who holds it and what evidence they give. Never write as if the person were already convicted. Builds on Teknika rules 1, 4 and 5. Adds: the Federal Court of Justice forbids a prejudging account of a suspicion.
+- Weigh the need to identify the person separately from the public interest in the incident. Check whether a role suffices and whether the photograph still identifies them. Builds on Teknika rules 1 and 14.
 - Ask the person or body for a statement before you publish, and report it next to the suspicion. Builds on Teknika rule 1. Adds: the request is normally required for reporting a suspicion.
 - Write "convicted" only after a final judgment, and give the court and the date. After an acquittal, never repeat the accusation as true. Builds on Teknika rules 1, 5 and 18. Adds: under § 190, a final judgment settles the truth of an alleged offence.
 - Use no insulting words, also when a statement is justified. Builds on Teknika rules 6 and 7. Adds: under § 193, the form of a statement made for legitimate interests can still make it an insult.
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in Germany before you publish.
 
-**Checked:** 2026-12-14. Opened gesetze-im-internet.de for §§ 185, 186, 187, 188, 190, 192, 193 and 194 StGB. Opened the decision of the Bundesverfassungsgericht on its own site and the judgment of the Bundesgerichtshof on its own site. Not opened: the press laws of the Länder, which set the right of reply ("Gegendarstellung"). They are not listed.
+**Checked:** 2026-12-14. Opened gesetze-im-internet.de for §§ 185, 186, 187, 188, 190, 192, 193 and 194 StGB. Opened the decision of the Bundesverfassungsgericht on its own site and the judgment of the Bundesgerichtshof on its own site. Not opened: the press laws of the Länder, which set the right of reply ("Gegendarstellung"). They are not listed. On 2026-12-15 checked VI ZR 87/24 on the court’s site.
 
 <!-- section: el -->
 
@@ -516,7 +546,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 
 ### Italiano Chiaro (`it`)
 
-**Where:** Italy. The README gives the variety as Italian (Italy). Other countries where Italian is written have their own laws, which this section does not cover.
+**Where:** Italy. The README gives the variety as Italian (Italy). For Switzerland see [Swiss federal law](#rumantsch-simpel-rm).
 
 **Law:**
 - [Codice penale, art. 595](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398:1~art595) covers damage to another’s reputation in communication with several people. Attributing a specific fact and using the press or other means of publicity carry higher penalties.
@@ -690,7 +720,7 @@ The sections follow the order of the Languages table in the root README. Each gi
   - [Tort Liability Act (*Lov om skadeserstatning*, LOV-1969-06-13-26), § 3-6 a](https://lovdata.no/dokument/NL/lov/1969-06-13-26/KAPITTEL_3#%C2%A73-6a): Sets civil liability for negligently making a statement liable to harm another person's honour or reputation, and exempts a statement justified on a freedom-of-expression balance weighing adequate factual basis, degree of harm, opportunity to respond, public interest or other good reason, and diligent good faith.
   - [Supreme Court of Norway (*Høyesteretts ankeutvalg*), HR-2025-1005-U (2025-05-30), paras. 21 and 37](https://www.domstol.no/globalassets/upload/hret/avgjorelser/2025/juni/hr-2025-1005-u.pdf#page=4): Confirms that the balance under § 3-6 a follows Supreme Court precedent and European Convention on Human Rights arts. 8 and 10, weighing factual basis, severity, identification of named people and opportunity to respond (the dissent quotes § 3-6 a(2) in para. 37).
 - **Sweden:**
-  - [Swedish Criminal Code, ch. 5 §§ 1 to 3](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/#K5P1) covers defamation, gross defamation and insult. Under § 1, the speaker must have a duty or defensible reason to disclose the information and show truth or reasonable grounds. Section 3 on insult was amended by Lag 2026:1318. For press and broadcast rules see the [Swedish section](#klar-svenska-sv).
+  - See the [Swedish section](#klar-svenska-sv) for defamation, insult and the rules for press, broadcast and database publication.
 - **Finland:**
   - [Criminal Code of Finland (*Rikoslaki*, 39/1889), ch. 24 §§ 8 to 10 (Finlex official English translation)](https://www.finlex.fi/api/media/statute-foreign-language-translation/893995/mainPdf/main.pdf?timestamp=2025-12-04T06%3A17%3A49.000Z#page=151): Penalises spreading private-life information causing damage or contempt (§ 8), defamation by false information, false insinuation or other disparagement (§ 9), and aggravated defamation (§ 10), while exempting criticism of political, business, public, scientific or artistic activity and public-interest reporting that do not clearly exceed acceptable bounds (§§ 8 to 9).
   - For reply and correction rights under Act 460/2003, §§ 8 to 11, see the [Finnish section](#selkeä-suomi-fi).
@@ -756,17 +786,19 @@ The sections follow the order of the Languages table in the root README. Each gi
 - [Criminal Code, Dz.U. 2026 poz. 1342, arts. 212–216](https://api.sejm.gov.pl/eli/acts/DU/2026/1342/text.pdf#page=50): It covers accusations that damage public standing or professional trust, sets different truth rules for public and private accusations, and penalises insult.
 - [Civil Code, Dz.U. 2026 poz. 795, arts. 23–24 and 448](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf): It protects personal rights including honour and provides remedies for unlawful interference.
 - [Press Law, Dz.U. 2018 poz. 1914, arts. 12–13 and 31a–33](https://eli.gov.pl/api/acts/DU/2018/1914/text.html): It requires diligence, limits certain reporting on pending proceedings and provides for factual corrections.
+- Article 13(2) generally bars the press from publishing images or other personal data without consent. It covers people facing preliminary or court proceedings, witnesses, victims and other injured parties. Other laws may apply. For people facing those proceedings, article 13(3) lets the competent prosecutor or court authorise disclosure on important public interest grounds. Under article 13(4), the decision can be challenged. A decision issued during preliminary proceedings must become final before it can be enforced.
 
 **Writing rules:**
 - Keep proof of a harmful assertion and record why making it public serves a socially justified interest or concerns the conduct of a public office holder. Builds on Teknika rules 1, 4. Adds: Art. 213 sets an additional condition for public allegations.
 - Check the grounds for publishing an accusation about private or family life. Builds on Teknika rules 1, 5. Adds: Art. 213 allows proof of truth only to prevent danger to life or health, or the demoralisation of a minor.
-- State the procedural stage without predicting the court's outcome. Builds on Teknika rules 4, 5, 6. Adds: The Press Law restricts opinions on the outcome before the first-instance judgment and limits identifying details.
+- State the procedural stage without predicting the court's outcome. Builds on Teknika rules 4, 5, 6. Adds: The Press Law restricts opinions on the outcome before the first-instance judgment under article 13(1).
+- Withhold identifying details and images unless you verify consent or other applicable authority. Check the scope and enforceability of any permission. Article 13(3) does not extend to witnesses or victims in those roles. Builds on Teknika rules 1 and 14.
 - Use measured language even if you can prove the underlying fact. Builds on Teknika rules 6, 7. Adds: Art. 214 preserves liability for the insulting form of a true allegation.
 - Preserve the original wording and route a factual correction request to the editor on receipt. Builds on Teknika rules 1, 5. Adds: Arts. 31a–33 specify publication deadlines and limits on editing the submitted text.
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in Poland before you publish.
 
-**Checked:** 2026-12-14. Opened the 2026 Criminal and Civil Code consolidations on the Sejm API and the Press Law consolidation on the official ELI portal.
+**Checked:** 2026-12-14. Opened the 2026 Criminal and Civil Code consolidations on the Sejm API and the Press Law consolidation on the official ELI portal. Rechecked article 13 on ELI on 2026-12-15.
 
 <!-- section: pt -->
 
@@ -803,7 +835,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 **Writing rules:**
 - Preserve who said what, the stage of proceedings and all qualifiers when translating a report. Builds on Teknika rules 1, 4 and 5. Check that the translated headline makes no stronger allegation than the source.
 - Document the public interest and the basis for each claim. Use measured wording and avoid personal attacks. Builds on Teknika rules 1, 3, 6 and 7. Check the full good-faith test in the French section.
-- Include the response and promptly forward formal reply requests to the editor. Builds on Teknika rules 1 and 5. Check the periodical’s deadline under article 13.
+- Include the response and promptly forward formal reply requests to the editor. Builds on Teknika rules 1 and 5. Check the [French section](#français-simple-fr) for separate print and online deadlines.
 
 **Limits:** The writing rules are editorial safeguards. They can support a legal defence but cannot establish it on their own. Ask a lawyer in France before you publish.
 
@@ -820,7 +852,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 **Writing rules:**
 - Preserve who said what, the stage of proceedings and all qualifiers when translating a report. Builds on Teknika rules 1, 4 and 5. Check that the translated headline makes no stronger allegation than the source.
 - Document the public interest and the basis for each claim. Use measured wording and avoid personal attacks. Builds on Teknika rules 1, 3, 6 and 7. Check the full good-faith test in the French section.
-- Include the response and promptly forward formal reply requests to the editor. Builds on Teknika rules 1 and 5. Check the periodical’s deadline under article 13.
+- Include the response and promptly forward formal reply requests to the editor. Builds on Teknika rules 1 and 5. Check the [French section](#français-simple-fr) for separate print and online deadlines.
 
 **Limits:** The writing rules are editorial safeguards. They can support a legal defence but cannot establish it on their own. Ask a lawyer in France before you publish.
 
@@ -988,38 +1020,40 @@ The sections follow the order of the Languages table in the root README. Each gi
 - [Ley Orgánica 1/1982, artículo séptimo, apartado 7](https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196#aseptimo): the imputation of facts or value judgements that harm a person's dignity is an unlawful intrusion under civil law.
 - [Ley Orgánica 2/1984, arts. 1 to 3](https://www.boe.es/buscar/act.php?id=BOE-A-1984-7248) covers media reports of facts about a person or body that they consider inaccurate and whose disclosure could harm them. They must send the written correction to the outlet’s director within seven calendar days following publication or broadcast. For a valid request, the outlet normally has three days following receipt to publish the correction in full, with similar prominence and no comment. If publication frequency prevents that, it must appear in the next issue. For radio or television, the requester can demand a comparable slot within the three days if the original programme cannot meet the deadline.
 - [Tribunal Constitucional, Sentencia 6/1988, de 21 de enero](https://www.boe.es/boe/dias/1988/02/05/pdfs/T00019-00027.pdf), fundamento jurídico 5: truthful information does not mean proven truth. It requires a specific diligence: what is transmitted as facts must be checked first against objective data. The Constitution does not protect a person who communicates "como hechos simples rumores o, peor aún, meras invenciones o insinuaciones insidiosas".
+- [STC 171/2004, grounds 2 to 4](https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/5176) distinguishes neutral reporting (*reportaje neutral*) from adopting an accusation. The statements themselves must be newsworthy. Identify the speaker and convey the statements faithfully without adding weight or making them your own.
 
 **Writing rules:**
 - Check each fact about a person against objective data, such as a document or a record, before you publish. Builds on Teknika rules 1 and 4. Adds: "información veraz" means diligently checked information, not proven truth.
 - Never present a rumour, an invention or an insinuation as a fact. If a rumour is the only source, leave the fact out. Builds on Teknika rule 4. Adds: the Constitutional Court excludes rumours presented as facts from protection.
 - Never write that a person committed a crime unless a final judgment says so. Write who accuses them and the stage of the case. Builds on Teknika rules 1, 4 and 5. Adds: imputing a crime with reckless disregard for the truth is calumny, and the Constitution guarantees the presumption of innocence.
 - Use no value judgements about the person. Builds on Teknika rules 6 and 7. Adds: civil law treats a value judgement that harms a person's dignity as an unlawful intrusion.
-- Send requests to the editor promptly and preserve the original wording. Builds on Teknika rules 1, 5. Adds: a person or body may seek to correct reported facts about them that they consider inaccurate and whose disclosure could harm them. Check the deadlines above.
+- Forward correction requests immediately to the publication director. Preserve both the challenged text and the request. Builds on Teknika rules 1, 5. Adds: a person or body may seek to correct reported facts about them that they consider inaccurate and whose disclosure could harm them. Check the deadlines above.
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in Spain before you publish.
 
-**Checked:** 2026-12-14. Opened boe.es for the consolidated Constitution, the Código Penal (last update published 2026-04-09), Ley Orgánica 1/1982 and Ley Orgánica 2/1984. Opened Sentencia 6/1988 in the BOE of 1988-02-05. The site of the Tribunal Constitucional was not used.
+**Checked:** 2026-12-14. Opened boe.es for the consolidated Constitution, the Código Penal (last update published 2026-04-09), Ley Orgánica 1/1982 and Ley Orgánica 2/1984. Opened Sentencia 6/1988 in the BOE of 1988-02-05. On 2026-12-15 checked STC 171/2004 on the Constitutional Court site.
 
 <!-- section: sv -->
 
 ### Klar svenska (`sv`)
 
-**Where:** Sweden, for Swedish as written in Sweden.
+**Where:** Sweden, for Swedish as written in Sweden. For publication under Finnish law see the [Finnish section](#selkeä-suomi-fi).
 
 **Law:**
-- [Criminal Code, SFS 1962:700, ch. 5 §§ 1–5](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/): It covers defamation and insult and requires both a duty or defensible reason to speak and truth or reasonable grounds for the information.
+- [Criminal Code, SFS 1962:700, ch. 5 §§ 1–5](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/): It covers defamation and insult. For defamation, truth or reasonable grounds alone do not suffice. Section 1 also requires a duty or defensible reason to disclose. Act 2026:1318 amended section 3 on insult.
 - [Freedom of the Press Act, SFS 1949:105, ch. 7 §§ 3–4 and ch. 8 § 1](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/tryckfrihetsforordning-1949105_sfs-1949-105/): It treats defamation and insult as press offences and generally assigns responsibility for periodicals to the designated editor.
-- [Fundamental Law on Freedom of Expression, SFS 1991:1469, ch. 4 § 1 and ch. 5 § 1](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/yttrandefrihetsgrundlag-19911469_sfs-1991-1469/): It applies the press offence rules to covered programmes and technical recordings and provides for an accountable editor.
+- [Fundamental Law on Freedom of Expression, SFS 1991:1469, ch. 1 §§ 4 and 5, ch. 4 § 1 and ch. 5 § 1](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/yttrandefrihetsgrundlag-19911469_sfs-1991-1469/): It applies the press offence rules to covered programmes and technical recordings and provides for an accountable editor.
 
 **Writing rules:**
 - Record why it is defensible to publish a damaging fact, or identify the duty to disclose it. Builds on Teknika rules 1, 4. Adds: Proof of truth or reasonable grounds is only one part of the test.
+- Before relying on the special editor rules for a website, check the database operator, editorial control and delivery method. Some operators qualify without a certificate. Others need an *utgivningsbevis* (publication certificate). Builds on Teknika rules 1 and 14.
 - Keep the sources and checks that establish the fact or show reasonable grounds for it. Builds on Teknika rules 1, 4, 5. Adds: The defence requires the speaker to show that basis.
 - Name the authority and state the current stage of any criminal case. Builds on Teknika rules 1, 4, 5. Adds: Check that the headline does not imply guilt beyond the cited source.
 - Describe public conduct without a degrading label or personal attack. Builds on Teknika rules 6, 7. Adds: Swedish law treats insult as a distinct offence.
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in Sweden before you publish.
 
-**Checked:** 2026-12-14. Opened the Criminal Code and both constitutional media statutes on the Riksdag site.
+**Checked:** 2026-12-14. Opened the Criminal Code and both constitutional media statutes on the Riksdag site. Rechecked chapter 5 of the Criminal Code and chapter 1 of the Fundamental Law on 2026-12-15.
 
 <!-- section: uk -->
 
@@ -1054,13 +1088,13 @@ The sections follow the order of the Languages table in the root README. Each gi
 **Law:**
 - [Defamation Act 2013, sections 1, 2, 3, 4 and 17](https://www.legislation.gov.uk/ukpga/2013/26/section/1): Applies to England and Wales (section 17), requires serious harm to reputation or serious financial loss for a for-profit body (section 1), and sets statutory defences of [truth (section 2)](https://www.legislation.gov.uk/ukpga/2013/26/section/2), [honest opinion based on indicated facts (section 3)](https://www.legislation.gov.uk/ukpga/2013/26/section/3) and [publication on a matter of public interest (section 4)](https://www.legislation.gov.uk/ukpga/2013/26/section/4).
 - [Government of Wales Act 2006, section 42](https://www.legislation.gov.uk/ukpga/2006/32/section/42): Grants absolute privilege in defamation law to any statement made in Senedd proceedings and any statement published under the authority of the Senedd.
-- [Contempt of Court Act 1981, section 2](https://www.legislation.gov.uk/ukpga/1981/49/section/2). Strict liability applies only to public communications during active proceedings that create a substantial risk of seriously impeding or prejudicing justice in those proceedings. [Section 4](https://www.legislation.gov.uk/ukpga/1981/49/section/4) protects certain reports of public proceedings and permits postponement orders.
+- Follow the [England and Wales guidance](#simple-english-en) on privacy, anonymity, seeking comment and court reports. Check strict liability for contempt and defamation privilege separately.
 
 **Writing rules:**
 - Check that the core meaning (imputation) of every factual statement about a named person or profit-making body is substantially true and backed by evidence. Builds on Teknika rules 1, 4, 5. Adds: Under section 2 of the Defamation Act 2013, the defendant bears the burden of proving that the imputation conveyed is substantially true.
 - Report both sides accurately and impartially. Builds on Teknika rules 1, 6 and 7. Section 4(3) of the Defamation Act concerns a dispute involving the claimant. For a qualifying account, the court disregards omitted verification of the imputation when assessing reasonable belief in the public interest of publication.
 - Keep opinion clearly separate from fact, and state the factual basis on which any quoted opinion rests. Builds on Teknika rules 1, 3, 7. Adds: Section 3 requires an honest opinion to be recognisable as opinion and to indicate the facts it is based on.
-- Check the stage of the case and reporting restrictions. Avoid wording that assumes guilt or prejudges the outcome. Builds on Teknika rules 4, 5 and 6. Assess the risk to active proceedings even if you intend no prejudice.
+- Check the stage of the case and both statutory restrictions and court orders. Avoid wording that assumes guilt or prejudges the outcome. Builds on Teknika rules 4, 5 and 6. Assess the risk to active proceedings even if you intend no prejudice.
 - Clearly identify when a statement comes directly from Senedd proceedings or an official Senedd publication, and do not extend that wording beyond what was said there. Builds on Teknika rules 1, 5. Adds: Absolute privilege under section 42 of the Government of Wales Act 2006 covers Senedd proceedings and Senedd-authorised publications specifically.
 
 **Limits:** These rules support a legal defence. They are not a defence on their own. Ask a lawyer in the United Kingdom (England and Wales) before you publish.
@@ -1074,7 +1108,7 @@ The sections follow the order of the Languages table in the root README. Each gi
 **Where:** The Netherlands (written West Frisian as taught in Fryslân, as `README.fy.md` states). Dutch national law applies.
 
 **Law:**
-- [Supreme Court of the Netherlands (*Hoge Raad*), ECLI:NL:HR:2023:275 (2023-02-21), para. 3.3.2](https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:HR:2023:275): Reproduces Dutch Criminal Code (*Wetboek van Strafrecht*) art. 261(1) and (3) on defamation (*smaad* and *smaadschrift*), which penalises intentionally harming a person's honour or good name by alleging a specific fact to give it publicity, exempts necessary defence or good-faith belief in both truth and public interest, and holds that good faith is assessed on what the writer knew at publication rather than later documents.
+- Follow the [Dutch section](#helder-nederlands-nl) for the codes, correction of misleading coverage and the Supreme Court ruling on evidence available at publication.
 - [District Court of The Hague (*Rechtbank Den Haag*), ECLI:NL:RBDHA:2021:17294 (2021-07-22)](https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBDHA:2021:17294): Reproduces Dutch Criminal Code (*Wetboek van Strafrecht*) art. 261(1) and (3) and art. 262(1) on aggravated defamation (*laster*), which penalises committing *smaad* or *smaadschrift* while knowing that the alleged fact is false.
 
 **Writing rules:**
