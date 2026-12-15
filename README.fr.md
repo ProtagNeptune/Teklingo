@@ -5,7 +5,7 @@
 *Teklingo* est un cours pour les personnes. *Teknika* est sa compétence (skill) pour les agents d’IA. Ils suivent les mêmes 20 règles pour penser et écrire de façon claire, en partant des faits. Le but est de rendre chaque texte clair dès la première lecture.
 
 - **Français Simple** (français européen, d’après le guide du français rationalisé du GIFAS)
-- Consultez les autres éditions dans le [tableau des langues](README.md#languages).
+- Consultez les autres éditions dans la [liste des langues](README.md#languages).
 
 Teklingo met en valeur le patrimoine linguistique de l’Europe en choisissant des variétés européennes. Les règles, les leçons et l’outil de vérification suivent ainsi les mêmes conventions de vocabulaire, d’orthographe et de ponctuation. Voir les [sources](SOURCES.md) et les [fichiers tiers](THIRD-PARTY.md).
 
@@ -25,7 +25,7 @@ Teklingo met en valeur le patrimoine linguistique de l’Europe en choisissant d
 - [tools/](tools/) : l'outil Teklingo qui vérifie un texte, et l'outil qui vérifie les listes de faits de Teknika
 - [LICENSE](LICENSE) : la licence MIT de ce dépôt
 - [README.fr.md](README.fr.md) : ce fichier
-- [Tableau des langues](README.md#languages) : ce fichier dans les autres éditions
+- [Liste des langues](README.md#languages) : ce fichier dans les autres éditions
 - [SOURCES.md](SOURCES.md) : des sources libres, et des livres à acheter ou à emprunter
 - [THIRD-PARTY.md](THIRD-PARTY.md) : l'origine de chaque fichier tiers
 

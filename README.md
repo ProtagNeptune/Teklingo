@@ -21,58 +21,199 @@ See the [contribution guide](CONTRIBUTING.md) to add an edition, test a change o
 
 Teklingo puts **European** before each language name to reflect Europe’s linguistic heritage. Examples include **European English** and **European Greek**. Each edition follows a specific written tradition so that spelling, vocabulary and punctuation stay consistent across the course, rules and linter.
 
-All editions share the same 20 rule numbers. The **Style** column gives the name to use with Teknika. Use the **Code** column for the linter’s `--lang` option.
+All editions share the same 20 rule numbers. Each entry gives the language, its Teknika style name and its linter code. For example, ask Teknika for **Simple English** or run the linter with `--lang en`.
 
-| Language | Code | Style | European edition and main source | Rules | Course | README |
-|---|---|---|---|---|---|---|
-| Albanian | `sq` | Shqipe e qartë | European Albanian, based on the communication guide of Albania’s Free Legal Aid Directorate | [rules](rules/SHQIPE-E-QARTE.md) | [course](course/sq/) | [README](README.sq.md) |
-| Basque | `eu` | Euskara Argia | European Basque (euskara batua), based on the Basque Institute of Public Administration’s advice on clear language | [rules](rules/EUSKARA-ARGIA.md) | [course](course/eu/) | [README](README.eu.md) |
-| Bosnian | `bs` | Jasan bosanski | European Bosnian (Bosnia and Herzegovina, Latin script), based on Halilović’s *Pravopis bosanskoga jezika* | [rules](rules/JASAN-BOSANSKI.md) | [course](course/bs/) | [README](README.bs.md) |
-| Breton | `br` | Brezhoneg Sklaer | European Breton in Peurunvan spelling, based on the Gwalarn spelling guide and the Office public de la langue bretonne | [rules](rules/BREZHONEG-SKLAER.md) | [course](course/br/) | [README](README.br.md) |
-| Bulgarian | `bg` | Ясен български | European Bulgarian in Cyrillic, based on the Ministry of Education’s spelling and punctuation guide (BERON) | [rules](rules/YASEN-BALGARSKI.md) | [course](course/bg/) | [README](README.bg.md) |
-| Catalan | `ca` | Català Planer | European Catalan (IEC standard), based on the Generalitat de Catalunya’s guide to clear communication | [rules](rules/CATALA-PLANER.md) | [course](course/ca/) | [README](README.ca.md) |
-| Croatian | `hr` | Jasan hrvatski | European Croatian in Latin script, based on a Croatian ministry’s guide to clear communication and the *Hrvatski pravopis* | [rules](rules/JASAN-HRVATSKI.md) | [course](course/hr/) | [README](README.hr.md) |
-| Czech | `cs` | Srozumitelná čeština | European Czech, based on the Czech government’s content rules for gov.cz | [rules](rules/SROZUMITELNA-CESTINA.md) | [course](course/cs/) | [README](README.cs.md) |
-| Danish | `da` | Dansk Klarsprog | European Danish, based on the Danish Ombudsman’s handbook of plain language | [rules](rules/DANSK-KLARSPROG.md) | [course](course/da/) | [README](README.da.md) |
-| Dutch | `nl` | Helder Nederlands | European Dutch, based on the Dutch government’s *Direct Duidelijk* guides | [rules](rules/HELDER-NEDERLANDS.md) | [course](course/nl/) | [README](README.nl.md) |
-| English | `en` | Simple English | European English, based on ASD-STE100 with British spelling | [rules](rules/SIMPLE-ENGLISH.md) | [course](course/en/) | [README](README.en.md) |
-| Estonian | `et` | Selge eesti keel | European Estonian, based on the Institute of the Estonian Language’s plain-language checklist | [rules](rules/SELGE-EESTI-KEEL.md) | [course](course/et/) | [README](README.et.md) |
-| Faroese | `fo` | Greitt føroyskt | European Faroese, based on the Faroese Language Council’s plain-language work and spelling rules | [rules](rules/GREITT-FOROYSKT.md) | [course](course/fo/) | [README](README.fo.md) |
-| Finnish | `fi` | Selkeä suomi | European Finnish, based on the Institute for the Languages of Finland’s guide to plain official Finnish | [rules](rules/SELKEA-SUOMI.md) | [course](course/fi/) | [README](README.fi.md) |
-| French | `fr` | Français Simple | European French, based on the GIFAS guide to *français rationalisé* | [rules](rules/FRANCAIS-SIMPLE.md) | [course](course/fr/) | [README](README.fr.md) |
-| Galician | `gl` | Galego Claro | European Galician (RAG and ILG standards), based on the Xunta de Galicia’s guides to clear writing | [rules](rules/GALEGO-CLARO.md) | [course](course/gl/) | [README](README.gl.md) |
-| German | `de` | Einfaches Deutsch | European German, based on *Einfache Sprache* as used in Germany | [rules](rules/EINFACHES-DEUTSCH.md) | [course](course/de/) | [README](README.de.md) |
-| Greek | `el` | Σαφή Ελληνικά | European Greek, based on Standard Modern Greek in monotonic spelling and the European Commission’s guide to clear writing in Greek | [rules](rules/SAFI-ELLINIKA.md) | [course](course/el/) | [README](README.el.md) |
-| Hungarian | `hu` | Közérthető magyar | European Hungarian, based on the Budapest city handbook and the government’s guide to user-friendly writing | [rules](rules/KOZERTHETO-MAGYAR.md) | [course](course/hu/) | [README](README.hu.md) |
-| Icelandic | `is` | Skýr íslenska | European Icelandic, based on the language chapter of the government’s handbook on bills and the Árni Magnússon Institute’s advice | [rules](rules/SKYR-ISLENSKA.md) | [course](course/is/) | [README](README.is.md) |
-| Irish | `ga` | Gaeilge Shoiléir | European Irish (An Caighdeán Oifigiúil), based on the Oireachtas guide to writing plain Irish | [rules](rules/GAEILGE-SHOILEIR.md) | [course](course/ga/) | [README](README.ga.md) |
-| Italian | `it` | Italiano Chiaro | European Italian, based on Italy’s 2002 directive on plain language in public administration | [rules](rules/ITALIANO-CHIARO.md) | [course](course/it/) | [README](README.it.md) |
-| Latin | `la` | Latina Plana | European Latin, based on Classical Latin and Quintilian’s advice on clear speech | [rules](rules/LATINA-PLANA.md) | [course](course/la/) | [README](README.la.md) |
-| Latvian | `lv` | Skaidra latviešu valoda | European Latvian, based on the State Chancellery’s guidelines for writing letters | [rules](rules/SKAIDRA-LATVIESU-VALODA.md) | [course](course/lv/) | [README](README.lv.md) |
-| Lithuanian | `lt` | Aiški lietuvių kalba | European Lithuanian, based on the European Commission’s guide to clear writing in Lithuanian | [rules](rules/AISKI-LIETUVIU-KALBA.md) | [course](course/lt/) | [README](README.lt.md) |
-| Luxembourgish | `lb` | Kloert Lëtzebuergesch | European Luxembourgish, based on the official spelling rules and the easy-reading guide of the Centre for the Luxembourgish Language | [rules](rules/KLOERT-LETZEBUERGESCH.md) | [course](course/lb/) | [README](README.lb.md) |
-| Macedonian | `mk` | Јасен македонски | European Macedonian in Cyrillic, based on the Macedonian Academy’s grammar resources | [rules](rules/JASEN-MAKEDONSKI.md) | [course](course/mk/) | [README](README.mk.md) |
-| Maltese | `mt` | Malti Ċar | European Maltese, based on the European Commission’s guide to clear writing in Maltese | [rules](rules/MALTI-CAR.md) | [course](course/mt/) | [README](README.mt.md) |
-| Montenegrin | `cnr` | Jasan crnogorski | European Montenegrin in Latin script, based on the Montenegrin government’s handbook for translation and revision | [rules](rules/JASAN-CRNOGORSKI.md) | [course](course/cnr/) | [README](README.cnr.md) |
-| Northern Sámi | `se` | Čielga davvisámegiella | European Northern Sámi as written in Norway, Sweden and Finland, based on the Language Council of Norway’s *Čielga giella* advice | [rules](rules/CIELGA-DAVVISAMEGIELLA.md) | [course](course/se/) | [README](README.se.md) |
-| Norwegian Bokmål | `nb` | Klarspråk på bokmål | European Norwegian (Bokmål), based on the Language Council of Norway’s writing advice | [rules](rules/KLARSPRAK-PA-BOKMAL.md) | [course](course/nb/) | [README](README.nb.md) |
-| Norwegian Nynorsk | `nn` | Klarspråk på nynorsk | European Norwegian (Nynorsk), based on the Language Council of Norway’s writing advice | [rules](rules/KLARSPRAK-PA-NYNORSK.md) | [course](course/nn/) | [README](README.nn.md) |
-| Polish | `pl` | Prosta polszczyzna | European Polish, based on the Ministry of Digital Affairs’ plain-language guide | [rules](rules/PROSTA-POLSZCZYZNA.md) | [course](course/pl/) | [README](README.pl.md) |
-| Portuguese | `pt` | Português Claro | European Portuguese, based on LabX’s guide to plain language | [rules](rules/PORTUGUES-CLARO.md) | [course](course/pt/) | [README](README.pt.md) |
-| Provençal (classical spelling) | `oc-provenc-grclass` | Provençau Clar | European Provençal Occitan (general Provençal, classical spelling), based on the standards of Lo Congrès permanent de la lenga occitana | [rules](rules/PROVENCAU-CLAR.md) | [course](course/oc-provenc-grclass/) | [README](README.oc-provenc-grclass.md) |
-| Provençal (Mistralian spelling) | `oc-provenc-grmistr` | Prouvençau Clar | European Provençal Occitan (Rhodanian Provençal, Mistralian spelling), based on Ronjat’s *L’Ourtougràfi prouvençalo* and *Lou Tresor dóu Felibrige* | [rules](rules/PROUVENCAU-CLAR.md) | [course](course/oc-provenc-grmistr/) | [README](README.oc-provenc-grmistr.md) |
-| Romanian | `ro` | Română Clară | European Romanian, based on the Romanian Academy’s spelling rules and the European Commission’s guide to clear writing in Romanian | [rules](rules/ROMANA-CLARA.md) | [course](course/ro/) | [README](README.ro.md) |
-| Romansh | `rm` | Rumantsch Simpel | European Romansh (Rumantsch Grischun), based on the Federal Chancellery and the Lia Rumantscha | [rules](rules/RUMANTSCH-SIMPEL.md) | [course](course/rm/) | [README](README.rm.md) |
-| Scots | `sco` | Plain Scots | European Scots (Modern Scots drawing on Central Scots), based on the Scots Language Centre’s writing guide and the Dictionaries of the Scots Language | [rules](rules/PLAIN-SCOTS.md) | [course](course/sco/) | [README](README.sco.md) |
-| Scottish Gaelic | `gd` | Gàidhlig Shìmplidh | European Scottish Gaelic, based on the Gaelic Orthographic Conventions | [rules](rules/GAIDHLIG-SHIMPLIDH.md) | [course](course/gd/) | [README](README.gd.md) |
-| Serbian | `sr` | Јасан српски | European Serbian (Serbia, Cyrillic script) with key examples in Latin script, based on a Serbian guide to public-service communication | [rules](rules/JASAN-SRPSKI.md) | [course](course/sr/) | [README](README.sr.md) |
-| Slovak | `sk` | Zrozumiteľná slovenčina | European Slovak, based on the European Commission’s guide to clear writing in Slovak | [rules](rules/ZROZUMITELNA-SLOVENCINA.md) | [course](course/sk/) | [README](README.sk.md) |
-| Slovenian | `sl` | Jasna slovenščina | European Slovenian, based on the Statistical Office of Slovenia’s style guide (*Slogovnik*) | [rules](rules/JASNA-SLOVENSCINA.md) | [course](course/sl/) | [README](README.sl.md) |
-| Spanish | `es` | Español Claro | European Spanish, based on Madrid’s *Comunicación Clara* guide | [rules](rules/ESPANOL-CLARO.md) | [course](course/es/) | [README](README.es.md) |
-| Swedish | `sv` | Klar svenska | European Swedish, based on the Swedish government agencies’ writing rules | [rules](rules/KLAR-SVENSKA.md) | [course](course/sv/) | [README](README.sv.md) |
-| Ukrainian | `uk` | Проста українська | European Ukrainian, based on Ukrainian public-sector guidance on *проста мова* and the official orthography | [rules](rules/PROSTA-UKRAINSKA.md) | [course](course/uk/) | [README](README.uk.md) |
-| Welsh | `cy` | Cymraeg Clir | European Welsh as written in Wales today, based on the Welsh Government’s style guide and Estyn’s guide to writing Welsh | [rules](rules/CYMRAEG-CLIR.md) | [course](course/cy/) | [README](README.cy.md) |
-| West Frisian | `fy` | Dúdlik Frysk | European West Frisian as taught in Fryslân, based on the Fryske Akademy’s preferred spelling list | [rules](rules/DUDLIK-FRYSK.md) | [course](course/fy/) | [README](README.fy.md) |
+- **Albanian** · Shqipe e qartë (`sq`)<br>
+  European Albanian, based on the communication guide of Albania’s Free Legal Aid Directorate.<br>
+  [README](README.sq.md) · [Course](course/sq/) · [Rules](rules/SHQIPE-E-QARTE.md)
+
+- **Basque** · Euskara Argia (`eu`)<br>
+  European Basque (euskara batua), based on the Basque Institute of Public Administration’s advice on clear language.<br>
+  [README](README.eu.md) · [Course](course/eu/) · [Rules](rules/EUSKARA-ARGIA.md)
+
+- **Bosnian** · Jasan bosanski (`bs`)<br>
+  European Bosnian (Bosnia and Herzegovina, Latin script), based on Halilović’s *Pravopis bosanskoga jezika*.<br>
+  [README](README.bs.md) · [Course](course/bs/) · [Rules](rules/JASAN-BOSANSKI.md)
+
+- **Breton** · Brezhoneg Sklaer (`br`)<br>
+  European Breton in Peurunvan spelling, based on the Gwalarn spelling guide and the Office public de la langue bretonne.<br>
+  [README](README.br.md) · [Course](course/br/) · [Rules](rules/BREZHONEG-SKLAER.md)
+
+- **Bulgarian** · Ясен български (`bg`)<br>
+  European Bulgarian in Cyrillic, based on the Ministry of Education’s spelling and punctuation guide (BERON).<br>
+  [README](README.bg.md) · [Course](course/bg/) · [Rules](rules/YASEN-BALGARSKI.md)
+
+- **Catalan** · Català Planer (`ca`)<br>
+  European Catalan (IEC standard), based on the Generalitat de Catalunya’s guide to clear communication.<br>
+  [README](README.ca.md) · [Course](course/ca/) · [Rules](rules/CATALA-PLANER.md)
+
+- **Croatian** · Jasan hrvatski (`hr`)<br>
+  European Croatian in Latin script, based on a Croatian ministry’s guide to clear communication and the *Hrvatski pravopis*.<br>
+  [README](README.hr.md) · [Course](course/hr/) · [Rules](rules/JASAN-HRVATSKI.md)
+
+- **Czech** · Srozumitelná čeština (`cs`)<br>
+  European Czech, based on the Czech government’s content rules for gov.cz.<br>
+  [README](README.cs.md) · [Course](course/cs/) · [Rules](rules/SROZUMITELNA-CESTINA.md)
+
+- **Danish** · Dansk Klarsprog (`da`)<br>
+  European Danish, based on the Danish Ombudsman’s handbook of plain language.<br>
+  [README](README.da.md) · [Course](course/da/) · [Rules](rules/DANSK-KLARSPROG.md)
+
+- **Dutch** · Helder Nederlands (`nl`)<br>
+  European Dutch, based on the Dutch government’s *Direct Duidelijk* guides.<br>
+  [README](README.nl.md) · [Course](course/nl/) · [Rules](rules/HELDER-NEDERLANDS.md)
+
+- **English** · Simple English (`en`)<br>
+  European English, based on ASD-STE100 with British spelling.<br>
+  [README](README.en.md) · [Course](course/en/) · [Rules](rules/SIMPLE-ENGLISH.md)
+
+- **Estonian** · Selge eesti keel (`et`)<br>
+  European Estonian, based on the Institute of the Estonian Language’s plain-language checklist.<br>
+  [README](README.et.md) · [Course](course/et/) · [Rules](rules/SELGE-EESTI-KEEL.md)
+
+- **Faroese** · Greitt føroyskt (`fo`)<br>
+  European Faroese, based on the Faroese Language Council’s plain-language work and spelling rules.<br>
+  [README](README.fo.md) · [Course](course/fo/) · [Rules](rules/GREITT-FOROYSKT.md)
+
+- **Finnish** · Selkeä suomi (`fi`)<br>
+  European Finnish, based on the Institute for the Languages of Finland’s guide to plain official Finnish.<br>
+  [README](README.fi.md) · [Course](course/fi/) · [Rules](rules/SELKEA-SUOMI.md)
+
+- **French** · Français Simple (`fr`)<br>
+  European French, based on the GIFAS guide to *français rationalisé*.<br>
+  [README](README.fr.md) · [Course](course/fr/) · [Rules](rules/FRANCAIS-SIMPLE.md)
+
+- **Galician** · Galego Claro (`gl`)<br>
+  European Galician (RAG and ILG standards), based on the Xunta de Galicia’s guides to clear writing.<br>
+  [README](README.gl.md) · [Course](course/gl/) · [Rules](rules/GALEGO-CLARO.md)
+
+- **German** · Einfaches Deutsch (`de`)<br>
+  European German, based on *Einfache Sprache* as used in Germany.<br>
+  [README](README.de.md) · [Course](course/de/) · [Rules](rules/EINFACHES-DEUTSCH.md)
+
+- **Greek** · Σαφή Ελληνικά (`el`)<br>
+  European Greek, based on Standard Modern Greek in monotonic spelling and the European Commission’s guide to clear writing in Greek.<br>
+  [README](README.el.md) · [Course](course/el/) · [Rules](rules/SAFI-ELLINIKA.md)
+
+- **Hungarian** · Közérthető magyar (`hu`)<br>
+  European Hungarian, based on the Budapest city handbook and the government’s guide to user-friendly writing.<br>
+  [README](README.hu.md) · [Course](course/hu/) · [Rules](rules/KOZERTHETO-MAGYAR.md)
+
+- **Icelandic** · Skýr íslenska (`is`)<br>
+  European Icelandic, based on the language chapter of the government’s handbook on bills and the Árni Magnússon Institute’s advice.<br>
+  [README](README.is.md) · [Course](course/is/) · [Rules](rules/SKYR-ISLENSKA.md)
+
+- **Irish** · Gaeilge Shoiléir (`ga`)<br>
+  European Irish (An Caighdeán Oifigiúil), based on the Oireachtas guide to writing plain Irish.<br>
+  [README](README.ga.md) · [Course](course/ga/) · [Rules](rules/GAEILGE-SHOILEIR.md)
+
+- **Italian** · Italiano Chiaro (`it`)<br>
+  European Italian, based on Italy’s 2002 directive on plain language in public administration.<br>
+  [README](README.it.md) · [Course](course/it/) · [Rules](rules/ITALIANO-CHIARO.md)
+
+- **Latin** · Latina Plana (`la`)<br>
+  European Latin, based on Classical Latin and Quintilian’s advice on clear speech.<br>
+  [README](README.la.md) · [Course](course/la/) · [Rules](rules/LATINA-PLANA.md)
+
+- **Latvian** · Skaidra latviešu valoda (`lv`)<br>
+  European Latvian, based on the State Chancellery’s guidelines for writing letters.<br>
+  [README](README.lv.md) · [Course](course/lv/) · [Rules](rules/SKAIDRA-LATVIESU-VALODA.md)
+
+- **Lithuanian** · Aiški lietuvių kalba (`lt`)<br>
+  European Lithuanian, based on the European Commission’s guide to clear writing in Lithuanian.<br>
+  [README](README.lt.md) · [Course](course/lt/) · [Rules](rules/AISKI-LIETUVIU-KALBA.md)
+
+- **Luxembourgish** · Kloert Lëtzebuergesch (`lb`)<br>
+  European Luxembourgish, based on the official spelling rules and the easy-reading guide of the Centre for the Luxembourgish Language.<br>
+  [README](README.lb.md) · [Course](course/lb/) · [Rules](rules/KLOERT-LETZEBUERGESCH.md)
+
+- **Macedonian** · Јасен македонски (`mk`)<br>
+  European Macedonian in Cyrillic, based on the Macedonian Academy’s grammar resources.<br>
+  [README](README.mk.md) · [Course](course/mk/) · [Rules](rules/JASEN-MAKEDONSKI.md)
+
+- **Maltese** · Malti Ċar (`mt`)<br>
+  European Maltese, based on the European Commission’s guide to clear writing in Maltese.<br>
+  [README](README.mt.md) · [Course](course/mt/) · [Rules](rules/MALTI-CAR.md)
+
+- **Montenegrin** · Jasan crnogorski (`cnr`)<br>
+  European Montenegrin in Latin script, based on the Montenegrin government’s handbook for translation and revision.<br>
+  [README](README.cnr.md) · [Course](course/cnr/) · [Rules](rules/JASAN-CRNOGORSKI.md)
+
+- **Northern Sámi** · Čielga davvisámegiella (`se`)<br>
+  European Northern Sámi as written in Norway, Sweden and Finland, based on the Language Council of Norway’s *Čielga giella* advice.<br>
+  [README](README.se.md) · [Course](course/se/) · [Rules](rules/CIELGA-DAVVISAMEGIELLA.md)
+
+- **Norwegian Bokmål** · Klarspråk på bokmål (`nb`)<br>
+  European Norwegian (Bokmål), based on the Language Council of Norway’s writing advice.<br>
+  [README](README.nb.md) · [Course](course/nb/) · [Rules](rules/KLARSPRAK-PA-BOKMAL.md)
+
+- **Norwegian Nynorsk** · Klarspråk på nynorsk (`nn`)<br>
+  European Norwegian (Nynorsk), based on the Language Council of Norway’s writing advice.<br>
+  [README](README.nn.md) · [Course](course/nn/) · [Rules](rules/KLARSPRAK-PA-NYNORSK.md)
+
+- **Polish** · Prosta polszczyzna (`pl`)<br>
+  European Polish, based on the Ministry of Digital Affairs’ plain-language guide.<br>
+  [README](README.pl.md) · [Course](course/pl/) · [Rules](rules/PROSTA-POLSZCZYZNA.md)
+
+- **Portuguese** · Português Claro (`pt`)<br>
+  European Portuguese, based on LabX’s guide to plain language.<br>
+  [README](README.pt.md) · [Course](course/pt/) · [Rules](rules/PORTUGUES-CLARO.md)
+
+- **Provençal (classical spelling)** · Provençau Clar (`oc-provenc-grclass`)<br>
+  European Provençal Occitan (general Provençal, classical spelling), based on the standards of Lo Congrès permanent de la lenga occitana.<br>
+  [README](README.oc-provenc-grclass.md) · [Course](course/oc-provenc-grclass/) · [Rules](rules/PROVENCAU-CLAR.md)
+
+- **Provençal (Mistralian spelling)** · Prouvençau Clar (`oc-provenc-grmistr`)<br>
+  European Provençal Occitan (Rhodanian Provençal, Mistralian spelling), based on Ronjat’s *L’Ourtougràfi prouvençalo* and *Lou Tresor dóu Felibrige*.<br>
+  [README](README.oc-provenc-grmistr.md) · [Course](course/oc-provenc-grmistr/) · [Rules](rules/PROUVENCAU-CLAR.md)
+
+- **Romanian** · Română Clară (`ro`)<br>
+  European Romanian, based on the Romanian Academy’s spelling rules and the European Commission’s guide to clear writing in Romanian.<br>
+  [README](README.ro.md) · [Course](course/ro/) · [Rules](rules/ROMANA-CLARA.md)
+
+- **Romansh** · Rumantsch Simpel (`rm`)<br>
+  European Romansh (Rumantsch Grischun), based on the Federal Chancellery and the Lia Rumantscha.<br>
+  [README](README.rm.md) · [Course](course/rm/) · [Rules](rules/RUMANTSCH-SIMPEL.md)
+
+- **Scots** · Plain Scots (`sco`)<br>
+  European Scots (Modern Scots drawing on Central Scots), based on the Scots Language Centre’s writing guide and the Dictionaries of the Scots Language.<br>
+  [README](README.sco.md) · [Course](course/sco/) · [Rules](rules/PLAIN-SCOTS.md)
+
+- **Scottish Gaelic** · Gàidhlig Shìmplidh (`gd`)<br>
+  European Scottish Gaelic, based on the Gaelic Orthographic Conventions.<br>
+  [README](README.gd.md) · [Course](course/gd/) · [Rules](rules/GAIDHLIG-SHIMPLIDH.md)
+
+- **Serbian** · Јасан српски (`sr`)<br>
+  European Serbian (Serbia, Cyrillic script) with key examples in Latin script, based on a Serbian guide to public-service communication.<br>
+  [README](README.sr.md) · [Course](course/sr/) · [Rules](rules/JASAN-SRPSKI.md)
+
+- **Slovak** · Zrozumiteľná slovenčina (`sk`)<br>
+  European Slovak, based on the European Commission’s guide to clear writing in Slovak.<br>
+  [README](README.sk.md) · [Course](course/sk/) · [Rules](rules/ZROZUMITELNA-SLOVENCINA.md)
+
+- **Slovenian** · Jasna slovenščina (`sl`)<br>
+  European Slovenian, based on the Statistical Office of Slovenia’s style guide (*Slogovnik*).<br>
+  [README](README.sl.md) · [Course](course/sl/) · [Rules](rules/JASNA-SLOVENSCINA.md)
+
+- **Spanish** · Español Claro (`es`)<br>
+  European Spanish, based on Madrid’s *Comunicación Clara* guide.<br>
+  [README](README.es.md) · [Course](course/es/) · [Rules](rules/ESPANOL-CLARO.md)
+
+- **Swedish** · Klar svenska (`sv`)<br>
+  European Swedish, based on the Swedish government agencies’ writing rules.<br>
+  [README](README.sv.md) · [Course](course/sv/) · [Rules](rules/KLAR-SVENSKA.md)
+
+- **Ukrainian** · Проста українська (`uk`)<br>
+  European Ukrainian, based on Ukrainian public-sector guidance on *проста мова* and the official orthography.<br>
+  [README](README.uk.md) · [Course](course/uk/) · [Rules](rules/PROSTA-UKRAINSKA.md)
+
+- **Welsh** · Cymraeg Clir (`cy`)<br>
+  European Welsh as written in Wales today, based on the Welsh Government’s style guide and Estyn’s guide to writing Welsh.<br>
+  [README](README.cy.md) · [Course](course/cy/) · [Rules](rules/CYMRAEG-CLIR.md)
+
+- **West Frisian** · Dúdlik Frysk (`fy`)<br>
+  European West Frisian as taught in Fryslân, based on the Fryske Akademy’s preferred spelling list.<br>
+  [README](README.fy.md) · [Course](course/fy/) · [Rules](rules/DUDLIK-FRYSK.md)
 
 ## Repository layout
 

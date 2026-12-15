@@ -2,7 +2,7 @@
 
 A Közérthető magyar a tényeket köznapi szavakkal közli. Az olvasó egyszeri olvasásra megérti a szöveget, akkor is, ha nem szakértő, vagy ha nem a magyar az anyanyelve. Minden mondat egy tényt közöl, és ezt a tényt egy forrás igazolja.
 
-A szabályoknak ugyanaz a számuk és a jelentésük, mint a [Simple English](SIMPLE-ENGLISH.md) és a többi kiadás szabályainak. A kiadásokat a [nyelvek táblázata](../README.md#languages) sorolja fel. A 19. és a 20. szabály minden nyelvben más.
+A szabályoknak ugyanaz a számuk és a jelentésük, mint a [Simple English](SIMPLE-ENGLISH.md) és a többi kiadás szabályainak. A kiadásokat a [nyelvek listája](../README.md#languages) sorolja fel. A 19. és a 20. szabály minden nyelvben más.
 
 A szabályok az Ön saját szövegére vonatkoznak. Az idézet szó szerint marad. A személyek nevét, a címeket és a kiadók nevét úgy írja, ahogy a forrás közli.
 

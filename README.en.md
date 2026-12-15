@@ -5,7 +5,7 @@
 *Teklingo* is a course for people. *Teknika* is its skill for AI agents. They share 20 rules for thinking and writing in plain, factual styles. The goal is to make each text clear on the first read.
 
 - **Simple English** (European English, based on ASD-STE100 with British spelling)
-- See the other editions in the [Languages](README.md#languages) table.
+- See the other editions in the [Languages](README.md#languages) list.
 
 Teklingo uses European varieties to reflect Europe’s linguistic heritage. Each edition follows one written variety so that spelling, vocabulary and punctuation stay consistent across the rules, lessons and linter. See [Sources](SOURCES.md) and [Third-party files](THIRD-PARTY.md).
 

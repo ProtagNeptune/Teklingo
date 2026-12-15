@@ -2,7 +2,7 @@
 
 El Español Claro es un estilo claro y basado en hechos. Una persona puede entender el texto en una sola lectura sin ser especialista ni tener el español como primera lengua. Cada frase da un dato respaldado por una fuente.
 
-Las reglas tienen los mismos números en todas las ediciones. Consulte la [tabla de idiomas](../README.md#languages). Cada idioma tiene sus propias reglas 19 y 20.
+Las reglas tienen los mismos números en todas las ediciones. Consulte la [lista de idiomas](../README.md#languages). Cada idioma tiene sus propias reglas 19 y 20.
 
 Aplique las reglas al texto que usted escriba. Copie las citas palabra por palabra. Mantenga los nombres de personas, los títulos y los nombres de las entidades que publican cada obra tal como aparecen en la fuente.
 

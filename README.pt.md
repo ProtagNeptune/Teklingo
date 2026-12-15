@@ -5,7 +5,7 @@
 *Teklingo* é um curso para pessoas. *Teknika* é a sua competência para agentes de IA. Partilham 20 regras para pensar e escrever com clareza e com base em factos. O objetivo é que cada texto seja claro à primeira leitura.
 
 - **Português Claro** (português europeu, com base no manual de simplificação da linguagem do LabX)
-- Consulte as outras edições na [tabela de línguas](README.md#languages).
+- Consulte as outras edições na [lista de línguas](README.md#languages).
 
 O Teklingo usa variedades europeias das línguas para dar a conhecer o património linguístico da Europa. Assim, as regras, as lições e a ferramenta de verificação seguem as mesmas convenções de vocabulário, ortografia e pontuação. Consulte as [fontes](SOURCES.md) e os [ficheiros de terceiros](THIRD-PARTY.md).
 
@@ -25,7 +25,7 @@ O Teklingo usa variedades europeias das línguas para dar a conhecer o patrimón
 - [tools/](tools/). A ferramenta Teklingo que verifica um texto e a ferramenta que verifica as listas de factos de Teknika.
 - [LICENSE](LICENSE). A licença MIT deste repositório.
 - [README.pt.md](README.pt.md). Este ficheiro.
-- [Tabela de línguas](README.md#languages). Este ficheiro nas outras edições.
+- [Lista de línguas](README.md#languages). Este ficheiro nas outras edições.
 - [SOURCES.md](SOURCES.md). Fontes de acesso gratuito e livros que pode comprar ou pedir emprestados.
 - [THIRD-PARTY.md](THIRD-PARTY.md). A origem de cada ficheiro de terceiros.
 

@@ -2,7 +2,7 @@
 
 Selkeä suomi on tapa kirjoittaa tosiasioista tutuilla sanoilla. Lukija ymmärtää tekstin yhdellä lukukerralla, vaikka hän ei tuntisi aihetta ja vaikka suomi ei olisi hänen äidinkielensä. Jokainen virke kertoo tosiasian, jonka voit tarkistaa lähteestä.
 
-Säännöillä on samat numerot ja sama sisältö kuin [Simple English](SIMPLE-ENGLISH.md) -säännöillä ja muilla kieliversioilla, jotka on lueteltu [kielitaulukossa](../README.md#languages). Säännöt 19 ja 20 ovat jokaisessa kielessä erilaiset.
+Säännöillä on samat numerot ja sama sisältö kuin [Simple English](SIMPLE-ENGLISH.md) -säännöillä ja muilla kieliversioilla, jotka on lueteltu [kieliluettelossa](../README.md#languages). Säännöt 19 ja 20 ovat jokaisessa kielessä erilaiset.
 
 Selkeä suomi noudattaa suomen yleiskieltä. Se perustuu selkeään virkakieleen. [Hallintolain](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2003/434) 9 §:ssä säädetään kielenkäytöstä: ”Viranomaisen on käytettävä asiallista, selkeää ja ymmärrettävää kieltä.” Kirjoitusohjeet perustuvat pääosin Kotimaisten kielten keskuksen (Kotus) ohjeisiin. Katso [Hyvän virkakielen ohjeet](https://kielitoimistonohjepankki.fi/virkakieli/) ja [Kielitoimiston ohjepankki](https://kielitoimistonohjepankki.fi/).
 

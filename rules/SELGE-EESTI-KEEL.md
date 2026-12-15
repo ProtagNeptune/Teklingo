@@ -2,7 +2,7 @@
 
 Selge eesti keel esitab fakte tavaliste sõnadega. Eesmärk on, et lugeja saaks tekstist aru esimesel lugemisel ka siis, kui teema on talle uus. Iga lause esitab ühe kontrollitava fakti.
 
-Reeglitel on samad numbrid nagu [Simple Englishi reeglitel](SIMPLE-ENGLISH.md) ja teistel [keelte tabelis](../README.md#languages) loetletud väljaannetel. Reeglid 19 ja 20 käsitlevad eesti keelt.
+Reeglitel on samad numbrid nagu [Simple Englishi reeglitel](SIMPLE-ENGLISH.md) ja teistel [keelte loendis](../README.md#languages) loetletud väljaannetel. Reeglid 19 ja 20 käsitlevad eesti keelt.
 
 Kasuta reegleid enda kirjutatud tekstis. Tsiteeri allikat sõna-sõnalt. Säilita inimeste nimede, pealkirjade ja väljaandjate nimede algkuju.
 

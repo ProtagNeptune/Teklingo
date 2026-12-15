@@ -2,7 +2,7 @@
 
 Questo corso ti insegna a pensare e a scrivere in Italiano Chiaro. Ogni lezione dura circa 20 minuti. Fai una lezione al giorno. Poi segui la pratica quotidiana della lezione 8.
 
-Consulta le [regole dell’Italiano Chiaro](../../rules/ITALIANO-CHIARO.md). Trovi le stesse lezioni nel [corso in inglese](../en/). Consulta le altre edizioni nella [tabella delle lingue](../../README.md#languages).
+Consulta le [regole dell’Italiano Chiaro](../../rules/ITALIANO-CHIARO.md). Trovi le stesse lezioni nel [corso in inglese](../en/). Consulta le altre edizioni nella [lista delle lingue](../../README.md#languages).
 
 | Lezione | Argomento | Regole |
 |---|---|---|

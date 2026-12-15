@@ -2,7 +2,7 @@
 
 O Galego Claro é un estilo que expón os feitos con palabras comúns. Quen le pode entender o texto nunha soa lectura, sen coñecer o tema nin ter o galego como primeira lingua. Cada frase expón un feito que se pode comprobar nunha fonte.
 
-O Galego Claro segue o galego estándar das [Normas ortográficas e morfolóxicas do idioma galego](https://publicacions.academia.gal/index.php/rag/catalog/book/252), da Real Academia Galega e do Instituto da Lingua Galega. O estilo baséase nas pautas de escritura clara da Xunta de Galicia. As regras teñen os mesmos números ca as de [Simple English](SIMPLE-ENGLISH.md) e as das outras edicións da [táboa de linguas](../README.md#languages). As regras 19 e 20 mudan en cada lingua.
+O Galego Claro segue o galego estándar das [Normas ortográficas e morfolóxicas do idioma galego](https://publicacions.academia.gal/index.php/rag/catalog/book/252), da Real Academia Galega e do Instituto da Lingua Galega. O estilo baséase nas pautas de escritura clara da Xunta de Galicia. As regras teñen os mesmos números ca as de [Simple English](SIMPLE-ENGLISH.md) e as das outras edicións da [lista de linguas](../README.md#languages). As regras 19 e 20 mudan en cada lingua.
 
 Aplique as regras ao texto que escribe. Copie as citas palabra por palabra. Manteña os nomes das persoas, os títulos e os nomes de quen publica cada obra tal como aparecen na fonte.
 

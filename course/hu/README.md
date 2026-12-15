@@ -2,7 +2,7 @@
 
 Ez a tanfolyam arra tanítja, hogy Közérthető magyarul gondolkodjon, és ne csak írjon. Egy lecke körülbelül 20 perc. Naponta egy leckét végezzen el. Utána kövesse a 8. lecke napi gyakorlását.
 
-A szabályok a [rules/KOZERTHETO-MAGYAR.md](../../rules/KOZERTHETO-MAGYAR.md) fájlban vannak. Ugyanezek a leckék angolul az [angol tanfolyamban](../en/) olvashatók. A többi nyelvet a [nyelvek táblázata](../../README.md#languages) sorolja fel.
+A szabályok a [rules/KOZERTHETO-MAGYAR.md](../../rules/KOZERTHETO-MAGYAR.md) fájlban vannak. Ugyanezek a leckék angolul az [angol tanfolyamban](../en/) olvashatók. A többi nyelvet a [nyelvek listája](../../README.md#languages) sorolja fel.
 
 | Lecke | Téma | Szabályok |
 |---|---|---|

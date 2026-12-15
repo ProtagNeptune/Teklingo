@@ -2,7 +2,7 @@
 
 Este curso ensina a pensar e a escribir en Galego Claro, seguindo o galego estándar das normas da RAG e do ILG. Cada lección dura arredor de 20 minutos. Faga unha lección ao día. Despois siga a práctica cotiá da lección 8.
 
-Consulte as [regras do Galego Claro](../../rules/GALEGO-CLARO.md). As mesmas leccións existen en [Simple English](../en/) e no resto de edicións da [táboa de linguas](../../README.md#languages).
+Consulte as [regras do Galego Claro](../../rules/GALEGO-CLARO.md). As mesmas leccións existen en [Simple English](../en/) e no resto de edicións da [lista de linguas](../../README.md#languages).
 
 | Lección | Tema | Regras |
 |---|---|---|

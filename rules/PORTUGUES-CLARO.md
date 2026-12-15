@@ -2,7 +2,7 @@
 
 O Português Claro é um estilo de escrita claro e factual em português europeu. Um leitor sem formação na área ou cuja primeira língua seja outra entende o texto à primeira leitura. Cada frase apresenta um facto apoiado por uma fonte.
 
-As regras têm os mesmos números em todas as edições. Consulte a [tabela de línguas](../README.md#languages). As regras 19 e 20 variam com a língua.
+As regras têm os mesmos números em todas as edições. Consulte a [lista de línguas](../README.md#languages). As regras 19 e 20 variam com a língua.
 
 As regras aplicam-se aos textos que escreve. Mantenha cada citação palavra por palavra. Conserve os nomes de pessoas, os títulos e os nomes das entidades que publicam os textos tal como aparecem na fonte.
 
