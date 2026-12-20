@@ -24,6 +24,8 @@ Use the original source first. **Wayback** links to a dated capture, sometimes f
 
 ## Checking a draft
 
+> **Windows agents:** If your agent runs without an attached console, launching `python3` may briefly open a terminal window. Use your host’s headless process option, such as `CREATE_NO_WINDOW`, and capture both standard output and standard error. Preserve the exit code so the agent can detect errors. In an existing terminal, use the commands as shown.
+
 Run `python3 tools/teklingo_lint.py --legal --lang fr texte.md` from the repository root. Replace the code and path for your edition. In all 48 editions, selected phrases about accusations or verdicts trigger a warning under rule L6. Check the source, the response and the stage of the case against rules 1, 2, 5 and 6 below.
 
 A correct report can trigger a warning. The linter skips quotations it recognises and can miss quotation boundaries. Check quotes, restrictions and omissions yourself. A clean result cannot establish truth or legality.
