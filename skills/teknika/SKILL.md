@@ -113,7 +113,7 @@ Use the list in three ways:
    - the same statement without its `according_to(…)` or `said(…)`: you dropped the attribution. Put it back, unless the fact is established (rule 1).
 3. **For a pair (two languages),** list the facts of each text separately, with the same identifiers. Then compare the lists. They must be the same.
 
-> **Windows agents:** If your agent runs without an attached console, launching `python3` may briefly open a terminal window. Use your host’s headless process option, such as `CREATE_NO_WINDOW`, and capture both standard output and standard error. Preserve the exit code so failed checks remain visible. In an existing terminal, use the commands as shown.
+> **Windows agents:** If your agent runs without an attached console, launching `python3` may briefly open a terminal window. Use your host’s headless process option, such as `CREATE_NO_WINDOW`, and capture both standard output and standard error. Preserve the exit code so the agent can detect errors. In an existing terminal, use the commands as shown.
 
 `tools/facts.py` does the mechanical part of this. Write each list in a text file, one statement per line. `python3 tools/facts.py check list.txt` checks that each statement is well formed. `python3 tools/facts.py compare source.txt draft.txt` lists the facts added or lost, the qualifiers changed and the attributions dropped. It compares the statements as written, so use the same identifiers in both lists.
 
