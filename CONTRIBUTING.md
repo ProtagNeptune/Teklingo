@@ -39,7 +39,7 @@ Keep jurisdiction-specific guidance in the [Teknika legal guide](skills/teknika/
 ## Shared files
 
 Edit [SKILL.md](skills/teknika/SKILL.md), [legal.md](skills/teknika/legal.md) and the [resources](skills/teknika/resources/) directly.
-The files in `rules/` and `third_party/` are relative Git symlinks. Some checkouts store each link as a file containing its target path.
+The documents in `rules/`, `third_party/` and `tools/teklingo_langs/` are relative Git symlinks. Some checkouts store each link as a file containing its target path.
 Link to the files inside Teknika directly. When you add a rules file, add its symlink too. Keep links inside the skill relative to the file that contains them.
 Copy the whole `skills/teknika` folder to test an installation. Run both self-tests from its `resources` folder.
 

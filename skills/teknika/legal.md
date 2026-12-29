@@ -11,7 +11,7 @@ Load [Teknika](SKILL.md) first. Its 20 rules still apply. This guide gives extra
 
 This guide is not legal advice. These safeguards can support a legal defence. They cannot establish one on their own. Before publication, ask a lawyer in the place where the text is published.
 
-Use the original source first. **Wayback** links to a dated capture, sometimes from the court’s own publication of the same decision. **Local PDF** and **Local extract** link to files in the [Teknika resources](https://github.com/ProtagNeptune/Teklingo/blob/main/THIRD-PARTY.md#legal-sources). An extract reproduces the cited passage. Copies can be incomplete or out of date. Check the original source for current law.
+Use the original source first. **Wayback** links to a dated capture, sometimes from the court’s own publication of the same decision. **Local PDF** and **Local extract** link to files in the [Teknika resources](resources/third_party/legal-sources/). See their [source and licence details](https://github.com/ProtagNeptune/Teklingo/blob/main/THIRD-PARTY.md#legal-sources). An extract reproduces the cited passage. Copies can be incomplete or out of date. Check the original source for current law.
 
 ## Checking a draft
 
@@ -105,7 +105,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Jasan bosanski (`bs`)
 
-**Where:** Bosnia and Herzegovina (standard Bosnian as written in Bosnia and Herzegovina, as `README.bs.md` states). Defamation law is enacted at entity and district level (Federation of Bosnia and Herzegovina, Republika Srpska and Brčko District), not by a single state-level defamation statute.
+**Where:** Bosnia and Herzegovina (standard Bosnian as written in Bosnia and Herzegovina). Defamation law is enacted at entity and district level (Federation of Bosnia and Herzegovina, Republika Srpska and Brčko District), not by a single state-level defamation statute.
 
 **Law:**
 - [Federation of Bosnia and Herzegovina: *Zakon o zaštiti od klevete Federacije Bosne i Hercegovine*, arts. 5 to 8 and 10](https://www.parlament.ba/data/dokumenti/press-kutak/zakon_o_zastiti_od_klevete_federacije_bih_hr.pdf#page=3) ([Wayback](https://web.archive.org/web/20251124191241/https://parlament.ba/data/dokumenti/press-kutak/zakon_o_zastiti_od_klevete_federacije_bih_hr.pdf#page=3 "Captured 2025-11-24")): Sets civil liability for false factual statements harming the reputation of a natural or legal person (art. 6), bars claims by public bodies while letting public officials sue privately (art. 5), exempts opinion, substantial truth and reasonable publication assessed on good faith, professional standards and objective reporting of others' words (art. 7), and weighs correction requests and published corrections in damages (arts. 8 and 10).
@@ -274,7 +274,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Simple English (`en`)
 
-**Where:** England and Wales (United Kingdom). The README gives the variety as European English with British spelling. Scotland and Northern Ireland have their own defamation laws (the Scots and Scottish Gaelic sections cover Scotland). Ireland and Malta also have their own laws. For statements in or authorised by the Senedd, check the [Welsh section](#cymraeg-clir-cy).
+**Where:** England and Wales (United Kingdom). The language list gives the variety as European English with British spelling. Scotland and Northern Ireland have their own defamation laws (the Scots and Scottish Gaelic sections cover Scotland). Ireland and Malta also have their own laws. For statements in or authorised by the Senedd, check the [Welsh section](#cymraeg-clir-cy).
 
 **Law:**
 - [Defamation Act 2013, section 1 (Serious harm)](https://www.legislation.gov.uk/ukpga/2013/26/section/1) ([Wayback](https://web.archive.org/web/20261207184252/https://www.legislation.gov.uk/ukpga/2013/26/section/1 "Captured 2026-12-07")): a statement is defamatory only if its publication has caused or is likely to cause serious harm to the claimant's reputation. For a body that trades for profit, serious harm means serious financial loss.
@@ -327,7 +327,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Greitt føroyskt (`fo`)
 
-**Where:** The Faroe Islands (standard written Faroese, as `README.fo.md` states). Criminal defamation is governed by a Faroese parliamentary Act (criminal law was transferred from Denmark to the Faroe Islands), while civil compensation for non-pecuniary harm to honour applies under a Danish Royal Decree extending the Danish Liability in Damages Act to the Faroe Islands.
+**Where:** The Faroe Islands (standard written Faroese). Criminal defamation is governed by a Faroese parliamentary Act (criminal law was transferred from Denmark to the Faroe Islands), while civil compensation for non-pecuniary harm to honour applies under a Danish Royal Decree extending the Danish Liability in Damages Act to the Faroe Islands.
 
 **Law:**
 - [Faroese Penal Code (*Revsilógin*, *Løgtingslógarkunngerð nr. 8 frá 20.02.2024 um revsing*), §§ 267 to 271](https://logir.fo/Logtingslogarkunngerd/8-fra-20-02-2024-um-revsing-Revsilogin) ([Wayback](https://web.archive.org/web/20260303200817/https://www.logir.fo/Logtingslogarkunngerd/8-fra-20-02-2024-um-revsing-Revsilogin "Captured 2026-03-03")): Faroese Act penalising degrading words or allegations liable to harm public reputation (§ 267) and allegations made against better knowledge or without reasonable grounds (§ 268), exempting allegations proved true or made in good faith under a duty to speak or to protect an evident public, own or third-party interest (§ 269), penalising improperly degrading wording or groundless offensive remarks even if truth is proved (§ 270), and barring proof of a criminal act after a final acquittal (§ 271).
@@ -497,7 +497,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Skýr íslenska (`is`)
 
-**Where:** Iceland (standard written Icelandic, as `README.is.md` states).
+**Where:** Iceland (standard written Icelandic).
 
 **Law:**
 - [Constitution no. 33/1944, arts. 71 and 73](https://www.althingi.is/lagas/nuna/1944033.html) ([Wayback](https://web.archive.org/web/20261106155223/https://www.althingi.is/lagas/nuna/1944033.html "Captured 2026-11-06")) protects privacy and freedom of expression. Statutory restrictions to protect others’ rights or reputation must be necessary and consistent with democratic traditions.
@@ -604,7 +604,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Aiški lietuvių kalba (`lt`)
 
-**Where:** Lithuania (standard written Lithuanian, as `README.lt.md` states).
+**Where:** Lithuania (standard written Lithuanian).
 
 **Law:**
 - [Civil Code of the Republic of Lithuania (*Lietuvos Respublikos civilinis kodeksas*), art. 2.24](https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/TdLiDFwebm/) ([Wayback](https://web.archive.org/web/20261215131007/https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/TdLiDFwebm/ "Captured 2026-12-15")): Lets a person demand retraction and damages for false statements that harm honour or dignity, presumes such statements false until the publisher proves truth, gives a two-week right of free retraction in mass media (art. 2.24(2)), holds media liable when they refuse to name an anonymous source (art. 2.24(5)), exempts false statements about a public figure's state or public work only if the publisher proves good faith (art. 2.24(6)), and extends these rules to legal entities' business reputation (art. 2.24(8)).
@@ -667,7 +667,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Malti Ċar (`mt`)
 
-**Where:** Malta (standard written Maltese in Malta, as `README.mt.md` states).
+**Where:** Malta (standard written Maltese in Malta).
 
 **Law:**
 - [Media and Defamation Act, Chapter 579 (Act XI of 2018, as amended by Legal Notice 175 of 2025), arts. 3 to 7, 11, 15 and 16](https://legislation.mt/eli/cap/579/eng/pdf) ([Wayback](https://web.archive.org/web/20260610005507/https://legislation.mt/eli/cap/579/eng/pdf "Captured 2026-06-10")): Sets civil defamation rules requiring serious reputational harm or serious financial loss for a for-profit body (art. 3(4)), provides defences of substantial truth (art. 4(1)), honest opinion stating its factual basis (art. 4(2) to (4)) within public-figure or public-interest limits (art. 4(5)), and publication on a matter of public interest including impartial dispute reporting (art. 5), weighs pre-publication due diligence and prompt corrections in damages (art. 11), grants a free statutory right of reply for factual misrepresentation within one month (art. 15), and creates liability for knowing or negligent false trade libel damaging a business or property (art. 16).
@@ -687,7 +687,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Jasan crnogorski (`cnr`)
 
-**Where:** Montenegro (standard Montenegrin as written in Montenegro, as `README.cnr.md` states).
+**Where:** Montenegro (standard Montenegrin as written in Montenegro).
 
 **Law:**
 - [Media Law (*Zakon o medijima*, *Službeni list Crne Gore* 54/2024), arts. 4, 38, 45 to 48, 52 and 61 to 65](https://wapi.gov.me/download-preview/cc005aca-4b08-4d6a-b0b5-8d127d2382bc?version=1.0) ([Wayback](https://web.archive.org/web/20250424063056/https://wapi.gov.me/download-preview/cc005aca-4b08-4d6a-b0b5-8d127d2382bc?version=1.0 "Captured 2025-04-24")) ([Official Gazette record 54/2024](https://www.sluzbenilist.me/propisi/370152) ([Wayback](https://web.archive.org/web/20261215131628/https://www.sluzbenilist.me/propisi/370152 "Captured 2026-12-15"))): Requires journalists to verify the origin, truth and completeness of information with due journalistic care before publication (art. 38), sets civil liability and exemptions for faithful official reports, public-interest quotes or interviews without manifest insult or defamation, and reasonable belief in public interest (arts. 45 to 46), bars identifying anyone as an offender or guilty before a final judgment (art. 47), requires objective court reporting and publication of final acquittals on request (art. 48), limits honour-harming content to true public-interest reporting (art. 52), grants a free right of reply and correction within 30 days (arts. 61 to 65), and requires interpretation in line with the European Convention on Human Rights (art. 4).
@@ -708,7 +708,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Čielga davvisámegiella (`se`)
 
-**Where:** Norway, Sweden and Finland (the shared written Northern Sámi standard used in all three countries, as `README.se.md` states).
+**Where:** Norway, Sweden and Finland (the shared written Northern Sámi standard used in all three countries).
 
 **Law:**
 - **Norway:** See also the [Bokmål section](#klarspråk-på-bokmål-nb).
@@ -799,7 +799,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Português Claro (`pt`)
 
-**Where:** Portugal. The README gives the variety as European Portuguese. Other countries where Portuguese is written have their own laws, which this section does not cover.
+**Where:** Portugal. The language list gives the variety as European Portuguese. Other countries where Portuguese is written have their own laws, which this section does not cover.
 
 **Law:**
 - [Código Penal, arts. 31, 180–183 and 187](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34437675) ([Wayback](https://web.archive.org/web/20261126121928/https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34437675 "Captured 2026-11-26")) covers making or repeating to a third party a factual allegation or judgment harmful to another’s honour or reputation, even as a suspicion (art. 180). For a factual allegation, article 180(2) requires a legitimate interest and either proof of truth or serious grounds for a good-faith belief in truth. Good faith fails if the writer neglected the checks the circumstances required. Article 180(3) excludes intimate private and family facts from this defence while preserving article 31(2)(b)–(d) on exercising a right, fulfilling a duty and consent.
@@ -877,7 +877,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Rumantsch Simpel (`rm`)
 
-**Where:** Switzerland, and the canton of Graubünden where Romansh is an official language (Rumantsch Grischun, the written standard used in Swiss federal texts, as `README.rm.md` states). Criminal defamation, civil protection of personality and the statutory right of reply are governed by Swiss federal law, while Graubünden cantonal law governs official languages rather than defamation.
+**Where:** Switzerland, and the canton of Graubünden where Romansh is an official language (Rumantsch Grischun, the written standard used in Swiss federal texts). Criminal defamation, civil protection of personality and the statutory right of reply are governed by Swiss federal law, while Graubünden cantonal law governs official languages rather than defamation.
 
 **Law:**
 - [Swiss Criminal Code (*Schweizerisches Strafgesetzbuch* / *Code pénal suisse*, SR 311.0, 2026-01-01 German consolidation), arts. 173 to 177](https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20260101-de-pdf-a.pdf#page=84) ([Wayback](https://web.archive.org/web/20261215132113/https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20260101-de-pdf-a.pdf#page=84 "Captured 2026-12-15")) (informational English translation as of 2024-07-01: [SR 311.0 EN](https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20240701/en/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20240701-en-pdf-a-1.pdf#page=84) ([Wayback](https://web.archive.org/web/20240721080719/https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20240701/en/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20240701-en-pdf-a-1.pdf#page=84 "Captured 2024-07-21"))): Penalises making or spreading a reputation-damaging accusation or suspicion (art. 173), exempts an accused who proves truth or substantial grounds for honest belief (art. 173(2)) unless the statement lacks public interest or justified cause and is made mainly to speak ill, especially about private or family life (art. 173(3)), penalises knowing falsehood more severely as wilful defamation (art. 174), and penalises insult (art. 177).
@@ -898,7 +898,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Plain Scots (`sco`)
 
-**Where:** Scotland, United Kingdom (written Modern Scots drawing on Central Scots, as `README.sco.md` states). Scots law applies.
+**Where:** Scotland, United Kingdom (written Modern Scots drawing on Central Scots). Scots law applies.
 
 **Law:**
 - [Defamation and Malicious Publication (Scotland) Act 2021 (2021 asp 10), Part 1 (ss. 1 to 2 and 5 to 8), Part 2 (ss. 21 to 24) and Part 3 (ss. 28 and 30)](https://www.legislation.gov.uk/asp/2021/10/pdfs/asp_20210010_en.pdf) ([Wayback](https://web.archive.org/web/20250405201353/https://www.legislation.gov.uk/asp/2021/10/pdfs/asp_20210010_en.pdf "Captured 2025-04-05")): Sets the Scots law of defamation, requiring publication to a third party and actual or likely serious reputational harm, or serious financial loss for a for-profit body (s. 1), barring public authorities from suing while preserving personal claims by individuals (s. 2), providing defences of truth or substantial truth (s. 5), publication on a matter of public interest including impartial dispute reporting (s. 6), and honest opinion indicating its evidential basis (s. 7), creating statutory malicious publication liability for false factual statements aimed at causing financial loss (Part 2, ss. 21 to 24), and letting courts order publication of a judgment summary or removal of a statement (ss. 28 and 30).
@@ -919,7 +919,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Gàidhlig Shìmplidh (`gd`)
 
-**Where:** Scotland, United Kingdom (contemporary written Scottish Gaelic as used in Scotland, as `README.gd.md` states). Scots law applies, shared with Plain Scots (`sco`).
+**Where:** Scotland, United Kingdom (contemporary written Scottish Gaelic as used in Scotland). Scots law applies, shared with Plain Scots (`sco`).
 
 **Law:**
 - [Defamation and Malicious Publication (Scotland) Act 2021 (2021 asp 10), Part 1 (ss. 1 to 2 and 5 to 8), Part 2 (ss. 21 to 24) and Part 3 (ss. 28 and 30)](https://www.legislation.gov.uk/asp/2021/10/pdfs/asp_20210010_en.pdf) ([Wayback](https://web.archive.org/web/20250405201353/https://www.legislation.gov.uk/asp/2021/10/pdfs/asp_20210010_en.pdf "Captured 2025-04-05")): Sets the Scots law of defamation, requiring publication to a third party and actual or likely serious reputational harm, or serious financial loss for a for-profit body (s. 1), barring public authorities from suing while preserving personal claims by individuals (s. 2), providing defences of truth or substantial truth (s. 5), publication on a matter of public interest including impartial dispute reporting (s. 6), and honest opinion indicating its evidential basis (s. 7), creating statutory malicious publication liability for false factual statements aimed at causing financial loss (Part 2, ss. 21 to 24), and letting courts order publication of a judgment summary or removal of a statement (ss. 28 and 30).
@@ -940,7 +940,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Јасан српски (`sr`)
 
-**Where:** Serbia (standard Serbian as written in Serbia, as `README.sr.md` states).
+**Where:** Serbia (standard Serbian as written in Serbia).
 
 **Law:**
 - [Criminal Code of the Republic of Serbia (*Кривични законик*), arts. 170 to 172](https://www.vrh.sud.rs/sites/default/files/attachments/Krivi%C4%8Dni%20zakonik.pdf#page=57) ([Wayback](https://web.archive.org/web/20261215132214/https://www.vrh.sud.rs/sites/default/files/attachments/Krivi%C4%8Dni%20zakonik.pdf#page=57 "Captured 2026-12-15")): Art. 171 on defamation was deleted in 2012. Art. 170 penalises insult. Its para. 4 protects specified expression, including serious criticism in scientific, literary or artistic works and statements made in the course of journalism, official duties, political activity, defending rights or protecting legitimate interests, when the wording or other circumstances show no intent to disparage. Art. 172 covers disclosing or repeating personal or family matters capable of harming honour or reputation. Para. 4 allows proof of truth or reasonable grounds for belief when acting in an official or journalistic capacity, defending a right or protecting a legitimate interest.
@@ -1005,7 +1005,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Español Claro (`es`)
 
-**Where:** Spain. The README gives the variety as European Spanish. Other countries where Spanish is written have their own laws, which this section does not cover.
+**Where:** Spain. The language list gives the variety as European Spanish. Other countries where Spanish is written have their own laws, which this section does not cover.
 
 **Law:**
 - [Constitución Española, artículos 18, 20 and 24](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) ([Wayback](https://web.archive.org/web/20261214102435/https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 "Captured 2026-12-14")): the Constitution guarantees the right to honour (18.1) and the right to communicate truthful information ("información veraz", 20.1.d). These freedoms are limited by the right to honour (20.4). Everyone has the right to the presumption of innocence (24.2).
@@ -1100,7 +1100,7 @@ The sections follow the order of the [language index](resources/languages.md). E
 
 ### Dúdlik Frysk (`fy`)
 
-**Where:** The Netherlands (written West Frisian as taught in Fryslân, as `README.fy.md` states). Dutch national law applies.
+**Where:** The Netherlands (written West Frisian as taught in Fryslân). Dutch national law applies.
 
 **Law:**
 - Follow the [Dutch section](#helder-nederlands-nl) for the codes, correction of misleading coverage and the Supreme Court ruling on evidence available at publication.

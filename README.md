@@ -236,7 +236,7 @@ All editions share the same 20 rule numbers. Each entry gives the language, its 
 - [SOURCES.md](SOURCES.md): free sources, and books to buy or borrow
 - [THIRD-PARTY.md](THIRD-PARTY.md): where each third-party file comes from
 
-The rules, tools and third-party files live inside Teknika. The files in `rules/` and `third_party/` are Git symlinks to them. The commands in `tools/` run the same scripts.
+The rules, tools and third-party files live inside Teknika. The documents in `rules/`, `third_party/` and `tools/teklingo_langs/` are Git symlinks to them. The commands in `tools/` run the same scripts.
 
 ## Licence
 

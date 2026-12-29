@@ -17,7 +17,7 @@ def check_links(path, boundary):
     for link in re.findall(r"\]\(([^ )#\n]+)", path.read_text(encoding="utf-8")):
         if ":" in link:
             continue
-        base = boundary if link.startswith("/") else path.parent
+        base = ROOT if link.startswith("/") else path.parent
         target = (base / unquote(link).lstrip("/")).resolve()
         if not target.exists() or boundary not in (target, *target.parents):
             yield f"{path.relative_to(ROOT)}: missing or external path {link}"
@@ -48,8 +48,12 @@ def check_aliases():
         "third_party/*/references/*.md", "third_party/legal-sources/*",
         "tools/teklingo_langs/README.md",
     ):
-        for path in ROOT.glob(pattern):
-            relative = path.relative_to(ROOT)
+        aliases = {path.relative_to(ROOT) for path in ROOT.glob(pattern)}
+        for path in RESOURCES.glob(pattern):
+            alias = path.relative_to(RESOURCES)
+            aliases.add(alias.with_name("SKILL.md") if path.name == "guide.md" else alias)
+        for relative in sorted(aliases):
+            path = ROOT / relative
             expected = RESOURCES / relative
             if path.name == "SKILL.md":
                 expected = expected.with_name("guide.md")
