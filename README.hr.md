@@ -14,7 +14,7 @@ Pravila, lekcije i alat za provjeru slijede iste norme za riječi, pravopis i in
 - **Za polaznike.** Počnite [tečaj Jasnoga hrvatskog](course/hr/). Prođite jednu lekciju na dan. Lekcije od 1 do 7 imaju vježbe i rješenja. Lekcija 8 donosi svakodnevnu vježbu i kontrolni popis.
 - **Pravila.** Pročitajte [20 pravila za Jasan hrvatski](rules/JASAN-HRVATSKI.md). Pravila 19 i 20 odnose se na hrvatski.
 - **Na engleskome.** Isti je tečaj dostupan na engleskome u mapi [course/en/](course/en/).
-- **Za agente umjetne inteligencije.** Učitajte vještinu Teknika iz datoteke [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ona objašnjava kako pisati, provjeravati tekstove i podučavati stilove. Teknika treba lokalnu kopiju repozitorija jer čita pravila i tečaj.
+- **Za agente umjetne inteligencije.** Učitajte vještinu Teknika iz datoteke [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ona objašnjava kako pisati, provjeravati tekstove i podučavati stilove.
 - **Teknika** · [Pravne smjernice za pisanje o imenovanim osobama i organizacijama](skills/teknika-addon/SKILL.md).
 
 ## Struktura repozitorija

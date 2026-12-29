@@ -14,7 +14,7 @@ D’Reegelen, d’Lektiounen an de Programm fir Texter ze kontrolléiere benotze
 - **Fir Mënschen.** Fänkt mam [Cours Kloert Lëtzebuergesch](course/lb/) un. Maacht eng Lektioun pro Dag. D’Lektiounen 1 bis 7 hunn Übungen an Äntwerten. D’Lektioun 8 huet en deeglechen Übungsplang an eng Lëscht fir Ären Text ze kontrolléieren.
 - **Reegelen.** Liest déi [20 Reegelen](rules/KLOERT-LETZEBUERGESCH.md). D’Reegelen 19 an 20 betreffen d’Lëtzebuergescht.
 - **Op Englesch.** Déi selwecht Lektioune ginn et am [Cours op Englesch](course/en/).
-- **Fir KI-Agenten.** Luet d’[Uleedung Teknika](skills/teknika/SKILL.md). Se erkläert, wéi den Agent Texter schreift, se kontrolléiert an de Cours bäibréngt. Teknika brauch eng lokal Kopie vum Projet, fir d’Reegelen an de Cours ze liesen.
+- **Fir KI-Agenten.** Luet d’[Uleedung Teknika](skills/teknika/SKILL.md). Se erkläert, wéi den Agent Texter schreift, se kontrolléiert an de Cours bäibréngt.
 - **Teknika** · [Juristesch Hiweiser fir Texter iwwer Persounen an Organisatiounen, déi mam Numm genannt ginn](skills/teknika-addon/SKILL.md).
 
 ## Wat am Projet steet

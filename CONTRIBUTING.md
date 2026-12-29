@@ -34,6 +34,19 @@ Keep jurisdiction-specific guidance in the [Teknika legal add-on](skills/teknika
 - State the limits of the checks and flag gaps for a local legal specialist. Include the sources in [SOURCES.md](SOURCES.md).
 - Keep additional linter checks behind `--legal`. They give warnings for human review.
 
+## Update the standalone skill
+
+Edit the original rules, courses, guides and tools. The [Teknika instructions](skills/teknika/SKILL.md) live beside the generated resources.
+Run the following commands at the repository root and include the updated resources in your change.
+
+```sh
+python3 tools/bundle_teknika.py
+python3 tools/bundle_teknika.py --check
+```
+
+The second command checks the files without writing them. Remove obsolete generated files that it reports after you check their paths.
+To test an installation, copy the whole `skills/teknika` folder outside the repository. Run both self-tests below from its `resources` folder.
+
 ## Verification commands
 
 Run these commands from the repository root with Python 3. If your Python 3 executable is named `python`, use that command in place of `python3`.

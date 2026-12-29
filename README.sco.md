@@ -12,7 +12,7 @@
 - **For learners.** Stert the [Plain Scots course](course/sco/). Dae ae lesson a day. Lessons 1 tae 7 hae exercises an answers. Lesson 8 gies ye practice for ilka day an a checklist.
 - **Rules.** Read the [20 rules for Plain Scots](rules/PLAIN-SCOTS.md). Rules 19 an 20 deal wi Scots grammar an writin.
 - **In English.** The [Simple English course](course/en/) haes the same lessons.
-- **For AI agents.** Load the [Teknika skill](skills/teknika/SKILL.md) tae write, check or teach the styles. It reads the rules an the lessons frae a local copy o this repository.
+- **For AI agents.** Load the [Teknika skill](skills/teknika/SKILL.md) tae write, check or teach the styles.
 - **Teknika** · [Legal guidance for writin aboot folk an organisations ye name](skills/teknika-addon/SKILL.md).
 
 ## Whit is in the repository

@@ -12,7 +12,7 @@
 - Tak [skeiðið í greiðum føroyskum](course/fo/). Í pørtunum 1 til 7 eru venjingar og svar. Partur 8 hevur eina dagliga venjing og ein lista til at kanna tín tekst.
 - Les [tær 20 reglurnar](rules/GREITT-FOROYSKT.md). Reglurnar 19 og 20 snúgva seg um føroyskt.
 - Tak sama skeið á enskum í [Simple English](course/en/).
-- Gev einum forriti við eftirgjørdum viti [Teknika-vegleiðingina](skills/teknika/SKILL.md). Forritið skal hava atgongd til reglurnar og skeiðið.
+- Gev einum forriti við eftirgjørdum viti [Teknika-vegleiðingina](skills/teknika/SKILL.md).
 - **Teknika** · [Løgfrøðilig ráð um at skriva um navngivin fólk og feløg](skills/teknika-addon/SKILL.md).
 
 ## Fílur og keldur

@@ -14,7 +14,7 @@ I ngach eagrán, leanann na rialacha, na ceachtanna agus na huirlisí seiceála 
 - **Do dhaoine.** Tosaigh an [cúrsa i nGaeilge Shoiléir](course/ga/). Déan ceacht amháin in aghaidh an lae. Tá cleachtaí agus freagraí i gceachtanna 1 go 7. Tugann ceacht 8 cleachtadh laethúil agus seicliosta.
 - **Rialacha.** Léigh [na 20 riail don Ghaeilge Shoiléir](rules/GAEILGE-SHOILEIR.md). Baineann rialacha 19 agus 20 leis an nGaeilge.
 - **I mBéarla.** Tá an cúrsa céanna i mBéarla in [course/en/](course/en/).
-- **Do ghníomhairí intleachta saorga.** Lódáil Teknika, an scil in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Míníonn sí conas a scríobhann, a sheiceálann agus a mhúineann an gníomhaire na stíleanna. Teastaíonn cóip áitiúil den stór (repository) ó Teknika, mar léann sí na rialacha agus an cúrsa.
+- **Do ghníomhairí intleachta saorga.** Lódáil Teknika, an scil in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Míníonn sí conas a scríobhann, a sheiceálann agus a mhúineann an gníomhaire na stíleanna.
 - **Teknika** · [Treoir dhlíthiúil maidir le scríobh faoi dhaoine agus eagraíochtaí a ainmnítear](skills/teknika-addon/SKILL.md).
 
 ## Ábhar an stóir

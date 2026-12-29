@@ -14,7 +14,7 @@ Edizio bakoitzean, arauek, ikasgaiek eta egiaztatzeko tresnak idazteko irizpide 
 - Hasi [Euskara Argiaren ikastaroa](course/eu/). Lehen zazpi ikasgaiek ariketak eta erantzunak dituzte. Zortzigarren ikasgaiak eguneroko ariketa bat eta egiaztatzeko zerrenda bat ematen ditu.
 - Irakurri [Euskara Argiaren 20 arauak](rules/EUSKARA-ARGIA.md). 19. eta 20. arauek euskara dute gai.
 - Ikastaroa [ingelesez ere eskura dago](course/en/).
-- Adimen artifizialeko agente batekin lan egiteko, kargatu [Teknika trebetasuna](skills/teknika/SKILL.md). Teknikak biltegiaren kopia bat behar du arauak eta ikasgaiak irakurtzeko.
+- Adimen artifizialeko agente batekin lan egiteko, kargatu [Teknika trebetasuna](skills/teknika/SKILL.md).
 - **Teknika** · [Izen-abizenez aipatutako pertsonei eta izendatutako erakundeei buruz idazteko lege-gidalerroak](skills/teknika-addon/SKILL.md).
 
 ## Biltegiaren edukia

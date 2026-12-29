@@ -12,7 +12,7 @@
 - Začněte [kurzem Srozumitelné češtiny](course/cs/). Projděte jednu lekci denně. Lekce 1 až 7 mají cvičení a odpovědi. Lekce 8 nabízí denní procvičování a seznam ke kontrole.
 - Při psaní si otevřete [20 pravidel Srozumitelné češtiny](rules/SROZUMITELNA-CESTINA.md). Pravidla 19 a 20 popisují české zvyklosti.
 - Stejné lekce najdete v [anglickém kurzu](course/en/).
-- Pro agenty umělé inteligence je určená [Teknika](skills/teknika/SKILL.md). Popisuje psaní, kontrolu textů a výuku. Agent potřebuje místní kopii projektu, aby mohl číst pravidla a lekce.
+- Pro agenty umělé inteligence je určená [Teknika](skills/teknika/SKILL.md). Popisuje psaní, kontrolu textů a výuku.
 - **Teknika** · [Právní pokyny pro psaní o konkrétních lidech a organizacích](skills/teknika-addon/SKILL.md).
 
 ## Co projekt obsahuje

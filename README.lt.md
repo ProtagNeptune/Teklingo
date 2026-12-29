@@ -12,7 +12,7 @@ Teklingo yra kursas žmonėms. Teknika yra šio kurso įgūdis dirbtinio intelek
 - Pradėkite [Aiškios lietuvių kalbos kursą](course/lt/). Atlikite po vieną pamoką per dieną. Pirmose septyniose pamokose rasite užduotis ir atsakymus. Aštuntoje rasite kasdienę užduotį ir tikrinimo sąrašą.
 - Perskaitykite [20 Aiškios lietuvių kalbos taisyklių](rules/AISKI-LIETUVIU-KALBA.md).
 - Kursą galite atlikti ir [anglų kalba](course/en/).
-- Jei naudojate dirbtinio intelekto agentą, įkelkite [Teknikos įgūdį](skills/teknika/SKILL.md). Agentui reikia vietinės saugyklos kopijos, kad galėtų skaityti taisykles ir kursą.
+- Jei naudojate dirbtinio intelekto agentą, įkelkite [Teknikos įgūdį](skills/teknika/SKILL.md).
 - **Teknika** · [Teisinės gairės rašant apie įvardytus asmenis ir organizacijas](skills/teknika-addon/SKILL.md).
 
 ## Saugyklos turinys

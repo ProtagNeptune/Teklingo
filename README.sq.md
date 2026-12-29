@@ -14,7 +14,7 @@ Rregullat, mësimet dhe mjeti i kontrollit ndjekin të njëjtat konvencione për
 - **Për nxënësit.** Filloni [kursin e Shqipes së qartë](course/sq/). Bëni një mësim në ditë. Mësimet 1 deri në 7 kanë ushtrime dhe përgjigje. Mësimi 8 jep një praktikë të përditshme dhe një listë kontrolli.
 - **Rregullat.** Lexoni [20 rregullat e Shqipes së qartë](rules/SHQIPE-E-QARTE.md). Rregullat 19 dhe 20 vlejnë posaçërisht për shqipen.
 - **Në anglisht.** I njëjti kurs gjendet edhe në anglisht në [course/en/](course/en/).
-- **Për agjentët e IA-së.** Ngarkoni Teknika-n, aftësinë në [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ajo shpjegon si të shkruani, të kontrolloni dhe të mësoni stilet. Teknika ka nevojë për një kopje vendore të depos, sepse lexon rregullat dhe kursin.
+- **Për agjentët e IA-së.** Ngarkoni Teknika-n, aftësinë në [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ajo shpjegon si të shkruani, të kontrolloni dhe të mësoni stilet.
 - **Teknika** · [Udhëzime ligjore për të shkruar për njerëz dhe organizata të përmendura me emër](skills/teknika-addon/SKILL.md).
 
 ## Struktura e depos

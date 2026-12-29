@@ -1,9 +1,9 @@
 ---
 name: teknika
-description: Write, rewrite, check or teach plain, factual text in Simple English, Français Simple, Español Claro, Português Claro, Einfaches Deutsch, Italiano Chiaro and 42 more European editions in the root README (20 mirrored rules). Use when asked for one of these styles, plain or neutral factual wording in a European language, a faithful pair of texts in two of these languages, or a lesson or exercise in any of these styles.
+description: Write, rewrite, check or teach plain, factual text in Simple English, Français Simple, Español Claro, Português Claro, Einfaches Deutsch, Italiano Chiaro and 42 more European editions in the bundled language index (20 mirrored rules). Use when asked for one of these styles, plain or neutral factual wording in a European language, a faithful pair of texts in two of these languages, or a lesson or exercise in any of these styles.
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   languages: sq eu bs br bg ca hr cs da nl en et fo fi fr gl de el hu is ga it la lv lt lb mk mt cnr se nb nn pl pt oc-provenc-grclass oc-provenc-grmistr ro rm sco gd sr sk sl es sv uk cy fy
   based-on: AminBlg/SimpleEnglish (MIT), quantumsheep/simple-french (MIT)
 ---
@@ -14,15 +14,22 @@ Teknika is Teklingo's skill for AI agents. The course for people, in `course/`, 
 
 Write for readers who may be unfamiliar with the subject or the language. Aim for clarity on the first read. Each sentence states one fact that a source supports.
 
+## Using the skill
+
+Install the whole `teknika` folder, including [resources](resources/). You can use it without a Teklingo checkout.
+Resolve links from this file. Paths in commands and examples start in the [resources folder](resources/) beside this file.
+Run the commands there with Python 3 and the standard library. Use absolute paths for your own files if they are elsewhere.
+You can read the rules and teach the lessons without Python.
+
 ## Choose an edition
 
-1. Open the [language index](../../README.md#languages) in the repository root. Find the requested variety and spelling. Use the exact style name and code from its entry.
+1. Open the [language index](resources/README.md#languages). Find the requested variety and spelling. Use the exact style name and code from its entry.
 2. Follow the **Rules** link in that entry before your first text in the edition in each session. Read the full rules and examples. Check rule 15 for tenses, 17 for address, and 19 and 20 for grammar, spelling and typography.
 3. For teaching, follow the **Course** link in the same entry. The **README** link opens the introduction in that language.
 
 The 48 editions share the same 20 rule numbers. The edition’s rules file takes precedence over the short rules below. Open the file before citing a rule number.
 
-Teknika expects a checkout of the repository. If the full rules are unavailable, explain that limitation and follow the short rules below. Do not guess local conventions. If the course is unavailable, mark any exercises you create as invented.
+If a file is missing, report the incomplete installation. Use the short rules below until you have the full edition. Do not guess local conventions. Label any exercises you create as invented.
 
 ## The 20 rules, short
 
@@ -128,7 +135,7 @@ The comparison checks that a text says what its source says. It does not check t
 
 ## Write a pair (two languages)
 
-The two texts say exactly the same thing: same attribution, figures, units, dates and qualifiers. Translate the facts, not the sentences. Then compare the fact lists of the two texts ("Facts as statements", use 3). For reporting on identifiable people or organisations, apply [the legal add-on’s general rules](../teknika-addon/SKILL.md#general-rules) in both languages. Check the stage of proceedings and each headline separately (rules 6 and 12 of the add-on). A French text can need one more sentence to stay under 25 words. Use the established name in each language (rule 12), and apply each language's typography (rule 20 in each edition’s rules file).
+The two texts say exactly the same thing: same attribution, figures, units, dates and qualifiers. Translate the facts, not the sentences. Then compare the fact lists of the two texts ("Facts as statements", use 3). For reporting on identifiable people or organisations, apply [the legal add-on’s general rules](resources/skills/legal.md#general-rules) in both languages. Check the stage of proceedings and each headline separately (rules 6 and 12 of the add-on). A French text can need one more sentence to stay under 25 words. Use the established name in each language (rule 12), and apply each language's typography (rule 20 in each edition’s rules file).
 
 ## Check a text
 
@@ -141,7 +148,7 @@ python3 tools/teklingo_lint.py text.md
 python3 tools/teklingo_lint.py --lang fr texte.md
 ```
 
-`--lang` takes any code from the [language index](../../README.md#languages), such as `--lang es`, `--lang sv` or `--lang oc-provenc-grclass`. Without `--lang`, the linter guesses the language from the edition README (`README.es.md`), course folder (`course/es/`) or rules filename. If the output shows broken characters, set the environment variable `PYTHONUTF8=1`.
+`--lang` takes any code from the [language index](resources/README.md#languages), such as `--lang es`, `--lang sv` or `--lang oc-provenc-grclass`. Without `--lang`, the linter guesses the language from the edition README (`README.es.md`), course folder (`course/es/`) or rules filename. If the output shows broken characters, set the environment variable `PYTHONUTF8=1`.
 
 An error is always a mistake. Errors cover rule 16 (semicolons, dashes used as punctuation, the abbreviations of each language), English rule 19 (contractions) and the rule-20 typography that is certain. That is French spaces, a missing Spanish ¿ or ¡, and a decimal point before a unit. In Greek, `;` is the question mark, so the linter does not count it as a semicolon. A warning shows a word or a pattern to check. Warnings cover rules 4, 6, 7, 8, 13 and 18, and some forms of rules 15, 17 and 19 in many languages. They also cover the rest of rule 20: spelling, quotation marks, digit groups, the space before %, and a dotted number that may be a decimal. Decide each one. The linter cannot check what needs the grammar of the sentence, such as the agreement of labels, verb aspect or initial mutations. Check these yourself, with the rules file. The third-party linters can also count problems:
 
@@ -154,7 +161,7 @@ A count is not a verdict. No tool can say that a text is plain or fair. Say so w
 
 ## Teach a person
 
-The course has one folder for each edition, such as `course/en/` and `course/fr/`. The [language index](../../README.md#languages) links to each folder. Each folder has the same 8 lessons. Lessons 1 to 7 have exercises and answers. Lesson 8 gives a daily practice and a checklist. When a person asks to learn or practise:
+The course has one folder for each edition, such as `course/en/` and `course/fr/`. The [language index](resources/README.md#languages) links to each folder. Each folder has the same 8 lessons. Lessons 1 to 7 have exercises and answers. Lesson 8 gives a daily practice and a checklist. When a person asks to learn or practise:
 
 1. Ask which language, or use the language they write in.
 2. Give one lesson's idea in a few sentences, then its exercises. Do not show the answers before they try.
@@ -174,10 +181,10 @@ The course has one folder for each edition, such as `course/en/` and `course/fr/
 
 ## When the third-party skills disagree
 
-`third_party/simple-english/SKILL.md` and `third_party/simple-french/SKILL.md` are skills for technical documentation (ASD-STE100, français rationalisé). Use their word lists and checklists. Where they differ from these rules, these rules win: British spelling, not American. Modal verbs ("may", "could") stay when a source uses them (rule 5). French past facts use the passé composé, not the present tense that simple-french uses for them (simple-french uses the infinitive only for instructions). Use the third-party skills as they are only when a person asks for technical documentation or names ASD-STE100.
+`third_party/simple-english/guide.md` and `third_party/simple-french/guide.md` are skills for technical documentation (ASD-STE100, français rationalisé). Use their word lists and checklists. Where they differ from these rules, these rules win: British spelling, not American. Modal verbs ("may", "could") stay when a source uses them (rule 5). French past facts use the passé composé, not the present tense that simple-french uses for them (simple-french uses the infinitive only for instructions). Use the third-party skills as they are only when a person asks for technical documentation or names ASD-STE100.
 
 ## Limits
 
 These rules are for facts, explanations and instructions. They remove persuasion, so they do not fit marketing copy, literature or speeches. Say so, and offer them for the factual parts.
 
-For factual writing that must hold up in law, such as statements about named people or bodies, also load the [legal add-on](../teknika-addon/SKILL.md). Use `--legal` for extra warnings about accusations and verdicts.
+For factual writing that must hold up in law, such as statements about named people or bodies, also load the [legal add-on](resources/skills/legal.md). Use `--legal` for extra warnings about accusations and verdicts.

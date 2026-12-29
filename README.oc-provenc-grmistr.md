@@ -14,7 +14,7 @@ Li règlo, li leiçoun e l’óutis de countourrole seguisson li mèmi counvenci
 - **Pèr li persouno.** Acoumenças lou [cours de Prouvençau Clar](course/oc-provenc-grmistr/). Fasès uno leiçoun pèr jour. Li leiçoun 1 à 7 an d’eisercice e de responso. La leiçoun 8 douno uno pratico quoutidiano e uno listo de verificacioun.
 - **Règlo.** Legissès [li 20 règlo dóu Prouvençau Clar](rules/PROUVENCAU-CLAR.md). Li règlo 19 e 20 regardon lou prouvençau.
 - **En anglés.** Lou meme cours eisisto en anglés dins [course/en/](course/en/).
-- **Pèr lis agènt d’IA.** Cargas Teknika, la coumpetènci dins [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Esplico coume escriéure, verifica e ensigna lis estile. Teknika a besoun d’uno copio loucalo dóu depaus, car legis li règlo e lou cours.
+- **Pèr lis agènt d’IA.** Cargas Teknika, la coumpetènci dins [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Esplico coume escriéure, verifica e ensigna lis estile.
 - **Teknika** · [Counsèu juridi pèr escriéure sus de persouno e d’ourganisme nouma](skills/teknika-addon/SKILL.md).
 
 ## Estruturo dóu depaus

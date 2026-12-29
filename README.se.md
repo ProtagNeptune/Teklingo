@@ -12,7 +12,7 @@
 - Álgge [Čielga davvisámegiela kurssain](course/se/). Bargga ovtta oahppooasi beaivái. Oahppooasit 1 rájes 7 rádjai addet bargobihtáid ja vástádusaid. Oahppooasis 8 lea beaivválaš hárjehallan ja dárkkistanlistu.
 - Loga [20 njuolggadusa](rules/CIELGA-DAVVISAMEGIELLA.md). Njuolggadusat 19 ja 20 gusket davvisámegillii.
 - Seamma kursa lea [eaŋgalasgillii](course/en/).
-- Geavat [Teknika-rávvaga](skills/teknika/SKILL.md) jus barggat dahkujirpmiin. Teknika dárbbaša báikkálaš kopiija prošeavtta fiillain vai dat sáhttá lohkat njuolggadusaid ja kurssa.
+- Geavat [Teknika-rávvaga](skills/teknika/SKILL.md) jus barggat dahkujirpmiin.
 - **Teknika** · [Lágalaš rávvagat namuhuvvon olbmuid ja organisašuvnnaid birra čállimii](skills/teknika-addon/SKILL.md).
 
 ## Fiillat

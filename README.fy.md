@@ -14,7 +14,7 @@ Lês oer de [boarnen](SOURCES.md) en de [bestannen út oare projekten](THIRD-PAR
 - **Foar minsken.** Begjin mei de [kursus Dúdlik Frysk](course/fy/). Doch ien les deis. Yn les 1 oant en mei 7 steane oefeningen mei antwurden. Les 8 jout in deistige oefening en in kontrôlelist.
 - **Regels.** Lês de [20 regels fan Dúdlik Frysk](rules/DUDLIK-FRYSK.md). Regels 19 en 20 geane oer it Frysk.
 - **Yn it Ingelsk.** Deselde kursus is der yn [Simple English](course/en/).
-- **Foar AI-aginten.** Laad de feardichheid [Teknika](skills/teknika/SKILL.md). Dêr stiet hoe’t de agint teksten skriuwt en kontrolearret en hoe’t er de regels útleit. De agint hat in lokale kopy fan it projekt nedich foar de regels en de kursus.
+- **Foar AI-aginten.** Laad de feardichheid [Teknika](skills/teknika/SKILL.md). Dêr stiet hoe’t de agint teksten skriuwt en kontrolearret en hoe’t er de regels útleit.
 - **Teknika** · [Juridyske rjochtlinen foar teksten oer minsken en organisaasjes dy’t by namme neamd wurde](skills/teknika-addon/SKILL.md).
 
 ## Bestannen en mappen

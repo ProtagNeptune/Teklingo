@@ -12,7 +12,7 @@ Tha *Teklingo* na chùrsa do dhaoine. Tha *Teknika* na sgil do dh’àidseantan 
 - **Daoine.** Tòisichibh le [cùrsa Gàidhlig Shìmplidh](course/gd/). Tha eacarsaichean agus freagairtean ann an leasanan 1 gu 7. Tha cleachdadh làitheil agus liosta-sgrùdaidh ann an leasan 8.
 - **Riaghailtean.** Leughaibh [na 20 riaghailtean aig Gàidhlig Shìmplidh](rules/GAIDHLIG-SHIMPLIDH.md).
 - **Beurla.** Gheibh sibh na h-aon leasanan ann an [cùrsa Simple English](course/en/).
-- **Àidseantan AI.** Cleachdaibh [sgil Teknika](skills/teknika/SKILL.md) airson teacsa a sgrìobhadh, sùil a thoirt air agus an cùrsa a theagasg. Feumaidh an sgil lethbhreac ionadail den stòras gus na faidhlichean a leughadh.
+- **Àidseantan AI.** Cleachdaibh [sgil Teknika](skills/teknika/SKILL.md) airson teacsa a sgrìobhadh, sùil a thoirt air agus an cùrsa a theagasg.
 - **Teknika** · [Stiùireadh laghail air sgrìobhadh mu dhaoine is bhuidhnean ainmichte](skills/teknika-addon/SKILL.md).
 
 ## Faidhlichean

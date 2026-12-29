@@ -12,7 +12,7 @@ Teklingo usa variedades europeas para reflejar el patrimonio lingüístico de Eu
 ## Por dónde empezar
 
 - **Para personas.** Empiece el [curso de Español Claro](course/es/). Haga una lección al día. Las lecciones 1 a 7 tienen ejercicios y sus respuestas. La lección 8 ofrece una práctica diaria y una lista de comprobación.
-- **Para agentes de IA.** Cargue Teknika, la habilidad de [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Indica cómo escribir, revisar y enseñar los estilos. Necesita una copia local del repositorio porque lee las reglas y el curso.
+- **Para agentes de IA.** Cargue Teknika, la habilidad de [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Indica cómo escribir, revisar y enseñar los estilos.
 - **Teknika** · [Orientaciones jurídicas para escribir sobre personas y entidades identificables](skills/teknika-addon/SKILL.md).
 - **Reglas.** Consulte las [20 reglas del Español Claro](rules/ESPANOL-CLARO.md). Las reglas 19 y 20 son específicas del español.
 

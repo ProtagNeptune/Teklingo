@@ -12,7 +12,7 @@
 - Începeți [cursul de Română Clară](course/ro/). Faceți o lecție pe zi. Lecțiile de la 1 la 7 au exerciții și răspunsuri. Lecția 8 are o practică zilnică și o listă de verificare.
 - Citiți [cele 20 de reguli pentru Română Clară](rules/ROMANA-CLARA.md). Regulile 19 și 20 arată cum scriem în română.
 - Puteți urma același [curs în engleză](course/en/).
-- Pentru agenții de inteligență artificială, încărcați ghidul [Teknika](skills/teknika/SKILL.md). Ghidul arată cum se scriu și se verifică textele și cum se predă cursul. Teknika citește regulile și lecțiile dintr-o copie locală a proiectului.
+- Pentru agenții de inteligență artificială, încărcați ghidul [Teknika](skills/teknika/SKILL.md). Ghidul arată cum se scriu și se verifică textele și cum se predă cursul.
 - **Teknika** · [Îndrumări juridice pentru texte despre persoane și organizații numite explicit](skills/teknika-addon/SKILL.md).
 
 ## Fișierele proiectului

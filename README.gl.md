@@ -14,7 +14,7 @@ En cada edición, as regras, as leccións e a ferramenta de control seguen as me
 - **Para persoas.** Empece o [curso de Galego Claro](course/gl/). Faga unha lección ao día. As leccións 1 a 7 conteñen exercicios e respostas. A lección 8 propón unha práctica cotiá e unha lista de control.
 - **Regras.** Consulte as [20 regras do Galego Claro](rules/GALEGO-CLARO.md). As regras 19 e 20 son específicas do galego.
 - **En inglés.** O mesmo curso está en inglés en [course/en/](course/en/).
-- **Para axentes de IA.** Cargue Teknika, a competencia en [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Explica como escribir, revisar e ensinar os estilos. Teknika precisa unha copia local do repositorio porque le as regras e o curso.
+- **Para axentes de IA.** Cargue Teknika, a competencia en [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Explica como escribir, revisar e ensinar os estilos.
 - **Teknika** · [Orientacións xurídicas para escribir sobre persoas e entidades identificables](skills/teknika-addon/SKILL.md).
 
 ## Estrutura do repositorio

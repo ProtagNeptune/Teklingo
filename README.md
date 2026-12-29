@@ -9,6 +9,15 @@ Learn to write clear, factual text in 48 editions across 46 languages. Each cour
 - **For learners.** Choose an edition in the [language index](#languages). Open its README for an introduction in that language, or go straight to the course.
 - **For AI agents.** Load [Teknika](skills/teknika/SKILL.md) and follow the rules for the requested edition. For texts about named people or organisations, also consult the [legal add-on](skills/teknika-addon/SKILL.md).
 
+## Install Teknika
+
+Copy the entire [teknika folder](skills/teknika/) into your agent’s skills directory. Keep its `resources` folder beside `SKILL.md`.
+The folder includes all 48 editions, the lessons, the legal guidance and the checking tools.
+You can remove the checkout after copying. The tools use Python 3 and its standard library.
+
+To invoke the [legal add-on](skills/teknika-addon/) by name, also copy its folder next to `teknika`.
+Teknika already includes the same guidance.
+
 ## Help review Teklingo
 
 The language editions and legal guidance are open for review. If you read one of these languages fluently, [find its review issue](https://github.com/ProtagNeptune/Teklingo/issues?q=is%3Aissue%20is%3Aopen%20label%3Aneeds-human%20%22Fluent%20review%20wanted%22%20in%3Atitle). Quote a passage, suggest a change and explain why it reads better.

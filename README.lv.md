@@ -14,7 +14,7 @@ Katra izdevuma noteikumos, nodarbībās un teksta pārbaudes rīkā ievēro vien
 - **Kurss.** Sāciet [kursu latviešu valodā](course/lv/). Pirmajās septiņās nodarbībās ir uzdevumi un atbildes. Astotajā nodarbībā ir ikdienas vingrinājums un pārbaudes saraksts.
 - **Noteikumi.** Lasiet [20 noteikumus latviešu valodā](rules/SKAIDRA-LATVIESU-VALODA.md).
 - **Angļu valodā.** Tas pats kurss ir pieejams [angļu valodā](course/en/).
-- **Mākslīgā intelekta aģentiem.** Ielādējiet [Teknika prasmi](skills/teknika/SKILL.md). Tā palīdz aģentam rakstīt, pārbaudīt tekstus un mācīt kursu. Aģentam vajag projekta failu vietējo kopiju, lai tas varētu lasīt noteikumus un nodarbības.
+- **Mākslīgā intelekta aģentiem.** Ielādējiet [Teknika prasmi](skills/teknika/SKILL.md). Tā palīdz aģentam rakstīt, pārbaudīt tekstus un mācīt kursu.
 - **Teknika** · [Juridiski ieteikumi rakstiem par vārdā nosauktiem cilvēkiem un organizācijām](skills/teknika-addon/SKILL.md).
 
 ## Projekta faili

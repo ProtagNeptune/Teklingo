@@ -14,7 +14,7 @@ Egy kiadáson belül a szabályok, a leckék és az ellenőrző program ugyanazo
 - **Embereknek.** Kezdje el a [Közérthető magyar tanfolyamot](course/hu/). Naponta egy leckét végezzen el. Az első hét leckében feladatok és megoldások vannak. A 8. lecke napi gyakorlást és ellenőrzőlistát ad.
 - **Szabályok.** Olvassa el [a Közérthető magyar 20 szabályát](rules/KOZERTHETO-MAGYAR.md). A 19. és a 20. szabály a magyar nyelvre vonatkozik.
 - **Angolul.** Ugyanez a tanfolyam angolul a [course/en/](course/en/) mappában van.
-- **AI-ügynököknek.** Töltse be a Teknika készséget: [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ez leírja, hogyan ír, ellenőriz és tanít az ügynök az egyes stílusokban. A Teknikának szüksége van a tároló helyi másolatára, mert beolvassa a szabályokat és a tanfolyamot.
+- **AI-ügynököknek.** Töltse be a Teknika készséget: [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ez leírja, hogyan ír, ellenőriz és tanít az ügynök az egyes stílusokban.
 - **Teknika** · [Jogi útmutató a név szerint említett személyekről és szervezetekről szóló szövegekhez](skills/teknika-addon/SKILL.md).
 
 ## A tároló tartalma
