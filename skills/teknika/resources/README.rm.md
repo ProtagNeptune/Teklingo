@@ -19,7 +19,7 @@
 
 - [course/](course/) cuntegna las otg lecziuns en mintga lingua.
 - [rules/](rules/) cuntegna las reglas.
-- [skills/](skills/) cuntegna la cumpetenza Teknika.
+- [teknika/](../) cuntegna la cumpetenza Teknika.
 - [tools/](tools/) cuntegna ils utensils per controllar texts e glistas cun fatgs.
 - [SOURCES.md](SOURCES.md) inditgescha las funtaunas per leger e far exercizis.
 - [THIRD-PARTY.md](THIRD-PARTY.md) inditgescha danunder che las datotecas d’auters projects derivan.

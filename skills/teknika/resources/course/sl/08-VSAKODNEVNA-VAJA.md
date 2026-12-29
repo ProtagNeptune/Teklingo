@@ -42,4 +42,4 @@ Vsa pravila.
 | 3. Mislec | Napišete prvi osnutek, ki prestane kontrolni seznam z enim ali dvema popravkoma. |
 | 4. Mojster | Prepišete zapleteno uradno besedilo, ohranite vse omejitve in zapišete popolnoma enaka dejstva v Jasni slovenščini in Simple English. |
 
-Dober preizkus za četrto raven: dajte svojo različico in izvirnik drugi osebi. Lahko ju daste tudi agentu UI z veščino Teknika ([skills/teknika/](../../../SKILL.md)). Prosite ju, naj izpišeta seznam vseh dejstev iz obeh besedil. Seznama morata biti enaka.
+Dober preizkus za četrto raven: dajte svojo različico in izvirnik drugi osebi. Lahko ju daste tudi agentu UI z veščino Teknika ([SKILL.md](../../../SKILL.md)). Prosite ju, naj izpišeta seznam vseh dejstev iz obeh besedil. Seznama morata biti enaka.

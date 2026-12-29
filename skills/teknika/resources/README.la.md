@@ -21,7 +21,7 @@ Regulae, lectiones et instrumentum quod textus inspicit eandem formam verborum, 
 
 - [course/](course/). Cursus, cum 8 lectionibus in quaque lingua.
 - [rules/](rules/). Viginti regulae in quaque lingua.
-- [skills/](skills/). Teknika, ars pro instrumentis intellegentiae artificialis.
+- [teknika/](../). Teknika, ars pro instrumentis intellegentiae artificialis.
 - [third_party/](third_party/). Documenta ex duobus inceptis sub licentia MIT. Licentiae eorum in hoc loco sunt.
 - [tools/](tools/). Instrumentum quod textum inspicit et instrumentum quod indices factorum comparat.
 - [LICENSE](LICENSE). Licentia MIT huius incepti.

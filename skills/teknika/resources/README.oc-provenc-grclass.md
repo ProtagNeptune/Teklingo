@@ -14,14 +14,14 @@ Lei règlas, lei liçons e l’otís de verificacion seguisson lei meteissei con
 - **Per lei personas.** Començatz lo [cors de Provençau Clar](course/oc-provenc-grclass/). Fasètz una leiçon per jorn. Lei liçons 1 a 7 an d’exercicis e de respònsas. La leiçon 8 prepausa una practica quotidiana e una lista de contraròtle.
 - **Règlas.** Legissètz lei [20 règlas dau Provençau Clar](rules/PROVENCAU-CLAR.md). Lei règlas 19 e 20 pertòcan lo provençau.
 - **En anglés.** Lo meteis cors existís en anglés dins [course/en/](course/en/).
-- **Per leis agents d’IA.** Cargatz Teknika, la competéncia dins [../SKILL.md](../SKILL.md). Explica coma escriure, verificar lei tèxtes e ensenhar leis estils.
+- **Per leis agents d’IA.** Cargatz Teknika, la competéncia dins [SKILL.md](../SKILL.md). Explica coma escriure, verificar lei tèxtes e ensenhar leis estils.
 - **Teknika** · [Conselhs juridics per escriure sus de personas e d’organismes nommats](skills/legal.md).
 
 ## Estructura dau depaus
 
 - [course/](course/). Lo cors, amb 8 liçons dins cada lenga.
 - [rules/](rules/). Lei 20 règlas dins cada lenga.
-- [skills/](skills/). Teknika, la competéncia per leis agents d’IA.
+- [teknika/](../). Teknika, la competéncia per leis agents d’IA.
 - [third_party/](third_party/). Fichiers de dos projèctes amb licéncia MIT. Lo dorsier garda sei licéncias.
 - [tools/](tools/). L’otís Teklingo que verifica un tèxte e l’otís que verifica lei listas de fachs de Teknika.
 - [LICENSE](LICENSE). La licéncia MIT d’aqueste depaus.

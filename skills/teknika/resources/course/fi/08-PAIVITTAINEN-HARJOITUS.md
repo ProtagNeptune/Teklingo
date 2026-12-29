@@ -41,4 +41,4 @@ Kaikki säännöt.
 | 3. Ajattelija | Kirjoittaa ensimmäisen version, joka läpäisee tarkistuslistan yhden tai kahden korjauksen jälkeen. |
 | 4. Mestari | Kirjoittaa mutkikkaan virallisen tekstin uudelleen, säilyttää jokaisen tarkennuksen ja saa samat tosiasiat selkeällä suomella ja toisella kurssin kielellä. |
 
-Hyvä testi tasolle 4 on antaa oma tekstisi ja alkuperäinen teksti toiselle ihmiselle. Voit antaa ne myös tekoälyagentille, jolla on Teknika-taito ([skills/teknika/](../../../SKILL.md)). Pyydä ihmistä tai agenttia luettelemaan jokainen tosiasia molemmista teksteistä. Kahden luettelon pitää olla samat.
+Hyvä testi tasolle 4 on antaa oma tekstisi ja alkuperäinen teksti toiselle ihmiselle. Voit antaa ne myös tekoälyagentille, jolla on Teknika-taito ([SKILL.md](../../../SKILL.md)). Pyydä ihmistä tai agenttia luettelemaan jokainen tosiasia molemmista teksteistä. Kahden luettelon pitää olla samat.

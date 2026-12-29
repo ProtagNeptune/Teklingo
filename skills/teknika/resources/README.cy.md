@@ -19,7 +19,7 @@ Mae *Teklingo* yn gwrs i bobl. Mae *Teknika* yn rhoi’r un rheolau i asiantau d
 
 - [course/](course/). Gwersi ac ymarferion.
 - [rules/](rules/). Yr 20 rheol ym mhob iaith.
-- [skills/](skills/). Y sgìl i asiantau DA.
+- [teknika/](../). Y sgìl i asiantau DA.
 - [tools/](tools/). Offer i wirio testun a chymharu rhestrau o ffeithiau.
 - [SOURCES.md](SOURCES.md). Canllawiau, testunau ymarfer a llyfrau i’w prynu neu eu benthyg.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Manylion am ffeiliau o brosiectau eraill.

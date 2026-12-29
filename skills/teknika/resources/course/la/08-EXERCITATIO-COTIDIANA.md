@@ -42,4 +42,4 @@ Omnes regulae.
 | 3. Cogitator | Primum exemplar scribere quod post unam aut duas correctiones indici satisfacit. |
 | 4. Magister | Textum publicum difficilem rescribere. Omnia facta, numeros et fontes servare. Eadem facta lingua Latina Plana et alia lingua cursus dicere. |
 
-Probatio bona gradus 4: textum tuum et textum originalem alteri homini da. Eos etiam instrumento intellegentiae artificialis dare potes quod Teknika adhibet ([skills/teknika/](../../../SKILL.md)). Roga ut omnia facta utriusque textus enumeret. Duo indices idem continere debent.
+Probatio bona gradus 4: textum tuum et textum originalem alteri homini da. Eos etiam instrumento intellegentiae artificialis dare potes quod Teknika adhibet ([SKILL.md](../../../SKILL.md)). Roga ut omnia facta utriusque textus enumeret. Duo indices idem continere debent.

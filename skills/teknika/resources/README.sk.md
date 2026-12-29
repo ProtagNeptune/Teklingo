@@ -21,7 +21,7 @@ V každom vydaní sa pravidlá, lekcie a nástroj na kontrolu textu riadia rovna
 
 - [course/](course/). Osem lekcií pre každé vydanie.
 - [rules/](rules/). Pravidlá jednotlivých vydaní.
-- [skills/](skills/). Návod pre agentov umelej inteligencie.
+- [teknika/](../). Návod pre agentov umelej inteligencie.
 - [tools/](tools/). Nástroj na kontrolu textu a nástroj na porovnávanie zoznamov faktov.
 - [third_party/](third_party/). Súbory z iných projektov s ich licenciami.
 - [SOURCES.md](SOURCES.md). Voľne prístupné zdroje a knihy, ktoré si môžete kúpiť alebo požičať.

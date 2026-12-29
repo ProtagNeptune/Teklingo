@@ -41,4 +41,4 @@ Tóuti li règlo.
 | 3. Pensaire | Escriéure un proumié tèste que passo la listo emé uno o dos courreicioun. |
 | 4. Mèstre | Tourna escriéure un tèste ouficiau coumplèisse, garda cado precisioun, e avé li mèmi fa en Prouvençau Clar e en Simple English. |
 
-Un bon tèst pèr lou nivèu 4: dounas vosto versioun e l’óuriginau à-n-uno autro persouno. Poudès tambèn li douna à-n-un agènt d’IA emé la coumpetènci Teknika ([skills/teknika/](../../../SKILL.md)). Demandas-ié de lista cado fa dins cado tèste. Li dos listo dèvon èstre pariero.
+Un bon tèst pèr lou nivèu 4: dounas vosto versioun e l’óuriginau à-n-uno autro persouno. Poudès tambèn li douna à-n-un agènt d’IA emé la coumpetènci Teknika ([SKILL.md](../../../SKILL.md)). Demandas-ié de lista cado fa dins cado tèste. Li dos listo dèvon èstre pariero.

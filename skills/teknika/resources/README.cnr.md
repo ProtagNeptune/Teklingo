@@ -21,7 +21,7 @@ Pravila, lekcije i alat za provjeru slijede iste jezičke običaje. Izvore i por
 
 - [course/](course/). Osam lekcija za svako izdanje.
 - [rules/](rules/). Dvadeset pravila za svako izdanje.
-- [skills/](skills/). Vodič Teknika za agente.
+- [teknika/](../). Vodič Teknika za agente.
 - [tools/](tools/). Alat za provjeru teksta i alat za provjeru spiskova činjenica.
 - [third_party/](third_party/). Datoteke iz drugih projekata s njihovim licencama.
 - [SOURCES.md](SOURCES.md). Besplatni izvori i knjige koje možete kupiti ili pozajmiti.

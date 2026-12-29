@@ -21,7 +21,7 @@ Säännöt, oppitunnit ja tarkistustyökalu noudattavat jokaisessa kieliversioss
 
 - [course/](course/). Kurssi, jossa on 8 oppituntia jokaisella kielellä.
 - [rules/](rules/). 20 sääntöä jokaisella kielellä.
-- [skills/](skills/). Teknika, taito tekoälyagenteille.
+- [teknika/](../). Teknika, taito tekoälyagenteille.
 - [third_party/](third_party/). Tiedostoja kahdesta projektista, joilla on MIT-lisenssi. Kansiossa ovat projektien lisenssit.
 - [tools/](tools/). Teklingon työkalu, joka tarkistaa tekstin, ja työkalu, joka tarkistaa Teknikan tosiasialuettelot.
 - [LICENSE](LICENSE). Tämän repositorion MIT-lisenssi.

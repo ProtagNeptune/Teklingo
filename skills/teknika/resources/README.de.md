@@ -12,7 +12,7 @@ Teklingo verwendet europäische Sprachvarianten, um das sprachliche Erbe Europas
 ## So fangen Sie an
 
 - **Für Lernende.** Beginnen Sie den [Kurs in Einfachem Deutsch](course/de/). Bearbeiten Sie eine Lektion pro Tag. Die Lektionen 1 bis 7 enthalten Übungen und Lösungen. Lektion 8 enthält eine Übung für jeden Tag und eine Checkliste.
-- **Für KI-Agenten.** Laden Sie Teknika, die Erweiterung in [../SKILL.md](../SKILL.md). Teknika erklärt, wie Sie in den Stilen schreiben, Texte prüfen und die Stile vermitteln.
+- **Für KI-Agenten.** Laden Sie Teknika, die Erweiterung in [SKILL.md](../SKILL.md). Teknika erklärt, wie Sie in den Stilen schreiben, Texte prüfen und die Stile vermitteln.
 - **Teknika** · [Rechtliche Hinweise für Texte über namentlich genannte Personen und Organisationen](skills/legal.md).
 - **Regeln.** Lesen Sie die [20 Regeln für Einfaches Deutsch](rules/EINFACHES-DEUTSCH.md). Die Regeln 19 und 20 gelten für Deutsch.
 
@@ -20,7 +20,7 @@ Teklingo verwendet europäische Sprachvarianten, um das sprachliche Erbe Europas
 
 - [course/](course/). Der Kurs mit 8 Lektionen pro Sprache.
 - [rules/](rules/). Die 20 Regeln in jeder Sprache.
-- [skills/](skills/). Teknika, die Erweiterung für KI-Agenten.
+- [teknika/](../). Teknika, die Erweiterung für KI-Agenten.
 - [third_party/](third_party/). Dateien aus zwei Projekten unter der MIT-Lizenz. Der Ordner enthält die Lizenzen dieser Projekte.
 - [tools/](tools/). Das Teklingo-Werkzeug zum Prüfen von Texten und das Werkzeug zum Prüfen von Teknikas Faktenlisten.
 - [LICENSE](LICENSE). Die MIT-Lizenz dieses Repositoriums.

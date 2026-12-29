@@ -21,7 +21,7 @@ D’Reegelen, d’Lektiounen an de Programm fir Texter ze kontrolléiere benotze
 
 - [course/](course/). Aacht Lektioune pro Sprooch.
 - [rules/](rules/). Déi 20 Reegele pro Sprooch.
-- [skills/](skills/). D’Uleedung Teknika fir KI-Agenten.
+- [teknika/](../). D’Uleedung Teknika fir KI-Agenten.
 - [third_party/](third_party/). Fichiere vun anere Projete mat der MIT-Lizenz.
 - [tools/](tools/). Programmer fir Texter a Faktelëschten ze kontrolléieren.
 - [LICENSE](LICENSE). D’MIT-Lizenz vum Projet.

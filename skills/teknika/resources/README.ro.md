@@ -19,7 +19,7 @@
 
 - [course/](course/). Lecțiile cursului.
 - [rules/](rules/). Regulile pentru fiecare limbă.
-- [skills/](skills/). Ghidul Teknika.
+- [teknika/](../). Ghidul Teknika.
 - [tools/](tools/). Instrumentele pentru verificarea textelor și a listelor de fapte.
 - [SOURCES.md](SOURCES.md). Sursele pe care le puteți citi gratuit și cărțile pe care le puteți cumpăra sau împrumuta.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Originea fișierelor preluate din alte proiecte.

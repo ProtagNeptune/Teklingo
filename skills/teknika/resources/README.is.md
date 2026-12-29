@@ -21,7 +21,7 @@ Reglurnar, kennsluefnið og yfirferðarforritið nota sömu venjur um orð, staf
 
 - [course/](course/). Námskeiðið.
 - [rules/](rules/). Reglurnar.
-- [skills/](skills/). Leiðbeiningar fyrir gervigreindarverkfæri.
+- [teknika/](../). Leiðbeiningar fyrir gervigreindarverkfæri.
 - [tools/](tools/). Forrit sem fer yfir texta og forrit sem ber saman lista yfir staðreyndir.
 - [third_party/](third_party/). Skrár úr tveimur verkefnum með MIT-leyfi.
 - [SOURCES.md](SOURCES.md). Heimildir sem má lesa án greiðslu og bækur sem má kaupa eða fá að láni.

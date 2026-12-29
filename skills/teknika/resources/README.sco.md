@@ -19,7 +19,7 @@
 
 - [course/](course/). The lessons.
 - [rules/](rules/). The writin rules.
-- [skills/](skills/). The Teknika skill for AI agents.
+- [teknika/](../). The Teknika skill for AI agents.
 - [third_party/](third_party/). Files an licences frae ither projects.
 - [tools/](tools/). Tools tae check the style o a text an compare lists o facts.
 - [SOURCES.md](SOURCES.md). Soorces ye can read for free an books ye can buy or borrow.

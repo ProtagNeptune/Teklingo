@@ -41,4 +41,4 @@ All rules.
 | 3. Thinker | Write a first draft that passes the checklist with one or two fixes. |
 | 4. Master | Rewrite a complex official text, keep every qualifier, and get the same facts in Simple English and Français Simple. |
 
-A good test for level 4: give your version and the original to another person. You can also give them to an AI agent with the Teknika skill ([skills/teknika/](../../../SKILL.md)). Ask them to list every fact in each text. The two lists must be the same.
+A good test for level 4: give your version and the original to another person. You can also give them to an AI agent with the Teknika skill ([SKILL.md](../../../SKILL.md)). Ask them to list every fact in each text. The two lists must be the same.

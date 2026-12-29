@@ -12,7 +12,7 @@ O Teklingo usa variedades europeias das línguas para dar a conhecer o patrimón
 ## Por onde começar
 
 - **Para pessoas.** Comece o [curso de Português Claro](course/pt/). Faça uma lição por dia. As lições 1 a 7 têm exercícios e as respetivas respostas. A lição 8 propõe uma prática diária e dá uma lista de verificação.
-- **Para agentes de IA.** Carregue Teknika, a competência de [../SKILL.md](../SKILL.md). Explica como escrever, verificar e ensinar os estilos.
+- **Para agentes de IA.** Carregue Teknika, a competência de [SKILL.md](../SKILL.md). Explica como escrever, verificar e ensinar os estilos.
 - **Teknika** · [Orientações jurídicas para escrever sobre pessoas e entidades identificáveis](skills/legal.md).
 - **Regras.** Consulte as [20 regras do Português Claro](rules/PORTUGUES-CLARO.md). As regras 19 e 20 são próprias do português.
 
@@ -20,7 +20,7 @@ O Teklingo usa variedades europeias das línguas para dar a conhecer o patrimón
 
 - [course/](course/). O curso, com 8 lições em cada língua.
 - [rules/](rules/). As 20 regras em cada língua.
-- [skills/](skills/). Teknika, a competência para agentes de IA.
+- [teknika/](../). Teknika, a competência para agentes de IA.
 - [third_party/](third_party/). Ficheiros de dois projetos com licença MIT. A pasta inclui as licenças desses projetos.
 - [tools/](tools/). A ferramenta Teklingo que verifica um texto e a ferramenta que verifica as listas de factos de Teknika.
 - [LICENSE](LICENSE). A licença MIT deste repositório.

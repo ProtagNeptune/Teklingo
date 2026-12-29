@@ -82,7 +82,7 @@ comparables entre deux textes. Ils ne sont pas un verdict de conformité.
 Pour chaque violation, donner trois éléments : le numéro de règle, le texte
 fautif, la réécriture conforme.
 
-Ne citer que les numéros de règle présents dans `SKILL.md`. Un numéro inventé
+Ne citer que les numéros de règle présents dans `../guide.md`. Un numéro inventé
 est précisément la faute que ce projet veut empêcher.
 
 Terminer le rapport par cette phrase quand l'utilisateur demande la conformité :

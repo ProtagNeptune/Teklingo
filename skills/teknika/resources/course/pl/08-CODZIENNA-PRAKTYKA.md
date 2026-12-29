@@ -42,4 +42,4 @@ Wszystkie zasady.
 | 3. Myślenie | Napisać pierwszą wersję, która spełnia listę kontrolną po jednej lub dwóch poprawkach. |
 | 4. Biegłość | Przepisać trudny tekst urzędowy, zachować każde zastrzeżenie i podać te same fakty w prostej polszczyźnie i w innym języku kursu. |
 
-Sprawdzian poziomu 4: daj swoją wersję i oryginał innej osobie. Możesz też dać je agentowi AI, który używa umiejętności Teknika ([skills/teknika/](../../../SKILL.md)). Poproś o listę wszystkich faktów w każdym tekście. Obie listy muszą być takie same.
+Sprawdzian poziomu 4: daj swoją wersję i oryginał innej osobie. Możesz też dać je agentowi AI, który używa umiejętności Teknika ([SKILL.md](../../../SKILL.md)). Poproś o listę wszystkich faktów w każdym tekście. Obie listy muszą być takie same.

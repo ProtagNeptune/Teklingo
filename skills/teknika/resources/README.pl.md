@@ -14,14 +14,14 @@ Zobacz [źródła](SOURCES.md) i [pliki stron trzecich](THIRD-PARTY.md).
 - **Dla uczących się.** Zacznij [kurs prostej polszczyzny](course/pl/). Rób jedną lekcję dziennie. Lekcje od 1 do 7 mają ćwiczenia i odpowiedzi. Lekcja 8 podaje codzienną praktykę i listę kontrolną.
 - **Zasady.** Przeczytaj [20 zasad prostej polszczyzny](rules/PROSTA-POLSZCZYZNA.md). Zasady 19 i 20 dotyczą tylko polszczyzny.
 - **Kurs po angielsku.** Te same lekcje są w [kursie Simple English](course/en/).
-- **Dla agentów AI.** Wczytaj Teknikę, umiejętność z pliku [../SKILL.md](../SKILL.md). Teknika mówi, jak pisać i sprawdzać teksty w tych stylach oraz jak ich uczyć.
+- **Dla agentów AI.** Wczytaj Teknikę, umiejętność z pliku [SKILL.md](../SKILL.md). Teknika mówi, jak pisać i sprawdzać teksty w tych stylach oraz jak ich uczyć.
 - **Teknika** · [Wskazówki prawne dotyczące pisania o konkretnych osobach i organizacjach](skills/legal.md).
 
 ## Układ repozytorium
 
 - [course/](course/). Kurs, 8 lekcji w każdym języku.
 - [rules/](rules/). 20 zasad w każdym języku.
-- [skills/](skills/). Teknika, umiejętność dla agentów AI.
+- [teknika/](../). Teknika, umiejętność dla agentów AI.
 - [third_party/](third_party/). Pliki z dwóch projektów na licencji MIT, razem z ich licencjami.
 - [tools/](tools/). Narzędzie Teklingo, które sprawdza tekst, i narzędzie, które sprawdza listy faktów Tekniki.
 - [LICENSE](LICENSE). Licencja MIT tego repozytorium.

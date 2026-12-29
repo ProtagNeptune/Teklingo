@@ -21,7 +21,7 @@ Katra izdevuma noteikumos, nodarbībās un teksta pārbaudes rīkā ievēro vien
 
 - [course/](course/). Kursa nodarbības.
 - [rules/](rules/). Rakstīšanas noteikumi.
-- [skills/](skills/). Teknika prasme.
+- [teknika/](../). Teknika prasme.
 - [tools/](tools/). Rīki teksta un faktu sarakstu pārbaudei.
 - [third_party/](third_party/). Citu projektu faili un licences.
 - [SOURCES.md](SOURCES.md). Brīvi lasāmi avoti un grāmatas, ko var nopirkt vai aizņemties.

@@ -19,7 +19,7 @@ Teklingo yra kursas žmonėms. Teknika yra šio kurso įgūdis dirbtinio intelek
 
 - [course/](course/). Aštuonios pamokos kiekviena kalba.
 - [rules/](rules/). Taisyklės.
-- [skills/](skills/). Teknikos įgūdis.
+- [teknika/](../). Teknikos įgūdis.
 - [tools/](tools/). Įrankiai tekstams ir faktų sąrašams tikrinti.
 - [SOURCES.md](SOURCES.md). Šaltiniai ir jų naudojimo sąlygos.
 - [third_party/](third_party/). Kitų projektų failai ir licencijos. Jų kilmė aprašyta [THIRD-PARTY.md](THIRD-PARTY.md).

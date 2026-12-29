@@ -41,4 +41,4 @@ Na rialacha go léir.
 | 3. Smaointeoir | Dréacht tosaigh a scríobh a shásaíonn an seicliosta tar éis athrú nó dhó. |
 | 4. Máistir | Téacs oifigiúil casta a athscríobh, gach cáilitheoir a choinneáil, agus na fíricí céanna a fháil i nGaeilge Shoiléir agus i dteanga eile den chúrsa. |
 
-Is maith an tástáil ar leibhéal 4 do théacs agus an bunleagan a thabhairt do dhuine eile. Is féidir leat iad a thabhairt freisin do ghníomhaire intleachta saorga le Teknika ([skills/teknika/](../../../SKILL.md)). Iarr ar an duine nó ar an ngníomhaire gach fíric sa dá théacs a liostú. Ba chóir go mbeadh an dá liosta mar a chéile.
+Is maith an tástáil ar leibhéal 4 do théacs agus an bunleagan a thabhairt do dhuine eile. Is féidir leat iad a thabhairt freisin do ghníomhaire intleachta saorga le Teknika ([SKILL.md](../../../SKILL.md)). Iarr ar an duine nó ar an ngníomhaire gach fíric sa dá théacs a liostú. Ba chóir go mbeadh an dá liosta mar a chéile.

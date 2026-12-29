@@ -200,7 +200,7 @@ All editions share the same 20 rule numbers. Each entry gives the language, its 
 
 - [course/](course/): the course, 8 lessons in each language
 - [rules/](rules/): the 20 rules, in each language
-- [skills/](skills/): Teknika, the skill for AI agents, and its legal add-on
+- [teknika/](../): Teknika, the skill for AI agents, and its legal add-on
 - [third_party/](third_party/): files from two projects under the MIT licence, with their own licences
 - [tools/](tools/): the Teklingo linter, which checks a text, and the checker for Teknika's fact lists
 - [LICENSE](LICENSE): the MIT licence of this repository

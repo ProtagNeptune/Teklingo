@@ -14,14 +14,14 @@ Egy kiadáson belül a szabályok, a leckék és az ellenőrző program ugyanazo
 - **Embereknek.** Kezdje el a [Közérthető magyar tanfolyamot](course/hu/). Naponta egy leckét végezzen el. Az első hét leckében feladatok és megoldások vannak. A 8. lecke napi gyakorlást és ellenőrzőlistát ad.
 - **Szabályok.** Olvassa el [a Közérthető magyar 20 szabályát](rules/KOZERTHETO-MAGYAR.md). A 19. és a 20. szabály a magyar nyelvre vonatkozik.
 - **Angolul.** Ugyanez a tanfolyam angolul a [course/en/](course/en/) mappában van.
-- **AI-ügynököknek.** Töltse be a Teknika készséget: [../SKILL.md](../SKILL.md). Ez leírja, hogyan ír, ellenőriz és tanít az ügynök az egyes stílusokban.
+- **AI-ügynököknek.** Töltse be a Teknika készséget: [SKILL.md](../SKILL.md). Ez leírja, hogyan ír, ellenőriz és tanít az ügynök az egyes stílusokban.
 - **Teknika** · [Jogi útmutató a név szerint említett személyekről és szervezetekről szóló szövegekhez](skills/legal.md).
 
 ## A tároló tartalma
 
 - [course/](course/). A tanfolyam, nyelvenként 8 leckével.
 - [rules/](rules/). A 20 szabály minden nyelven.
-- [skills/](skills/). A Teknika, a készség AI-ügynököknek.
+- [teknika/](../). A Teknika, a készség AI-ügynököknek.
 - [third_party/](third_party/). Két MIT-licences projekt fájljai. A mappában vannak a két projekt licencei is.
 - [tools/](tools/). A Teklingo szövegellenőrző programja, és a program, amely a Teknika tényekből álló listáit ellenőrzi.
 - [LICENSE](LICENSE). A tároló MIT-licence.

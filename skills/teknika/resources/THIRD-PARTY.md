@@ -1,11 +1,14 @@
 # Third-party files
 
-Teklingo reuses files from two projects under the MIT licence. Each folder keeps its original `LICENSE` file with its copyright notices, as the MIT licence requires. We did not change these files. Our own notes about them are in [README.md](README.md) and in [../SKILL.md](../SKILL.md).
+Teklingo reuses files from two projects under the MIT licence. Each folder keeps its original `LICENSE` file with its copyright notices, as the MIT licence requires. The repository keeps the original files in `third_party/`. Our own notes about them are in [README.md](README.md) and in [SKILL.md](../SKILL.md).
 
 | Folder | Source | Commit | Copyright | Licence |
 |---|---|---|---|---|
 | [third_party/simple-english/](third_party/simple-english/) | [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | `300432a9e4c473229a7049ab61b8ca2522d9214c` | Copyright (c) 2026 AminBlg | [MIT](third_party/simple-english/LICENSE) |
 | [third_party/simple-french/](third_party/simple-french/) | [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) | `f6b679498e8baf75d7d096dead3d6ac68d81ddb2` | Copyright (c) 2026 AminBlg, Copyright (c) 2026 Nathanael Demacon | [MIT](third_party/simple-french/LICENSE) |
+
+The standalone Teknika folder uses `guide.md` for each third-party `SKILL.md` so that agents load Teknika by default.
+The bundled copies update references to these filenames and use a single final newline in Markdown files.
 
 Files taken from each project:
 

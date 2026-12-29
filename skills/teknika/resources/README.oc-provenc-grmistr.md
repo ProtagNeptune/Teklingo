@@ -14,14 +14,14 @@ Li règlo, li leiçoun e l’óutis de countourrole seguisson li mèmi counvenci
 - **Pèr li persouno.** Acoumenças lou [cours de Prouvençau Clar](course/oc-provenc-grmistr/). Fasès uno leiçoun pèr jour. Li leiçoun 1 à 7 an d’eisercice e de responso. La leiçoun 8 douno uno pratico quoutidiano e uno listo de verificacioun.
 - **Règlo.** Legissès [li 20 règlo dóu Prouvençau Clar](rules/PROUVENCAU-CLAR.md). Li règlo 19 e 20 regardon lou prouvençau.
 - **En anglés.** Lou meme cours eisisto en anglés dins [course/en/](course/en/).
-- **Pèr lis agènt d’IA.** Cargas Teknika, la coumpetènci dins [../SKILL.md](../SKILL.md). Esplico coume escriéure, verifica e ensigna lis estile.
+- **Pèr lis agènt d’IA.** Cargas Teknika, la coumpetènci dins [SKILL.md](../SKILL.md). Esplico coume escriéure, verifica e ensigna lis estile.
 - **Teknika** · [Counsèu juridi pèr escriéure sus de persouno e d’ourganisme nouma](skills/legal.md).
 
 ## Estruturo dóu depaus
 
 - [course/](course/). Lou cours, emé 8 leiçoun dins cado lengo.
 - [rules/](rules/). Li 20 règlo dins cado lengo.
-- [skills/](skills/). Teknika, la coumpetènci pèr lis agènt d’IA.
+- [teknika/](../). Teknika, la coumpetènci pèr lis agènt d’IA.
 - [third_party/](third_party/). Fichié de dous proujèt souto licènci MIT. Lou doussié countèn li licènci d’aquéli proujèt.
 - [tools/](tools/). L’óutis de countourrole de Teklingo pèr verifica un tèste, e l’óutis pèr verifica li listo de fa de Teknika.
 - [LICENSE](LICENSE). La licènci MIT d’aqueste depaus.

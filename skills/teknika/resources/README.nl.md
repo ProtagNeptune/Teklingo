@@ -14,14 +14,14 @@ De regels, de lessen en het controleprogramma volgen dezelfde afspraken voor woo
 - **Voor mensen.** Begin met de [cursus Helder Nederlands](course/nl/). Doe één les per dag. De lessen 1 tot en met 7 hebben oefeningen en antwoorden. Les 8 geeft een dagelijkse oefening en een checklist.
 - **Regels.** Lees de [20 regels van Helder Nederlands](rules/HELDER-NEDERLANDS.md). De regels 19 en 20 gaan over het Nederlands.
 - **In het Engels.** Dezelfde cursus staat in het Engels in [course/en/](course/en/).
-- **Voor AI-agenten.** Laad Teknika, de vaardigheid in [../SKILL.md](../SKILL.md). Teknika legt uit hoe een agent teksten schrijft, controleert en de stijlen onderwijst.
+- **Voor AI-agenten.** Laad Teknika, de vaardigheid in [SKILL.md](../SKILL.md). Teknika legt uit hoe een agent teksten schrijft, controleert en de stijlen onderwijst.
 - **Teknika** · [Juridische richtlijnen voor teksten over personen en organisaties die bij naam worden genoemd](skills/legal.md).
 
 ## Opbouw van de repository
 
 - [course/](course/). De cursus, met 8 lessen in elke taal.
 - [rules/](rules/). De 20 regels in elke taal.
-- [skills/](skills/). Teknika, de vaardigheid voor AI-agenten.
+- [teknika/](../). Teknika, de vaardigheid voor AI-agenten.
 - [third_party/](third_party/). Bestanden van twee projecten met een MIT-licentie. De map bevat de licenties van die projecten.
 - [tools/](tools/). Het programma van Teklingo dat een tekst controleert, en het programma dat de lijsten met feiten van Teknika controleert.
 - [LICENSE](LICENSE). De MIT-licentie van deze repository.

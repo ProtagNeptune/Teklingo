@@ -14,14 +14,14 @@ I ngach eagrán, leanann na rialacha, na ceachtanna agus na huirlisí seiceála 
 - **Do dhaoine.** Tosaigh an [cúrsa i nGaeilge Shoiléir](course/ga/). Déan ceacht amháin in aghaidh an lae. Tá cleachtaí agus freagraí i gceachtanna 1 go 7. Tugann ceacht 8 cleachtadh laethúil agus seicliosta.
 - **Rialacha.** Léigh [na 20 riail don Ghaeilge Shoiléir](rules/GAEILGE-SHOILEIR.md). Baineann rialacha 19 agus 20 leis an nGaeilge.
 - **I mBéarla.** Tá an cúrsa céanna i mBéarla in [course/en/](course/en/).
-- **Do ghníomhairí intleachta saorga.** Lódáil Teknika, an scil in [../SKILL.md](../SKILL.md). Míníonn sí conas a scríobhann, a sheiceálann agus a mhúineann an gníomhaire na stíleanna.
+- **Do ghníomhairí intleachta saorga.** Lódáil Teknika, an scil in [SKILL.md](../SKILL.md). Míníonn sí conas a scríobhann, a sheiceálann agus a mhúineann an gníomhaire na stíleanna.
 - **Teknika** · [Treoir dhlíthiúil maidir le scríobh faoi dhaoine agus eagraíochtaí a ainmnítear](skills/legal.md).
 
 ## Ábhar an stóir
 
 - [course/](course/). An cúrsa, le 8 gceacht i ngach teanga.
 - [rules/](rules/). Na 20 riail i ngach teanga.
-- [skills/](skills/). Teknika, an scil do ghníomhairí intleachta saorga.
+- [teknika/](../). Teknika, an scil do ghníomhairí intleachta saorga.
 - [third_party/](third_party/). Comhaid ó dhá thionscadal faoi cheadúnas MIT. Tá ceadúnais na dtionscadal san fhillteán.
 - [tools/](tools/). Uirlis Teklingo a sheiceálann téacs, agus an uirlis a sheiceálann liostaí fíricí Teknika.
 - [LICENSE](LICENSE). Ceadúnas MIT an stóir seo.

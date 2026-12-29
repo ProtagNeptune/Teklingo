@@ -14,14 +14,14 @@ Pravila, lekcije i alat za provjeru slijede iste norme za riječi, pravopis i in
 - **Za polaznike.** Počnite [tečaj Jasnoga hrvatskog](course/hr/). Prođite jednu lekciju na dan. Lekcije od 1 do 7 imaju vježbe i rješenja. Lekcija 8 donosi svakodnevnu vježbu i kontrolni popis.
 - **Pravila.** Pročitajte [20 pravila za Jasan hrvatski](rules/JASAN-HRVATSKI.md). Pravila 19 i 20 odnose se na hrvatski.
 - **Na engleskome.** Isti je tečaj dostupan na engleskome u mapi [course/en/](course/en/).
-- **Za agente umjetne inteligencije.** Učitajte vještinu Teknika iz datoteke [../SKILL.md](../SKILL.md). Ona objašnjava kako pisati, provjeravati tekstove i podučavati stilove.
+- **Za agente umjetne inteligencije.** Učitajte vještinu Teknika iz datoteke [SKILL.md](../SKILL.md). Ona objašnjava kako pisati, provjeravati tekstove i podučavati stilove.
 - **Teknika** · [Pravne smjernice za pisanje o imenovanim osobama i organizacijama](skills/legal.md).
 
 ## Struktura repozitorija
 
 - [course/](course/). Tečaj s osam lekcija na svakome jeziku.
 - [rules/](rules/). Dvadeset pravila na svakome jeziku.
-- [skills/](skills/). Teknika, vještina za agente umjetne inteligencije.
+- [teknika/](../). Teknika, vještina za agente umjetne inteligencije.
 - [third_party/](third_party/). Datoteke iz dvaju projekata s licencijom MIT. Mapa sadrži njihove licencije.
 - [tools/](tools/). Alat Teklingo za provjeru teksta i alat za provjeru popisa činjenica vještine Teknika.
 - [LICENSE](LICENSE). Licencija MIT ovoga repozitorija.

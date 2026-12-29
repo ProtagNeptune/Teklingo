@@ -41,4 +41,4 @@ Alle regler.
 | 3. Tænker | Skrive et første udkast, der består tjeklisten efter en eller to rettelser. |
 | 4. Mester | Skrive en svær officiel tekst om, beholde hver præcisering og give de samme fakta på Dansk Klarsprog og Simple English. |
 
-En god prøve på niveau 4: Giv din udgave og originalen til en anden person. Du kan også give dem til en AI-agent med Teknika ([skills/teknika/](../../../SKILL.md)). Bed om en liste over alle fakta i hver tekst. De to lister skal være ens.
+En god prøve på niveau 4: Giv din udgave og originalen til en anden person. Du kan også give dem til en AI-agent med Teknika ([SKILL.md](../../../SKILL.md)). Bed om en liste over alle fakta i hver tekst. De to lister skal være ens.

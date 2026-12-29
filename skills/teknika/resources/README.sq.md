@@ -14,14 +14,14 @@ Rregullat, mësimet dhe mjeti i kontrollit ndjekin të njëjtat konvencione për
 - **Për nxënësit.** Filloni [kursin e Shqipes së qartë](course/sq/). Bëni një mësim në ditë. Mësimet 1 deri në 7 kanë ushtrime dhe përgjigje. Mësimi 8 jep një praktikë të përditshme dhe një listë kontrolli.
 - **Rregullat.** Lexoni [20 rregullat e Shqipes së qartë](rules/SHQIPE-E-QARTE.md). Rregullat 19 dhe 20 vlejnë posaçërisht për shqipen.
 - **Në anglisht.** I njëjti kurs gjendet edhe në anglisht në [course/en/](course/en/).
-- **Për agjentët e IA-së.** Ngarkoni Teknika-n, aftësinë në [../SKILL.md](../SKILL.md). Ajo shpjegon si të shkruani, të kontrolloni dhe të mësoni stilet.
+- **Për agjentët e IA-së.** Ngarkoni Teknika-n, aftësinë në [SKILL.md](../SKILL.md). Ajo shpjegon si të shkruani, të kontrolloni dhe të mësoni stilet.
 - **Teknika** · [Udhëzime ligjore për të shkruar për njerëz dhe organizata të përmendura me emër](skills/legal.md).
 
 ## Struktura e depos
 
 - [course/](course/). Kursi, me 8 mësime në çdo gjuhë.
 - [rules/](rules/). 20 rregullat në çdo gjuhë.
-- [skills/](skills/). Teknika, aftësia për agjentët e IA-së.
+- [teknika/](../). Teknika, aftësia për agjentët e IA-së.
 - [third_party/](third_party/). Skedarë nga dy projekte me licencë MIT, me licencat e tyre.
 - [tools/](tools/). Mjeti i kontrollit Teklingo dhe mjeti që kontrollon listat e fakteve të Teknika-s.
 - [LICENSE](LICENSE). Licenca MIT e kësaj depoje.

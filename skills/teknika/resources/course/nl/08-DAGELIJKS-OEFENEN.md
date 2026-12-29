@@ -43,4 +43,4 @@ Alle regels.
 | 3. Denker | Een eerste versie schrijven die met een of twee verbeteringen door de checklist komt. |
 | 4. Meester | Een moeilijke officiële tekst herschrijven, elk voorbehoud behouden en dezelfde feiten geven in Helder Nederlands en in een andere taal van de cursus. |
 
-Een goede test voor niveau 4: geef uw versie en het origineel aan iemand anders. U kunt ze ook geven aan een AI-agent met de vaardigheid Teknika ([skills/teknika/](../../../SKILL.md)). Vraag om een lijst van alle feiten in elke tekst. De twee lijsten moeten gelijk zijn.
+Een goede test voor niveau 4: geef uw versie en het origineel aan iemand anders. U kunt ze ook geven aan een AI-agent met de vaardigheid Teknika ([SKILL.md](../../../SKILL.md)). Vraag om een lijst van alle feiten in elke tekst. De twee lijsten moeten gelijk zijn.

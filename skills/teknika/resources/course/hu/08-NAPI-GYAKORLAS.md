@@ -41,4 +41,4 @@ Mind a 20 szabály.
 | 3. Gondolkodó | Az első változata egy-két javítással megfelel a listának. |
 | 4. Mester | Átír egy bonyolult hivatalos szöveget, és minden pontosítást megtart. A Közérthető magyar és a Simple English változata ugyanazokat a tényeket közli. |
 
-Jó próba a 4. szinthez: adja oda a saját változatát és az eredeti szöveget egy másik embernek. Odaadhatja egy AI-ügynöknek is, amely a Teknika készséget használja ([skills/teknika/](../../../SKILL.md)). Kérje meg, hogy sorolja fel mindkét szöveg minden tényét. A két listának egyeznie kell.
+Jó próba a 4. szinthez: adja oda a saját változatát és az eredeti szöveget egy másik embernek. Odaadhatja egy AI-ügynöknek is, amely a Teknika készséget használja ([SKILL.md](../../../SKILL.md)). Kérje meg, hogy sorolja fel mindkét szöveg minden tényét. A két listának egyeznie kell.

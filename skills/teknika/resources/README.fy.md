@@ -21,7 +21,7 @@ Lês oer de [boarnen](SOURCES.md) en de [bestannen út oare projekten](THIRD-PAR
 
 - [course/](course/). Acht lessen yn elke taal.
 - [rules/](rules/). De 20 regels yn elke taal.
-- [skills/](skills/). Teknika foar AI-aginten.
+- [teknika/](../). Teknika foar AI-aginten.
 - [third_party/](third_party/). Bestannen út twa projekten mei in MIT-lisinsje.
 - [tools/](tools/). Ark om teksten en listen mei feiten te kontrolearjen.
 - [LICENSE](LICENSE). De MIT-lisinsje fan dit projekt.

@@ -42,4 +42,4 @@ Toutes les règles.
 | 3. Penseur | Écrire un premier jet qui passe la liste avec une ou deux corrections. |
 | 4. Maître | Réécrire un texte officiel compliqué, garder chaque précision, et obtenir les mêmes faits en Français Simple et en Simple English. |
 
-Un bon test pour le niveau 4 : donnez votre version et l'original à une autre personne. Vous pouvez aussi les donner à un agent d'IA avec la compétence (skill) Teknika ([skills/teknika/](../../../SKILL.md)). Demandez-lui la liste de chaque fait dans chaque texte. Les deux listes doivent être les mêmes.
+Un bon test pour le niveau 4 : donnez votre version et l'original à une autre personne. Vous pouvez aussi les donner à un agent d'IA avec la compétence (skill) Teknika ([SKILL.md](../../../SKILL.md)). Demandez-lui la liste de chaque fait dans chaque texte. Les deux listes doivent être les mêmes.

@@ -21,7 +21,7 @@ Ir-regoli, il-lezzjonijiet u l-għodda tal-iċċekkjar jużaw l-istess konvenzjo
 
 - [course/](course/) jiġbor il-lezzjonijiet.
 - [rules/](rules/) jiġbor ir-regoli.
-- [skills/](skills/) fih il-ħila Teknika.
+- [teknika/](../) fih il-ħila Teknika.
 - [tools/](tools/) fih għodda biex tiċċekkja t-test u oħra biex tqabbel il-fatti.
 - [third_party/](third_party/) fih il-fajls minn proġetti oħra u l-liċenzji tagħhom.
 

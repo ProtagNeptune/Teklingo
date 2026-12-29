@@ -14,14 +14,14 @@ En cada edición, as regras, as leccións e a ferramenta de control seguen as me
 - **Para persoas.** Empece o [curso de Galego Claro](course/gl/). Faga unha lección ao día. As leccións 1 a 7 conteñen exercicios e respostas. A lección 8 propón unha práctica cotiá e unha lista de control.
 - **Regras.** Consulte as [20 regras do Galego Claro](rules/GALEGO-CLARO.md). As regras 19 e 20 son específicas do galego.
 - **En inglés.** O mesmo curso está en inglés en [course/en/](course/en/).
-- **Para axentes de IA.** Cargue Teknika, a competencia en [../SKILL.md](../SKILL.md). Explica como escribir, revisar e ensinar os estilos.
+- **Para axentes de IA.** Cargue Teknika, a competencia en [SKILL.md](../SKILL.md). Explica como escribir, revisar e ensinar os estilos.
 - **Teknika** · [Orientacións xurídicas para escribir sobre persoas e entidades identificables](skills/legal.md).
 
 ## Estrutura do repositorio
 
 - [course/](course/). O curso, con 8 leccións en cada lingua.
 - [rules/](rules/). As 20 regras en cada lingua.
-- [skills/](skills/). Teknika, a competencia para axentes de IA.
+- [teknika/](../). Teknika, a competencia para axentes de IA.
 - [third_party/](third_party/). Ficheiros de dous proxectos con licenza MIT. O cartafol inclúe as licenzas deses proxectos.
 - [tools/](tools/). A ferramenta de control de Teklingo para revisar textos e o comprobador das listas de feitos de Teknika.
 - [LICENSE](LICENSE). A licenza MIT deste repositorio.

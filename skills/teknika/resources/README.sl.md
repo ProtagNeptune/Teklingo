@@ -14,14 +14,14 @@ Pravila, lekcije in pregledovalnik v vsaki izdaji sledijo istim dogovorom za bes
 - **Za ljudi.** Začnite [tečaj Jasne slovenščine](course/sl/). Naredite eno lekcijo na dan. Lekcije od 1 do 7 vsebujejo vaje in odgovore. Lekcija 8 ponuja vsakodnevno vajo in kontrolni seznam.
 - **Pravila.** Preberite [20 pravil Jasne slovenščine](rules/JASNA-SLOVENSCINA.md). Pravili 19 in 20 veljata za slovenščino.
 - **V angleščini.** Isti tečaj je na voljo v angleščini v mapi [course/en/](course/en/).
-- **Za agente UI.** Naložite Tekniko, veščino v datoteki [../SKILL.md](../SKILL.md). Razlaga, kako agent piše, preverja besedila in poučuje sloge.
+- **Za agente UI.** Naložite Tekniko, veščino v datoteki [SKILL.md](../SKILL.md). Razlaga, kako agent piše, preverja besedila in poučuje sloge.
 - **Teknika** · [Pravne smernice za pisanje o imenovanih osebah in organizacijah](skills/legal.md).
 
 ## Zgradba repozitorija
 
 - [course/](course/). Tečaj z 8 lekcijami v vsakem jeziku.
 - [rules/](rules/). 20 pravil v vsakem jeziku.
-- [skills/](skills/). Teknika, veščina za agente UI.
+- [teknika/](../). Teknika, veščina za agente UI.
 - [third_party/](third_party/). Datoteke dveh projektov z licenco MIT. Mapa vsebuje licenci teh projektov.
 - [tools/](tools/). Pregledovalnik Teklingo, ki preverja besedila, in orodje, ki preverja sezname dejstev za Tekniko.
 - [LICENSE](LICENSE). Licenca MIT za ta repozitorij.

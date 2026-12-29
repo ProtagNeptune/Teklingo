@@ -23,7 +23,7 @@ Use the relevant parts of this checklist for your change. Before changing shared
 - [ ] **Add linter support.** Follow the [language module guide](tools/teklingo_langs/README.md). Register the code, rules filename, local terms and messages. Include passing and failing examples. Test quotations, uncertainty, numbers beside units, years, section and table numbers, diacritics and script changes. Use warnings for context-dependent choices. Reserve ignore comments for deliberate mistakes in examples and exercises.
 - [ ] **Connect the edition.** Create `README.<code>.md` with the style, variety, writing guide and links to its rules and course. Link agents to [Teknika](skills/teknika/SKILL.md) and its [legal add-on](skills/teknika-addon/SKILL.md). Add the edition to the shared index and every root README’s language switcher. Update the skill metadata, descriptions, examples, counts and paths that change.
 - [ ] **Review the legal guidance.** Check which jurisdictions the edition covers. Follow the [legal add-on guidance](#legal-add-on) below.
-- [ ] **Verify and request review.** Run the checks again. Ask a fluent reader to check the README, rules, exercises and answers for natural language, tone and local conventions. Ask them to try the linter on everyday text. Summarise their feedback, any fixes and outstanding questions in the issue or pull request.
+- [ ] **Verify and request review.** [Update the standalone skill](#update-the-standalone-skill) and run the checks again. Ask a fluent reader to check the README, rules, exercises and answers for natural language, tone and local conventions. Ask them to try the linter on everyday text. Summarise their feedback, any fixes and outstanding questions in the issue or pull request.
 
 ## Legal add-on
 

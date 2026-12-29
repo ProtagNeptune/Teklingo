@@ -41,4 +41,4 @@ Alla regler.
 | 3. Tänkare | Skriva ett första utkast som klarar checklistan efter en eller två ändringar. |
 | 4. Mästare | Skriva om en krånglig officiell text, behålla varje precisering och få samma fakta på Klar svenska och på ett annat språk i kursen. |
 
-Ett bra test för nivå 4 är att ge din text och originalet till en annan person. Du kan också ge dem till en AI-agent med Teknika ([skills/teknika/](../../../SKILL.md)). Be personen eller agenten att räkna upp varje faktum i de två texterna. De två listorna ska vara lika.
+Ett bra test för nivå 4 är att ge din text och originalet till en annan person. Du kan också ge dem till en AI-agent med Teknika ([SKILL.md](../../../SKILL.md)). Be personen eller agenten att räkna upp varje faktum i de två texterna. De två listorna ska vara lika.

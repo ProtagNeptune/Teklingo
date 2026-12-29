@@ -71,7 +71,7 @@ The dictionary introduction lists the words that writers get wrong most often. T
 
 ## Strict self-check
 
-Add these two steps to the self-check in SKILL.md:
+Add these two steps to the self-check in ../guide.md:
 
 1. Search the draft for every verb in the two tables above. Replace each hit with the approved word.
 2. Search for the phrasal verbs you built ("set up", "go down"). Replace each with the one-word verb (Rule 9.3: "install", "decrease").

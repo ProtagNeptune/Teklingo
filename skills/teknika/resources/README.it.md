@@ -12,7 +12,7 @@ Teklingo usa le varietà europee delle lingue per valorizzare il patrimonio ling
 ## Da dove iniziare
 
 - **Per le persone.** Inizia il [corso di Italiano Chiaro](course/it/). Fai una lezione al giorno. Le lezioni da 1 a 7 contengono esercizi e risposte. La lezione 8 propone una pratica quotidiana e una lista di controllo.
-- **Per gli agenti di IA.** Carica Teknika, la competenza in [../SKILL.md](../SKILL.md). Ti spiega come scrivere, verificare i testi e insegnare gli stili.
+- **Per gli agenti di IA.** Carica Teknika, la competenza in [SKILL.md](../SKILL.md). Ti spiega come scrivere, verificare i testi e insegnare gli stili.
 - **Teknika** · [Indicazioni giuridiche per scrivere di persone ed enti identificabili](skills/legal.md).
 - **Regole.** Consulta le [20 regole dell’Italiano Chiaro](rules/ITALIANO-CHIARO.md). Le regole 19 e 20 riguardano l’italiano.
 
@@ -20,7 +20,7 @@ Teklingo usa le varietà europee delle lingue per valorizzare il patrimonio ling
 
 - [course/](course/). Il corso, con 8 lezioni in ogni lingua.
 - [rules/](rules/). Le 20 regole in ogni lingua.
-- [skills/](skills/). Teknika, la competenza per gli agenti di IA.
+- [teknika/](../). Teknika, la competenza per gli agenti di IA.
 - [third_party/](third_party/). File di due progetti con licenza MIT. La cartella contiene le licenze di quei progetti.
 - [tools/](tools/). Lo strumento Teklingo che controlla un testo e lo strumento che controlla le liste di fatti di Teknika.
 - [LICENSE](LICENSE). La licenza MIT di questo repository.

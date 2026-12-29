@@ -13,14 +13,14 @@ Regler, lektioner och kontrollverktyg följer samma konventioner för ord, stavn
 
 - **För människor.** Börja [kursen i Klar svenska](course/sv/). Gör en lektion om dagen. Lektion 1 till 7 har övningar och svar. Lektion 8 ger en daglig övning och en checklista.
 - **Regler.** Läs [de 20 reglerna för Klar svenska](rules/KLAR-SVENSKA.md). Regel 19 och 20 gäller svenska.
-- **För AI-agenter.** Ladda Teknika från [../SKILL.md](../SKILL.md). Instruktionerna förklarar hur agenten skriver, kontrollerar och lär ut stilarna.
+- **För AI-agenter.** Ladda Teknika från [SKILL.md](../SKILL.md). Instruktionerna förklarar hur agenten skriver, kontrollerar och lär ut stilarna.
 - **Teknika** · [Juridiska råd om att skriva om namngivna personer och organisationer](skills/legal.md).
 
 ## Repots innehåll
 
 - [course/](course/). Kursen, med 8 lektioner på varje språk.
 - [rules/](rules/). De 20 reglerna på varje språk.
-- [skills/](skills/). Teknika, instruktionerna för AI-agenter.
+- [teknika/](../). Teknika, instruktionerna för AI-agenter.
 - [third_party/](third_party/). Filer från två projekt med MIT-licens. Mappen innehåller projektens licenser.
 - [tools/](tools/). Teklingos verktyg som kontrollerar en text, och verktyget som kontrollerar Teknikas listor med fakta.
 - [LICENSE](LICENSE). MIT-licensen för det här repot.

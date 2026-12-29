@@ -19,7 +19,7 @@ Tha *Teklingo* na chùrsa do dhaoine. Tha *Teknika* na sgil do dh’àidseantan 
 
 - [course/](course/). Na h-ochd leasanan anns gach deasachadh.
 - [rules/](rules/). Na 20 riaghailtean anns gach deasachadh.
-- [skills/](skills/). An stiùireadh airson àidseantan AI.
+- [teknika/](../). An stiùireadh airson àidseantan AI.
 - [tools/](tools/). Innealan airson teacsa agus liostaichean fhìrinnean a sgrùdadh.
 - [SOURCES.md](SOURCES.md). Tùsan an-asgaidh agus leabhraichean a ghabhas ceannach no faighinn air iasad.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Tùs nam faidhlichean bho phròiseactan eile.

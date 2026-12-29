@@ -42,4 +42,4 @@ Sva pravila.
 | 3. Mislilac | Napisati prvu verziju koja prolazi kontrolni popis s jednim ili dva ispravka. |
 | 4. Majstor | Prepisati složen službeni tekst, sačuvati svaku ogradu i dobiti iste činjenice na Jasnome hrvatskom i na Simple Englishu. |
 
-Dobar test za razinu 4: dajte svoju verziju i izvornik drugoj osobi. Možete ih dati i agentu umjetne inteligencije s vještinom Teknika ([skills/teknika/](../../../SKILL.md)). Zatražite popis činjenica za svaki tekst. Oba popisa moraju biti ista.
+Dobar test za razinu 4: dajte svoju verziju i izvornik drugoj osobi. Možete ih dati i agentu umjetne inteligencije s vještinom Teknika ([SKILL.md](../../../SKILL.md)). Zatražite popis činjenica za svaki tekst. Oba popisa moraju biti ista.

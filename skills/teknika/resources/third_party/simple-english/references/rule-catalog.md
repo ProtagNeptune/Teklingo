@@ -1,6 +1,6 @@
 # Rule catalog: ASD-STE100 Issue 9 for software text
 
-Read this file for CHECK mode, for Strict mode, or when a rule number is in question. The core skill in `SKILL.md` names the rules that move output the most. This file holds the whole catalog.
+Read this file for CHECK mode, for Strict mode, or when a rule number is in question. The core skill in `../guide.md` names the rules that move output the most. This file holds the whole catalog.
 
 53 rules in 9 sections, paraphrased from ASD-STE100 Issue 9 with software examples. Rules marked (S) are Strict mode only (see `references/strict-vocabulary.md`). The official wording is in the free standard at asd-ste100.org.
 
