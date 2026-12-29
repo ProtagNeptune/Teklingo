@@ -19,7 +19,8 @@ def check_links(path, boundary):
             continue
         base = ROOT if link.startswith("/") else path.parent
         target = (base / unquote(link).lstrip("/")).resolve()
-        if not target.exists() or boundary not in (target, *target.parents):
+        outside = boundary not in (target, *target.parents) or (link.startswith("/") and boundary != ROOT)
+        if outside or not target.exists():
             yield f"{path.relative_to(ROOT)}: missing or external path {link}"
 
 
