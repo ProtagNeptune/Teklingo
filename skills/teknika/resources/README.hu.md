@@ -15,7 +15,7 @@ Egy kiadáson belül a szabályok, a leckék és az ellenőrző program ugyanazo
 - **Szabályok.** Olvassa el [a Közérthető magyar 20 szabályát](rules/KOZERTHETO-MAGYAR.md). A 19. és a 20. szabály a magyar nyelvre vonatkozik.
 - **Angolul.** Ugyanez a tanfolyam angolul a [course/en/](course/en/) mappában van.
 - **AI-ügynököknek.** Töltse be a Teknika készséget: [SKILL.md](../SKILL.md). Ez leírja, hogyan ír, ellenőriz és tanít az ügynök az egyes stílusokban.
-- **Teknika** · [Jogi útmutató a név szerint említett személyekről és szervezetekről szóló szövegekhez](skills/legal.md).
+- **Teknika** · [Jogi útmutató a név szerint említett személyekről és szervezetekről szóló szövegekhez](../legal.md).
 
 ## A tároló tartalma
 

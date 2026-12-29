@@ -15,7 +15,7 @@ Regulae, lectiones et instrumentum quod textus inspicit eandem formam verborum, 
 - **Regulae.** Lege [viginti regulas Latinae Planae](rules/LATINA-PLANA.md). Regulae 19 et 20 ad linguam Latinam pertinent.
 - **Anglice.** Idem cursus Anglice est in [course/en/](course/en/).
 - **Pro instrumentis intellegentiae artificialis.** Utere [Teknika](../SKILL.md) ut instrumentum te in scribendo adiuvet, textum inspiciat aut cursus praecepta doceat.
-- **Teknika** · [Praecepta iuris de hominibus et corporibus nominatim commemoratis](skills/legal.md).
+- **Teknika** · [Praecepta iuris de hominibus et corporibus nominatim commemoratis](../legal.md).
 
 ## Quid hoc inceptum continet
 

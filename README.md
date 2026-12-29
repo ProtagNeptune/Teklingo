@@ -7,22 +7,22 @@ Learn to write clear, factual text in 48 editions across 46 languages. Each cour
 ## Start here
 
 - **For learners.** Choose an edition in the [language index](#languages). Open its README for an introduction in that language, or go straight to the course.
-- **For AI agents.** Load [Teknika](skills/teknika/SKILL.md) and follow the rules for the requested edition. For texts about named people or organisations, also consult the [legal add-on](skills/teknika-addon/SKILL.md).
+- **For AI agents.** Load [Teknika](skills/teknika/SKILL.md) and follow the rules for the requested edition.
 
 ## Install Teknika
 
-Copy the entire [teknika folder](skills/teknika/) into your agent’s skills directory. Keep its `resources` folder beside `SKILL.md`.
+Copy the entire [teknika folder](skills/teknika/) into your agent’s skills directory. Keep `legal.md` and the `resources` folder beside `SKILL.md`.
 The folder includes all 48 editions, the lessons, the legal guidance and the checking tools.
 You can remove the checkout after copying. The tools use Python 3 and its standard library.
 
-To invoke the [legal add-on](skills/teknika-addon/) by name, also copy its folder next to `teknika`.
-Teknika already includes the same guidance.
+Teknika opens its [legal guide](skills/teknika/legal.md) when a text needs safeguards or you ask for a legal check.
+If you used `teknika-addon`, ask Teknika to check the draft for legal risks. You can retire the old skill after upgrading.
 
 ## Help review Teklingo
 
 The language editions and legal guidance are open for review. If you read one of these languages fluently, [find its review issue](https://github.com/ProtagNeptune/Teklingo/issues?q=is%3Aissue%20is%3Aopen%20label%3Aneeds-human%20%22Fluent%20review%20wanted%22%20in%3Atitle). Quote a passage, suggest a change and explain why it reads better.
 
-Legal specialists can also review the [legal add-on](skills/teknika-addon/SKILL.md). In the relevant issue, name the jurisdiction and link to an official source for your correction.
+Legal specialists can also review the [legal guide](skills/teknika/legal.md). In the relevant issue, name the jurisdiction and link to an official source for your correction.
 
 See the [contribution guide](CONTRIBUTING.md) to add an edition, test a change or submit a pull request.
 
@@ -228,7 +228,7 @@ All editions share the same 20 rule numbers. Each entry gives the language, its 
 
 - [course/](course/): the course, 8 lessons in each language
 - [rules/](rules/): the 20 rules, in each language
-- [skills/](skills/): Teknika, the skill for AI agents, and its legal add-on
+- [skills/](skills/): Teknika, the skill for AI agents, and its legal guide
 - [third_party/](third_party/): files from two projects under the MIT licence, with their own licences
 - [tools/](tools/): the Teklingo linter, which checks a text, and the checker for Teknika's fact lists
 - [LICENSE](LICENSE): the MIT licence of this repository

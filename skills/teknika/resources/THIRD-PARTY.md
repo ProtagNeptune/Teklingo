@@ -45,7 +45,7 @@ python3 -X utf8 third_party/simple-french/tools/fr_lint.py --type descriptive mo
 
 ## Legal sources
 
-The [Teknika legal add-on](skills/legal.md) links to the publisher first. It also links to [local copies](third_party/legal-sources/) where a public archive could not serve the cited text. We retrieved these documents on 2026-12-15. Check the original for amendments and corrections.
+The [Teknika legal guide](../legal.md) links to the publisher first. It also links to [local copies](third_party/legal-sources/) where a public archive could not serve the cited text. We retrieved these documents on 2026-12-15. Check the original for amendments and corrections.
 
 Teklingo's MIT licence does not cover these source files. The text files identify their sources and reproduce the cited passages. We omitted site navigation, scripts and session data. We trimmed surrounding white space. The headings and English notes are ours.
 

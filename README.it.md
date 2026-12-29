@@ -13,7 +13,7 @@ Teklingo usa le varietà europee delle lingue per valorizzare il patrimonio ling
 
 - **Per le persone.** Inizia il [corso di Italiano Chiaro](course/it/). Fai una lezione al giorno. Le lezioni da 1 a 7 contengono esercizi e risposte. La lezione 8 propone una pratica quotidiana e una lista di controllo.
 - **Per gli agenti di IA.** Carica Teknika, la competenza in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ti spiega come scrivere, verificare i testi e insegnare gli stili.
-- **Teknika** · [Indicazioni giuridiche per scrivere di persone ed enti identificabili](skills/teknika-addon/SKILL.md).
+- **Teknika** · [Indicazioni giuridiche per scrivere di persone ed enti identificabili](skills/teknika/legal.md).
 - **Regole.** Consulta le [20 regole dell’Italiano Chiaro](rules/ITALIANO-CHIARO.md). Le regole 19 e 20 riguardano l’italiano.
 
 ## Struttura del repository

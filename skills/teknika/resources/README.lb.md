@@ -15,7 +15,7 @@ D’Reegelen, d’Lektiounen an de Programm fir Texter ze kontrolléiere benotze
 - **Reegelen.** Liest déi [20 Reegelen](rules/KLOERT-LETZEBUERGESCH.md). D’Reegelen 19 an 20 betreffen d’Lëtzebuergescht.
 - **Op Englesch.** Déi selwecht Lektioune ginn et am [Cours op Englesch](course/en/).
 - **Fir KI-Agenten.** Luet d’[Uleedung Teknika](../SKILL.md). Se erkläert, wéi den Agent Texter schreift, se kontrolléiert an de Cours bäibréngt.
-- **Teknika** · [Juristesch Hiweiser fir Texter iwwer Persounen an Organisatiounen, déi mam Numm genannt ginn](skills/legal.md).
+- **Teknika** · [Juristesch Hiweiser fir Texter iwwer Persounen an Organisatiounen, déi mam Numm genannt ginn](../legal.md).
 
 ## Wat am Projet steet
 

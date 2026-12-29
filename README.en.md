@@ -13,14 +13,14 @@ Teklingo uses European varieties to reflect Europe’s linguistic heritage. Each
 
 - **For learners.** Start the [Simple English course](course/en/). Do one lesson a day. Lessons 1 to 7 have exercises and answers. Lesson 8 gives a daily practice and a checklist.
 - **You are an AI agent:** load Teknika, the skill in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). It tells you how to write, check and teach the styles. Copy the whole [Teknika folder](skills/teknika/) to install it.
-- **For texts about named people or organisations**, also load the [Teknika legal add-on](skills/teknika-addon/SKILL.md). Check which jurisdiction applies before using its guidance.
+- **For texts about named people or organisations**, consult the [Teknika legal guide](skills/teknika/legal.md). Check which jurisdiction applies before using its guidance.
 - **Rules.** Read the [20 rules for Simple English](rules/SIMPLE-ENGLISH.md). Rules 19 and 20 are specific to English.
 
 ## Repository layout
 
 - [course/](course/): the course, 8 lessons in each language
 - [rules/](rules/): the 20 rules, in each language
-- [skills/](skills/): Teknika, the skill for AI agents, and its legal add-on
+- [skills/](skills/): Teknika, the skill for AI agents, and its legal guide
 - [third_party/](third_party/): files from two projects under the MIT licence, with their own licences
 - [tools/](tools/): the Teklingo linter, which checks a text, and the checker for Teknika's fact lists
 - [LICENSE](LICENSE): the MIT licence of this repository

@@ -1,6 +1,6 @@
 ---
 name: teknika
-description: Write, rewrite, check or teach plain, factual text in Simple English, Français Simple, Español Claro, Português Claro, Einfaches Deutsch, Italiano Chiaro and 42 more European editions in the bundled language index (20 mirrored rules). Use when asked for one of these styles, plain or neutral factual wording in a European language, a faithful pair of texts in two of these languages, or a lesson or exercise in any of these styles.
+description: Write, rewrite, check or teach plain, factual text in Simple English, Français Simple, Español Claro, Português Claro, Einfaches Deutsch, Italiano Chiaro and 42 more European editions in the bundled language index (20 mirrored rules). Use when asked for one of these styles, plain or neutral factual wording in a European language, a faithful pair of texts in two of these languages, or a lesson or exercise in any of these styles. Use it for legal safeguards in factual reporting and on request.
 license: MIT
 metadata:
   version: "2.1.0"
@@ -16,10 +16,17 @@ Write for readers who may be unfamiliar with the subject or the language. Aim fo
 
 ## Using the skill
 
-Install the whole `teknika` folder, including [resources](resources/). You can use it without a Teklingo checkout.
+Install the whole `teknika` folder, including `legal.md` and [resources](resources/). You can use it without a Teklingo checkout.
 Resolve links from this file. Paths in commands and examples start in the [resources folder](resources/) beside this file.
 Run the commands there with Python 3 and the standard library. Use absolute paths for your own files if they are elsewhere.
 You can read the rules and teach the lessons without Python.
+
+## When to use the legal guide
+
+For ordinary writing, checking and teaching, skip the legal guide and leave `--legal` off.
+Open the [legal guide](legal.md) before drafting or reviewing if the user asks for legal safeguards or the text raises legal risks.
+Examples include reporting on identifiable people or organisations, public assessments, allegations, court proceedings and personal data.
+Read the general rules and the sections for the relevant jurisdictions. Use `--legal` when checking these passages.
 
 ## Choose an edition
 
@@ -135,7 +142,7 @@ The comparison checks that a text says what its source says. It does not check t
 
 ## Write a pair (two languages)
 
-The two texts say exactly the same thing: same attribution, figures, units, dates and qualifiers. Translate the facts, not the sentences. Then compare the fact lists of the two texts ("Facts as statements", use 3). For reporting on identifiable people or organisations, apply [the legal add-on’s general rules](resources/skills/legal.md#general-rules) in both languages. Check the stage of proceedings and each headline separately (rules 6 and 12 of the add-on). A French text can need one more sentence to stay under 25 words. Use the established name in each language (rule 12), and apply each language's typography (rule 20 in each edition’s rules file).
+The two texts say exactly the same thing: same attribution, figures, units, dates and qualifiers. Translate the facts, not the sentences. Then compare the fact lists of the two texts ("Facts as statements", use 3). When the [legal guide](#when-to-use-the-legal-guide) applies, follow its general rules in both languages. For court reports, check the stage of proceedings and each headline separately (legal rules 6 and 12). A French text can need one more sentence to stay under 25 words. Use the established name in each language (rule 12), and apply each language's typography (rule 20 in each edition’s rules file).
 
 ## Check a text
 
@@ -186,5 +193,3 @@ The course has one folder for each edition, such as `course/en/` and `course/fr/
 ## Limits
 
 These rules are for facts, explanations and instructions. They remove persuasion, so they do not fit marketing copy, literature or speeches. Say so, and offer them for the factual parts.
-
-For factual writing that must hold up in law, such as statements about named people or bodies, also load the [legal add-on](resources/skills/legal.md). Use `--legal` for extra warnings about accusations and verdicts.

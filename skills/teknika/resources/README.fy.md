@@ -15,7 +15,7 @@ Lês oer de [boarnen](SOURCES.md) en de [bestannen út oare projekten](THIRD-PAR
 - **Regels.** Lês de [20 regels fan Dúdlik Frysk](rules/DUDLIK-FRYSK.md). Regels 19 en 20 geane oer it Frysk.
 - **Yn it Ingelsk.** Deselde kursus is der yn [Simple English](course/en/).
 - **Foar AI-aginten.** Laad de feardichheid [Teknika](../SKILL.md). Dêr stiet hoe’t de agint teksten skriuwt en kontrolearret en hoe’t er de regels útleit.
-- **Teknika** · [Juridyske rjochtlinen foar teksten oer minsken en organisaasjes dy’t by namme neamd wurde](skills/legal.md).
+- **Teknika** · [Juridyske rjochtlinen foar teksten oer minsken en organisaasjes dy’t by namme neamd wurde](../legal.md).
 
 ## Bestannen en mappen
 

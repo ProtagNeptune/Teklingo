@@ -15,7 +15,7 @@ Reglurnar, kennsluefnið og yfirferðarforritið nota sömu venjur um orð, staf
 - **Reglur.** Lestu [reglurnar 20 fyrir Skýra íslensku](rules/SKYR-ISLENSKA.md). Reglur 19 og 20 fjalla um íslensku.
 - **Námskeið á ensku.** Taktu sama námskeið [á ensku](course/en/).
 - **Fyrir gervigreindarverkfæri.** Notaðu [leiðarvísinn Teknika](../SKILL.md). Hann skýrir hvernig á að skrifa texta, fara yfir hann og kenna öðrum.
-- **Teknika** · [Lagaleiðbeiningar um skrif um nafngreinda einstaklinga og samtök](skills/legal.md).
+- **Teknika** · [Lagaleiðbeiningar um skrif um nafngreinda einstaklinga og samtök](../legal.md).
 
 ## Skrár verkefnisins
 

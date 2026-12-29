@@ -13,7 +13,7 @@ Teklingo on kursus. Teknika on sama kursuse põhjal loodud oskus AI-agentidele. 
 - **Reeglid.** Loe [selge eesti keele 20 reeglit](rules/SELGE-EESTI-KEEL.md). Reeglid 19 ja 20 käsitlevad eesti keelt.
 - **Inglise keeles.** Sama kursus on [inglise keeles](course/en/).
 - **AI-agentidele.** Laadi [Teknika oskus](../SKILL.md). Teknika aitab kirjutada ja teksti kontrollida.
-- **Teknika** · [Õigusjuhised nimeliselt mainitud inimeste ja organisatsioonide kohta kirjutamiseks](skills/legal.md).
+- **Teknika** · [Õigusjuhised nimeliselt mainitud inimeste ja organisatsioonide kohta kirjutamiseks](../legal.md).
 
 ## Projekti sisu
 

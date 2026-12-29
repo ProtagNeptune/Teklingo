@@ -15,7 +15,7 @@ Pravila, lekcije i alat za provjeru slijede iste jezičke običaje. Izvore i por
 - **Pravila.** Pročitajte [20 pravila jasnog crnogorskog](rules/JASAN-CRNOGORSKI.md). Pravila 19 i 20 uređuju crnogorsku gramatiku i pravopis.
 - **Na engleskom.** Iste lekcije možete čitati u [kursu na engleskom](course/en/).
 - **Za agente vještačke inteligencije.** Učitajte vodič [Teknika](../SKILL.md) za pisanje, provjeru i podučavanje.
-- **Teknika** · [Pravne smjernice za pisanje o imenovanim licima i organizacijama](skills/legal.md).
+- **Teknika** · [Pravne smjernice za pisanje o imenovanim licima i organizacijama](../legal.md).
 
 ## Datoteke projekta
 

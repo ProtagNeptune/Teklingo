@@ -13,7 +13,7 @@
 - Při psaní si otevřete [20 pravidel Srozumitelné češtiny](rules/SROZUMITELNA-CESTINA.md). Pravidla 19 a 20 popisují české zvyklosti.
 - Stejné lekce najdete v [anglickém kurzu](course/en/).
 - Pro agenty umělé inteligence je určená [Teknika](skills/teknika/SKILL.md). Popisuje psaní, kontrolu textů a výuku.
-- **Teknika** · [Právní pokyny pro psaní o konkrétních lidech a organizacích](skills/teknika-addon/SKILL.md).
+- **Teknika** · [Právní pokyny pro psaní o konkrétních lidech a organizacích](skills/teknika/legal.md).
 
 ## Co projekt obsahuje
 

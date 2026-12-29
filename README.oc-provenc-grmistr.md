@@ -15,7 +15,7 @@ Li règlo, li leiçoun e l’óutis de countourrole seguisson li mèmi counvenci
 - **Règlo.** Legissès [li 20 règlo dóu Prouvençau Clar](rules/PROUVENCAU-CLAR.md). Li règlo 19 e 20 regardon lou prouvençau.
 - **En anglés.** Lou meme cours eisisto en anglés dins [course/en/](course/en/).
 - **Pèr lis agènt d’IA.** Cargas Teknika, la coumpetènci dins [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Esplico coume escriéure, verifica e ensigna lis estile.
-- **Teknika** · [Counsèu juridi pèr escriéure sus de persouno e d’ourganisme nouma](skills/teknika-addon/SKILL.md).
+- **Teknika** · [Counsèu juridi pèr escriéure sus de persouno e d’ourganisme nouma](skills/teknika/legal.md).
 
 ## Estruturo dóu depaus
 

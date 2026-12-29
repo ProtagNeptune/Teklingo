@@ -21,13 +21,13 @@ Use the relevant parts of this checklist for your change. Before changing shared
 - [ ] **Build the course.** Add `course/<code>/README.md` and eight numbered lessons. Follow the [English course](course/en/README.md) for topics and navigation. Include exercises and answers in lessons 1 to 7 and a daily checklist in lesson 8. Mark invented examples and use fictional or generic organisations for invented figures.
 - [ ] **Check the facts.** Preserve attribution, numbers, qualifications and uncertainty in every rewrite. If the meaning could change, make separate [fact lists](skills/teknika/SKILL.md#facts-as-statements) for the source and answer. Compare them with [the fact checker](tools/facts.py). Read the source again for every difference.
 - [ ] **Add linter support.** Follow the [language module guide](tools/teklingo_langs/README.md). Register the code, rules filename, local terms and messages. Include passing and failing examples. Test quotations, uncertainty, numbers beside units, years, section and table numbers, diacritics and script changes. Use warnings for context-dependent choices. Reserve ignore comments for deliberate mistakes in examples and exercises.
-- [ ] **Connect the edition.** Create `README.<code>.md` with the style, variety, writing guide and links to its rules and course. Link agents to [Teknika](skills/teknika/SKILL.md) and its [legal add-on](skills/teknika-addon/SKILL.md). Add the edition to the shared index and every root README’s language switcher. Update the skill metadata, descriptions, examples, counts and paths that change.
-- [ ] **Review the legal guidance.** Check which jurisdictions the edition covers. Follow the [legal add-on guidance](#legal-add-on) below.
+- [ ] **Connect the edition.** Create `README.<code>.md` with the style, variety, writing guide and links to its rules and course. Link agents to [Teknika](skills/teknika/SKILL.md) and its [legal guide](skills/teknika/legal.md). Add the edition to the shared index and every root README’s language switcher. Update the skill metadata, descriptions, examples, counts and paths that change.
+- [ ] **Review the legal guidance.** Check which jurisdictions the edition covers. Follow the [legal guidance](#legal-guidance) below.
 - [ ] **Verify and request review.** [Update the standalone skill](#update-the-standalone-skill) and run the checks again. Ask a fluent reader to check the README, rules, exercises and answers for natural language, tone and local conventions. Ask them to try the linter on everyday text. Summarise their feedback, any fixes and outstanding questions in the issue or pull request.
 
-## Legal add-on
+## Legal guidance
 
-Keep jurisdiction-specific guidance in the [Teknika legal add-on](skills/teknika-addon/SKILL.md). The language of a text alone cannot identify the law that applies.
+Keep jurisdiction-specific guidance in the [Teknika legal guide](skills/teknika/legal.md). The language of a text alone cannot identify the law that applies.
 
 - Identify the jurisdiction and link to official sources you have read. If you find no additional rule, list the sources you checked.
 - Explain what each writing precaution adds to the relevant numbered Teknika rules. Distinguish editorial advice from legal requirements.

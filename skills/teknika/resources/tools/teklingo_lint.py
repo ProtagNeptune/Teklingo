@@ -30,7 +30,7 @@ Portuguese, German and Italian the style of the quote marks). Single quotes
 (‘…’) and quotes inside quotes are quotes too, but an apostrophe is not. Italic text is
 checked, but a problem inside it is only a warning, because it is often a title.
 With --legal, selected words about accusations and court decisions prompt a
-review of the source, reply and stage of proceedings (Teknika legal add-on).
+review of the source, reply and stage of proceedings (Teknika legal guide).
 The exit status is 1 when there is at least one error.
 
 Standard library only. MIT licence, like the rest of Teklingo.
@@ -140,7 +140,7 @@ WORD_CHECKS = {
     for lang, checks in (("en", EN_WORDS), ("fr", FR_WORDS), ("es", ES_WORDS),
                          ("pt", PT_WORDS), ("de", DE_WORDS), ("it", IT_WORDS))
 }
-# Literal phrases prompt review under the add-on. They cannot establish guilt.
+# Literal phrases prompt review under the legal guide. They cannot establish guilt.
 LEGAL_REVIEW = {
     "en": (
         ("accused of", "charged with", "convicted of", "guilty of"),

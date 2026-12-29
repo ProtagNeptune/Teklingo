@@ -9,7 +9,6 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 BUNDLE = ROOT / "skills/teknika/resources"
-ADDON = ROOT / "skills/teknika-addon/SKILL.md"
 
 
 def resources():
@@ -40,7 +39,7 @@ def resources():
                 if name == Path("README.md"):
                     text = "## Languages" + text.split("## Languages", 1)[1]
                 text = text.replace("](/README.", "](README.")
-                text = text.replace("](skills/teknika-addon/SKILL.md", "](skills/legal.md")
+                text = text.replace("](skills/teknika/legal.md", "](../legal.md")
                 text = text.replace("[skills/teknika/SKILL.md]", "[SKILL.md]")
                 text = text.replace("[skills/teknika/]", "[SKILL.md]")
                 text = text.replace("](skills/teknika/SKILL.md", "](../SKILL.md")
@@ -50,18 +49,11 @@ def resources():
                 text = text.replace("[skills/](skills/)", "[teknika/](../)")
             yield name, text.encode()
 
-    legal = ADDON.read_text(encoding="utf-8")
-    legal = legal.split("\n---\n", 1)[1].lstrip()
-    legal = legal.replace("../teknika/resources/", "../")
-    legal = legal.replace("../teknika/SKILL.md", "../../SKILL.md")
-    yield Path("skills/legal.md"), legal.encode()
-
 
 def broken_links(files):
     """Check local Markdown paths, including the entry point, inside the skill."""
+    skill = BUNDLE.parent
     for path in files:
-        # The optional add-on can refer to its sibling. Teknika must work alone.
-        skill = ROOT / "skills" if path == ADDON else BUNDLE.parent
         # Upstream guides also link to material outside their distributions.
         if path.suffix != ".md" or "third_party" in path.relative_to(skill).parts:
             continue
@@ -99,7 +91,7 @@ def main():
             print(f"Unexpected file: {path.relative_to(BUNDLE)}")
             errors += 1
     if args.check:
-        documents = [ADDON, BUNDLE.parent / "SKILL.md", *sorted(BUNDLE.rglob("*.md"))]
+        documents = [BUNDLE.parent / "SKILL.md", BUNDLE.parent / "legal.md", *sorted(BUNDLE.rglob("*.md"))]
         for message in broken_links(documents):
             print(message)
             errors += 1

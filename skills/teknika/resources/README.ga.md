@@ -15,7 +15,7 @@ I ngach eagrán, leanann na rialacha, na ceachtanna agus na huirlisí seiceála 
 - **Rialacha.** Léigh [na 20 riail don Ghaeilge Shoiléir](rules/GAEILGE-SHOILEIR.md). Baineann rialacha 19 agus 20 leis an nGaeilge.
 - **I mBéarla.** Tá an cúrsa céanna i mBéarla in [course/en/](course/en/).
 - **Do ghníomhairí intleachta saorga.** Lódáil Teknika, an scil in [SKILL.md](../SKILL.md). Míníonn sí conas a scríobhann, a sheiceálann agus a mhúineann an gníomhaire na stíleanna.
-- **Teknika** · [Treoir dhlíthiúil maidir le scríobh faoi dhaoine agus eagraíochtaí a ainmnítear](skills/legal.md).
+- **Teknika** · [Treoir dhlíthiúil maidir le scríobh faoi dhaoine agus eagraíochtaí a ainmnítear](../legal.md).
 
 ## Ábhar an stóir
 

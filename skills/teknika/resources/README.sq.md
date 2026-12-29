@@ -15,7 +15,7 @@ Rregullat, mësimet dhe mjeti i kontrollit ndjekin të njëjtat konvencione për
 - **Rregullat.** Lexoni [20 rregullat e Shqipes së qartë](rules/SHQIPE-E-QARTE.md). Rregullat 19 dhe 20 vlejnë posaçërisht për shqipen.
 - **Në anglisht.** I njëjti kurs gjendet edhe në anglisht në [course/en/](course/en/).
 - **Për agjentët e IA-së.** Ngarkoni Teknika-n, aftësinë në [SKILL.md](../SKILL.md). Ajo shpjegon si të shkruani, të kontrolloni dhe të mësoni stilet.
-- **Teknika** · [Udhëzime ligjore për të shkruar për njerëz dhe organizata të përmendura me emër](skills/legal.md).
+- **Teknika** · [Udhëzime ligjore për të shkruar për njerëz dhe organizata të përmendura me emër](../legal.md).
 
 ## Struktura e depos
 

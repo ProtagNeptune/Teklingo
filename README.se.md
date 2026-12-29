@@ -13,7 +13,7 @@
 - Loga [20 njuolggadusa](rules/CIELGA-DAVVISAMEGIELLA.md). Njuolggadusat 19 ja 20 gusket davvisámegillii.
 - Seamma kursa lea [eaŋgalasgillii](course/en/).
 - Geavat [Teknika-rávvaga](skills/teknika/SKILL.md) jus barggat dahkujirpmiin.
-- **Teknika** · [Lágalaš rávvagat namuhuvvon olbmuid ja organisašuvnnaid birra čállimii](skills/teknika-addon/SKILL.md).
+- **Teknika** · [Lágalaš rávvagat namuhuvvon olbmuid ja organisašuvnnaid birra čállimii](skills/teknika/legal.md).
 
 ## Fiillat
 

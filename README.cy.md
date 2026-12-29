@@ -13,7 +13,7 @@ Mae *Teklingo* yn gwrs i bobl. Mae *Teknika* yn rhoi’r un rheolau i asiantau d
 - **Y rheolau.** Darllenwch [20 rheol Cymraeg Clir](rules/CYMRAEG-CLIR.md). Mae rheolau 19 ac 20 yn benodol i’r Gymraeg.
 - **Yn Saesneg.** Gallwch ddilyn yr un [cwrs yn Saesneg](course/en/).
 - **Ar gyfer asiantau DA.** Llwythwch y [sgìl Teknika](skills/teknika/SKILL.md). Mae’n dangos sut i ysgrifennu, gwirio testun a dysgu’r rheolau.
-- **Teknika** · [Canllawiau cyfreithiol ar ysgrifennu am bobl a sefydliadau sy’n cael eu henwi](skills/teknika-addon/SKILL.md).
+- **Teknika** · [Canllawiau cyfreithiol ar ysgrifennu am bobl a sefydliadau sy’n cael eu henwi](skills/teknika/legal.md).
 
 ## Cynnwys y storfa
 

@@ -15,7 +15,7 @@ Lei règlas, lei liçons e l’otís de verificacion seguisson lei meteissei con
 - **Règlas.** Legissètz lei [20 règlas dau Provençau Clar](rules/PROVENCAU-CLAR.md). Lei règlas 19 e 20 pertòcan lo provençau.
 - **En anglés.** Lo meteis cors existís en anglés dins [course/en/](course/en/).
 - **Per leis agents d’IA.** Cargatz Teknika, la competéncia dins [SKILL.md](../SKILL.md). Explica coma escriure, verificar lei tèxtes e ensenhar leis estils.
-- **Teknika** · [Conselhs juridics per escriure sus de personas e d’organismes nommats](skills/legal.md).
+- **Teknika** · [Conselhs juridics per escriure sus de personas e d’organismes nommats](../legal.md).
 
 ## Estructura dau depaus
 

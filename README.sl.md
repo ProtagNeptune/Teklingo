@@ -15,7 +15,7 @@ Pravila, lekcije in pregledovalnik v vsaki izdaji sledijo istim dogovorom za bes
 - **Pravila.** Preberite [20 pravil Jasne slovenščine](rules/JASNA-SLOVENSCINA.md). Pravili 19 in 20 veljata za slovenščino.
 - **V angleščini.** Isti tečaj je na voljo v angleščini v mapi [course/en/](course/en/).
 - **Za agente UI.** Naložite Tekniko, veščino v datoteki [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Razlaga, kako agent piše, preverja besedila in poučuje sloge.
-- **Teknika** · [Pravne smernice za pisanje o imenovanih osebah in organizacijah](skills/teknika-addon/SKILL.md).
+- **Teknika** · [Pravne smernice za pisanje o imenovanih osebah in organizacijah](skills/teknika/legal.md).
 
 ## Zgradba repozitorija
 

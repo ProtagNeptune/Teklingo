@@ -13,7 +13,7 @@ O Teklingo usa variedades europeias das línguas para dar a conhecer o patrimón
 
 - **Para pessoas.** Comece o [curso de Português Claro](course/pt/). Faça uma lição por dia. As lições 1 a 7 têm exercícios e as respetivas respostas. A lição 8 propõe uma prática diária e dá uma lista de verificação.
 - **Para agentes de IA.** Carregue Teknika, a competência de [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Explica como escrever, verificar e ensinar os estilos.
-- **Teknika** · [Orientações jurídicas para escrever sobre pessoas e entidades identificáveis](skills/teknika-addon/SKILL.md).
+- **Teknika** · [Orientações jurídicas para escrever sobre pessoas e entidades identificáveis](skills/teknika/legal.md).
 - **Regras.** Consulte as [20 regras do Português Claro](rules/PORTUGUES-CLARO.md). As regras 19 e 20 são próprias do português.
 
 ## Organização do repositório
