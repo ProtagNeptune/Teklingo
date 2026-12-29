@@ -2,7 +2,7 @@
 
 Lou Prouvençau Clar es un estile qu’espauso li fa emé de mot courènt. Quau legis pòu coumprene lou tèste en uno soulo leituro, sènso counèisse lou sujèt ni avé lou prouvençau coume proumiero lengo. Cado fraso espauso un fa que poudès verifica dins uno font.
 
-Aquesto edicioun seguis lou prouvençau roudanen en grafìo mistralenco (`oc-provenc-grmistr`). Li règlo an li mèmi noumbre que [Simple English](SIMPLE-ENGLISH.md) e lis àutris edicioun de [README.md](../README.md#languages). Lou prouvençau en grafìo classico a sa pròprio edicioun dins li [règlo dóu «Provençau Clar»](PROVENCAU-CLAR.md). Li règlo 19 e 20 càmbion segound la lengo.
+Aquesto edicioun seguis lou prouvençau roudanen en grafìo mistralenco (`oc-provenc-grmistr`). Li règlo an li mèmi noumbre que [Simple English](SIMPLE-ENGLISH.md) e lis àutris edicioun de [languages.md](../languages.md). Lou prouvençau en grafìo classico a sa pròprio edicioun dins li [règlo dóu «Provençau Clar»](PROVENCAU-CLAR.md). Li règlo 19 e 20 càmbion segound la lengo.
 
 Aplicas li règlo au tèste qu’escrivès. Gardas li citacioun mot pèr mot. Gardas li noum di persouno, li titre e li noum dis editour tau coume soun dins la font.
 
@@ -42,7 +42,7 @@ Li fa, li chifro, li dato e li font dis eisèmple soun enventa. Li noum de la r�
 
 Lou prouvençau emplego de countracioun oubligatòri coume «dóu», «di», «au» e «i», e l’apoustrofo dins «l’oufice» o «d’éuro». Aquéli formo fan partido de l’ourtougràfi mistralenco.
 
-Li règlo d’ourtougràfi seguisson [L’Ourtougràfi prouvençalo de Jùli Rounjat](https://biblio.cieldoc.com/libre/libr0168.htm) e [Lou Tresor dóu Felibrige](https://www.lexilogos.com/provencal/felibrige.php). Pèr la virgulo decimalo e li group de tres chifro, lou cours s’apiejo sus lou [guide de l’Unioun éuroupenco](https://style-guide.europa.eu/fr/content/-/isg/topic?identifier=6.5-punctuation-in-figures). Troubas tóuti li referènci dins [SOURCES.md](../SOURCES.md).
+Li règlo d’ourtougràfi seguisson [L’Ourtougràfi prouvençalo de Jùli Rounjat](https://biblio.cieldoc.com/libre/libr0168.htm) e [Lou Tresor dóu Felibrige](https://www.lexilogos.com/provencal/felibrige.php). Pèr la virgulo decimalo e li group de tres chifro, lou cours s’apiejo sus lou [guide de l’Unioun éuroupenco](https://style-guide.europa.eu/fr/content/-/isg/topic?identifier=6.5-punctuation-in-figures). Troubas tóuti li referènci dins [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Davans e après
 

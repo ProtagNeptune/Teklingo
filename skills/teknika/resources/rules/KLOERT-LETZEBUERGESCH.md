@@ -2,7 +2,7 @@
 
 Kloert Lëtzebuergesch ass e Schreifstil, deen d’Fakte mat Alldagswierder vermëttelt. Den Text soll beim éischte Liesen ze verstoe sinn, och fir Leit, déi d’Thema nach net kennen. All Saz nennt ee Fakt, deen eng Quell beleeë kann.
 
-D’Reegelen hunn déi selwecht Nummeren ewéi am [Simple English](SIMPLE-ENGLISH.md) an an deenen aneren Editiounen aus der Lëscht an der [README.md](../README.md#languages). D’Reegelen 19 an 20 betreffen d’Gewunnechte vun der jeeweileger Sprooch.
+D’Reegelen hunn déi selwecht Nummeren ewéi am [Simple English](SIMPLE-ENGLISH.md) an an deenen aneren Editiounen aus der Lëscht an der [languages.md](../languages.md). D’Reegelen 19 an 20 betreffen d’Gewunnechte vun der jeeweileger Sprooch.
 
 Benotzt d’Reegele fir Ären eegenen Text. Gitt en Zitat Wuert fir Wuert erëm. Loosst Nimm vu Persounen, Titelen an Nimm vun Editeure sou stoen, wéi se an der Quell stinn.
 
@@ -42,7 +42,7 @@ D’Fakten, d’Zuelen, d’Datumer an d’Quelle vun de Beispiller sinn erfonnt
 
 Benotzt e Komma fir Dezimalzuelen (1,9). E Sputt oder e Punkt kann d’Dausender trennen (40 000 oder 40.000). Wann Dir e Sputt benotzt, huelt e Sputt ouni Zeilenëmbroch, fir datt d’Zifferen op enger Zeil bleiwen. Loosst d’Ziffere vu Joren an Nummeren, déi eppes identifizéieren, beieneen. Setzt e Sputt ouni Zeilenëmbroch virun eng Eenheet oder e Prozentzeechen (2,4 km, 3,2 %).
 
-Am [SOURCES.md](../SOURCES.md) fannt Dir d’Reegelwierk fir d’Orthografie an d’Quelle fir kloer Texter. De Guide iwwer d’Liicht Sprooch hëlleft bei der Wiel vu Wierder an dem Opbau vu Sätz. Dës Editioun behält déi genee Zuelen a Prezisiounen aus der Quell.
+Am [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md) fannt Dir d’Reegelwierk fir d’Orthografie an d’Quelle fir kloer Texter. De Guide iwwer d’Liicht Sprooch hëlleft bei der Wiel vu Wierder an dem Opbau vu Sätz. Dës Editioun behält déi genee Zuelen a Prezisiounen aus der Quell.
 
 ## Virdrun an duerno
 

@@ -104,11 +104,11 @@ Reserve errors for certain mistakes. Use a warning when the guide permits a form
 
 ## Testing one module
 
-Run these commands from the `resources` folder. The linter loads every module. While other modules are being written, set `TEKLINGO_ONLY=<code>` to load only yours:
+Run these commands from the root of the Teklingo repository. The linter loads every module. While other modules are being written, set `TEKLINGO_ONLY=<code>` to load only yours:
 
 ```sh
 TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --self-test
-TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --lang sv README.sv.md rules/KLAR-SVENSKA.md course/sv/*.md
+TEKLINGO_ONLY=sv python3 tools/teklingo_lint.py --lang sv README.sv.md skills/teknika/resources/rules/KLAR-SVENSKA.md "course/sv/*.md"
 ```
 
 ## Optional `TYPOGRAPHY` keys for numbers

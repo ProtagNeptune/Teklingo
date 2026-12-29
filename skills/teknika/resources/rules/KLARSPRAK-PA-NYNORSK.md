@@ -2,7 +2,7 @@
 
 Klarspråk på nynorsk er Teklingo sin stil for å skrive om fakta på nynorsk. Skriv slik at lesaren kan få tak i fakta ved første gjennomlesing.
 
-Reglane har same nummer som i [Simple English](SIMPLE-ENGLISH.md) og dei andre utgåvene i [README.md](../README.md#languages). Regel 19 og 20 gjeld denne utgåva.
+Reglane har same nummer som i [Simple English](SIMPLE-ENGLISH.md) og dei andre utgåvene i [languages.md](../languages.md). Regel 19 og 20 gjeld denne utgåva.
 
 Bruk reglane på teksten du skriv sjølv. Siter ordrett. Behald personnamn, titlar og namn på utgivarar slik dei står i kjelda.
 
@@ -40,7 +40,7 @@ Fakta, tal, datoar og kjelder i døma er oppdikta. Statsnamnet i regel 12 er ekt
 19. **Bøy statusord som skifter form.** Lat adjektiv og partisipp følgje kjønn og tal der nynorsknorma krev det. Ved sterke verb skriv du «meldinga er skriven», «svaret er skrive» og «breva er skrivne». Framfor substantivet bøyer du også svake partisipp, som i «ei stengd grind» og «stengde grinder». Etter «vere», «bli» og «verte» kan svake partisipp stå i bøygd form eller i same form som etter «har». Eit fast uttrykk som «på vent» står likt. [Språkrådet om bøying](https://sprakradet.no/godt-og-korrekt-sprak/praktisk-sprakbruk/nynorskhjelp/rettleiing-om-konsekvent-nynorsk/)
 20. **Følg nynorsk rettskriving og bruk norske teikn.** Denne utgåva brukar e-infinitiv som i «å skrive» og «å lese». Set «…» tett på teksten og bruk enkle hermeteikn inne i sitat. Bruk desimalkomma, som i 3,6. Del mengder frå fem siffer i grupper på tre med fast mellomrom, som i 18 200 liter. Fire siffer kan stå samla eller delast, som 6300 eller 6 300. Lat årstal og nummer som identifiserer noko, stå utan deling. Set mellomrom mellom tal og eining, som i 3,6 km. Set fast mellomrom før %. Skriv «avtalen med laget» når det viser forholdet klart. Når du brukar s-genitiv, skriv til dømes «ein dags arbeid» og «Hans’ brev». Hald på æ, ø og å. Nynorsknorma godtek skrivemåtar som «kafé» og «kafe».
 
-Du finn kjelder til rettskriving og teiknbruk i [SOURCES.md](../SOURCES.md).
+Du finn kjelder til rettskriving og teiknbruk i [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Før og etter
 

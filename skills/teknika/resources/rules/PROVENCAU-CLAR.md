@@ -2,7 +2,7 @@
 
 Lo Provençau Clar es un estil que presenta lei fachs amb de mots corrents. Quau legís pòt comprendre lo tèxte d’una sola lectura, sens conéisser lo subjècte ni aver l’occitan coma premiera lenga. Cada frasa expausa un fach que podètz verificar dins una fònt.
 
-Aquestei règlas seguisson lo provençau generau en grafia classica (`oc-provenc-grclass`). S’apiegan sus lei nòrmas de [Lo Congrès permanent de la lenga occitana](https://www.locongres.org/fr/competences/normes) e lei [Preconizacions del Conselh de la Lenga Occitana](https://clo-occitan.com/preconizacions-del-clo/). An lei meteis numeròs que [Simple English](SIMPLE-ENGLISH.md) e leis autreis edicions listadas dins [README.md](../README.md#languages). Lei règlas 19 e 20 càmbian d’una lenga a l’autra. La grafia mistralenca a sa pròpria edicion dins lei [règlas de «Prouvençau Clar»](PROUVENCAU-CLAR.md).
+Aquestei règlas seguisson lo provençau generau en grafia classica (`oc-provenc-grclass`). S’apiegan sus lei nòrmas de [Lo Congrès permanent de la lenga occitana](https://www.locongres.org/fr/competences/normes) e lei [Preconizacions del Conselh de la Lenga Occitana](https://clo-occitan.com/preconizacions-del-clo/). An lei meteis numeròs que [Simple English](SIMPLE-ENGLISH.md) e leis autreis edicions listadas dins [languages.md](../languages.md). Lei règlas 19 e 20 càmbian d’una lenga a l’autra. La grafia mistralenca a sa pròpria edicion dins lei [règlas de «Prouvençau Clar»](PROUVENCAU-CLAR.md).
 
 Aplicatz lei règlas au tèxte qu’escrivètz. Gardatz lei citacions mot per mot. Gardatz lei noms dei personas, lei títols e lei noms deis editors coma aparéisson dins la fònt.
 
@@ -42,7 +42,7 @@ Lei fachs, lei chifras, lei datas e lei fònts deis exemples son inventats. Lei 
 
 Lo provençau usa de contraccions obligatòrias coma «dau», «dei», «deis», «au», «ai» e «ais», qu’unisson una preposicion e un article. Usa tanben l’apostròf dins «l’oficina» o «d’èuros». Aquelei formas fan partida de l’ortografia provençala.
 
-Lei convencions d’ortografia seguisson lei [Preconizacions del Conselh de la Lenga Occitana](https://clo-occitan.com/preconizacions-del-clo/) e lei nòrmas de [Lo Congrès](https://www.locongres.org/fr/competences/normes). Trobaretz totei lei referéncias de lenga e de tipografia dins [SOURCES.md](../SOURCES.md).
+Lei convencions d’ortografia seguisson lei [Preconizacions del Conselh de la Lenga Occitana](https://clo-occitan.com/preconizacions-del-clo/) e lei nòrmas de [Lo Congrès](https://www.locongres.org/fr/competences/normes). Trobaretz totei lei referéncias de lenga e de tipografia dins [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Avans e après
 

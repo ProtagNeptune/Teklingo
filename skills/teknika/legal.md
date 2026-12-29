@@ -11,7 +11,7 @@ Load [Teknika](SKILL.md) first. Its 20 rules still apply. This guide gives extra
 
 This guide is not legal advice. These safeguards can support a legal defence. They cannot establish one on their own. Before publication, ask a lawyer in the place where the text is published.
 
-Use the original source first. **Wayback** links to a dated capture, sometimes from the court’s own publication of the same decision. **Local PDF** and **Local extract** link to files in the [Teknika resources](resources/THIRD-PARTY.md#legal-sources). An extract reproduces the cited passage. Copies can be incomplete or out of date. Check the original source for current law.
+Use the original source first. **Wayback** links to a dated capture, sometimes from the court’s own publication of the same decision. **Local PDF** and **Local extract** link to files in the [Teknika resources](https://github.com/ProtagNeptune/Teklingo/blob/main/THIRD-PARTY.md#legal-sources). An extract reproduces the cited passage. Copies can be incomplete or out of date. Check the original source for current law.
 
 ## Checking a draft
 
@@ -54,7 +54,7 @@ Checked on 2026-12-15 against the GDPR text published by CNIL, UK legislation an
 
 ## Languages
 
-The sections follow the order of the [language index](resources/README.md#languages). Each gives the jurisdiction, sources, editorial guidance and limits. Read the check notes for gaps and indirect sources.
+The sections follow the order of the [language index](resources/languages.md). Each gives the jurisdiction, sources, editorial guidance and limits. Read the check notes for gaps and indirect sources.
 
 <!-- section: sq -->
 

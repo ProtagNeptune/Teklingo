@@ -2,7 +2,7 @@
 
 Shqipja e qartë është një stil që paraqet fakte me fjalë të përditshme. Synimi është që lexuesi ta kuptojë tekstin që në leximin e parë, edhe nëse nuk është specialist ose nuk e ka shqipen gjuhë të parë. Çdo fjali jep një fakt që mbështetet nga një burim.
 
-Këto rregulla mbështeten në praktikën e gjuhës së qartë dhe në [udhëzuesin e komunikimit](https://ndihmajuridike.gov.al/wp-content/uploads/2024/07/Udhezues-per-komunikimin-pdf.pdf#page=21) të Drejtorisë së Ndihmës Juridike Falas. Të njëjtat rregulla, me të njëjtët numra, gjenden në [Simple English](SIMPLE-ENGLISH.md) dhe në botimet e tjera të renditura në [README.md](../README.md#languages). Rregullat 19 dhe 20 ndryshojnë nga një gjuhë në tjetrën.
+Këto rregulla mbështeten në praktikën e gjuhës së qartë dhe në [udhëzuesin e komunikimit](https://ndihmajuridike.gov.al/wp-content/uploads/2024/07/Udhezues-per-komunikimin-pdf.pdf#page=21) të Drejtorisë së Ndihmës Juridike Falas. Të njëjtat rregulla, me të njëjtët numra, gjenden në [Simple English](SIMPLE-ENGLISH.md) dhe në botimet e tjera të renditura në [languages.md](../languages.md). Rregullat 19 dhe 20 ndryshojnë nga një gjuhë në tjetrën.
 
 Zbatoni rregullat për tekstin që shkruani vetë. Citimet mbeten fjalë për fjalë. Emrat e personave, titujt e dokumenteve dhe emrat e botuesve mbeten ashtu siç janë botuar.
 

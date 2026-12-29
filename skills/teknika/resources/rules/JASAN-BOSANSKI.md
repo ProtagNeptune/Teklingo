@@ -2,7 +2,7 @@
 
 Ova pravila služe za pisanje jasnih tekstova koji se oslanjaju na činjenice. Izdanje koristi standardni bosanski jezik u Bosni i Hercegovini. Primjeri su na latinici. Primjeri, datumi, podaci i izvori u primjerima su izmišljeni.
 
-Pravila imaju iste brojeve kao u izdanju [Simple English](SIMPLE-ENGLISH.md) i u drugim izdanjima navedenim u [README.md](../README.md#languages).
+Pravila imaju iste brojeve kao u izdanju [Simple English](SIMPLE-ENGLISH.md) i u drugim izdanjima navedenim u [languages.md](../languages.md).
 
 ## Činjenice
 

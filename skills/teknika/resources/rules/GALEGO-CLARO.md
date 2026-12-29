@@ -2,7 +2,7 @@
 
 O Galego Claro é un estilo que expón os feitos con palabras comúns. Quen le pode entender o texto nunha soa lectura, sen coñecer o tema nin ter o galego como primeira lingua. Cada frase expón un feito que se pode comprobar nunha fonte.
 
-O Galego Claro segue o galego estándar das [Normas ortográficas e morfolóxicas do idioma galego](https://publicacions.academia.gal/index.php/rag/catalog/book/252), da Real Academia Galega e do Instituto da Lingua Galega. O estilo baséase nas pautas de escritura clara da Xunta de Galicia. As regras teñen os mesmos números ca as de [Simple English](SIMPLE-ENGLISH.md) e as das outras edicións da [lista de linguas](../README.md#languages). As regras 19 e 20 mudan en cada lingua.
+O Galego Claro segue o galego estándar das [Normas ortográficas e morfolóxicas do idioma galego](https://publicacions.academia.gal/index.php/rag/catalog/book/252), da Real Academia Galega e do Instituto da Lingua Galega. O estilo baséase nas pautas de escritura clara da Xunta de Galicia. As regras teñen os mesmos números ca as de [Simple English](SIMPLE-ENGLISH.md) e as das outras edicións da [lista de linguas](../languages.md). As regras 19 e 20 mudan en cada lingua.
 
 Aplique as regras ao texto que escribe. Copie as citas palabra por palabra. Manteña os nomes das persoas, os títulos e os nomes de quen publica cada obra tal como aparecen na fonte.
 
@@ -42,7 +42,7 @@ Os feitos, as cifras, as datas e as fontes dos exemplos son inventados. Os nomes
 
 O galego usa contraccións obrigatorias de preposición con artigo ou determinante, como «do», «no», «ao», «coa», «pola», «dun» e «neste». Estas formas pertencen á ortografía do idioma. O apóstrofo tipográfico (`’`) resérvase para casos puntuais, como unir `de` ou `en` ao artigo dun título. Por exemplo, «unha edición d’O lapis do carpinteiro».
 
-As pautas de escritura clara seguen o [Decálogo de escritura clara](https://ficheiros-web.xunta.gal/manual-acollida/decalogo-escritura-clara.pdf) e a [Guía para simplificar as mensaxes dirixidas á cidadanía](https://ficheiros-web.xunta.gal/manual-acollida/guia-simplificar-mensaxes-cidadania.pdf) da Xunta de Galicia. As convencións tipográficas e gramaticais seguen os [Criterios lingüísticos da Universidade da Coruña](https://www.udc.gal/gl/snl/publicacions/criterios_linguisticos/). Atopará todas as referencias en [SOURCES.md](../SOURCES.md).
+As pautas de escritura clara seguen o [Decálogo de escritura clara](https://ficheiros-web.xunta.gal/manual-acollida/decalogo-escritura-clara.pdf) e a [Guía para simplificar as mensaxes dirixidas á cidadanía](https://ficheiros-web.xunta.gal/manual-acollida/guia-simplificar-mensaxes-cidadania.pdf) da Xunta de Galicia. As convencións tipográficas e gramaticais seguen os [Criterios lingüísticos da Universidade da Coruña](https://www.udc.gal/gl/snl/publicacions/criterios_linguisticos/). Atopará todas as referencias en [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Antes e despois
 

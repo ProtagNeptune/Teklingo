@@ -2,7 +2,7 @@
 
 Latina Plana est modus scribendi qui res factas verbis communibus narrat. Lector qui elementa grammaticae Latinae didicit textum semel legit et intellegit. Quaeque sententia unum factum narrat, et fons id confirmat.
 
-Regulae eosdem numeros habent quos [Simple English](SIMPLE-ENGLISH.md) et ceterae editiones quas [README.md](../README.md#languages) enumerat. Regulae 19 et 20 in quaque lingua differunt.
+Regulae eosdem numeros habent quos [Simple English](SIMPLE-ENGLISH.md) et ceterae editiones quas [languages.md](../languages.md) enumerat. Regulae 19 et 20 in quaque lingua differunt.
 
 Teklingo hunc modum constituit pro lectoribus qui elementa grammaticae Latinae classicae noverunt. Duo fontes eum regunt. Quintilianus, in libro 8 operis Institutio oratoria ([textus Latinus](https://www.thelatinlibrary.com/quintilian/quintilian.institutio8.shtml), [textus Anglicus](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Quintilian/Institutio_Oratoria/8A%2A.html)), perspicuitatem primam virtutem orationis appellat (caput 2). Verba propria, rectum ordinem et sententias non nimis longas postulat. Alter fons est [index circiter mille verborum Latinorum](https://dcc.dickinson.edu/vocab/core-vocabulary) quae in libris Latinis saepissime leguntur. Eum Dickinson College Commentaries edidit.
 
@@ -56,7 +56,7 @@ Res, numeri, dies et fontes exemplorum ficti sunt. Nomina civitatum et instituto
     - Virgulam decimalem scribe: 1,9. A quinque notis numeros in ternas notas spatio non frangibili divide: 40 000. Ante % spatium non frangibile pone: 1,9 %.
     - Pecuniam numero et nota scribe: 14 000 000 €.
 
-Teklingo has formas elegit ut omnes textus Latini huius cursus eodem modo scribantur. Fontes in [SOURCES.md](../SOURCES.md) sunt.
+Teklingo has formas elegit ut omnes textus Latini huius cursus eodem modo scribantur. Fontes in [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md) sunt.
 
 ## Ante et post
 

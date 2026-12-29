@@ -2,7 +2,7 @@
 
 Dúdlik Frysk is in styl foar teksten oer feiten. De styl brûkt it skreaune Frysk sa’t jo dat yn Fryslân op skoalle leare. Skriuw sa dat immen sûnder foarkennis de tekst yn ien kear lêze en begripe kin.
 
-De regels hawwe deselde nûmers as [Simple English](SIMPLE-ENGLISH.md) en de oare edysjes yn [README.md](../README.md#languages). Regels 19 en 20 ferskille per taal.
+De regels hawwe deselde nûmers as [Simple English](SIMPLE-ENGLISH.md) en de oare edysjes yn [languages.md](../languages.md). Regels 19 en 20 ferskille per taal.
 
 Pas de regels ta op jo eigen tekst. Nim in sitaat wurd foar wurd oer. Lit de nammen fan minsken en útjouwers stean sa’t se yn de boarne steane. Hâld titels sa’t se publisearre binne.
 
@@ -44,7 +44,7 @@ Brûk in komma yn desimale getallen, lykas 1,9. Groepearje hoemannichten fan fii
 
 Set in spaasje tusken in sifer en in ienheid, lykas yn 3,5 km. Skriuw “prosint” yn in sin. Brûk yn in tabel bygelyks 7,5 %. De spaasje hâldt de sifers en it teken op deselde rigel.
 
-De [Foarkarswurdlist en staveringshelp](https://www.fryske-akademy.nl/kennis-en-mienskip/taalhelp/) komme fan de Fryske Akademy. De boarnen foar de grammatika en de kar fan tekens steane yn [SOURCES.md](../SOURCES.md).
+De [Foarkarswurdlist en staveringshelp](https://www.fryske-akademy.nl/kennis-en-mienskip/taalhelp/) komme fan de Fryske Akademy. De boarnen foar de grammatika en de kar fan tekens steane yn [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Foar en nei
 

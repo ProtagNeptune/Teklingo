@@ -2,7 +2,7 @@
 
 Jasan crnogorski je način pisanja o činjenicama. Birajte riječi koje čitalac može razumjeti pri prvom čitanju. Neka svaka rečenica iznese jednu činjenicu koju čitalac može provjeriti u izvoru.
 
-Pravila imaju iste brojeve kao u izdanju [Simple English](SIMPLE-ENGLISH.md) i drugim izdanjima koja navodi [README.md](../README.md#languages). Pravila 19 i 20 prilagođena su jeziku svakog izdanja.
+Pravila imaju iste brojeve kao u izdanju [Simple English](SIMPLE-ENGLISH.md) i drugim izdanjima koja navodi [languages.md](../languages.md). Pravila 19 i 20 prilagođena su jeziku svakog izdanja.
 
 Ovo izdanje koristi standardni crnogorski jezik, ijekavski izgovor i latinicu. U Crnoj Gori latinica i ćirilica su ravnopravne. Alat za provjeru radi na oba pisma. U svom tekstu držite se jednog pisma. Citirajte riječ po riječ i zadržite pismo izvora. Imena ljudi, naslove i imena izdavača prenesite kako su objavljeni.
 
@@ -40,7 +40,7 @@ Ovo izdanje koristi standardni crnogorski jezik, ijekavski izgovor i latinicu. U
 19. **Uskladite promjenljivu oznaku s imenicom.** Pridjevska oznaka prati rod, broj i padež imenice. Pišite „odobren zahtjev“, „odobrena prijava“, „odobreno rješenje“ i „odobrene prijave“. U rečenici možete napisati „Pregledajte odobrene zahtjeve“. Oznaka „u obradi“ ostaje ista uz sve imenice.
 20. **Pišite brojeve i znakove dosljedno.** Pišite „ne znam“ odvojeno. Zatvorite direktno pitanje upitnikom, a uzvik uzvičnikom. Pišite navodnike `„…“` bez razmaka iznutra. Koristite zarez za decimale (1,9). U količinama od četiri cifre naviše odvojite grupe po tri cifre tačkom (5.000, 40.000). Godine i brojeve koji služe kao oznake pišite bez grupisanja. Znak % prislonite uz broj (1,9%). Ostavite razmak između broja i mjerne jedinice (2,4 km). Apostrof `’` označava izostavljen glas kad pravopis to traži. Pišite „je li“ punim oblikom u svom tekstu, a „je l’“ zadržite u doslovnom navodu. Zadržite slova s dijakritičkim znacima i na početku rečenice i u velikim slovima. Oblici „śekira“ i „sjekira“ te „źenica“ i „zjenica“ pripadaju standardu. Kad imate izbor, pišite isti oblik kroz cijeli tekst.
 
-[SOURCES.md](../SOURCES.md) navodi Vladin priručnik za prevođenje, gramatiku i izvore za pravopis. Pravopis dopušta više oblika navodnika. Ovo izdanje koristi tipografski oblik iz pravila 20.
+[SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md) navodi Vladin priručnik za prevođenje, gramatiku i izvore za pravopis. Pravopis dopušta više oblika navodnika. Ovo izdanje koristi tipografski oblik iz pravila 20.
 
 ## Prije i poslije
 

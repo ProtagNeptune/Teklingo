@@ -2,7 +2,7 @@
 
 Română Clară este un stil de scriere bazat pe fapte și pe cuvinte obișnuite. Cititorii pot înțelege textul de la prima lectură, chiar dacă subiectul le este nou. Fiecare propoziție transmite un fapt pe care îl puteți verifica într-o sursă.
 
-Regulile au aceleași numere în [Simple English](SIMPLE-ENGLISH.md) și în celelalte ediții din [README.md](../README.md#languages). Regulile 19 și 20 țin de fiecare limbă.
+Regulile au aceleași numere în [Simple English](SIMPLE-ENGLISH.md) și în celelalte ediții din [languages.md](../languages.md). Regulile 19 și 20 țin de fiecare limbă.
 
 Aplicați regulile textului pe care îl scrieți. Redați citatele cuvânt cu cuvânt. Păstrați numele persoanelor, titlurile și numele editorilor așa cum apar în sursă.
 
@@ -40,7 +40,7 @@ Exemplele au fapte, cifre, date și surse inventate. Numele din regula 12 sunt r
 19. **Acordați eticheta cu substantivul.** Dacă eticheta are forma unui adjectiv, potriviți-o după gen, număr și caz. Comparați „o cerere aprobată”, „două cereri aprobate”, „un dosar aprobat” și „două dosare aprobate”. În „data unei cereri aprobate”, adjectivul urmează cazul substantivului. Păstrați forma „în lucru” la singular și la plural. Dacă reproduceți numele unui câmp sau al unei stări dintr-un formular, păstrați textul afișat.
 20. **Respectați ortografia și tipografia românească.** Folosiți diacriticele ă, â, î, ș și ț și la majuscule, ca în „ȘCOALĂ” și „ÎNĂLȚIME”. Scrieți `ș` și `ț` cu virgulă dedesubt. Păstrați cratima în forme ca „s-a” și „v-a”. Dacă un nume cere apostrof, păstrați forma numelui. Folosiți apostroful tipografic `’` când redați o rostire ca „pân’ la”. Folosiți ghilimelele `„…”`. În interiorul lor, folosiți `«…»` pentru un al doilea citat. Scrieți ghilimelele fără spații pe dinăuntru. Puneți semnul întrebării și semnul exclamării imediat după cuvânt. Scrieți zecimalele cu virgulă (1,9). În cantitățile de la patru cifre în sus, separați grupele de câte trei cifre cu punct (5.000), cum recomandă dicționarul Academiei. Ghidul Uniunii Europene folosește un spațiu (`5 000`). Lăsați unite cifrele anilor și ale numerelor de identificare. Folosiți un spațiu care împiedică trecerea la alt rând înainte de simbolul unității (12,5 km) și înainte de % (1,9 %).
 
-Pentru ortografie și grupele de cifre, consultați [dicționarul Academiei Române](https://doom.lingv.ro/studiu_introductiv_complet). [Ghidul Uniunii Europene](https://style-guide.europa.eu/o/opportal-service/isg?resource=ro/6.5-punctuation-in-figures.html) arată virgula zecimală. Alte surse sunt în [SOURCES.md](../SOURCES.md).
+Pentru ortografie și grupele de cifre, consultați [dicționarul Academiei Române](https://doom.lingv.ro/studiu_introductiv_complet). [Ghidul Uniunii Europene](https://style-guide.europa.eu/o/opportal-service/isg?resource=ro/6.5-punctuation-in-figures.html) arată virgula zecimală. Alte surse sunt în [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Înainte și după
 

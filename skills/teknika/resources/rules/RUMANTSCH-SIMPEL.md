@@ -2,7 +2,7 @@
 
 Rumantsch Simpel preschenta fatgs en rumantsch grischun cun pleds dal mintgadi. Il text duai esser chapaivel gia cun l’emprima lectura. Quai vala er per persunas che n’enconuschan betg il tema u che han in’autra lingua materna.
 
-Las reglas han ils medems numers sco las reglas da [Simple English](SIMPLE-ENGLISH.md) e da las autras ediziuns en [README.md](../README.md#languages). Las reglas 19 e 20 èn specificas per mintga lingua.
+Las reglas han ils medems numers sco las reglas da [Simple English](SIMPLE-ENGLISH.md) e da las autras ediziuns en [languages.md](../languages.md). Las reglas 19 e 20 èn specificas per mintga lingua.
 
 Applitgai las reglas al text che Vus scrivais. Citai pled per pled. Mantegnai ils nums da persunas, ils titels ed ils nums da las chasas edituras sco en la funtauna.
 
@@ -40,7 +40,7 @@ Ils fatgs, las cifras, las datas e las funtaunas dals exempels èn inventads. Il
 19. **Adattai l’artitgel e l’adjectiv al nomen.** Duvrai «il» e «ils» per il masculin e «la» e «las» per il feminin. Il singular definit avant in vocal ha «l’». Scrivai «in uffizi» ed «in’offerta». Adattai er las denominaziuns che sa cumportan sco adjectivs. Scrivai «il formular approvà», «l’offerta approvada», «ils formulars approvads» e «las offertas approvadas». Ina denominaziun invariabla sco «en lavur» resta la medema.
 20. **Segui las convenziuns d’ortografia e da tipografia da Rumantsch Simpel.** Duvrai las virgulettas «…» senza spazis interns. Duvrai l’apostrof tipografic en «l’uffizi», «in’offerta» e «ch’ella». Mantegnai ils accents er sin las maiusclas, sco en «È la via averta?». Scrivai decimals cun ina comma (2,4). Separai quantitads cun almain tschintg cifras en gruppas da trais, da dretga a sanestra (24 000). Laschai ensemen las cifras d’in onn, d’in code u d’in numer da referenza. Duvrai in spazi senza sigl da lingia tranter las gruppas ed avant in simbol d’unitad u il segn % (2,4 km, 12 %).
 
-La [Chanzlia federala](https://www.bk.admin.ch/rm/meds-dagid-per-la-redacziun-e-per-la-translaziun-da-texts) dat directivas per ils texts uffizials. Las referenzas per la grammatica e la tipografia èn en [SOURCES.md](../SOURCES.md).
+La [Chanzlia federala](https://www.bk.admin.ch/rm/meds-dagid-per-la-redacziun-e-per-la-translaziun-da-texts) dat directivas per ils texts uffizials. Las referenzas per la grammatica e la tipografia èn en [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Avant e suenter
 

@@ -2,7 +2,7 @@
 
 Dansk Klarsprog er Teklingos klare og faktuelle stil på dansk, som det skrives i Danmark. Stilen bygger på klarsprog, som danske myndigheder bruger, når de skriver til borgerne. En læser, der ikke er ekspert eller ikke har dansk som modersmål, skal forstå teksten ved første læsning. Hver sætning giver én oplysning, som en kilde støtter.
 
-Reglerne har de samme numre som i [Simple English](SIMPLE-ENGLISH.md) og i de andre udgaver, som er nævnt i [README.md](../README.md#languages). Regel 19 og 20 gælder kun for dansk.
+Reglerne har de samme numre som i [Simple English](SIMPLE-ENGLISH.md) og i de andre udgaver, som er nævnt i [languages.md](../languages.md). Regel 19 og 20 gælder kun for dansk.
 
 Reglerne gælder for de tekster, du selv skriver. Gengiv citater ord for ord. Behold den form, der står i kilden, når du skriver personnavne, dokumenttitler og udgivernavne.
 
@@ -40,7 +40,7 @@ Fakta, tal, datoer og kilder i eksemplerne er opdigtede. Navnene i regel 12 er v
 19. **Sammensatte ord.** Skriv almindelige sammensætninger i ét ord, som ”boligminister” og ”revisionsrapport”. Brug bindestreg i sammensætninger med en forkortelse, et tal eller et tegn, som ”EU-landene”, ”18-årig” og ”1900-tallet”. Brug også bindestreg mellem ligeværdige led som i ”skole-hjem-samarbejde”. Skriv ”i alt”, ”i dag”, ”i gang” og ”til stede” i to ord. Håndbog i klarsprog anbefaler som regel højst to led i sammensætninger. Du kan skrive ”reglerne for tilskud til boliger” i stedet for ”boligtilskudsreglerne”. Dansk Sprognævns vejledning om [bindestreger](https://dsn.dk/wp-content/uploads/2024/12/Bindestreger.pdf) giver flere eksempler.
 20. **Dansk retskrivning og typografi.** Stav efter [Retskrivningsordbogen](https://ro.dsn.dk/) fra Dansk Sprognævn. Brug decimalkomma (1,9). Skriv tal på fire cifre eller flere med punktum mellem tusinderne (1.200 kr., 40.000 boliger). Skriv årstal og numre, der identificerer noget, uden punktum (2024, postnummer 5400). Sæt et hårdt mellemrum før % (32 %). Brug anførselstegnene ”…”, og brug ’…’ til et citat i et citat. Brug den typografiske apostrof (’). Almindelige ord og navne får s i genitiv (Danmarks regering, kommunens budget). Brug kun apostrof efter s, x og z (Jonas’ rapport, sms’ indhold). Andre forkortelser får ’s, hvis de ikke slutter med punktum (FN’s rapport). Forkortelser med punktum får s (afd.s navn). Skriv klokkeslæt med punktum (kl. 8.00).
 
-Valgene om tal, anførselstegn og bindestreger bygger på Skrivevejledning for borger.dk. Dansk Sprognævns vejledninger om [punktum](https://dsn.dk/wp-content/uploads/2024/12/Punktum.pdf) og [genitiv](https://dsn.dk/wp-content/uploads/2024/12/Genitiv.pdf) giver flere eksempler. Se også [Teklingos kilder](../SOURCES.md).
+Valgene om tal, anførselstegn og bindestreger bygger på Skrivevejledning for borger.dk. Dansk Sprognævns vejledninger om [punktum](https://dsn.dk/wp-content/uploads/2024/12/Punktum.pdf) og [genitiv](https://dsn.dk/wp-content/uploads/2024/12/Genitiv.pdf) giver flere eksempler. Se også [Teklingos kilder](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Før og efter
 

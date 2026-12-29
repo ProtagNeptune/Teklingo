@@ -2,7 +2,7 @@
 
 Tha Gàidhlig Shìmplidh a’ cur fhìrinnean an cèill ann am faclan cumanta. Bu chòir do dhaoine an teacsa a thuigsinn air a’ chiad leughadh, fiù mura h-eil iad eòlach air a’ chuspair. Bidh sibh a’ cleachdadh Gnàthachas Litreachaidh na Gàidhlig.
 
-Tha na h-aon àireamhan air na riaghailtean ann an [Simple English](SIMPLE-ENGLISH.md) agus anns na deasachaidhean eile air [README.md](../README.md#languages). Tha riaghailtean 19 agus 20 a’ dèiligeadh ri gnàthasan gach cànain.
+Tha na h-aon àireamhan air na riaghailtean ann an [Simple English](SIMPLE-ENGLISH.md) agus anns na deasachaidhean eile air [languages.md](../languages.md). Tha riaghailtean 19 agus 20 a’ dèiligeadh ri gnàthasan gach cànain.
 
 Cuiribh na riaghailtean an sàs anns an teacsa a sgrìobhas sibh. Ma thogas sibh faclan às an tùs, cumaibh iad mar a nochd iad ann. Cumaibh ainmean dhaoine, tiotalan agus ainmean fhoillsichearan mar a nochd iad san tùs.
 

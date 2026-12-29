@@ -2,7 +2,7 @@
 
 Jasan hrvatski stil je pisanja koji činjenice iznosi običnim riječima. Čitatelj može razumjeti tekst već pri prvom čitanju, čak i ako ne poznaje temu ili mu hrvatski nije prvi jezik. Svaka rečenica donosi jednu činjenicu koju možete provjeriti u izvoru.
 
-Pravila imaju iste brojeve kao u izdanju [Simple English](SIMPLE-ENGLISH.md) i u drugim izdanjima navedenima u datoteci [README.md](../README.md#languages). Pravila 19 i 20 razlikuju se od jezika do jezika.
+Pravila imaju iste brojeve kao u izdanju [Simple English](SIMPLE-ENGLISH.md) i u drugim izdanjima navedenima u datoteci [languages.md](../languages.md). Pravila 19 i 20 razlikuju se od jezika do jezika.
 
 Primjeri su pisani hrvatskim standardnim jezikom na latinici. Pravopis slijedi [Hrvatski pravopis](https://pravopis.hr/) Instituta za hrvatski jezik. Stil se oslanja na [Uputu o upotrebi jezika i terminologije](https://mzozt.gov.hr/UserDocsImages/NASLOVNE%20FOTOGRAFIJE%20I%20KORI%C5%A0TENI%20LOGOTIPOVI/doc/uputa_o_upotrebi_jezika_i_terminologije.pdf#page=8) te na vodič [Pišimo jasno](https://op.europa.eu/hr/publication-detail/-/publication/725b7eb0-d92e-11e5-8fea-01aa75ed71a1).
 
@@ -44,7 +44,7 @@ Pravila primjenjujte na tekst koji pišete. Citate prenosite od riječi do rije�
 
 Nedjeljivi razmak (U+00A0) sprječava prijelom broja na kraju retka. Prema [Hrvatskomu pravopisu](https://pravopis.hr/pravilo/bjelina/54/), bjelina razdvaja tisućice od broja 10 000 nadalje, a u financijskome poslovanju dopuštena je i točka. Međuinstitucijski stilski priručnik Europske unije bjelinom odvaja i četveroznamenkaste količine. Ovo izdanje prati Hrvatski pravopis i za tisućice od pet znamenaka rabi nedjeljivi razmak.
 
-Pravila o navodnicima, brojevima, razmacima i pokratama temelje se na [Hrvatskomu pravopisu](https://pravopis.hr/pravila/) i hrvatskome dijelu [Međuinstitucijskoga stilskog priručnika](https://style-guide.europa.eu/hr/content/-/isg/topic?identifier=10-house-rules-text-preparation) Europske unije. Izvori su navedeni u datoteci [SOURCES.md](../SOURCES.md).
+Pravila o navodnicima, brojevima, razmacima i pokratama temelje se na [Hrvatskomu pravopisu](https://pravopis.hr/pravila/) i hrvatskome dijelu [Međuinstitucijskoga stilskog priručnika](https://style-guide.europa.eu/hr/content/-/isg/topic?identifier=10-house-rules-text-preparation) Europske unije. Izvori su navedeni u datoteci [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Prije i poslije
 

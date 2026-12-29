@@ -2,7 +2,7 @@
 
 Euskara Argiak euskara batuan ematen ditu gertakariak eta egoerak, hitz arruntekin. Gaia ezagutzen ez duenak ere testua lehen irakurraldian ulertzea da helburua. Esaldi bakoitzak iturri batean egiazta daitekeen datu bat ematen du.
 
-[Simple English](SIMPLE-ENGLISH.md) eta [README.md](../README.md#languages) fitxategian ageri diren gainerako edizioek zenbaki berak erabiltzen dituzte arauetarako. 19. eta 20. arauak hizkuntzaren arabera aldatzen dira.
+[Simple English](SIMPLE-ENGLISH.md) eta [languages.md](../languages.md) fitxategian ageri diren gainerako edizioek zenbaki berak erabiltzen dituzte arauetarako. 19. eta 20. arauak hizkuntzaren arabera aldatzen dira.
 
 Estiloak IVAPen [hizkera argirako aholkuak](https://www.ivap.euskadi.eus/contenidos/blog_post/euskarareneguna_1/eu_def/Hizkera-Argia-Euskaraz-1-.pdf) ditu oinarri. Aplikatu arauak zeuk idatzitakoari. Eman aipuak hitzez hitz. Utzi pertsonen izenak, lanen izenburuak eta argitaratzaileen izenak iturrian ageri diren bezala.
 

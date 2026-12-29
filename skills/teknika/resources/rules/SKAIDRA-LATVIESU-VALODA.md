@@ -2,7 +2,7 @@
 
 Skaidra latviešu valoda ir rakstīšanas veids, kurā faktus izsaka ar ikdienas vārdiem. Mērķis ir palīdzēt lasītājam saprast tekstu ar pirmo lasījumu, arī bez priekšzināšanām par tēmu. Izdevums lieto Latvijas latviešu literāro valodu un balstās uz Valsts kancelejas [vēstuļu rakstīšanas vadlīnijām](https://www.mk.gov.lv/lv/media/548/download).
 
-Noteikumu numuri ir tādi paši kā [Simple English](SIMPLE-ENGLISH.md) un citos izdevumos, kas uzskaitīti [README.md](../README.md#languages). 19. un 20. noteikums katrā valodā atšķiras.
+Noteikumu numuri ir tādi paši kā [Simple English](SIMPLE-ENGLISH.md) un citos izdevumos, kas uzskaitīti [languages.md](../languages.md). 19. un 20. noteikums katrā valodā atšķiras.
 
 Ievērojiet noteikumus savā tekstā. Citējiet avotu vārds vārdā. Citātā saglabājiet avotā lietoto personvārdu, nosaukumu un izdevēju pierakstu.
 

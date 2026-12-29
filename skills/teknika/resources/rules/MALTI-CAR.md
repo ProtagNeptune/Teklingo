@@ -2,7 +2,7 @@
 
 Il-Malti Ċar juża kliem komuni biex jgħid il-fatti. Min jaqra għandu jifhem it-test mal-ewwel, anki jekk ma jafx is-suġġett jew il-Malti mhuwiex l-ewwel lingwa tiegħu. Kull sentenza tagħti fatt li tista’ tiċċekkja f’sors.
 
-Ir-regoli għandhom l-istess numri bħal dawk ta’ [Simple English](SIMPLE-ENGLISH.md) u tal-edizzjonijiet l-oħra elenkati f’[README.md](../README.md#languages). Ir-regoli 19 u 20 ivarjaw skont il-lingwa.
+Ir-regoli għandhom l-istess numri bħal dawk ta’ [Simple English](SIMPLE-ENGLISH.md) u tal-edizzjonijiet l-oħra elenkati f’[languages.md](../languages.md). Ir-regoli 19 u 20 ivarjaw skont il-lingwa.
 
 L-istil juża l-Malti standard miktub f’Malta. Jibni fuq il-gwida tal-Kummissjoni Ewropea [Kif tikteb ċar](https://op.europa.eu/mt/publication-detail/-/publication/725b7eb0-d92e-11e5-8fea-01aa75ed71a1/language-mt).
 
@@ -49,7 +49,7 @@ Il-fatti, iċ-ċifri, id-dati u s-sorsi fl-eżempji huma vvintati. L-ismijiet fi
     - Uża punt deċimali bħal f’1.9. Aqsam il-kwantitajiet minn erba’ ċifri fi gruppi ta’ tlieta. Uża spazju fiss (spazju li ma jinqatax fit-tmiem tal-linja), bħal f’5 000 u 40 000. Żomm magħqudin iċ-ċifri tas-snin u tan-numri li jidentifikaw xi ħaġa, bħal fis-sena 2024 u l-kodiċi 5000.
     - Uża spazju fiss qabel %, bħal f’1.9 %. Ħalli spazju bejn iċ-ċifra u l-unità tal-kejl, bħal f’2.5 km.
 
-L-ortografija ssegwi r-regoli tal-Kunsill Nazzjonali tal-Ilsien Malti. It-tipografija ssegwi l-konvenzjonijiet tal-Unjoni Ewropea għall-pubblikazzjonijiet ġenerali bil-Malti. Ara l-[lista tas-sorsi](../SOURCES.md).
+L-ortografija ssegwi r-regoli tal-Kunsill Nazzjonali tal-Ilsien Malti. It-tipografija ssegwi l-konvenzjonijiet tal-Unjoni Ewropea għall-pubblikazzjonijiet ġenerali bil-Malti. Ara l-[lista tas-sorsi](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Qabel u wara
 

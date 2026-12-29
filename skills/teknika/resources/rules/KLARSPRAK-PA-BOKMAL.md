@@ -2,7 +2,7 @@
 
 Klarspråk på bokmål er Teklingos stil for tekster som legger fram fakta på norsk bokmål. Bruk vanlige ord slik at leseren kan forstå teksten ved første gjennomlesning.
 
-Reglene har samme nummer som i [Simple English](SIMPLE-ENGLISH.md) og de andre utgavene i [README.md](../README.md#languages). Regel 19 og 20 gjelder denne utgaven.
+Reglene har samme nummer som i [Simple English](SIMPLE-ENGLISH.md) og de andre utgavene i [languages.md](../languages.md). Regel 19 og 20 gjelder denne utgaven.
 
 Bruk reglene på det du selv skriver. Gjengi sitater ordrett. Behold navn på personer, titler og navn på utgivere slik de står i kilden.
 
@@ -40,7 +40,7 @@ Fakta, tall, datoer og kilder i eksemplene er oppdiktet. Stedsnavnet i regel 12 
 19. **Bøy adjektiv som brukes som statusord.** Skriv «søknaden er klar», «vedlegget er klart» og «søknadene er klare». Behold statusuttrykk som «under arbeid» i samme form.
 20. **Følg bokmålsrettskrivingen og bruk norske tegn.** Sett «…» tett på teksten i sitatet. Bruk enkle anførselstegn inne i et sitat. Bruk komma i desimaltall, som i 2,7. Del mengder fra fem sifre i grupper på tre med fast mellomrom, som i 12 500 kr. Fire sifre kan stå samlet eller deles i grupper, som 7500 eller 7 500. La sifrene stå samlet i årstall og numre som identifiserer noe. Sett mellomrom mellom tall og måleenhet, som i 2,7 kg. Sett fast mellomrom foran prosenttegnet, som i 6,4 %. Skriv «lagets» uten apostrof og «Jens’» med apostrof etter s-en. Behold bokstavene æ, ø og å. Bruk godkjente skrivemåter som «kafé» og «kafe».
 
-Se [kildene](../SOURCES.md) for norsk rettskriving, bøying og tegnbruk.
+Se [kildene](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md) for norsk rettskriving, bøying og tegnbruk.
 
 ## Før og etter
 

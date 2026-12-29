@@ -2,7 +2,7 @@
 
 Srozumitelná čeština podává fakta běžnými slovy. Cílem je, aby lidé text pochopili při prvním čtení, i když téma neznají nebo čeština není jejich první jazyk. Každá věta podává jeden fakt, který lze ověřit ve zdroji.
 
-Pravidla mají stejná čísla jako v [Simple English](SIMPLE-ENGLISH.md) a v ostatních vydáních uvedených v [README.md](../README.md#languages). Pravidla 19 a 20 se v každém jazyce liší.
+Pravidla mají stejná čísla jako v [Simple English](SIMPLE-ENGLISH.md) a v ostatních vydáních uvedených v [languages.md](../languages.md). Pravidla 19 a 20 se v každém jazyce liší.
 
 Toto vydání používá spisovnou češtinu pro širokou veřejnost. Vychází z [pravidel pro tvorbu obsahu na gov.cz](https://designsystem.gov.cz/pravidla/pravidla-pro-tvorbu-obsahu). Ministerstvo pro místní rozvoj [popisuje rozdíl mezi srozumitelným jazykem a snadným čtením](https://mmr.gov.cz/cs/microsites/socialni-zaclenovani/aktuality/snadne-cteni-pomaha-zpristupnit-informace-a-zapoji).
 
@@ -42,7 +42,7 @@ Fakta, čísla, data a zdroje v příkladech jsou vymyšlené. Názvy v pravidle
 19. **Přizpůsobte tvar označení.** V souvislém textu přizpůsobte přídavné jméno rodu, číslu a pádu jména. Pište „splněný úkol“, „splněná podmínka“ a „bez splněného úkolu“. Po čísle pište například „2 splněné úkoly“ a „5 splněných úkolů“. Označení jako „v řešení“ se nemění. Pokud citujete přesný název stavu z formuláře, zachovejte jeho znění.
 20. **Dodržujte český pravopis a typografii.** Pište uvozovky `„…“` bez vnitřních mezer. Pro citaci uvnitř citace použijte `‚…‘`. Otazník a vykřičník pište hned za poslední slovo věty. Pro desetinná čísla používejte čárku bez mezer. Oddělujte trojice číslic nezlomitelnou mezerou před čárkou i za ní. U čtyřmístných celých čísel jsou možné tvary 4 250 i 4250. Letopočty a čísla dokladů ponechte pohromadě. Mezi hodnotu a značku jednotky dejte nezlomitelnou mezeru. Použijte třeba 2,5 km, 48 Kč nebo 7 %. Úhlový stupeň se připojuje bez mezery, třeba 45°. Značka těsně u čísla může tvořit přídavné jméno. Ve větě pište raději „7procentní sleva“. Háčky a čárky zachovejte i na velkých písmenech, třeba „Ř“ a „Ú“. Apostrof má tvar `’`. V běžných spojeních jako „žes přišel“ se nepíše. U převzatých jmen a citací zachovejte zápis zdroje. Za řadovou číslovkou pište tečku, třeba „7. ročník“.
 
-K vidu sloves slouží [Nový encyklopedický slovník češtiny](https://www.czechency.org/slovnik/VID). Tvary slov po číslech i zápis čísel a značek popisuje Internetová jazyková příručka. Další odkazy najdete v [SOURCES.md](../SOURCES.md).
+K vidu sloves slouží [Nový encyklopedický slovník češtiny](https://www.czechency.org/slovnik/VID). Tvary slov po číslech i zápis čísel a značek popisuje Internetová jazyková příručka. Další odkazy najdete v [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Před úpravou a po ní
 

@@ -2,7 +2,7 @@
 
 Zrozumiteľná slovenčina opisuje overiteľné fakty bežnými slovami. Jej cieľom je, aby ste text pochopili pri prvom čítaní. Platí to aj vtedy, ak sa v téme nevyznáte alebo slovenčina nie je váš prvý jazyk.
 
-Pravidlá majú rovnaké čísla ako v [Simple English](SIMPLE-ENGLISH.md) a v ostatných vydaniach. Zoznam vydaní je v [README.md](../README.md#languages). Pravidlá 19 a 20 zachytávajú zvyklosti jednotlivých jazykov.
+Pravidlá majú rovnaké čísla ako v [Simple English](SIMPLE-ENGLISH.md) a v ostatných vydaniach. Zoznam vydaní je v [languages.md](../languages.md). Pravidlá 19 a 20 zachytávajú zvyklosti jednotlivých jazykov.
 
 Pravidlá používajte pri písaní vlastného textu. Citát zachovajte slovo za slovom. Mená ľudí, názvy diel a mená vydavateľov zachovajte v podobe, v akej ich uvádza zdroj.
 
@@ -40,7 +40,7 @@ Pravidlá používajte pri písaní vlastného textu. Citát zachovajte slovo za
 19. **Prispôsobte tvar označenia vete.** Pri skloňovaní zachovajte rovnaké označenie a prispôsobte jeho tvar rodu, číslu a pádu. Napíšte „schválená žiadosť“, „dve schválené žiadosti“, „päť schválených žiadostí“ alebo „o dvoch schválených žiadostiach“. Ak citujete presný názov stavu, zachovajte ho. Môžete napísať „Päť žiadostí má stav ‚Schválená‘.“
 20. **Dodržujte slovenský pravopis a typografiu.** Použite úvodzovky `„…“` bez medzier zvnútra. Citát vnútri citátu označte párom `‚…‘`. Koncové znamienko celej citovanej vety patrí pred koncovú úvodzovku. Desatinnú časť oddeľte čiarkou (1,9). V množstvách od štyroch číslic oddeľte trojice nezalomiteľnou medzerou (5 000). Letopočty a čísla dokladov nechajte spolu. Medzi číslo a značku jednotky alebo % vložte nezalomiteľnú medzeru (3 kg, 1,9 %). Otáznik a výkričník píšte hneď za slovom. Zachovajte diakritiku aj na veľkých písmenách, napríklad v slove „ĽAD“. Pri bežnom slove použite plný tvar „kdesi“. Ak v citáte zachytávate vypustenú hlásku, použite apostrof `’`, napríklad „kdes’“. Apostrof nenahrádza mäkčeň v písmenách „ď“, „ť“, „ň“ a „ľ“.
 
-Pravidlá vychádzajú z príručky Európskej komisie *Ako písať zrozumiteľne*. Odkazy na príručky pravopisu, gramatiky a typografie sú v [SOURCES.md](../SOURCES.md).
+Pravidlá vychádzajú z príručky Európskej komisie *Ako písať zrozumiteľne*. Odkazy na príručky pravopisu, gramatiky a typografie sú v [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Pred úpravou a po nej
 

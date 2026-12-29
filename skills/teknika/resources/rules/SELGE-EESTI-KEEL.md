@@ -2,7 +2,7 @@
 
 Selge eesti keel esitab fakte tavaliste sõnadega. Eesmärk on, et lugeja saaks tekstist aru esimesel lugemisel ka siis, kui teema on talle uus. Iga lause esitab ühe kontrollitava fakti.
 
-Reeglitel on samad numbrid nagu [Simple Englishi reeglitel](SIMPLE-ENGLISH.md) ja teistel [keelte loendis](../README.md#languages) loetletud väljaannetel. Reeglid 19 ja 20 käsitlevad eesti keelt.
+Reeglitel on samad numbrid nagu [Simple Englishi reeglitel](SIMPLE-ENGLISH.md) ja teistel [keelte loendis](../languages.md) loetletud väljaannetel. Reeglid 19 ja 20 käsitlevad eesti keelt.
 
 Kasuta reegleid enda kirjutatud tekstis. Tsiteeri allikat sõna-sõnalt. Säilita inimeste nimede, pealkirjade ja väljaandjate nimede algkuju.
 
@@ -40,7 +40,7 @@ Näidete sündmused, arvud, kuupäevad ja allikad on välja mõeldud. Reegli 12 
 19. **Nimede, lühendite ja omadussõnade vorm.** Kääna nime lause järgi. Näiteks „Riin Mõrev“ ja „Riin Mõrevile“. Võrdle võõrnime lõppu kirjas ja kõnes. Kui nime lõpus on kirjas täishäälik ja kõnes kaashäälik või vastupidi, eralda nimele lisatud lõpp ülakomaga. Suurtähega lõppevale lühendile võid lisada käändevormi otse või sidekriipsuga. Näiteks „KOVile“ või „KOV-ile“ (kohalikule omavalitsusele). Vali ühes tekstis üks viis. Kui oleku nimetus on käänduv omadussõna, kasuta lauses nimisõnaga sobivat vormi. Näiteks „puudulik taotlus“, „puudulikud taotlused“ ja „puuduliku taotluse“. Mõni vorm jääb samaks, näiteks „kinnitatud taotlus“ ja „kinnitatud taotlused“.
 20. **Õigekiri ja kirjamärgid.** Kasuta uutes tsitaatides jutumärke `„…“` ilma sisemiste tühikuteta. Ära pane küsimärgi ega hüüumärgi ette tühikut. Kirjuta kümnendmurd komaga (2,4). Rühmita vähemalt viiekohalise koguse numbrid lõpust kolme kaupa (24 500). Digitekstis kasuta selleks tühikut, mis hoiab rühmad ühel real. Jäta aastaarvude, koodide ja muude tunnusnumbrite numbrid kokku. Pane arvu ja mõõtühiku vahele tühik, näiteks 2,4 km. Kirjuta protsendimärk kohe arvu järele, näiteks 2,4%. Kasuta vajaduse korral kaarjat ülakoma `’`. Säilita tähtede märgid, näiteks sõnades „õun“, „käik“, „köis“, „süsi“, „šabloon“ ja „žetoon“.
 
-Õigekirja ja arvude näidete aluseks on [Eesti Keele Instituudi teatmik](https://teatmik.eki.ee/teatmik/eesti-keele-oigekirja-pohireeglid/). Muud viited leiad [failist SOURCES.md](../SOURCES.md).
+Õigekirja ja arvude näidete aluseks on [Eesti Keele Instituudi teatmik](https://teatmik.eki.ee/teatmik/eesti-keele-oigekirja-pohireeglid/). Muud viited leiad [failist SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Enne ja pärast
 

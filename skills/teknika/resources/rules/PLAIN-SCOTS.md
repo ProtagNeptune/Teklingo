@@ -2,7 +2,7 @@
 
 Plain Scots sets oot facts in everyday words. The aim is for folk tae get the meanin the first time thay read the text. Ye can check the facts agin the soorces.
 
-The rules hae the same nummers as [Simple English](SIMPLE-ENGLISH.md) an the ither editions in [README.md](../README.md#languages). Rules 19 an 20 deal wi the grammar an writin o Scots.
+The rules hae the same nummers as [Simple English](SIMPLE-ENGLISH.md) an the ither editions in [languages.md](../languages.md). Rules 19 an 20 deal wi the grammar an writin o Scots.
 
 This edition draws on Central Scots for written Modern Scots. It uses spellins like *tae*, *wi*, *frae*, *whit* an *hoose*. The [Scots Warks guide](https://www.scotslanguage.com/n/181) gies advice on writin clear Scots. The [Dictionars o the Scots Leid](https://dsl.ac.uk/our-publications/what-is-dsl/) record spellins frae different pairts o Scotland.
 

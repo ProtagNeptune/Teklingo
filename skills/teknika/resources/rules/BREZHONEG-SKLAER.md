@@ -2,7 +2,7 @@
 
 Gant Brezhoneg Sklaer e skrivit ar fedoù gant gerioù boutin. Ar pal eo ma vo komprenet an destenn d’ar c’hentañ lennadenn, zoken gant un den nevez war an danvez. Pep frazenn a ro ur fed hag a c’haller gwiriañ.
 
-Ar reolennoù o deus an hevelep niverennoù hag ar re e [Simple English](SIMPLE-ENGLISH.md) hag en embannadurioù all meneget e [README.md](../README.md#languages). Ar reolennoù 19 ha 20 a denn d’ar brezhoneg.
+Ar reolennoù o deus an hevelep niverennoù hag ar re e [Simple English](SIMPLE-ENGLISH.md) hag en embannadurioù all meneget e [languages.md](../languages.md). Ar reolennoù 19 ha 20 a denn d’ar brezhoneg.
 
 Heuilhit ar reolennoù en testennoù a skrivit. Mirit gerioù un arroudenn evel m’emaint. Mirit anvioù an dud, titloù an oberennoù hag anvioù an embannerien evel m’emaint er vammenn.
 
@@ -40,7 +40,7 @@ Savet eo bet fedoù, sifroù, deiziadoù ha mammennoù ar skouerioù evit ar c�
 19. **Mirit ar c’hemmadurioù er frazenn.** Dibabit stumm an anv hag e gemmadur hervez ar ger a-raok. Skrivit «Kador» evel titl ur rummad ha «ar gador» gant ar ger-mell. E-barzh ur frazenn, skrivit «3 levr» ha «2 donenn». Skrivit «levrioù» pa gomzit eus meur a levr hep reiñ an niver. Mirit «Digor» ha «Serret» er roll stadoù ma talvont evit dorioù pe stalioù.
 20. **Heuilhit ar peurunvan.** Skrivit «c’h» en un tamm ha taolit evezh ouzh an diforc’h etre «ch» ha «c’h». Skrivit «Breizh», «skrivañ» ha «KÊR» gant o sinoù. Implijit ar skrab `’` evel e «d’ar» ha «c’h». Gallout a rit ober gant `ʼ` e «cʼh» ivez. Skrivit arroudennoù etre `«…»` hep esaouenn e-barzh. Implijit `“…”` evit un arroudenn en un arroudenn all. Lakait ur skej evit an dekranneloù (1,9). Strollit ar sifroù dre dri en niveroù a bevar sifr pe vuioc’h. Skrivit 5 000 gant un esaouenn na droc’h ket al linenn. Mirit sifroù ur bloavezh pe un niverenn a-gevret. Lakait un esaouenn na droc’h ket al linenn etre ar sifr hag an unanenn (2,5 km) ha dirak % (1,9 %).
 
-Gwelit [reizhskrivadur Gwalarn](https://www.gwalarn.org/orthographe/) hag an [daveoù](../SOURCES.md) evit ar yezhadur hag ar skritur.
+Gwelit [reizhskrivadur Gwalarn](https://www.gwalarn.org/orthographe/) hag an [daveoù](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md) evit ar yezhadur hag ar skritur.
 
 ## A-raok ha goude
 

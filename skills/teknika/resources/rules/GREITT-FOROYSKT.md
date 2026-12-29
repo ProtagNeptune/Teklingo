@@ -2,7 +2,7 @@
 
 Greitt føroyskt er ein háttur at skriva um tað, sum tú kanst kanna í eini keldu. Lesarin skal kunna skilja tekstin í fyrstu lesing, eisini um evnið er nýtt fyri lesaran.
 
-Reglurnar hava somu nummur sum reglurnar í [Simple English](SIMPLE-ENGLISH.md) og í hinum útgávunum í [README.md](../README.md#languages). Reglurnar 19 og 20 eru ymiskar frá máli til mál.
+Reglurnar hava somu nummur sum reglurnar í [Simple English](SIMPLE-ENGLISH.md) og í hinum útgávunum í [languages.md](../languages.md). Reglurnar 19 og 20 eru ymiskar frá máli til mál.
 
 Reglurnar galda fyri tekstin, sum tú skrivar. Endurgev eitt sitat orð fyri orð. Varðveit nøvn á fólki, heiti á skjølum og nøvn á útgevarum, sum tey standa í kelduni.
 
@@ -40,7 +40,7 @@ Dømini, tølini, dagfestingarnar og keldurnar eru uppspunnin. Nøvnini í reglu
 19. **Bend heiti og talorð eftir navnorðinum.** Bend eitt heiti, sum er lýsingarorð, eftir kyni, tali og falli. Skriva “ein góðkend umsókn”, “eitt góðkent skjal” og “við eini góðkendari umsókn”. Eitt fast heiti sum “Í gildi” heldur sama snið. Talorðini frá einum til trý bendast eisini. Skriva “ein bátur”, “ein bók” og “eitt kort”. Skriva “tveir bátar”, “tvær bøkur” og “tvey kort”. Skriva “tríggir bátar”, “tríggjar bøkur” og “trý kort”. Eftir “við” kanst tú skriva “við tveimum bátum” ella “við trimum kortum”. Navnorðið fylgir eisini talinum og fallinum, sum setningurin krevur. Tað sæst í “fýra bátar” og “við fýra bátum”.
 20. **Stava og set tekn eftir føroyskum reglum.** Brúka gásareyguni “…” uttan millumrúm innan fyri tey. Set spurnartekn og rópitekn beint eftir orðinum. Skriva 1,9 við komma. Být stórar nøgdir í bólkar við trimum siffrum. Henda útgávan brúkar punktum, sum í 5.000 og 40.000. Millumrúm millum bólkarnar er eisini eitt føroyskt snið. Skriva árstøl og eyðkennisnummur í einum, sum í “í 2025” og “nummar 5000”. Set eitt millumrúm, sum heldur tali og tekni á somu linju, sum í 1,9 % og 3,5 km. Varðveit føroysku bókstavirnar, eisini teir stóru. Skriva “ÁR”, “Í GILDI” og “NÝTT”. Brúka burturfalsmerkið ’ millum talstav ella stytting og ending, sum í 7’ari og sms’ið. Skriva vanligt hvørsfall uttan burturfalsmerki. Til dømis “bókarlán skúlans”. Brúka bindistriku, tá ið fyrri liður í eini samanseting er ein stytting ella tal. Til dømis “sms-boð” og “1970-árini”.
 
-Reglurnar um talorð, nøvn og teknseting byggja á ráðini frá [Málráðnum](https://malrad.fo/folkanovn-og-stadarnovn-godkend-folkanovn-stavsetingarreglur). Fleiri keldur eru í [SOURCES.md](../SOURCES.md).
+Reglurnar um talorð, nøvn og teknseting byggja á ráðini frá [Málráðnum](https://malrad.fo/folkanovn-og-stadarnovn-godkend-folkanovn-stavsetingarreglur). Fleiri keldur eru í [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Dømi fyri og eftir
 

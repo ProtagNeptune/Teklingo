@@ -2,7 +2,7 @@
 
 L’Italiano Chiaro è uno stile che espone i fatti con parole comuni. Chi legge può capire il testo in una sola lettura, anche senza conoscere l’argomento o avere l’italiano come prima lingua. Ogni frase espone un fatto che puoi verificare in una fonte.
 
-Le regole hanno gli stessi numeri in tutte le edizioni. Consulta la [lista delle lingue](../README.md#languages). Le regole 19 e 20 cambiano da una lingua all’altra.
+Le regole hanno gli stessi numeri in tutte le edizioni. Consulta la [lista delle lingue](../languages.md). Le regole 19 e 20 cambiano da una lingua all’altra.
 
 Applica le regole al testo che scrivi. Riporta le citazioni parola per parola. Mantieni i nomi delle persone, i titoli e i nomi di chi pubblica ogni opera come appaiono nella fonte.
 
@@ -42,7 +42,7 @@ I fatti, le cifre, le date e le fonti degli esempi sono inventati. I nomi riport
 
 L’italiano usa forme come «al» e «del», che uniscono una preposizione e un articolo. Usa anche l’apostrofo di «l’ufficio» e «un’amica». Queste forme fanno parte dell’ortografia italiana.
 
-Le convenzioni per i numeri, le virgolette e le spaziature seguono il manuale dell’Unione europea. Trovi anche i riferimenti di grammatica e la direttiva italiana sui testi amministrativi in [SOURCES.md](../SOURCES.md).
+Le convenzioni per i numeri, le virgolette e le spaziature seguono il manuale dell’Unione europea. Trovi anche i riferimenti di grammatica e la direttiva italiana sui testi amministrativi in [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Prima e dopo
 

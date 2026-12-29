@@ -2,7 +2,7 @@
 
 Čielga davvisámegiella lea čállinvuohki mas muitalat duohta áššiid oahpes sániiguin. Lohkki galgá áddet teavstta vuosttaš lohkamis, vaikko ášši lea amas dahje davvisámegiella ii leat su vuosttaš giella.
 
-Njuolggadusain leat seamma nummarat go [Simple English](SIMPLE-ENGLISH.md) ja eará veršuvnnain. [README.md](../README.md#languages) čájeha buot veršuvnnaid. Njuolggadusat 19 ja 20 gusket juohke giela iežas čállinvugiide.
+Njuolggadusain leat seamma nummarat go [Simple English](SIMPLE-ENGLISH.md) ja eará veršuvnnain. [languages.md](../languages.md) čájeha buot veršuvnnaid. Njuolggadusat 19 ja 20 gusket juohke giela iežas čállinvugiide.
 
 Čuovo njuolggadusaid go čálát iežat teavstta. Čále sitáhtaid sánis sátnái. Doala olbmuid namaid, teavsttaid bajilčállagiid ja almmustahttiid namaid nu go dat leat gáldus.
 

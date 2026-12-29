@@ -2,7 +2,7 @@
 
 Jasna slovenščina je slog pisanja, ki dejstva pove z vsakdanjimi besedami. Bralec razume besedilo ob prvem branju, tudi če področja ne pozna ali če slovenščina ni njegov prvi jezik. Vsaka poved poda eno dejstvo, ki ga potrjuje vir.
 
-Pravila imajo enake številke kot v izdaji [Simple English](SIMPLE-ENGLISH.md) in v drugih izdajah, naštetih v datoteki [README.md](../README.md#languages). Pravili 19 in 20 sta drugačni za vsak jezik.
+Pravila imajo enake številke kot v izdaji [Simple English](SIMPLE-ENGLISH.md) in v drugih izdajah, naštetih v datoteki [languages.md](../languages.md). Pravili 19 in 20 sta drugačni za vsak jezik.
 
 Zgledi so napisani v standardni pisni slovenščini. Slog se opira na [Slogovnik](https://stat.si/Slogovnik) Statističnega urada Republike Slovenije (SURS) in priročnik Evropske komisije [Pišimo jasno](https://op.europa.eu/sl/publication-detail/-/publication/725b7eb0-d92e-11e5-8fea-01aa75ed71a1). Pravopis in tipografija sledita [Slovenskemu pravopisu](https://fran.si/134/slovenski-pravopis) in slovenskemu delu [Medinstitucionalnega slogovnega priročnika](https://style-guide.europa.eu/sl/home) Evropske unije.
 
@@ -44,7 +44,7 @@ Dejstva, številke, datumi in viri v zgledih so izmišljeni. Ustaljena imena v p
 
 Nedeljivi presledek (U+00A0) prepreči prelom števila ali enote na koncu vrstice. [Slogovni priročnik EU](https://style-guide.europa.eu/sl/content/-/isg/topic?identifier=6.5-punctuation-in-figures) z nedeljivim presledkom ločuje tudi štiriznamenkaste količine. Slovenski pravopis in Slogovnik SURS-a za ločevanje tisočic dopuščata tudi piko (`40.000`). Pregledovalnik piko pri tisočicah označi z opozorilom.
 
-Viri za pravopis, tipografijo in jasen slog so zbrani v datoteki [SOURCES.md](../SOURCES.md).
+Viri za pravopis, tipografijo in jasen slog so zbrani v datoteki [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Prej in potem
 

@@ -2,7 +2,7 @@
 
 El Català Planer és un estil que exposa els fets amb paraules comunes. Qui llegeix pot entendre el text en una sola lectura, sense conèixer el tema ni tenir el català com a primera llengua. Cada frase exposa un fet que pots comprovar en una font.
 
-Les regles segueixen l’estàndard general de l’Institut d’Estudis Catalans i les pautes de llenguatge planer de la Generalitat de Catalunya. Tenen els mateixos números que [Simple English](SIMPLE-ENGLISH.md) i la resta d’edicions de [README.md](../README.md#languages). Les regles 19 i 20 canvien en cada llengua.
+Les regles segueixen l’estàndard general de l’Institut d’Estudis Catalans i les pautes de llenguatge planer de la Generalitat de Catalunya. Tenen els mateixos números que [Simple English](SIMPLE-ENGLISH.md) i la resta d’edicions de [languages.md](../languages.md). Les regles 19 i 20 canvien en cada llengua.
 
 Aplica les regles al text que escrius. Copia les citacions paraula per paraula. Mantén els noms de les persones, els títols i els noms de qui publica cada obra tal com surten a la font.
 
@@ -42,7 +42,7 @@ Els fets, les xifres, les dates i les fonts dels exemples són inventats. Els no
 
 El català usa contraccions obligatòries com «al», «del» i «pel», que uneixen una preposició i un article. També usa l’apòstrof en «l’informe» o «d’euros». Aquestes formes són part de l’ortografia catalana.
 
-Les convencions ortogràfiques i tipogràfiques segueixen l’[Ortografia catalana de l’IEC](https://oiec.iec.cat) i el [Llibre d’estil de la Universitat de Barcelona](https://www.ub.edu/llibre-estil/). Trobaràs tots els referents de llenguatge planer, gramàtica i tipografia a [SOURCES.md](../SOURCES.md).
+Les convencions ortogràfiques i tipogràfiques segueixen l’[Ortografia catalana de l’IEC](https://oiec.iec.cat) i el [Llibre d’estil de la Universitat de Barcelona](https://www.ub.edu/llibre-estil/). Trobaràs tots els referents de llenguatge planer, gramàtica i tipografia a [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Abans i després
 

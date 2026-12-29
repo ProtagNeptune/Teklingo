@@ -2,7 +2,7 @@
 
 Prosta polszczyzna to styl, który przedstawia fakty zwykłymi słowami. Czytelnik rozumie tekst po pierwszej lekturze, nawet jeśli nie zna tematu albo polski nie jest jego pierwszym językiem. Każde zdanie podaje jeden fakt, który możesz sprawdzić w źródle.
 
-Zasady mają te same numery co [Simple English](SIMPLE-ENGLISH.md) i inne wersje wymienione w pliku [README.md](../README.md#languages). Zasady 19 i 20 są inne w każdym języku.
+Zasady mają te same numery co [Simple English](SIMPLE-ENGLISH.md) i inne wersje wymienione w pliku [languages.md](../languages.md). Zasady 19 i 20 są inne w każdym języku.
 
 Przykłady są napisane standardową polszczyzną używaną w Polsce. Pisownia jest zgodna z [zasadami pisowni Rady Języka Polskiego](https://rjp.pan.pl/zasady-pisowni-i-interpunkcji-polskiej-2/), które obowiązują od 2026-01-01. Styl opiera się na [zasadach prostego języka](https://www.gov.pl/web/cyfryzacja/prosty-jezyk) Ministerstwa Cyfryzacji.
 
@@ -44,7 +44,7 @@ Fakty, liczby, daty i źródła w przykładach są zmyślone. Nazwy w zasadzie 1
 
 Twarda spacja (U+00A0) nie pozwala rozdzielić liczby na dwa wiersze. W tradycyjnej typografii polskiej przed znakiem % nie było spacji. Według przewodnika redakcyjnego Unii Europejskiej spację nakazuje norma europejska, którą ogłosiło rozporządzenie Rady Ministrów z 2020 roku o legalnych jednostkach miar. Ten sam przewodnik podaje, że w Polsce oba zapisy uznaje się za poprawne. Ta wersja wybiera zapis ze spacją. Liczby czterocyfrowe piszesz bez spacji, jak podaje polska część przewodnika. Urząd Publikacji Unii Europejskiej stawia spację także w liczbach czterocyfrowych, ale tylko w swoich publikacjach.
 
-Zasady zapisu liczb, dat, cudzysłowów i skrótów opierają się na polskiej części [Międzyinstytucjonalnego przewodnika redakcyjnego](https://style-guide.europa.eu/pl/content/-/isg/topic?identifier=10-polish-text-rules) Unii Europejskiej. [Główny Urząd Miar](https://www.gum.gov.pl/download/1/12939/8ZasadyzapisuwielkosciwyrazonychwjednostkachSIdst.pdf) podaje zasady zapisu jednostek. Źródła są wymienione w pliku [SOURCES.md](../SOURCES.md).
+Zasady zapisu liczb, dat, cudzysłowów i skrótów opierają się na polskiej części [Międzyinstytucjonalnego przewodnika redakcyjnego](https://style-guide.europa.eu/pl/content/-/isg/topic?identifier=10-polish-text-rules) Unii Europejskiej. [Główny Urząd Miar](https://www.gum.gov.pl/download/1/12939/8ZasadyzapisuwielkosciwyrazonychwjednostkachSIdst.pdf) podaje zasady zapisu jednostek. Źródła są wymienione w pliku [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Przed i po
 

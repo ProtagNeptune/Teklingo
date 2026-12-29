@@ -2,9 +2,9 @@
 
 Klar svenska är ett sätt att skriva fakta med vanliga ord. Den som läser förstår texten vid första läsningen, även utan kunskaper i ämnet och även med svenska som andraspråk. Varje mening anger ett faktum som du kan kontrollera i en källa.
 
-Reglerna har samma nummer och samma innebörd som [Simple English](SIMPLE-ENGLISH.md) och de andra utgåvorna i [README.md](../README.md#languages). Regel 19 och 20 är olika för varje språk.
+Reglerna har samma nummer och samma innebörd som [Simple English](SIMPLE-ENGLISH.md) och de andra utgåvorna i [languages.md](../languages.md). Regel 19 och 20 är olika för varje språk.
 
-Klar svenska följer standardsvenskan i Sverige. Den bygger på klarspråk, som gör det lätt för läsaren att hitta, förstå och använda information. Enligt 11 § i språklagen ska språket i offentlig verksamhet vara ”vårdat, enkelt och begripligt”. Utgåvan följer främst Språkrådets [Myndigheternas skrivregler](https://www.isof.se/utforska/vagledningar/myndigheternas-skrivregler). Källorna finns i [SOURCES.md](../SOURCES.md).
+Klar svenska följer standardsvenskan i Sverige. Den bygger på klarspråk, som gör det lätt för läsaren att hitta, förstå och använda information. Enligt 11 § i språklagen ska språket i offentlig verksamhet vara ”vårdat, enkelt och begripligt”. Utgåvan följer främst Språkrådets [Myndigheternas skrivregler](https://www.isof.se/utforska/vagledningar/myndigheternas-skrivregler). Källorna finns i [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 Reglerna gäller den text som du skriver. Ett citat återger du ord för ord. Namn på personer, titlar och utgivare skriver du som i källan.
 
@@ -52,7 +52,7 @@ Fakta, siffror, datum och källor i exemplen är påhittade. Namnen i regel 12 �
     - Skriv klockslag med punkt, som i ”klockan 10.30”. Myndigheternas skrivregler tillåter också kolon.
     - Behåll prickarna och ringen i å, ä och ö, även i namn.
 
-Reglerna om siffror, citattecken, genitiv och sammansättningar följer Myndigheternas skrivregler. Länken finns i [SOURCES.md](../SOURCES.md).
+Reglerna om siffror, citattecken, genitiv och sammansättningar följer Myndigheternas skrivregler. Länken finns i [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Före och efter
 

@@ -2,7 +2,7 @@
 
 Aiškia lietuvių kalba apie faktus rašome įprastais žodžiais. Tekstą turėtų suprasti ir žmogus, kuriam tema arba lietuvių kalba nauja. Kiekvienas sakinys perteikia vieną faktą, kurį galima patikrinti.
 
-Taisyklės turi tuos pačius numerius kaip [Simple English](SIMPLE-ENGLISH.md) ir kitos [README.md](../README.md#languages) išvardytos versijos. Kiekviena kalba turi savo 19 ir 20 taisykles.
+Taisyklės turi tuos pačius numerius kaip [Simple English](SIMPLE-ENGLISH.md) ir kitos [languages.md](../languages.md) išvardytos versijos. Kiekviena kalba turi savo 19 ir 20 taisykles.
 
 Taikykite taisykles tekstui, kurį rašote. Citatas perrašykite pažodžiui. Asmenvardžius, kūrinių ir leidėjų pavadinimus rašykite taip, kaip jie pateikti šaltinyje.
 

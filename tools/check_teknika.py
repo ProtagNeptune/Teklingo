@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the standalone skill and the paths used by earlier editions."""
+"""Check the standalone skill, the links to it and the symlinks in the repository."""
 
 import os
 import re
@@ -17,7 +17,8 @@ def check_links(path, boundary):
     for link in re.findall(r"\]\(([^ )#\n]+)", path.read_text(encoding="utf-8")):
         if ":" in link:
             continue
-        target = (path.parent / unquote(link)).resolve()
+        base = boundary if link.startswith("/") else path.parent
+        target = (base / unquote(link).lstrip("/")).resolve()
         if not target.exists() or boundary not in (target, *target.parents):
             yield f"{path.relative_to(ROOT)}: missing or external path {link}"
 
@@ -30,14 +31,19 @@ def check_skill():
             yield f"Unexpected symlink in the skill: {path.relative_to(ROOT)}"
         elif path.suffix == ".md" and "third_party" not in path.relative_to(SKILL).parts:
             yield from check_links(path, SKILL)
-    for name in ("README.md", "CONTRIBUTING.md"):
-        yield from check_links(ROOT / name, ROOT)
+    index = (ROOT / "README.md").read_text(encoding="utf-8")
+    listed = set(re.findall(r"rules/[A-Z-]+\.md", index))
+    bundled = {f"rules/{path.name}" for path in (RESOURCES / "rules").glob("*.md")}
+    language_list = (RESOURCES / "languages.md").read_text(encoding="utf-8")
+    if not listed == bundled == set(re.findall(r"rules/[A-Z-]+\.md", language_list)):
+        yield "README.md, languages.md and the rules folder list different editions"
+    for path in (*ROOT.glob("*.md"), *ROOT.glob("course/*/*.md")):
+        yield from check_links(path, ROOT)
 
 
 def check_aliases():
     # Git with core.symlinks=false writes the target as plain text.
     for pattern in (
-        "README.*.md", "SOURCES.md", "THIRD-PARTY.md", "course/*/*.md",
         "rules/*.md", "third_party/*/*.md", "third_party/*/LICENSE",
         "third_party/*/references/*.md", "third_party/legal-sources/*",
         "tools/teklingo_langs/README.md",

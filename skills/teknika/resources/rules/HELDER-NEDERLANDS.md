@@ -2,7 +2,7 @@
 
 Helder Nederlands is een stijl die feiten geeft in gewone woorden. Een lezer begrijpt de tekst in één keer, ook zonder kennis van het onderwerp. Dat geldt ook als Nederlands niet de eerste taal van de lezer is. Elke zin geeft één feit, en een bron ondersteunt dat feit.
 
-De regels hebben dezelfde nummers als [Simple English](SIMPLE-ENGLISH.md) en de andere edities in [README.md](../README.md#languages). De regels 19 en 20 verschillen per taal.
+De regels hebben dezelfde nummers als [Simple English](SIMPLE-ENGLISH.md) en de andere edities in [languages.md](../languages.md). De regels 19 en 20 verschillen per taal.
 
 Helder Nederlands volgt het Nederlands zoals het in Nederland wordt geschreven. De regels volgen de richtlijnen van Direct Duidelijk in de [Toolkit Taal](https://toolkittaal.gebruikercentraal.nl/richtlijnen/als-je-gaat-schrijven/) van de overheid. Voor spelling en grammatica volgen ze [Taaladvies.net](https://taaladvies.net/) en de [Woordenlijst Nederlandse Taal](https://woordenlijst.org/) van de Nederlandse Taalunie.
 
@@ -44,7 +44,7 @@ De feiten, cijfers, datums en bronnen in de voorbeelden zijn verzonnen. De namen
 
 Een harde spatie (U+00A0) houdt het getal en het teken op dezelfde regel. Taaladvies.net noemt voor grote getallen de [punt en de spatie](https://taaladvies.net/10000000-of-10-000-000/). Helder Nederlands kiest de punt, een gebruikelijke schrijfwijze in Nederland. De Toolkit Taal gebruikt de punt bij geldbedragen vanaf vier cijfers. Helder Nederlands gebruikt de punt ook bij andere getallen en begint bij vijf cijfers. Voor het procentteken noemt Taaladvies.net de vorm [met en zonder spatie](https://taaladvies.net/wel-of-geen-spaties-voor-en-na-leestekens-en-symbolen-algemeen/). Helder Nederlands kiest de spatie van de ISO-norm. Voor aanhalingstekens bestaat [geen vaste regel](https://taaladvies.net/dubbele-of-enkele-aanhalingstekens-bij-een-citaat/). Helder Nederlands kiest de dubbele en gebruikt ze steeds op dezelfde manier.
 
-De Engelse regels tegen samentrekkingen en voor Britse spelling hebben in het Nederlands geen tegenhanger. Vormen als “’s ochtends” en “zo’n” horen bij de Nederlandse spelling. De andere bronnen staan in [SOURCES.md](../SOURCES.md).
+De Engelse regels tegen samentrekkingen en voor Britse spelling hebben in het Nederlands geen tegenhanger. Vormen als “’s ochtends” en “zo’n” horen bij de Nederlandse spelling. De andere bronnen staan in [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Voor en na
 

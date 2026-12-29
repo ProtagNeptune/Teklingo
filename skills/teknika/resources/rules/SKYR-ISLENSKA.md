@@ -2,7 +2,7 @@
 
 Skýr íslenska er ritstíll sem miðlar staðreyndum með almennum orðum. Markmiðið er að lesandinn skilji textann í fyrsta lestri, jafnvel þótt efnið sé nýtt. Hver setning lýsir einu atriði sem hægt er að bera saman við heimild.
 
-Reglurnar hafa sömu númer og reglurnar í [Simple English](SIMPLE-ENGLISH.md) og hinum útgáfunum sem [README.md](../README.md#languages) telur upp. Reglur 19 og 20 eru sér fyrir hvert tungumál.
+Reglurnar hafa sömu númer og reglurnar í [Simple English](SIMPLE-ENGLISH.md) og hinum útgáfunum sem [languages.md](../languages.md) telur upp. Reglur 19 og 20 eru sér fyrir hvert tungumál.
 
 Notaðu reglurnar þegar þú skrifar eigin texta. Farðu orðrétt með tilvitnanir. Haltu nöfnum fólks, heitum skjala og nöfnum útgefenda eins og þau birtast í heimildinni.
 
@@ -40,7 +40,7 @@ Atvik, tölur, dagsetningar og heimildir í dæmunum eru tilbúin. Raunveruleg h
 19. **Beygðu stöðuorð og töluorð eftir nafnorðinu.** Láttu beygjanlegt stöðuorð fylgja kyni, tölu og falli nafnorðsins. Skrifaðu „umsókn samþykkt“, „erindi samþykkt“ og „samningar samþykktir“. Orðasambandið „í vinnslu“ helst eins. Gættu að falli nafnorðsins á eftir tölunni. Skrifaðu „þrjár umsóknir bárust“ og „nefndin svaraði þremur umsóknum“. Töluorðin frá einum til fjögurra beygjast eftir kyni og falli. Í samfelldum texta má skrifa þau með bókstöfum þegar það skýrir beyginguna. Bæði „tveim“ og „tveimur“ eru gildar þágufallsmyndir af „tveir“.
 20. **Fylgdu íslenskum ritreglum.** Skrifaðu „þ“ og „ð“ þar sem þau eiga við, líka í hástöfum. Haltu broddum á sérhljóðum. Dæmi eru „þjóð“, „ÞJÓÐ“, „æfing“ og „ÖFLUN“. Settu spurningarmerki á eftir beinni spurningu og upphrópunarmerki á eftir upphrópun, án bils á undan. Notaðu íslenskar gæsalappir („…“) án bila innan við merkin. Sama gerð merkja má afmarka beina ræðu inni í beinni ræðu. Notaðu bogið úrfellingarmerki (’) ef þú þarft að merkja brottfall. Skrifaðu tugabrot með kommu (1,9). Í þessari útgáfu aðgreinir punktur þriggja stafa hópa í magni (5.000). Hafðu tölustafi ártala og auðkenna saman. Hafðu bil á undan mælieiningu (1,9 km) og settu prósentumerki beint á eftir tölunni (1,9%).
 
-Málfarskafli [handbókar um stjórnarfrumvörp](https://www.stjornarradid.is/media/forsaetisraduneyti-media/media/einfaldaraisland/handbok_um_stjornarfrumvorp.pdf#page=19) fjallar um skýrar setningar. [Ritreglur](https://ritreglur.arnastofnun.is/) skýra stafsetningu og greinarmerki. Frekari heimildir um íslensku eru í [SOURCES.md](../SOURCES.md).
+Málfarskafli [handbókar um stjórnarfrumvörp](https://www.stjornarradid.is/media/forsaetisraduneyti-media/media/einfaldaraisland/handbok_um_stjornarfrumvorp.pdf#page=19) fjallar um skýrar setningar. [Ritreglur](https://ritreglur.arnastofnun.is/) skýra stafsetningu og greinarmerki. Frekari heimildir um íslensku eru í [SOURCES.md](https://github.com/ProtagNeptune/Teklingo/blob/main/SOURCES.md).
 
 ## Fyrir og eftir
 

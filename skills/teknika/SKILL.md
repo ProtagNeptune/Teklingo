@@ -1,6 +1,6 @@
 ---
 name: teknika
-description: Write, rewrite, check or teach plain, factual text in Simple English, Français Simple, Español Claro, Português Claro, Einfaches Deutsch, Italiano Chiaro and 42 more European editions in the bundled language index (20 mirrored rules). Use when asked for one of these styles, plain or neutral factual wording in a European language, a faithful pair of texts in two of these languages, or a lesson or exercise in any of these styles. Use it for legal safeguards in factual reporting and on request.
+description: Write, rewrite, check or teach plain, factual text in Simple English, Français Simple, Español Claro, Português Claro, Einfaches Deutsch, Italiano Chiaro and 42 more European editions in its language list (20 mirrored rules). Use when asked for one of these styles, plain or neutral factual wording in a European language, a faithful pair of texts in two of these languages, or a lesson or exercise in any of these styles. Use it for legal safeguards in factual reporting and on request.
 license: MIT
 metadata:
   version: "2.1.0"
@@ -10,7 +10,7 @@ metadata:
 
 # Teknika: plain, factual text in 48 European editions
 
-Teknika is Teklingo's skill for AI agents. The course for people, in `course/`, teaches the same 20 rules.
+Teknika is Teklingo's skill for AI agents. The [Teklingo course](https://github.com/ProtagNeptune/Teklingo) for people teaches the same 20 rules.
 
 Write for readers who may be unfamiliar with the subject or the language. Aim for clarity on the first read. Each sentence states one fact that a source supports.
 
@@ -19,7 +19,7 @@ Write for readers who may be unfamiliar with the subject or the language. Aim fo
 Install the whole `teknika` folder, including `legal.md` and [resources](resources/). You can use it without a Teklingo checkout.
 Resolve links from this file. Paths in commands and examples start in the [resources folder](resources/) beside this file.
 Run the commands there with Python 3 and the standard library. Use absolute paths for your own files if they are elsewhere.
-You can read the rules and teach the lessons without Python.
+You can read the rules without Python.
 
 ## When to use the legal guide
 
@@ -31,13 +31,13 @@ Read the general rules and the sections for the relevant jurisdictions. Use `--l
 
 ## Choose an edition
 
-1. Open the [language index](resources/README.md#languages). Find the requested variety and spelling. Use the exact style name and code from its entry.
+1. Open the [language list](resources/languages.md). Find the requested variety and spelling. Use the exact style name and code from its entry.
 2. Follow the **Rules** link in that entry before your first text in the edition in each session. Read the full rules and examples. Check rule 15 for tenses, 17 for address, and 19 and 20 for grammar, spelling and typography.
-3. For teaching, follow the **Course** link in the same entry. The **README** link opens the introduction in that language.
+3. For teaching, see [Teach a person](#teach-a-person).
 
 The 48 editions share the same 20 rule numbers. The edition’s rules file takes precedence over the short rules below. Open the file before citing a rule number.
 
-If a file is missing, report the incomplete installation. Use the short rules below until you have the full edition. Do not guess local conventions. Label any exercises you create as invented.
+If a file is missing, report the incomplete installation. Use the short rules below until you have the full edition. Do not guess local conventions.
 
 ## The 20 rules, short
 
@@ -156,7 +156,7 @@ python3 tools/teklingo_lint.py text.md
 python3 tools/teklingo_lint.py --lang fr texte.md
 ```
 
-`--lang` takes any code from the [language index](resources/README.md#languages), such as `--lang es`, `--lang sv` or `--lang oc-provenc-grclass`. Without `--lang`, the linter guesses the language from the edition README (`README.es.md`), course folder (`course/es/`) or rules filename. If the output shows broken characters, set the environment variable `PYTHONUTF8=1`.
+`--lang` takes any code from the [language list](resources/languages.md), such as `--lang es`, `--lang sv` or `--lang oc-provenc-grclass`. Without `--lang`, the linter guesses the language from the edition README (`README.es.md`), course folder (`course/es/`) or rules filename. If the output shows broken characters, set the environment variable `PYTHONUTF8=1`.
 
 An error is always a mistake. Errors cover rule 16 (semicolons, dashes used as punctuation, the abbreviations of each language), English rule 19 (contractions) and the rule-20 typography that is certain. That is French spaces, a missing Spanish ¿ or ¡, and a decimal point before a unit. In Greek, `;` is the question mark, so the linter does not count it as a semicolon. A warning shows a word or a pattern to check. Warnings cover rules 4, 6, 7, 8, 13 and 18, and some forms of rules 15, 17 and 19 in many languages. They also cover the rest of rule 20: spelling, quotation marks, digit groups, the space before %, and a dotted number that may be a decimal. Decide each one. The linter cannot check what needs the grammar of the sentence, such as the agreement of labels, verb aspect or initial mutations. Check these yourself, with the rules file. The third-party linters can also count problems:
 
@@ -169,7 +169,7 @@ A count is not a verdict. No tool can say that a text is plain or fair. Say so w
 
 ## Teach a person
 
-The course has one folder for each edition, such as `course/en/` and `course/fr/`. The [language index](resources/README.md#languages) links to each folder. Each folder has the same 8 lessons. Lessons 1 to 7 have exercises and answers. Lesson 8 gives a daily practice and a checklist. When a person asks to learn or practise:
+The course is online, in the Teklingo repository. Each edition has one folder: `https://github.com/ProtagNeptune/Teklingo/tree/main/course/<code>`. Use the code from the [language list](resources/languages.md). Each folder has the same 8 lessons. Lessons 1 to 7 have exercises and answers. Lesson 8 gives a daily practice and a checklist. If you cannot open the course, teach from the edition's rules file. Write your own exercises and label them as invented. When a person asks to learn or practise:
 
 1. Ask which language, or use the language they write in.
 2. Give one lesson's idea in a few sentences, then its exercises. Do not show the answers before they try.
