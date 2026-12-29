@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""Check the standalone skill and the paths used by earlier editions."""
+
+import os
+import re
+from pathlib import Path
+from urllib.parse import unquote
+
+
+ROOT = Path(__file__).resolve().parents[1]
+SKILL = ROOT / "skills/teknika"
+RESOURCES = SKILL / "resources"
+
+
+def check_links(path, boundary):
+    """Local links in the skill must also work outside the repository."""
+    for link in re.findall(r"\]\(([^ )#\n]+)", path.read_text(encoding="utf-8")):
+        if ":" in link:
+            continue
+        target = (path.parent / unquote(link)).resolve()
+        if not target.exists() or boundary not in (target, *target.parents):
+            yield f"{path.relative_to(ROOT)}: missing or external path {link}"
+
+
+def check_skill():
+    if list(SKILL.rglob("SKILL.md")) != [SKILL / "SKILL.md"]:
+        yield "Expected a single entry point at skills/teknika/SKILL.md"
+    for path in SKILL.rglob("*"):
+        if path.is_symlink():
+            yield f"Unexpected symlink in the skill: {path.relative_to(ROOT)}"
+        elif path.suffix == ".md" and "third_party" not in path.relative_to(SKILL).parts:
+            yield from check_links(path, SKILL)
+    for name in ("README.md", "CONTRIBUTING.md"):
+        yield from check_links(ROOT / name, ROOT)
+
+
+def check_aliases():
+    # Git with core.symlinks=false writes the target as plain text.
+    for pattern in (
+        "README.*.md", "SOURCES.md", "THIRD-PARTY.md", "course/*/*.md",
+        "rules/*.md", "third_party/*/*.md", "third_party/*/LICENSE",
+        "third_party/*/references/*.md", "third_party/legal-sources/*",
+        "tools/teklingo_langs/README.md",
+    ):
+        for path in ROOT.glob(pattern):
+            relative = path.relative_to(ROOT)
+            expected = RESOURCES / relative
+            if path.name == "SKILL.md":
+                expected = expected.with_name("guide.md")
+            if path.is_symlink():
+                link = os.readlink(path)
+                matches = not Path(link).is_absolute() and path.resolve() == expected
+            else:
+                target = Path(os.path.relpath(expected, path.parent)).as_posix()
+                matches = path.is_file() and path.read_bytes() == target.encode("utf-8")
+            if not matches or not expected.is_file():
+                yield f"{relative}: expected a relative link to {expected.relative_to(ROOT)}"
+
+
+if __name__ == "__main__":
+    errors = [*check_skill(), *check_aliases()]
+    for error in errors:
+        print(error)
+    print(f"{len(errors)} path error(s)")
+    raise SystemExit(int(bool(errors)))

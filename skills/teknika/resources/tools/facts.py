@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check and compare fact lists written in the Teknika notation.
 
-The notation is described in skills/teknika/SKILL.md, section "Facts as
+The notation is described in ../../SKILL.md, section "Facts as
 statements". A fact list is a text file with one statement per line:
 
     F1: according_to(audit_report, built(government, homes, figure=40000, by=2022-12-31))

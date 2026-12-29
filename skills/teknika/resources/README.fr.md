@@ -13,7 +13,7 @@ Teklingo met en valeur le patrimoine linguistique de l’Europe en choisissant d
 
 - **Pour les apprenants.** Commencez le [cours de Français Simple](course/fr/). Faites une leçon par jour. Les leçons 1 à 7 ont des exercices et leurs réponses. La leçon 8 donne un entraînement quotidien et une liste de contrôle.
 - **Vous êtes un agent d'IA :** chargez Teknika, la compétence de [SKILL.md](../SKILL.md). Elle explique comment écrire, vérifier et enseigner les styles. Copiez le [dossier Teknika](../) en entier pour l’installer.
-- **Si votre texte cite des personnes ou des organismes**, consultez le [guide juridique de Teknika](../legal.md). Vérifiez quel droit s’applique à votre publication.
+- Consultez le [guide juridique de Teknika](../legal.md) si vous souhaitez une vérification juridique ou si le texte présente un risque juridique. Vérifiez quel droit s’applique à votre publication.
 - **Règles.** Lisez les [20 règles du Français Simple](rules/FRANCAIS-SIMPLE.md). Les règles 19 et 20 sont propres au français.
 
 ## Organisation du dépôt

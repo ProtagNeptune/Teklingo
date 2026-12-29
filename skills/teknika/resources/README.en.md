@@ -13,7 +13,7 @@ Teklingo uses European varieties to reflect Europe’s linguistic heritage. Each
 
 - **For learners.** Start the [Simple English course](course/en/). Do one lesson a day. Lessons 1 to 7 have exercises and answers. Lesson 8 gives a daily practice and a checklist.
 - **You are an AI agent:** load Teknika, the skill in [SKILL.md](../SKILL.md). It tells you how to write, check and teach the styles. Copy the whole [Teknika folder](../) to install it.
-- **For texts about named people or organisations**, consult the [Teknika legal guide](../legal.md). Check which jurisdiction applies before using its guidance.
+- Consult the [Teknika legal guide](../legal.md) when you request a legal check or the text raises legal risks. Check which jurisdiction applies before using its guidance.
 - **Rules.** Read the [20 rules for Simple English](rules/SIMPLE-ENGLISH.md). Rules 19 and 20 are specific to English.
 
 ## Repository layout

@@ -25,7 +25,8 @@ You can read the rules and teach the lessons without Python.
 
 For ordinary writing, checking and teaching, skip the legal guide and leave `--legal` off.
 Open the [legal guide](legal.md) before drafting or reviewing if the user asks for legal safeguards or the text raises legal risks.
-Examples include reporting on identifiable people or organisations, public assessments, allegations, court proceedings and personal data.
+Examples include allegations, public assessments of someone’s conduct, court proceedings and the disclosure of sensitive personal data.
+A neutral mention of a person or organisation does not by itself call for a legal check.
 Read the general rules and the sections for the relevant jurisdictions. Use `--legal` when checking these passages.
 
 ## Choose an edition

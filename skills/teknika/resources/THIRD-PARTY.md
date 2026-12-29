@@ -1,6 +1,6 @@
 # Third-party files
 
-Teklingo reuses files from two projects under the MIT licence. Each folder keeps its original `LICENSE` file with its copyright notices, as the MIT licence requires. The repository keeps the original files in `third_party/`. Our own notes about them are in [README.md](README.md) and in [SKILL.md](../SKILL.md).
+Teklingo reuses files from two projects under the MIT licence. Each folder keeps its original `LICENSE` file with its copyright notices, as the MIT licence requires. The [third-party folder](third_party/) contains the files listed below. Our own notes about them are in [README.md](README.md) and in [SKILL.md](../SKILL.md).
 
 | Folder | Source | Commit | Copyright | Licence |
 |---|---|---|---|---|
