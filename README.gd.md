@@ -10,22 +10,22 @@ Tha *Teklingo* na chùrsa do dhaoine. Tha *Teknika* na sgil do dh’àidseantan 
 ## Càit an tòisich sibh?
 
 - **Daoine.** Tòisichibh le [cùrsa Gàidhlig Shìmplidh](course/gd/). Tha eacarsaichean agus freagairtean ann an leasanan 1 gu 7. Tha cleachdadh làitheil agus liosta-sgrùdaidh ann an leasan 8.
-- **Riaghailtean.** Leughaibh [na 20 riaghailtean aig Gàidhlig Shìmplidh](rules/GAIDHLIG-SHIMPLIDH.md).
+- **Riaghailtean.** Leughaibh [na 20 riaghailtean aig Gàidhlig Shìmplidh](skills/teknika/resources/rules/GAIDHLIG-SHIMPLIDH.md).
 - **Beurla.** Gheibh sibh na h-aon leasanan ann an [cùrsa Simple English](course/en/).
-- **Àidseantan AI.** Cleachdaibh [sgil Teknika](skills/teknika/SKILL.md) airson teacsa a sgrìobhadh, sùil a thoirt air agus an cùrsa a theagasg. Feumaidh an sgil lethbhreac ionadail den stòras gus na faidhlichean a leughadh.
-- **Teknika** · [Stiùireadh laghail air sgrìobhadh mu dhaoine is bhuidhnean ainmichte](skills/teknika-addon/SKILL.md).
+- **Àidseantan AI.** Cleachdaibh [sgil Teknika](skills/teknika/SKILL.md) airson teacsa a sgrìobhadh, sùil a thoirt air agus an cùrsa a theagasg.
+- **Teknika** · [Stiùireadh laghail air sgrìobhadh mu dhaoine is bhuidhnean ainmichte](skills/teknika/legal.md).
 
 ## Faidhlichean
 
 - [course/](course/). Na h-ochd leasanan anns gach deasachadh.
-- [rules/](rules/). Na 20 riaghailtean anns gach deasachadh.
-- [skills/](skills/). An stiùireadh airson àidseantan AI.
-- [tools/](tools/). Innealan airson teacsa agus liostaichean fhìrinnean a sgrùdadh.
+- [rules/](skills/teknika/resources/rules/). Na 20 riaghailtean anns gach deasachadh.
+- [teknika/](skills/teknika/). An stiùireadh airson àidseantan AI.
+- [tools/](skills/teknika/resources/tools/). Innealan airson teacsa agus liostaichean fhìrinnean a sgrùdadh.
 - [SOURCES.md](SOURCES.md). Tùsan an-asgaidh agus leabhraichean a ghabhas ceannach no faighinn air iasad.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Tùs nam faidhlichean bho phròiseactan eile.
 
 ## Ceadachas agus còraichean
 
-Tha Teklingo fo [cheadachas MIT](LICENSE). Tha na faidhlichean a chleachdas e bho phròiseactan eile fo cheadachas MIT cuideachd. Tha brathan nan còraichean anns a’ phasgan [third_party/](third_party/).
+Tha Teklingo fo [cheadachas MIT](LICENSE). Tha na faidhlichean a chleachdas e bho phròiseactan eile fo cheadachas MIT cuideachd. Tha brathan nan còraichean anns a’ phasgan [third_party/](skills/teknika/resources/third_party/).
 
 Tha an stòras a’ ceangal ri tùsan an-asgaidh a rèir nan cumhachan aca. Tha e a’ toirt ainmean leabhraichean eile airson an ceannach no an toirt air iasad. Seallaibh [SOURCES.md](SOURCES.md).

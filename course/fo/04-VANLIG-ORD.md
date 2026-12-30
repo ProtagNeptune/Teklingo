@@ -19,7 +19,7 @@ Dømini, tølini, dagfestingarnar og keldurnar eru uppspunnin.
 
 **Halt fast við orðini.** Um tú brúkar “mál” um talið, sum nevndin ætlar at røkka, brúka tað gjøgnum allan tekstin. Vel eisini eitt fast heiti fyri hvørja støðu. Ein skrá kann hava heitini “Í gildi” og “Úr gildi”.
 
-**Brúka heiti, sum eru í føroyskari nýtslu.** Varðveit stavsetingina á fólkanøvnum og upprunaheitið á skjølum. Les um nøvn í reglu 12 í [reglunum fyri greitt føroyskt](../../rules/GREITT-FOROYSKT.md#orð).
+**Brúka heiti, sum eru í føroyskari nýtslu.** Varðveit stavsetingina á fólkanøvnum og upprunaheitið á skjølum. Les um nøvn í reglu 12 í [reglunum fyri greitt føroyskt](../../skills/teknika/resources/rules/GREITT-FOROYSKT.md#orð).
 
 ## Hugsa um tað
 

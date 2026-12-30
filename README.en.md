@@ -12,17 +12,17 @@ Teklingo uses European varieties to reflect Europe’s linguistic heritage. Each
 ## Start here
 
 - **For learners.** Start the [Simple English course](course/en/). Do one lesson a day. Lessons 1 to 7 have exercises and answers. Lesson 8 gives a daily practice and a checklist.
-- **You are an AI agent:** load Teknika, the skill in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). It tells you how to write, check and teach the styles. It needs a checkout of the repository, because it reads the rules and the course.
-- **For texts about named people or organisations**, also load the [Teknika legal add-on](skills/teknika-addon/SKILL.md). Check which jurisdiction applies before using its guidance.
-- **Rules.** Read the [20 rules for Simple English](rules/SIMPLE-ENGLISH.md). Rules 19 and 20 are specific to English.
+- **You are an AI agent:** load Teknika, the skill in [SKILL.md](skills/teknika/SKILL.md). It tells you how to write, check and teach the styles. Copy the whole [Teknika folder](skills/teknika/) to install it.
+- Consult the [Teknika legal guide](skills/teknika/legal.md) when you request a legal check or the text raises legal risks. Check which jurisdiction applies before using its guidance.
+- **Rules.** Read the [20 rules for Simple English](skills/teknika/resources/rules/SIMPLE-ENGLISH.md). Rules 19 and 20 are specific to English.
 
 ## Repository layout
 
 - [course/](course/): the course, 8 lessons in each language
-- [rules/](rules/): the 20 rules, in each language
-- [skills/](skills/): Teknika, the skill for AI agents, and its legal add-on
-- [third_party/](third_party/): files from two projects under the MIT licence, with their own licences
-- [tools/](tools/): the Teklingo linter, which checks a text, and the checker for Teknika's fact lists
+- [rules/](skills/teknika/resources/rules/): the 20 rules, in each language
+- [teknika/](skills/teknika/): Teknika, the skill for AI agents, and its legal guide
+- [third_party/](skills/teknika/resources/third_party/): files from two projects under the MIT licence, with their own licences
+- [tools/](skills/teknika/resources/tools/): the Teklingo linter, which checks a text, and the checker for Teknika's fact lists
 - [LICENSE](LICENSE): the MIT licence of this repository
 - [README.en.md](README.en.md) is the English edition.
 - The [language index](README.md#languages) links to every edition.
@@ -31,7 +31,7 @@ Teklingo uses European varieties to reflect Europe’s linguistic heritage. Each
 
 ## Licence
 
-Teklingo is under the [MIT licence](LICENSE). It reuses files from [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) and [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), which are under the MIT licence too. Their copyright notices are kept in [third_party/](third_party/).
+Teklingo is under the [MIT licence](LICENSE). It reuses files from [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) and [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), which are under the MIT licence too. Their copyright notices are kept in [third_party/](skills/teknika/resources/third_party/).
 
 ## Books under copyright
 

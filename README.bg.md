@@ -12,18 +12,18 @@
 ## Започнете оттук
 
 - **За учащи.** Започнете [курса по Ясен български](course/bg/). Правете по един урок на ден. Уроците от 1 до 7 съдържат упражнения и отговори. Урок 8 дава ежедневна практика и контролен списък.
-- **Правила.** Прочетете [20-те правила за Ясен български](rules/YASEN-BALGARSKI.md). Правила 19 и 20 се отнасят специално за българския език.
+- **Правила.** Прочетете [20-те правила за Ясен български](skills/teknika/resources/rules/YASEN-BALGARSKI.md). Правила 19 и 20 се отнасят специално за българския език.
 - **На английски.** Същият курс на английски е в [course/en/](course/en/).
-- **За ИИ агенти.** Заредете Teknika, умението в [skills/teknika/SKILL.md](skills/teknika/SKILL.md). То обяснява как да пишете, проверявате и преподавате стиловете. Teknika изисква локално копие на хранилището, защото чете правилата и уроците.
-- **Teknika** · [Правни насоки за текстове за конкретни лица и организации](skills/teknika-addon/SKILL.md).
+- **За ИИ агенти.** Заредете Teknika, умението в [SKILL.md](skills/teknika/SKILL.md). То обяснява как да пишете, проверявате и преподавате стиловете.
+- **Teknika** · [Правни насоки за текстове за конкретни лица и организации](skills/teknika/legal.md).
 
 ## Съдържание на хранилището
 
 - [course/](course/). Курсът с 8 урока на всеки език.
-- [rules/](rules/). 20-те правила на всеки език.
-- [skills/](skills/). Teknika, умението за ИИ агенти.
-- [third_party/](third_party/). Файлове от два проекта под лиценз MIT, заедно с техните лицензи.
-- [tools/](tools/). Инструментът Teklingo за проверка на текст и инструментът за проверка на списъците с факти на Teknika.
+- [rules/](skills/teknika/resources/rules/). 20-те правила на всеки език.
+- [teknika/](skills/teknika/). Teknika, умението за ИИ агенти.
+- [third_party/](skills/teknika/resources/third_party/). Файлове от два проекта под лиценз MIT, заедно с техните лицензи.
+- [tools/](skills/teknika/resources/tools/). Инструментът Teklingo за проверка на текст и инструментът за проверка на списъците с факти на Teknika.
 - [LICENSE](LICENSE). Лицензът MIT на това хранилище.
 - [README.bg.md](README.bg.md). Този файл.
 - [SOURCES.md](SOURCES.md). Свободни източници и книги, които можете да купите или да заемете.
@@ -31,7 +31,7 @@
 
 ## Лиценз
 
-Teklingo се разпространява под [лиценз MIT](LICENSE). Проектът използва файлове от [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), които също са под лиценз MIT. Техните бележки за авторски права са запазени в [third_party/](third_party/).
+Teklingo се разпространява под [лиценз MIT](LICENSE). Проектът използва файлове от [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), които също са под лиценз MIT. Техните бележки за авторски права са запазени в [third_party/](skills/teknika/resources/third_party/).
 
 ## Книги под авторско право
 

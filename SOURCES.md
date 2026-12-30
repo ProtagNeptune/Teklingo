@@ -361,11 +361,11 @@ Simple English Wikipedia and Vikidia (an encyclopedia for children, in French) a
 
 ### Law
 
-The [Teknika legal add-on](skills/teknika-addon/SKILL.md) cites the laws and court decisions behind its rules, one section for each edition. Each section records the date of the check and identifies gaps, older versions and indirect sources. Follow the links to check the law and the publisher’s terms of reuse.
+The [Teknika legal guide](skills/teknika/legal.md) cites the laws and court decisions behind its rules, one section for each edition. Each section records the date of the check and identifies gaps, older versions and indirect sources. Follow the links to check the law and the publisher’s terms of reuse.
 
-For [personal data](skills/teknika-addon/SKILL.md#personal-data), consult the GDPR text from the French data protection authority (CNIL) and the UK sources linked there. For [court reports and privacy in England and Wales](skills/teknika-addon/SKILL.md#simple-english-en), see UK legislation and the Supreme Court. The [French section](skills/teknika-addon/SKILL.md#français-simple-fr) links to Légifrance for victim protection and the separate reply procedures for print and online publications.
+For [personal data](skills/teknika/legal.md#personal-data), consult the GDPR text from the French data protection authority (CNIL) and the UK sources linked there. For [court reports and privacy in England and Wales](skills/teknika/legal.md#simple-english-en), see UK legislation and the Supreme Court. The [French section](skills/teknika/legal.md#français-simple-fr) links to Légifrance for victim protection and the separate reply procedures for print and online publications.
 
-For editorial practice, see the [European Fact-Checking Standards Network’s code](https://efcsn.com/code-of-standards/), articles 2 and 3. It covers rating methods, evidence, privacy and corrections. The [International Federation of Journalists’ charter](https://www.ifj.org/fileadmin/user_upload/Global_Charter_of_Ethics_EN.pdf) covers verification, replies and corrections in articles 5 and 6. These professional standards inform the [general safeguards](skills/teknika-addon/SKILL.md#general-rules).
+For editorial practice, see the [European Fact-Checking Standards Network’s code](https://efcsn.com/code-of-standards/), articles 2 and 3. It covers rating methods, evidence, privacy and corrections. The [International Federation of Journalists’ charter](https://www.ifj.org/fileadmin/user_upload/Global_Charter_of_Ethics_EN.pdf) covers verification, replies and corrections in articles 5 and 6. These professional standards inform the [general safeguards](skills/teknika/legal.md#general-rules).
 
 ## Books to buy or borrow
 

@@ -2,7 +2,7 @@
 
 Skeiðið lærir teg at byrja við tí, sum keldan vísir. So velur tú orð, sum lesarin skilir. Hvør partur tekur umleið 20 minuttir. Tak ein part um dagin. Brúka síðan dagligu venjingina í parti 8.
 
-Les [reglurnar fyri greitt føroyskt](../../rules/GREITT-FOROYSKT.md). Sama skeið er á [enskum](../en/). Tú finnur hinar útgávurnar í [README.md](../../README.md#languages).
+Les [reglurnar fyri greitt føroyskt](../../skills/teknika/resources/rules/GREITT-FOROYSKT.md). Sama skeið er á [enskum](../en/). Tú finnur hinar útgávurnar í [README.md](../../README.md#languages).
 
 | Partur | Evni | Reglur |
 |---|---|---|

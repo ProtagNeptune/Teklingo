@@ -2,7 +2,7 @@
 
 Každá lekce zabere asi 20 minut. Projděte jednu lekci denně. Po osmé lekci můžete pokračovat denním procvičováním.
 
-Při práci mějte po ruce [pravidla Srozumitelné češtiny](../../rules/SROZUMITELNA-CESTINA.md). Stejné lekce nabízí [anglický kurz](../en/). Všechna vydání uvádí [přehled jazyků](../../README.md#languages).
+Při práci mějte po ruce [pravidla Srozumitelné češtiny](../../skills/teknika/resources/rules/SROZUMITELNA-CESTINA.md). Stejné lekce nabízí [anglický kurz](../en/). Všechna vydání uvádí [přehled jazyků](../../README.md#languages).
 
 | Lekce | Téma | Pravidla |
 |---|---|---|

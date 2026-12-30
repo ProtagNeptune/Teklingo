@@ -12,25 +12,25 @@ Lês oer de [boarnen](SOURCES.md) en de [bestannen út oare projekten](THIRD-PAR
 ## Begjin hjir
 
 - **Foar minsken.** Begjin mei de [kursus Dúdlik Frysk](course/fy/). Doch ien les deis. Yn les 1 oant en mei 7 steane oefeningen mei antwurden. Les 8 jout in deistige oefening en in kontrôlelist.
-- **Regels.** Lês de [20 regels fan Dúdlik Frysk](rules/DUDLIK-FRYSK.md). Regels 19 en 20 geane oer it Frysk.
+- **Regels.** Lês de [20 regels fan Dúdlik Frysk](skills/teknika/resources/rules/DUDLIK-FRYSK.md). Regels 19 en 20 geane oer it Frysk.
 - **Yn it Ingelsk.** Deselde kursus is der yn [Simple English](course/en/).
-- **Foar AI-aginten.** Laad de feardichheid [Teknika](skills/teknika/SKILL.md). Dêr stiet hoe’t de agint teksten skriuwt en kontrolearret en hoe’t er de regels útleit. De agint hat in lokale kopy fan it projekt nedich foar de regels en de kursus.
-- **Teknika** · [Juridyske rjochtlinen foar teksten oer minsken en organisaasjes dy’t by namme neamd wurde](skills/teknika-addon/SKILL.md).
+- **Foar AI-aginten.** Laad de feardichheid [Teknika](skills/teknika/SKILL.md). Dêr stiet hoe’t de agint teksten skriuwt en kontrolearret en hoe’t er de regels útleit.
+- **Teknika** · [Juridyske rjochtlinen foar teksten oer minsken en organisaasjes dy’t by namme neamd wurde](skills/teknika/legal.md).
 
 ## Bestannen en mappen
 
 - [course/](course/). Acht lessen yn elke taal.
-- [rules/](rules/). De 20 regels yn elke taal.
-- [skills/](skills/). Teknika foar AI-aginten.
-- [third_party/](third_party/). Bestannen út twa projekten mei in MIT-lisinsje.
-- [tools/](tools/). Ark om teksten en listen mei feiten te kontrolearjen.
+- [rules/](skills/teknika/resources/rules/). De 20 regels yn elke taal.
+- [teknika/](skills/teknika/). Teknika foar AI-aginten.
+- [third_party/](skills/teknika/resources/third_party/). Bestannen út twa projekten mei in MIT-lisinsje.
+- [tools/](skills/teknika/resources/tools/). Ark om teksten en listen mei feiten te kontrolearjen.
 - [LICENSE](LICENSE). De MIT-lisinsje fan dit projekt.
 - [SOURCES.md](SOURCES.md). Fergeze boarnen en boeken dy’t jo keapje of liene kinne.
 - [THIRD-PARTY.md](THIRD-PARTY.md). De komôf fan bestannen út oare projekten.
 
 ## Lisinsje
 
-Teklingo hat in [MIT-lisinsje](LICENSE). It projekt brûkt bestannen fan [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) en [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Beide projekten hawwe in MIT-lisinsje. De meidielingen oer auteursrjocht steane yn [third_party/](third_party/).
+Teklingo hat in [MIT-lisinsje](LICENSE). It projekt brûkt bestannen fan [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) en [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Beide projekten hawwe in MIT-lisinsje. De meidielingen oer auteursrjocht steane yn [third_party/](skills/teknika/resources/third_party/).
 
 ## Boeken mei auteursrjocht
 

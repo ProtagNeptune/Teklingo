@@ -9,7 +9,7 @@ Toate regulile.
 3. **Verificați 5 minute.** Folosiți lista de mai jos. Apoi rulați comanda următoare din folderul proiectului.
 
    ```sh
-   python tools/teklingo_lint.py --lang ro textul-meu.md
+   python skills/teknika/resources/tools/teklingo_lint.py --lang ro textul-meu.md
    ```
 
    Corectați erorile semnalate. Când vedeți un avertisment, verificați dacă forma are sens în propoziție. Recitiți tot textul.

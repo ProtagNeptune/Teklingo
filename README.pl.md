@@ -12,18 +12,18 @@ Zobacz [źródła](SOURCES.md) i [pliki stron trzecich](THIRD-PARTY.md).
 ## Od czego zacząć
 
 - **Dla uczących się.** Zacznij [kurs prostej polszczyzny](course/pl/). Rób jedną lekcję dziennie. Lekcje od 1 do 7 mają ćwiczenia i odpowiedzi. Lekcja 8 podaje codzienną praktykę i listę kontrolną.
-- **Zasady.** Przeczytaj [20 zasad prostej polszczyzny](rules/PROSTA-POLSZCZYZNA.md). Zasady 19 i 20 dotyczą tylko polszczyzny.
+- **Zasady.** Przeczytaj [20 zasad prostej polszczyzny](skills/teknika/resources/rules/PROSTA-POLSZCZYZNA.md). Zasady 19 i 20 dotyczą tylko polszczyzny.
 - **Kurs po angielsku.** Te same lekcje są w [kursie Simple English](course/en/).
-- **Dla agentów AI.** Wczytaj Teknikę, umiejętność z pliku [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Teknika mówi, jak pisać i sprawdzać teksty w tych stylach oraz jak ich uczyć. Potrzebuje lokalnej kopii repozytorium, bo czyta zasady i kurs.
-- **Teknika** · [Wskazówki prawne dotyczące pisania o konkretnych osobach i organizacjach](skills/teknika-addon/SKILL.md).
+- **Dla agentów AI.** Wczytaj Teknikę, umiejętność z pliku [SKILL.md](skills/teknika/SKILL.md). Teknika mówi, jak pisać i sprawdzać teksty w tych stylach oraz jak ich uczyć.
+- **Teknika** · [Wskazówki prawne dotyczące pisania o konkretnych osobach i organizacjach](skills/teknika/legal.md).
 
 ## Układ repozytorium
 
 - [course/](course/). Kurs, 8 lekcji w każdym języku.
-- [rules/](rules/). 20 zasad w każdym języku.
-- [skills/](skills/). Teknika, umiejętność dla agentów AI.
-- [third_party/](third_party/). Pliki z dwóch projektów na licencji MIT, razem z ich licencjami.
-- [tools/](tools/). Narzędzie Teklingo, które sprawdza tekst, i narzędzie, które sprawdza listy faktów Tekniki.
+- [rules/](skills/teknika/resources/rules/). 20 zasad w każdym języku.
+- [teknika/](skills/teknika/). Teknika, umiejętność dla agentów AI.
+- [third_party/](skills/teknika/resources/third_party/). Pliki z dwóch projektów na licencji MIT, razem z ich licencjami.
+- [tools/](skills/teknika/resources/tools/). Narzędzie Teklingo, które sprawdza tekst, i narzędzie, które sprawdza listy faktów Tekniki.
 - [LICENSE](LICENSE). Licencja MIT tego repozytorium.
 - [README.pl.md](README.pl.md). Ten plik.
 - [SOURCES.md](SOURCES.md). Bezpłatne źródła oraz książki do kupienia lub wypożyczenia.
@@ -31,7 +31,7 @@ Zobacz [źródła](SOURCES.md) i [pliki stron trzecich](THIRD-PARTY.md).
 
 ## Licencja
 
-Teklingo jest udostępniane na [licencji MIT](LICENSE). Korzysta z plików projektów [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Te dwa projekty też są na licencji MIT. Ich informacje o prawach autorskich są w folderze [third_party/](third_party/).
+Teklingo jest udostępniane na [licencji MIT](LICENSE). Korzysta z plików projektów [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Te dwa projekty też są na licencji MIT. Ich informacje o prawach autorskich są w folderze [third_party/](skills/teknika/resources/third_party/).
 
 ## Książki chronione prawem autorskim
 

@@ -10,23 +10,23 @@ Teklingo yra kursas žmonėms. Teknika yra šio kurso įgūdis dirbtinio intelek
 ## Nuo ko pradėti
 
 - Pradėkite [Aiškios lietuvių kalbos kursą](course/lt/). Atlikite po vieną pamoką per dieną. Pirmose septyniose pamokose rasite užduotis ir atsakymus. Aštuntoje rasite kasdienę užduotį ir tikrinimo sąrašą.
-- Perskaitykite [20 Aiškios lietuvių kalbos taisyklių](rules/AISKI-LIETUVIU-KALBA.md).
+- Perskaitykite [20 Aiškios lietuvių kalbos taisyklių](skills/teknika/resources/rules/AISKI-LIETUVIU-KALBA.md).
 - Kursą galite atlikti ir [anglų kalba](course/en/).
-- Jei naudojate dirbtinio intelekto agentą, įkelkite [Teknikos įgūdį](skills/teknika/SKILL.md). Agentui reikia vietinės saugyklos kopijos, kad galėtų skaityti taisykles ir kursą.
-- **Teknika** · [Teisinės gairės rašant apie įvardytus asmenis ir organizacijas](skills/teknika-addon/SKILL.md).
+- Jei naudojate dirbtinio intelekto agentą, įkelkite [Teknikos įgūdį](skills/teknika/SKILL.md).
+- **Teknika** · [Teisinės gairės rašant apie įvardytus asmenis ir organizacijas](skills/teknika/legal.md).
 
 ## Saugyklos turinys
 
 - [course/](course/). Aštuonios pamokos kiekviena kalba.
-- [rules/](rules/). Taisyklės.
-- [skills/](skills/). Teknikos įgūdis.
-- [tools/](tools/). Įrankiai tekstams ir faktų sąrašams tikrinti.
+- [rules/](skills/teknika/resources/rules/). Taisyklės.
+- [teknika/](skills/teknika/). Teknikos įgūdis.
+- [tools/](skills/teknika/resources/tools/). Įrankiai tekstams ir faktų sąrašams tikrinti.
 - [SOURCES.md](SOURCES.md). Šaltiniai ir jų naudojimo sąlygos.
-- [third_party/](third_party/). Kitų projektų failai ir licencijos. Jų kilmė aprašyta [THIRD-PARTY.md](THIRD-PARTY.md).
+- [third_party/](skills/teknika/resources/third_party/). Kitų projektų failai ir licencijos. Jų kilmė aprašyta [THIRD-PARTY.md](THIRD-PARTY.md).
 
 ## Licencija
 
-Teklingo taikoma [MIT licencija](LICENSE). Projektas naudoja [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) ir [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) failus pagal šių projektų MIT licencijas. Autorių teisių pranešimus rasite [third_party/](third_party/).
+Teklingo taikoma [MIT licencija](LICENSE). Projektas naudoja [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) ir [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) failus pagal šių projektų MIT licencijas. Autorių teisių pranešimus rasite [third_party/](skills/teknika/resources/third_party/).
 
 ## Knygos, kurias saugo autorių teisės
 

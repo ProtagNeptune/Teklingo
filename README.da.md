@@ -12,17 +12,17 @@ Reglerne, lektionerne og tjekværktøjet følger samme praksis for ordvalg, stav
 ## Start her
 
 - **For mennesker.** Begynd på [kurset i Dansk Klarsprog](course/da/). Tag én lektion om dagen. Lektion 1 til 7 har øvelser og svar. Lektion 8 giver en daglig øvelse og en tjekliste.
-- **Regler.** Læs [de 20 regler for Dansk Klarsprog](rules/DANSK-KLARSPROG.md). Regel 19 og 20 handler om dansk.
-- **For AI-agenter.** Indlæs Teknika, færdigheden i [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Den forklarer, hvordan agenten skriver, tjekker og underviser i stilarterne. Teknika har brug for en lokal kopi af repositoriet, fordi den læser reglerne og kurset.
-- **Teknika** · [Juridisk vejledning om at skrive om navngivne personer og organisationer](skills/teknika-addon/SKILL.md).
+- **Regler.** Læs [de 20 regler for Dansk Klarsprog](skills/teknika/resources/rules/DANSK-KLARSPROG.md). Regel 19 og 20 handler om dansk.
+- **For AI-agenter.** Indlæs Teknika, færdigheden i [SKILL.md](skills/teknika/SKILL.md). Den forklarer, hvordan agenten skriver, tjekker og underviser i stilarterne.
+- **Teknika** · [Juridisk vejledning om at skrive om navngivne personer og organisationer](skills/teknika/legal.md).
 
 ## Repositoriets opbygning
 
 - [course/](course/). Kurset, med 8 lektioner på hvert sprog.
-- [rules/](rules/). De 20 regler på hvert sprog.
-- [skills/](skills/). Teknika, færdigheden for AI-agenter.
-- [third_party/](third_party/). Filer fra to projekter med MIT-licens. Mappen indeholder de to projekters licenser.
-- [tools/](tools/). Teklingos værktøj, der tjekker en tekst, og værktøjet, der tjekker Teknikas lister over fakta.
+- [rules/](skills/teknika/resources/rules/). De 20 regler på hvert sprog.
+- [teknika/](skills/teknika/). Teknika, færdigheden for AI-agenter.
+- [third_party/](skills/teknika/resources/third_party/). Filer fra to projekter med MIT-licens. Mappen indeholder de to projekters licenser.
+- [tools/](skills/teknika/resources/tools/). Teklingos værktøj, der tjekker en tekst, og værktøjet, der tjekker Teknikas lister over fakta.
 - [LICENSE](LICENSE). Dette repositoriums MIT-licens.
 - [README.da.md](README.da.md). Denne fil.
 - [SOURCES.md](SOURCES.md). Gratis kilder og bøger, som du kan købe eller låne.
@@ -30,7 +30,7 @@ Reglerne, lektionerne og tjekværktøjet følger samme praksis for ordvalg, stav
 
 ## Licens
 
-Teklingo er udgivet under [MIT-licensen](LICENSE). Teklingo genbruger filer fra [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). De to projekter er også udgivet under MIT-licensen. Deres meddelelser om ophavsret står i [third_party/](third_party/).
+Teklingo er udgivet under [MIT-licensen](LICENSE). Teklingo genbruger filer fra [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). De to projekter er også udgivet under MIT-licensen. Deres meddelelser om ophavsret står i [third_party/](skills/teknika/resources/third_party/).
 
 ## Bøger med ophavsret
 

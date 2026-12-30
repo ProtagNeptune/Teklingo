@@ -12,18 +12,18 @@
 ## Почнете тука
 
 - **За луѓе.** Почнете го [курсот по Јасен македонски](course/mk/). Работете по една лекција на ден. Лекциите од 1 до 7 содржат вежби и одговори. Лекцијата 8 нуди секојдневна практика и контролна листа.
-- **Правила.** Прочитајте ги [20-те правила за Јасен македонски](rules/JASEN-MAKEDONSKI.md). Правилата 19 и 20 важат за македонскиот јазик.
+- **Правила.** Прочитајте ги [20-те правила за Јасен македонски](skills/teknika/resources/rules/JASEN-MAKEDONSKI.md). Правилата 19 и 20 важат за македонскиот јазик.
 - **На англиски.** Истиот курс постои и на англиски во [course/en/](course/en/).
-- **За ВИ-агенти.** Вчитајте ја Teknika, вештината во [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Таа објаснува како агентот пишува, проверува и ги предава стиловите. На Teknika ѝ треба локална копија од репозиториумот, зашто ги чита правилата и курсот.
-- **Teknika** · [Правни насоки за пишување за именувани лица и организации](skills/teknika-addon/SKILL.md).
+- **За ВИ-агенти.** Вчитајте ја Teknika, вештината во [SKILL.md](skills/teknika/SKILL.md). Таа објаснува како агентот пишува, проверува и ги предава стиловите.
+- **Teknika** · [Правни насоки за пишување за именувани лица и организации](skills/teknika/legal.md).
 
 ## Содржина на репозиториумот
 
 - [course/](course/). Курсот, со 8 лекции на секој јазик.
-- [rules/](rules/). 20-те правила на секој јазик.
-- [skills/](skills/). Teknika, вештината за ВИ-агенти.
-- [third_party/](third_party/). Датотеки од два проекта со MIT-лиценца. Папката ги содржи лиценците на тие проекти.
-- [tools/](tools/). Алатката на Teklingo што проверува текст и алатката што ги проверува листите со факти на Teknika.
+- [rules/](skills/teknika/resources/rules/). 20-те правила на секој јазик.
+- [teknika/](skills/teknika/). Teknika, вештината за ВИ-агенти.
+- [third_party/](skills/teknika/resources/third_party/). Датотеки од два проекта со MIT-лиценца. Папката ги содржи лиценците на тие проекти.
+- [tools/](skills/teknika/resources/tools/). Алатката на Teklingo што проверува текст и алатката што ги проверува листите со факти на Teknika.
 - [LICENSE](LICENSE). MIT-лиценцата на овој репозиториум.
 - [README.mk.md](README.mk.md). Оваа датотека.
 - [SOURCES.md](SOURCES.md). Слободни извори и книги што можете да ги купите или позајмите.
@@ -31,7 +31,7 @@
 
 ## Лиценца
 
-Teklingo има [MIT-лиценца](LICENSE). Проектот користи датотеки од [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). И тие два проекта имаат MIT-лиценца. Нивните известувања за авторски права се зачувани во [third_party/](third_party/).
+Teklingo има [MIT-лиценца](LICENSE). Проектот користи датотеки од [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). И тие два проекта имаат MIT-лиценца. Нивните известувања за авторски права се зачувани во [third_party/](skills/teknika/resources/third_party/).
 
 ## Книги заштитени со авторски права
 

@@ -9,7 +9,7 @@ Totes les regles.
 3. **Comprova (5 minuts).** Usa la llista de control d’aquesta lliçó. Després executa aquesta ordre.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang ca el-meu-text.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang ca el-meu-text.md
    ```
 
    Corregeix els errors que assenyala l’eina. Per a cada avís, comprova si la paraula o la forma va bé a la frase. Un recompte no és un veredicte. Rellegeix sempre el text.

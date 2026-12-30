@@ -2,7 +2,7 @@
 
 Aqueste cors vos ensenha a pensar e a escriure en Provençau Clar, segon lo provençau generau en grafia classica (`oc-provenc-grclass`). Cada leiçon dura a pauc près 20 minutas. Fasètz una leiçon per jorn. Puei seguissètz la practica quotidiana de la leiçon 8.
 
-Consultatz lei [règlas dau Provençau Clar](../../rules/PROVENCAU-CLAR.md). Lei meteissei liçons existisson en [Simple English](../en/) e dins leis autreis edicions de [README.md](../../README.md#languages). La grafia mistralenca a sa pròpria edicion dins lo [cors de grafia mistralenca](../oc-provenc-grmistr/).
+Consultatz lei [règlas dau Provençau Clar](../../skills/teknika/resources/rules/PROVENCAU-CLAR.md). Lei meteissei liçons existisson en [Simple English](../en/) e dins leis autreis edicions de [README.md](../../README.md#languages). La grafia mistralenca a sa pròpria edicion dins lo [cors de grafia mistralenca](../oc-provenc-grmistr/).
 
 | Leiçon | Subjècte | Règlas |
 |---|---|---|

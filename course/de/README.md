@@ -2,7 +2,7 @@
 
 In diesem Kurs lernen Sie, in Einfachem Deutsch zu denken und zu schreiben. Jede Lektion dauert etwa 20 Minuten. Bearbeiten Sie eine Lektion pro Tag. Folgen Sie danach dem täglichen Training in Lektion 8.
 
-Die [Regeln für Einfaches Deutsch](../../rules/EINFACHES-DEUTSCH.md) gelten für alle Lektionen. Dieselben Lektionen gibt es im [englischen Kurs](../en/). Die [Sprachübersicht](../../README.md#languages) führt die anderen Ausgaben auf.
+Die [Regeln für Einfaches Deutsch](../../skills/teknika/resources/rules/EINFACHES-DEUTSCH.md) gelten für alle Lektionen. Dieselben Lektionen gibt es im [englischen Kurs](../en/). Die [Sprachübersicht](../../README.md#languages) führt die anderen Ausgaben auf.
 
 | Lektion | Thema | Regeln |
 |---|---|---|

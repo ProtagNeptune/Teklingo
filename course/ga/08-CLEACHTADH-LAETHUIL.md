@@ -9,7 +9,7 @@ Na rialacha go léir.
 3. **Seiceáil (5 nóiméad).** Úsáid an seicliosta thíos. Ansin rith an t-ordú.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang ga mo-théacs.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang ga mo-théacs.md
    ```
 
    Is botún i gcónaí é earráid (error). Taispeánann rabhadh (warning) focal le seiceáil, agus ní botún i gcónaí é. Ní breithiúnas é líon na bhfógraí.

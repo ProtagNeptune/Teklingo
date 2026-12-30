@@ -9,7 +9,7 @@
 3. **Проверавајте 5 минута.** Упоредите текст са списком испод. Затим покрените алат из корена пројекта.
 
    ```sh
-   python tools/teklingo_lint.py --lang sr moj-tekst.md
+   python skills/teknika/resources/tools/teklingo_lint.py --lang sr moj-tekst.md
    ```
 
    Исправите грешке. За сваки савет алата прочитајте реченицу и проверите да ли облик одговара смислу.

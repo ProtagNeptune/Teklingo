@@ -12,24 +12,24 @@ Katra izdevuma noteikumos, nodarbībās un teksta pārbaudes rīkā ievēro vien
 ## Ar ko sākt
 
 - **Kurss.** Sāciet [kursu latviešu valodā](course/lv/). Pirmajās septiņās nodarbībās ir uzdevumi un atbildes. Astotajā nodarbībā ir ikdienas vingrinājums un pārbaudes saraksts.
-- **Noteikumi.** Lasiet [20 noteikumus latviešu valodā](rules/SKAIDRA-LATVIESU-VALODA.md).
+- **Noteikumi.** Lasiet [20 noteikumus latviešu valodā](skills/teknika/resources/rules/SKAIDRA-LATVIESU-VALODA.md).
 - **Angļu valodā.** Tas pats kurss ir pieejams [angļu valodā](course/en/).
-- **Mākslīgā intelekta aģentiem.** Ielādējiet [Teknika prasmi](skills/teknika/SKILL.md). Tā palīdz aģentam rakstīt, pārbaudīt tekstus un mācīt kursu. Aģentam vajag projekta failu vietējo kopiju, lai tas varētu lasīt noteikumus un nodarbības.
-- **Teknika** · [Juridiski ieteikumi rakstiem par vārdā nosauktiem cilvēkiem un organizācijām](skills/teknika-addon/SKILL.md).
+- **Mākslīgā intelekta aģentiem.** Ielādējiet [Teknika prasmi](skills/teknika/SKILL.md). Tā palīdz aģentam rakstīt, pārbaudīt tekstus un mācīt kursu.
+- **Teknika** · [Juridiski ieteikumi rakstiem par vārdā nosauktiem cilvēkiem un organizācijām](skills/teknika/legal.md).
 
 ## Projekta faili
 
 - [course/](course/). Kursa nodarbības.
-- [rules/](rules/). Rakstīšanas noteikumi.
-- [skills/](skills/). Teknika prasme.
-- [tools/](tools/). Rīki teksta un faktu sarakstu pārbaudei.
-- [third_party/](third_party/). Citu projektu faili un licences.
+- [rules/](skills/teknika/resources/rules/). Rakstīšanas noteikumi.
+- [teknika/](skills/teknika/). Teknika prasme.
+- [tools/](skills/teknika/resources/tools/). Rīki teksta un faktu sarakstu pārbaudei.
+- [third_party/](skills/teknika/resources/third_party/). Citu projektu faili un licences.
 - [SOURCES.md](SOURCES.md). Brīvi lasāmi avoti un grāmatas, ko var nopirkt vai aizņemties.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Citu projektu failu izcelsme.
 
 ## Licence
 
-Uz Teklingo attiecas [MIT licence](LICENSE). Projektā izmantoti faili no [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) un [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Uz abiem projektiem attiecas MIT licence. Autortiesību paziņojumi ir mapē [third_party/](third_party/).
+Uz Teklingo attiecas [MIT licence](LICENSE). Projektā izmantoti faili no [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) un [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Uz abiem projektiem attiecas MIT licence. Autortiesību paziņojumi ir mapē [third_party/](skills/teknika/resources/third_party/).
 
 ## Ar autortiesībām aizsargātas grāmatas
 

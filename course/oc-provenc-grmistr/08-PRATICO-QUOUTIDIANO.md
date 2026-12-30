@@ -9,7 +9,7 @@ Tóuti li règlo.
 3. **Verifica (5 minuto).** Emplegas la listo de verificacioun eiçò-souto. Pièi lanças l’óutis de countourrole:
 
    ```sh
-   python3 tools/teklingo_lint.py --lang oc-provenc-grmistr moun-teste.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang oc-provenc-grmistr moun-teste.md
    ```
 
    Uno errour es toujour uno fauto. Un avis mostro un mot de verifica: es pas toujour uno fauto. Un comte es pas un jujamen.

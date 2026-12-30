@@ -12,18 +12,18 @@ Egy kiadáson belül a szabályok, a leckék és az ellenőrző program ugyanazo
 ## Itt kezdje
 
 - **Embereknek.** Kezdje el a [Közérthető magyar tanfolyamot](course/hu/). Naponta egy leckét végezzen el. Az első hét leckében feladatok és megoldások vannak. A 8. lecke napi gyakorlást és ellenőrzőlistát ad.
-- **Szabályok.** Olvassa el [a Közérthető magyar 20 szabályát](rules/KOZERTHETO-MAGYAR.md). A 19. és a 20. szabály a magyar nyelvre vonatkozik.
+- **Szabályok.** Olvassa el [a Közérthető magyar 20 szabályát](skills/teknika/resources/rules/KOZERTHETO-MAGYAR.md). A 19. és a 20. szabály a magyar nyelvre vonatkozik.
 - **Angolul.** Ugyanez a tanfolyam angolul a [course/en/](course/en/) mappában van.
-- **AI-ügynököknek.** Töltse be a Teknika készséget: [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ez leírja, hogyan ír, ellenőriz és tanít az ügynök az egyes stílusokban. A Teknikának szüksége van a tároló helyi másolatára, mert beolvassa a szabályokat és a tanfolyamot.
-- **Teknika** · [Jogi útmutató a név szerint említett személyekről és szervezetekről szóló szövegekhez](skills/teknika-addon/SKILL.md).
+- **AI-ügynököknek.** Töltse be a Teknika készséget: [SKILL.md](skills/teknika/SKILL.md). Ez leírja, hogyan ír, ellenőriz és tanít az ügynök az egyes stílusokban.
+- **Teknika** · [Jogi útmutató a név szerint említett személyekről és szervezetekről szóló szövegekhez](skills/teknika/legal.md).
 
 ## A tároló tartalma
 
 - [course/](course/). A tanfolyam, nyelvenként 8 leckével.
-- [rules/](rules/). A 20 szabály minden nyelven.
-- [skills/](skills/). A Teknika, a készség AI-ügynököknek.
-- [third_party/](third_party/). Két MIT-licences projekt fájljai. A mappában vannak a két projekt licencei is.
-- [tools/](tools/). A Teklingo szövegellenőrző programja, és a program, amely a Teknika tényekből álló listáit ellenőrzi.
+- [rules/](skills/teknika/resources/rules/). A 20 szabály minden nyelven.
+- [teknika/](skills/teknika/). A Teknika, a készség AI-ügynököknek.
+- [third_party/](skills/teknika/resources/third_party/). Két MIT-licences projekt fájljai. A mappában vannak a két projekt licencei is.
+- [tools/](skills/teknika/resources/tools/). A Teklingo szövegellenőrző programja, és a program, amely a Teknika tényekből álló listáit ellenőrzi.
 - [LICENSE](LICENSE). A tároló MIT-licence.
 - [README.hu.md](README.hu.md). Ez a fájl.
 - [SOURCES.md](SOURCES.md). Ingyenes források, és könyvek, amelyeket megvásárolhat vagy kikölcsönözhet.
@@ -31,7 +31,7 @@ Egy kiadáson belül a szabályok, a leckék és az ellenőrző program ugyanazo
 
 ## Licenc
 
-A Teklingo [MIT-licences](LICENSE). A projekt az [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) és a [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) projekt fájljait használja. Ez a két projekt is MIT-licences. A szerzői jogi közleményük a [third_party/](third_party/) mappában van.
+A Teklingo [MIT-licences](LICENSE). A projekt az [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) és a [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) projekt fájljait használja. Ez a két projekt is MIT-licences. A szerzői jogi közleményük a [third_party/](skills/teknika/resources/third_party/) mappában van.
 
 ## Szerzői jogvédelem alatt álló könyvek
 

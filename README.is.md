@@ -12,23 +12,23 @@ Reglurnar, kennsluefnið og yfirferðarforritið nota sömu venjur um orð, staf
 ## Byrjaðu hér
 
 - **Námskeið.** Byrjaðu á [námskeiðinu í Skýrri íslensku](course/is/). Þar eru átta kaflar. Fyrstu sjö kaflarnir hafa æfingar og svör. Í þeim áttunda er dagleg æfing og gátlisti.
-- **Reglur.** Lestu [reglurnar 20 fyrir Skýra íslensku](rules/SKYR-ISLENSKA.md). Reglur 19 og 20 fjalla um íslensku.
+- **Reglur.** Lestu [reglurnar 20 fyrir Skýra íslensku](skills/teknika/resources/rules/SKYR-ISLENSKA.md). Reglur 19 og 20 fjalla um íslensku.
 - **Námskeið á ensku.** Taktu sama námskeið [á ensku](course/en/).
-- **Fyrir gervigreindarverkfæri.** Notaðu [leiðarvísinn Teknika](skills/teknika/SKILL.md). Hann skýrir hvernig á að skrifa texta, fara yfir hann og kenna öðrum. Teknika þarf eintak af verkefninu á tölvunni til að lesa reglurnar og kennsluefnið.
-- **Teknika** · [Lagaleiðbeiningar um skrif um nafngreinda einstaklinga og samtök](skills/teknika-addon/SKILL.md).
+- **Fyrir gervigreindarverkfæri.** Notaðu [leiðarvísinn Teknika](skills/teknika/SKILL.md). Hann skýrir hvernig á að skrifa texta, fara yfir hann og kenna öðrum.
+- **Teknika** · [Lagaleiðbeiningar um skrif um nafngreinda einstaklinga og samtök](skills/teknika/legal.md).
 
 ## Skrár verkefnisins
 
 - [course/](course/). Námskeiðið.
-- [rules/](rules/). Reglurnar.
-- [skills/](skills/). Leiðbeiningar fyrir gervigreindarverkfæri.
-- [tools/](tools/). Forrit sem fer yfir texta og forrit sem ber saman lista yfir staðreyndir.
-- [third_party/](third_party/). Skrár úr tveimur verkefnum með MIT-leyfi.
+- [rules/](skills/teknika/resources/rules/). Reglurnar.
+- [teknika/](skills/teknika/). Leiðbeiningar fyrir gervigreindarverkfæri.
+- [tools/](skills/teknika/resources/tools/). Forrit sem fer yfir texta og forrit sem ber saman lista yfir staðreyndir.
+- [third_party/](skills/teknika/resources/third_party/). Skrár úr tveimur verkefnum með MIT-leyfi.
 - [SOURCES.md](SOURCES.md). Heimildir sem má lesa án greiðslu og bækur sem má kaupa eða fá að láni.
 
 ## Leyfi
 
-Teklingo er gefið út með [MIT-leyfi](LICENSE). Verkefnið notar skrár úr [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Bæði verkefnin eru með MIT-leyfi. Tilkynningar um höfundarrétt þeirra eru í [third_party/](third_party/).
+Teklingo er gefið út með [MIT-leyfi](LICENSE). Verkefnið notar skrár úr [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Bæði verkefnin eru með MIT-leyfi. Tilkynningar um höfundarrétt þeirra eru í [third_party/](skills/teknika/resources/third_party/).
 
 ## Bækur sem njóta höfundarréttar
 

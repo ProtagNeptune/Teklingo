@@ -9,7 +9,7 @@ Toutes les règles.
 3. **Vérifier (5 minutes).** Utilisez la liste ci-dessous. Lancez ensuite l'outil de vérification :
 
    ```sh
-   python3 tools/teklingo_lint.py --lang fr mon-texte.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang fr mon-texte.md
    ```
 
    Une erreur est toujours une faute. Un avertissement montre un mot à vérifier : ce n'est pas toujours une faute. Un compte n'est pas un verdict.

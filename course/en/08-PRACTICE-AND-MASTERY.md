@@ -9,7 +9,7 @@ All rules.
 3. **Check (5 minutes).** Use the checklist below. Then run the linter:
 
    ```sh
-   python3 tools/teklingo_lint.py my-text.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py my-text.md
    ```
 
    An error is always a mistake. A warning shows a word to check: it is not always a mistake. A count is not a verdict.

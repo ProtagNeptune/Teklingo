@@ -12,23 +12,23 @@
 ## Одакле да почнете
 
 - **Курс.** Почните од [курса Јасан српски](course/sr/). Радите по једну лекцију дневно. Лекције од 1 до 7 имају вежбе и одговоре. Лекција 8 даје дневну вежбу и списак за проверу.
-- **Правила.** Прочитајте [20 правила Јасног српског](rules/JASAN-SRPSKI.md). Правила 19 и 20 односе се на српски.
+- **Правила.** Прочитајте [20 правила Јасног српског](skills/teknika/resources/rules/JASAN-SRPSKI.md). Правила 19 и 20 односе се на српски.
 - **На енглеском.** Исти курс можете да читате [на енглеском](course/en/).
-- **За агенте вештачке интелигенције.** Учитајте [водич Teknika](skills/teknika/SKILL.md). Он показује агенту како да пише, проверава текст и подучава. Агенту је потребна локална копија пројекта јер водич користи правила и лекције из ње.
-- **Teknika** · [Правне смернице за писање о именованим особама и организацијама](skills/teknika-addon/SKILL.md).
+- **За агенте вештачке интелигенције.** Учитајте [водич Teknika](skills/teknika/SKILL.md). Он показује агенту како да пише, проверава текст и подучава.
+- **Teknika** · [Правне смернице за писање о именованим особама и организацијама](skills/teknika/legal.md).
 
 ## Садржај пројекта
 
 - [course/](course/) садржи по 8 лекција на сваком језику.
-- [rules/](rules/) садржи 20 правила на сваком језику.
-- [skills/](skills/) садржи водич Teknika.
-- [third_party/](third_party/) садржи датотеке из других пројеката и њихове лиценце.
-- [tools/](tools/) садржи алат за проверу текста и алат за поређење спискова чињеница.
+- [rules/](skills/teknika/resources/rules/) садржи 20 правила на сваком језику.
+- [teknika/](skills/teknika/) садржи водич Teknika.
+- [third_party/](skills/teknika/resources/third_party/) садржи датотеке из других пројеката и њихове лиценце.
+- [tools/](skills/teknika/resources/tools/) садржи алат за проверу текста и алат за поређење спискова чињеница.
 - [SOURCES.md](SOURCES.md) наводи бесплатне изворе и књиге које можете да купите или позајмите.
 
 ## Лиценца
 
-Teklingo користи [лиценцу MIT](LICENSE). Користи и датотеке из пројеката [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Оба пројекта имају лиценцу MIT. Њихова обавештења о ауторским правима су у [third_party/](third_party/).
+Teklingo користи [лиценцу MIT](LICENSE). Користи и датотеке из пројеката [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Оба пројекта имају лиценцу MIT. Њихова обавештења о ауторским правима су у [third_party/](skills/teknika/resources/third_party/).
 
 ## Књиге под ауторским правом
 

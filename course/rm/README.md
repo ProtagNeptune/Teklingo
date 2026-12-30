@@ -2,7 +2,7 @@
 
 Quest curs As mussa co pensar e scriver en Rumantsch Simpel. Mintga lecziun dura circa 20 minutas. Faschai ina lecziun per di. Suenter pudais Vus seguir la pratica da la lecziun 8.
 
-Legiai las [reglas da Rumantsch Simpel](../../rules/RUMANTSCH-SIMPEL.md). Las medemas lecziuns èn disponiblas en il [curs englais](../en/). [README.md](../../README.md#languages) cuntegna la glista da las ediziuns.
+Legiai las [reglas da Rumantsch Simpel](../../skills/teknika/resources/rules/RUMANTSCH-SIMPEL.md). Las medemas lecziuns èn disponiblas en il [curs englais](../en/). [README.md](../../README.md#languages) cuntegna la glista da las ediziuns.
 
 | Lecziun | Tema | Reglas |
 |---|---|---|

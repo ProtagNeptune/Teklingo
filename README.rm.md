@@ -10,20 +10,20 @@
 ## Cumenzai qua
 
 - **Curs.** Cumenzai il [curs da Rumantsch Simpel](course/rm/). Las lecziuns 1 fin 7 han exercizis e respostas. La lecziun 8 dat ina glista da controlla per la pratica dal mintgadi.
-- **Reglas.** Legiai las [20 reglas da Rumantsch Simpel](rules/RUMANTSCH-SIMPEL.md). Las reglas 19 e 20 tractan la grammatica, l’ortografia e la tipografia.
+- **Reglas.** Legiai las [20 reglas da Rumantsch Simpel](skills/teknika/resources/rules/RUMANTSCH-SIMPEL.md). Las reglas 19 e 20 tractan la grammatica, l’ortografia e la tipografia.
 - **Curs englais.** Il medem curs è disponibel en [Simple English](course/en/).
-- **Agents d’IA.** Chargiai la [cumpetenza Teknika](skills/teknika/SKILL.md). Ella mussa co scriver, controllar ed instruir cun las reglas. L’agent dovra ina copia locala dal repository per leger las reglas ed il curs.
-- **Teknika** · [Infurmaziuns giuridicas per scriver davart persunas ed organisaziuns numnadas](skills/teknika-addon/SKILL.md).
+- **Agents d’IA.** Chargiai la [cumpetenza Teknika](skills/teknika/SKILL.md). Ella mussa co scriver, controllar ed instruir cun las reglas.
+- **Teknika** · [Infurmaziuns giuridicas per scriver davart persunas ed organisaziuns numnadas](skills/teknika/legal.md).
 
 ## Cuntegn dal repository
 
 - [course/](course/) cuntegna las otg lecziuns en mintga lingua.
-- [rules/](rules/) cuntegna las reglas.
-- [skills/](skills/) cuntegna la cumpetenza Teknika.
-- [tools/](tools/) cuntegna ils utensils per controllar texts e glistas cun fatgs.
+- [rules/](skills/teknika/resources/rules/) cuntegna las reglas.
+- [teknika/](skills/teknika/) cuntegna la cumpetenza Teknika.
+- [tools/](skills/teknika/resources/tools/) cuntegna ils utensils per controllar texts e glistas cun fatgs.
 - [SOURCES.md](SOURCES.md) inditgescha las funtaunas per leger e far exercizis.
 - [THIRD-PARTY.md](THIRD-PARTY.md) inditgescha danunder che las datotecas d’auters projects derivan.
 
 ## Licenza
 
-Teklingo ha la [licenza MIT](LICENSE). Las licenzas da las datotecas d’auters projects èn en [third_party/](third_party/). La glista en [SOURCES.md](SOURCES.md) dat ils links a funtaunas che Vus pudais leger gratuitamain. Ella inditgescha er cudeschs che Vus pudais cumprar u emprestar.
+Teklingo ha la [licenza MIT](LICENSE). Las licenzas da las datotecas d’auters projects èn en [third_party/](skills/teknika/resources/third_party/). La glista en [SOURCES.md](SOURCES.md) dat ils links a funtaunas che Vus pudais leger gratuitamain. Ella inditgescha er cudeschs che Vus pudais cumprar u emprestar.

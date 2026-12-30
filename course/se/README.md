@@ -2,7 +2,7 @@
 
 Dán kurssas hárjehalat čállit duohta áššiid birra. Bargga ovtta oahppooasi beaivái. Juohke oahppooasis lea bargu sullii 20 minuhttii. Oahppooasis 8 lea beaivválaš hárjehallan.
 
-Loga [Čielga davvisámegiela njuolggadusaid](../../rules/CIELGA-DAVVISAMEGIELLA.md). Seamma oahppooasit leat [eaŋgalasgillii](../en/). [README.md](../../README.md#languages) čájeha buot veršuvnnaid.
+Loga [Čielga davvisámegiela njuolggadusaid](../../skills/teknika/resources/rules/CIELGA-DAVVISAMEGIELLA.md). Seamma oahppooasit leat [eaŋgalasgillii](../en/). [README.md](../../README.md#languages) čájeha buot veršuvnnaid.
 
 | Oahppooassi | Ášši | Njuolggadusat |
 |---|---|---|

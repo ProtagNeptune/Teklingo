@@ -12,18 +12,18 @@ Säännöt, oppitunnit ja tarkistustyökalu noudattavat jokaisessa kieliversioss
 ## Aloita tästä
 
 - **Ihmisille.** Aloita [Selkeän suomen kurssi](course/fi/). Tee yksi oppitunti päivässä. Ensimmäisillä seitsemällä oppitunnilla on harjoituksia ja vastauksia. Oppitunti 8 antaa päivittäisen harjoituksen ja tarkistuslistan.
-- **Säännöt.** Lue [Selkeän suomen 20 sääntöä](rules/SELKEA-SUOMI.md). Säännöt 19 ja 20 koskevat suomea.
+- **Säännöt.** Lue [Selkeän suomen 20 sääntöä](skills/teknika/resources/rules/SELKEA-SUOMI.md). Säännöt 19 ja 20 koskevat suomea.
 - **Englanniksi.** Sama kurssi on englanniksi kansiossa [course/en/](course/en/).
-- **Tekoälyagenteille.** Lataa [Teknika-taito](skills/teknika/SKILL.md). Se neuvoo agenttia kirjoittamaan ja tarkistamaan tekstejä sekä opettamaan sääntöjä. Teknika tarvitsee paikallisen kopion repositoriosta, koska se lukee säännöt ja kurssin.
-- **Teknika** · [Oikeudellisia ohjeita nimeltä mainituista ihmisistä ja yhteisöistä kirjoittamiseen](skills/teknika-addon/SKILL.md).
+- **Tekoälyagenteille.** Lataa [Teknika-taito](skills/teknika/SKILL.md). Se neuvoo agenttia kirjoittamaan ja tarkistamaan tekstejä sekä opettamaan sääntöjä.
+- **Teknika** · [Oikeudellisia ohjeita nimeltä mainituista ihmisistä ja yhteisöistä kirjoittamiseen](skills/teknika/legal.md).
 
 ## Repositorion sisältö
 
 - [course/](course/). Kurssi, jossa on 8 oppituntia jokaisella kielellä.
-- [rules/](rules/). 20 sääntöä jokaisella kielellä.
-- [skills/](skills/). Teknika, taito tekoälyagenteille.
-- [third_party/](third_party/). Tiedostoja kahdesta projektista, joilla on MIT-lisenssi. Kansiossa ovat projektien lisenssit.
-- [tools/](tools/). Teklingon työkalu, joka tarkistaa tekstin, ja työkalu, joka tarkistaa Teknikan tosiasialuettelot.
+- [rules/](skills/teknika/resources/rules/). 20 sääntöä jokaisella kielellä.
+- [teknika/](skills/teknika/). Teknika, taito tekoälyagenteille.
+- [third_party/](skills/teknika/resources/third_party/). Tiedostoja kahdesta projektista, joilla on MIT-lisenssi. Kansiossa ovat projektien lisenssit.
+- [tools/](skills/teknika/resources/tools/). Teklingon työkalu, joka tarkistaa tekstin, ja työkalu, joka tarkistaa Teknikan tosiasialuettelot.
 - [LICENSE](LICENSE). Tämän repositorion MIT-lisenssi.
 - [README.fi.md](README.fi.md). Tämä tiedosto.
 - [SOURCES.md](SOURCES.md). Maksuttomat lähteet sekä kirjat, jotka voit ostaa tai lainata.
@@ -31,7 +31,7 @@ Säännöt, oppitunnit ja tarkistustyökalu noudattavat jokaisessa kieliversioss
 
 ## Lisenssi
 
-Teklingolla on [MIT-lisenssi](LICENSE). Projekti käyttää tiedostoja projekteista [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) ja [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Myös näillä kahdella projektilla on MIT-lisenssi. Niiden tekijänoikeusilmoitukset ovat kansiossa [third_party/](third_party/).
+Teklingolla on [MIT-lisenssi](LICENSE). Projekti käyttää tiedostoja projekteista [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) ja [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Myös näillä kahdella projektilla on MIT-lisenssi. Niiden tekijänoikeusilmoitukset ovat kansiossa [third_party/](skills/teknika/resources/third_party/).
 
 ## Tekijänoikeuden suojaamat kirjat
 

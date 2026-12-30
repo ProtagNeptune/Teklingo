@@ -10,24 +10,24 @@
 ## Stert here
 
 - **For learners.** Stert the [Plain Scots course](course/sco/). Dae ae lesson a day. Lessons 1 tae 7 hae exercises an answers. Lesson 8 gies ye practice for ilka day an a checklist.
-- **Rules.** Read the [20 rules for Plain Scots](rules/PLAIN-SCOTS.md). Rules 19 an 20 deal wi Scots grammar an writin.
+- **Rules.** Read the [20 rules for Plain Scots](skills/teknika/resources/rules/PLAIN-SCOTS.md). Rules 19 an 20 deal wi Scots grammar an writin.
 - **In English.** The [Simple English course](course/en/) haes the same lessons.
-- **For AI agents.** Load the [Teknika skill](skills/teknika/SKILL.md) tae write, check or teach the styles. It reads the rules an the lessons frae a local copy o this repository.
-- **Teknika** · [Legal guidance for writin aboot folk an organisations ye name](skills/teknika-addon/SKILL.md).
+- **For AI agents.** Load the [Teknika skill](skills/teknika/SKILL.md) tae write, check or teach the styles.
+- **Teknika** · [Legal guidance for writin aboot folk an organisations ye name](skills/teknika/legal.md).
 
 ## Whit is in the repository
 
 - [course/](course/). The lessons.
-- [rules/](rules/). The writin rules.
-- [skills/](skills/). The Teknika skill for AI agents.
-- [third_party/](third_party/). Files an licences frae ither projects.
-- [tools/](tools/). Tools tae check the style o a text an compare lists o facts.
+- [rules/](skills/teknika/resources/rules/). The writin rules.
+- [teknika/](skills/teknika/). The Teknika skill for AI agents.
+- [third_party/](skills/teknika/resources/third_party/). Files an licences frae ither projects.
+- [tools/](skills/teknika/resources/tools/). Tools tae check the style o a text an compare lists o facts.
 - [SOURCES.md](SOURCES.md). Soorces ye can read for free an books ye can buy or borrow.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Whaur the files frae ither projects come frae.
 
 ## Licence
 
-Teklingo uses the [MIT licence](LICENSE). The projects that gied it files use the MIT licence anaw. See thair copyright notices in [third_party/](third_party/).
+Teklingo uses the [MIT licence](LICENSE). The projects that gied it files use the MIT licence anaw. See thair copyright notices in [third_party/](skills/teknika/resources/third_party/).
 
 ## Books unner copyright
 

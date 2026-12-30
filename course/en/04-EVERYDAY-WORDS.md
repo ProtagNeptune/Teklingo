@@ -16,7 +16,7 @@ Use the word that most people know. A long or rare word does not make a text mor
 | facilitate | help |
 | a significant increase | an increase of 40% |
 
-The full list is in [word-swaps.md](../../third_party/simple-english/references/word-swaps.md).
+The full list is in [word-swaps.md](../../skills/teknika/resources/third_party/simple-english/references/word-swaps.md).
 
 Four more habits:
 

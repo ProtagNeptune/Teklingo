@@ -12,18 +12,18 @@ Regulae, lectiones et instrumentum quod textus inspicit eandem formam verborum, 
 ## Hic incipe
 
 - **Pro hominibus.** [Cursum Latinae Planae](course/la/) incipe. Unam lectionem cotidie fac. Lectiones 1 ad 7 exercitationes et responsa habent. Lectio 8 exercitationem cotidianam et indicem rerum inspiciendarum dat.
-- **Regulae.** Lege [viginti regulas Latinae Planae](rules/LATINA-PLANA.md). Regulae 19 et 20 ad linguam Latinam pertinent.
+- **Regulae.** Lege [viginti regulas Latinae Planae](skills/teknika/resources/rules/LATINA-PLANA.md). Regulae 19 et 20 ad linguam Latinam pertinent.
 - **Anglice.** Idem cursus Anglice est in [course/en/](course/en/).
-- **Pro instrumentis intellegentiae artificialis.** Utere [Teknika](skills/teknika/SKILL.md) ut instrumentum te in scribendo adiuvet, textum inspiciat aut cursus praecepta doceat. Teknika exemplar huius incepti in tuo computatro postulat, quia regulas et cursum legit.
-- **Teknika** · [Praecepta iuris de hominibus et corporibus nominatim commemoratis](skills/teknika-addon/SKILL.md).
+- **Pro instrumentis intellegentiae artificialis.** Utere [Teknika](skills/teknika/SKILL.md) ut instrumentum te in scribendo adiuvet, textum inspiciat aut cursus praecepta doceat.
+- **Teknika** · [Praecepta iuris de hominibus et corporibus nominatim commemoratis](skills/teknika/legal.md).
 
 ## Quid hoc inceptum continet
 
 - [course/](course/). Cursus, cum 8 lectionibus in quaque lingua.
-- [rules/](rules/). Viginti regulae in quaque lingua.
-- [skills/](skills/). Teknika, ars pro instrumentis intellegentiae artificialis.
-- [third_party/](third_party/). Documenta ex duobus inceptis sub licentia MIT. Licentiae eorum in hoc loco sunt.
-- [tools/](tools/). Instrumentum quod textum inspicit et instrumentum quod indices factorum comparat.
+- [rules/](skills/teknika/resources/rules/). Viginti regulae in quaque lingua.
+- [teknika/](skills/teknika/). Teknika, ars pro instrumentis intellegentiae artificialis.
+- [third_party/](skills/teknika/resources/third_party/). Documenta ex duobus inceptis sub licentia MIT. Licentiae eorum in hoc loco sunt.
+- [tools/](skills/teknika/resources/tools/). Instrumentum quod textum inspicit et instrumentum quod indices factorum comparat.
 - [LICENSE](LICENSE). Licentia MIT huius incepti.
 - [README.la.md](README.la.md). Hoc documentum.
 - [SOURCES.md](SOURCES.md). Fontes gratuiti et libri quos emere aut mutuari potes.
@@ -31,7 +31,7 @@ Regulae, lectiones et instrumentum quod textus inspicit eandem formam verborum, 
 
 ## Licentia
 
-Teklingo sub [licentia MIT](LICENSE) editur. Documentis ex [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) et [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) utitur. Haec duo incepta etiam sub licentia MIT eduntur. Notitiae de iure auctoris eorum in [third_party/](third_party/) sunt.
+Teklingo sub [licentia MIT](LICENSE) editur. Documentis ex [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) et [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) utitur. Haec duo incepta etiam sub licentia MIT eduntur. Notitiae de iure auctoris eorum in [third_party/](skills/teknika/resources/third_party/) sunt.
 
 ## Libri iure auctoris protecti
 

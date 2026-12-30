@@ -12,18 +12,18 @@ Rregullat, mësimet dhe mjeti i kontrollit ndjekin të njëjtat konvencione për
 ## Filloni këtu
 
 - **Për nxënësit.** Filloni [kursin e Shqipes së qartë](course/sq/). Bëni një mësim në ditë. Mësimet 1 deri në 7 kanë ushtrime dhe përgjigje. Mësimi 8 jep një praktikë të përditshme dhe një listë kontrolli.
-- **Rregullat.** Lexoni [20 rregullat e Shqipes së qartë](rules/SHQIPE-E-QARTE.md). Rregullat 19 dhe 20 vlejnë posaçërisht për shqipen.
+- **Rregullat.** Lexoni [20 rregullat e Shqipes së qartë](skills/teknika/resources/rules/SHQIPE-E-QARTE.md). Rregullat 19 dhe 20 vlejnë posaçërisht për shqipen.
 - **Në anglisht.** I njëjti kurs gjendet edhe në anglisht në [course/en/](course/en/).
-- **Për agjentët e IA-së.** Ngarkoni Teknika-n, aftësinë në [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ajo shpjegon si të shkruani, të kontrolloni dhe të mësoni stilet. Teknika ka nevojë për një kopje vendore të depos, sepse lexon rregullat dhe kursin.
-- **Teknika** · [Udhëzime ligjore për të shkruar për njerëz dhe organizata të përmendura me emër](skills/teknika-addon/SKILL.md).
+- **Për agjentët e IA-së.** Ngarkoni Teknika-n, aftësinë në [SKILL.md](skills/teknika/SKILL.md). Ajo shpjegon si të shkruani, të kontrolloni dhe të mësoni stilet.
+- **Teknika** · [Udhëzime ligjore për të shkruar për njerëz dhe organizata të përmendura me emër](skills/teknika/legal.md).
 
 ## Struktura e depos
 
 - [course/](course/). Kursi, me 8 mësime në çdo gjuhë.
-- [rules/](rules/). 20 rregullat në çdo gjuhë.
-- [skills/](skills/). Teknika, aftësia për agjentët e IA-së.
-- [third_party/](third_party/). Skedarë nga dy projekte me licencë MIT, me licencat e tyre.
-- [tools/](tools/). Mjeti i kontrollit Teklingo dhe mjeti që kontrollon listat e fakteve të Teknika-s.
+- [rules/](skills/teknika/resources/rules/). 20 rregullat në çdo gjuhë.
+- [teknika/](skills/teknika/). Teknika, aftësia për agjentët e IA-së.
+- [third_party/](skills/teknika/resources/third_party/). Skedarë nga dy projekte me licencë MIT, me licencat e tyre.
+- [tools/](skills/teknika/resources/tools/). Mjeti i kontrollit Teklingo dhe mjeti që kontrollon listat e fakteve të Teknika-s.
 - [LICENSE](LICENSE). Licenca MIT e kësaj depoje.
 - [README.sq.md](README.sq.md). Ky skedar.
 - [SOURCES.md](SOURCES.md). Burime falas për lexim dhe libra që mund t’i blini ose t’i huazoni.
@@ -31,7 +31,7 @@ Rregullat, mësimet dhe mjeti i kontrollit ndjekin të njëjtat konvencione për
 
 ## Licenca
 
-Teklingo shpërndahet me [licencën MIT](LICENSE). Projekti ripërdor skedarë nga [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) dhe [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), të cilët kanë gjithashtu licencën MIT. Njoftimet e tyre të së drejtës së autorit ruhen në [third_party/](third_party/).
+Teklingo shpërndahet me [licencën MIT](LICENSE). Projekti ripërdor skedarë nga [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) dhe [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), të cilët kanë gjithashtu licencën MIT. Njoftimet e tyre të së drejtës së autorit ruhen në [third_party/](skills/teknika/resources/third_party/).
 
 ## Librat e mbrojtur me të drejtë autori
 

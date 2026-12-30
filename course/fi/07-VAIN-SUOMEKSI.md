@@ -39,7 +39,7 @@ Kotus neuvoo päätteistä Kielitoimiston ohjepankissa: [lyhenteet](https://kiel
 | Heittomerkki ’ | raa’an, liu’un |
 | Kirjaimet ä, ö ja å säilyvät | äänestys, työ, Åsa |
 
-Sitova välilyönti (U+00A0) pitää numeroryhmät ja prosenttimerkin samalla rivillä. Lähteet ovat [sääntöjen 19 ja 20 yhteydessä](../../rules/SELKEA-SUOMI.md#vain-suomeksi).
+Sitova välilyönti (U+00A0) pitää numeroryhmät ja prosenttimerkin samalla rivillä. Lähteet ovat [sääntöjen 19 ja 20 yhteydessä](../../skills/teknika/resources/rules/SELKEA-SUOMI.md#vain-suomeksi).
 
 ## Harjoitukset
 

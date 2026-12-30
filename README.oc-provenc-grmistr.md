@@ -12,18 +12,18 @@ Li règlo, li leiçoun e l’óutis de countourrole seguisson li mèmi counvenci
 ## Pèr acoumença
 
 - **Pèr li persouno.** Acoumenças lou [cours de Prouvençau Clar](course/oc-provenc-grmistr/). Fasès uno leiçoun pèr jour. Li leiçoun 1 à 7 an d’eisercice e de responso. La leiçoun 8 douno uno pratico quoutidiano e uno listo de verificacioun.
-- **Règlo.** Legissès [li 20 règlo dóu Prouvençau Clar](rules/PROUVENCAU-CLAR.md). Li règlo 19 e 20 regardon lou prouvençau.
+- **Règlo.** Legissès [li 20 règlo dóu Prouvençau Clar](skills/teknika/resources/rules/PROUVENCAU-CLAR.md). Li règlo 19 e 20 regardon lou prouvençau.
 - **En anglés.** Lou meme cours eisisto en anglés dins [course/en/](course/en/).
-- **Pèr lis agènt d’IA.** Cargas Teknika, la coumpetènci dins [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Esplico coume escriéure, verifica e ensigna lis estile. Teknika a besoun d’uno copio loucalo dóu depaus, car legis li règlo e lou cours.
-- **Teknika** · [Counsèu juridi pèr escriéure sus de persouno e d’ourganisme nouma](skills/teknika-addon/SKILL.md).
+- **Pèr lis agènt d’IA.** Cargas Teknika, la coumpetènci dins [SKILL.md](skills/teknika/SKILL.md). Esplico coume escriéure, verifica e ensigna lis estile.
+- **Teknika** · [Counsèu juridi pèr escriéure sus de persouno e d’ourganisme nouma](skills/teknika/legal.md).
 
 ## Estruturo dóu depaus
 
 - [course/](course/). Lou cours, emé 8 leiçoun dins cado lengo.
-- [rules/](rules/). Li 20 règlo dins cado lengo.
-- [skills/](skills/). Teknika, la coumpetènci pèr lis agènt d’IA.
-- [third_party/](third_party/). Fichié de dous proujèt souto licènci MIT. Lou doussié countèn li licènci d’aquéli proujèt.
-- [tools/](tools/). L’óutis de countourrole de Teklingo pèr verifica un tèste, e l’óutis pèr verifica li listo de fa de Teknika.
+- [rules/](skills/teknika/resources/rules/). Li 20 règlo dins cado lengo.
+- [teknika/](skills/teknika/). Teknika, la coumpetènci pèr lis agènt d’IA.
+- [third_party/](skills/teknika/resources/third_party/). Fichié de dous proujèt souto licènci MIT. Lou doussié countèn li licènci d’aquéli proujèt.
+- [tools/](skills/teknika/resources/tools/). L’óutis de countourrole de Teklingo pèr verifica un tèste, e l’óutis pèr verifica li listo de fa de Teknika.
 - [LICENSE](LICENSE). La licènci MIT d’aqueste depaus.
 - [README.oc-provenc-grmistr.md](README.oc-provenc-grmistr.md). Aqueste fichié.
 - [SOURCES.md](SOURCES.md). Font en leituro libro, e libre de croumpa o d’emprunta.
@@ -31,7 +31,7 @@ Li règlo, li leiçoun e l’óutis de countourrole seguisson li mèmi counvenci
 
 ## Licènci
 
-Teklingo es souto la [licènci MIT](LICENSE). Re-emplego de fichié de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquéli dous proujèt soun tambèn souto la licènci MIT. Sis avis de dre d’autour soun dins [third_party/](third_party/).
+Teklingo es souto la [licènci MIT](LICENSE). Re-emplego de fichié de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquéli dous proujèt soun tambèn souto la licènci MIT. Sis avis de dre d’autour soun dins [third_party/](skills/teknika/resources/third_party/).
 
 ## Libre proutegi pèr lou dre d’autour
 

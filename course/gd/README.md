@@ -2,7 +2,7 @@
 
 Ionnsaichidh sibh mar a thòisicheas sibh le fìrinnean agus mar a chuireas sibh an cèill iad. Bheir gach leasan mu 20 mionaid. Dèanaibh aon leasan gach latha agus cleachdaibh an dòigh ann an leasan 8 às dèidh sin.
 
-Leughaibh [riaghailtean Gàidhlig Shìmplidh](../../rules/GAIDHLIG-SHIMPLIDH.md). Tha na h-aon leasanan rim faighinn ann an [Simple English](../en/). Tha liosta de na deasachaidhean air [README.md](../../README.md#languages).
+Leughaibh [riaghailtean Gàidhlig Shìmplidh](../../skills/teknika/resources/rules/GAIDHLIG-SHIMPLIDH.md). Tha na h-aon leasanan rim faighinn ann an [Simple English](../en/). Tha liosta de na deasachaidhean air [README.md](../../README.md#languages).
 
 | Leasan | Cuspair | Riaghailtean |
 |---|---|---|

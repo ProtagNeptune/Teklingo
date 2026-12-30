@@ -2,7 +2,7 @@
 
 Šiame kurse išmoksite atrinkti faktus ir juos išdėstyti aiškiai. Kiekvienai pamokai skirkite apie 20 minučių. Atlikite po pamoką per dieną. Aštuntoje pamokoje rasite kasdienę užduotį.
 
-Perskaitykite [Aiškios lietuvių kalbos taisykles](../../rules/AISKI-LIETUVIU-KALBA.md). Pamokas galite atlikti ir [angliškai](../en/). Visų kalbų sąrašą rasite [README.md](../../README.md#languages).
+Perskaitykite [Aiškios lietuvių kalbos taisykles](../../skills/teknika/resources/rules/AISKI-LIETUVIU-KALBA.md). Pamokas galite atlikti ir [angliškai](../en/). Visų kalbų sąrašą rasite [README.md](../../README.md#languages).
 
 | Pamoka | Tema | Taisyklės |
 |---|---|---|

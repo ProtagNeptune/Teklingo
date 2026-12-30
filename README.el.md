@@ -12,18 +12,18 @@
 ## Ξεκινήστε από εδώ
 
 - **Για αναγνώστες και σπουδαστές.** Ξεκινήστε το [μάθημα στα Σαφή Ελληνικά](course/el/). Κάντε ένα μάθημα την ημέρα. Τα μαθήματα 1 έως 7 περιέχουν ασκήσεις και απαντήσεις. Το μάθημα 8 δίνει καθημερινή εξάσκηση και λίστα ελέγχου.
-- **Κανόνες.** Διαβάστε [τους 20 κανόνες για τα Σαφή Ελληνικά](rules/SAFI-ELLINIKA.md). Οι κανόνες 19 και 20 αφορούν τα ελληνικά.
+- **Κανόνες.** Διαβάστε [τους 20 κανόνες για τα Σαφή Ελληνικά](skills/teknika/resources/rules/SAFI-ELLINIKA.md). Οι κανόνες 19 και 20 αφορούν τα ελληνικά.
 - **Στα αγγλικά.** Το ίδιο μάθημα υπάρχει στα αγγλικά στον φάκελο [course/en/](course/en/).
-- **Για πράκτορες ΤΝ.** Φορτώστε το Teknika, τη δεξιότητα στο αρχείο [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Εξηγεί πώς να γράφετε, να ελέγχετε και να διδάσκετε τα ύφη. Χρειάζεται τοπικό αντίγραφο του αποθετηρίου, επειδή διαβάζει τους κανόνες και τα μαθήματα.
-- **Teknika** · [Νομικές οδηγίες για κείμενα που κατονομάζουν πρόσωπα ή φορείς](skills/teknika-addon/SKILL.md).
+- **Για πράκτορες ΤΝ.** Φορτώστε το Teknika, τη δεξιότητα στο αρχείο [SKILL.md](skills/teknika/SKILL.md). Εξηγεί πώς να γράφετε, να ελέγχετε και να διδάσκετε τα ύφη.
+- **Teknika** · [Νομικές οδηγίες για κείμενα που κατονομάζουν πρόσωπα ή φορείς](skills/teknika/legal.md).
 
 ## Δομή του αποθετηρίου
 
 - [course/](course/). Το μάθημα, με 8 ενότητες σε κάθε γλώσσα.
-- [rules/](rules/). Οι 20 κανόνες σε κάθε γλώσσα.
-- [skills/](skills/). Το Teknika, η δεξιότητα για πράκτορες ΤΝ.
-- [third_party/](third_party/). Αρχεία από δύο έργα με άδεια MIT, μαζί με τις άδειές τους.
-- [tools/](tools/). Το εργαλείο ελέγχου Teklingo για κείμενα και το εργαλείο ελέγχου για τις λίστες γεγονότων του Teknika.
+- [rules/](skills/teknika/resources/rules/). Οι 20 κανόνες σε κάθε γλώσσα.
+- [teknika/](skills/teknika/). Το Teknika, η δεξιότητα για πράκτορες ΤΝ.
+- [third_party/](skills/teknika/resources/third_party/). Αρχεία από δύο έργα με άδεια MIT, μαζί με τις άδειές τους.
+- [tools/](skills/teknika/resources/tools/). Το εργαλείο ελέγχου Teklingo για κείμενα και το εργαλείο ελέγχου για τις λίστες γεγονότων του Teknika.
 - [LICENSE](LICENSE). Η άδεια MIT αυτού του αποθετηρίου.
 - [README.el.md](README.el.md). Αυτό το αρχείο.
 - [SOURCES.md](SOURCES.md). Ελεύθερες πηγές και βιβλία που μπορείτε να αγοράσετε ή να δανειστείτε.
@@ -31,7 +31,7 @@
 
 ## Άδεια χρήσης
 
-Το Teklingo διατίθεται με την [άδεια MIT](LICENSE). Χρησιμοποιεί αρχεία από τα έργα [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) και [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), που διατίθενται επίσης με άδεια MIT. Οι σχετικές σημειώσεις πνευματικών δικαιωμάτων διατηρούνται στον φάκελο [third_party/](third_party/).
+Το Teklingo διατίθεται με την [άδεια MIT](LICENSE). Χρησιμοποιεί αρχεία από τα έργα [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) και [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), που διατίθενται επίσης με άδεια MIT. Οι σχετικές σημειώσεις πνευματικών δικαιωμάτων διατηρούνται στον φάκελο [third_party/](skills/teknika/resources/third_party/).
 
 ## Βιβλία με πνευματικά δικαιώματα
 

@@ -12,18 +12,18 @@ De regels, de lessen en het controleprogramma volgen dezelfde afspraken voor woo
 ## Begin hier
 
 - **Voor mensen.** Begin met de [cursus Helder Nederlands](course/nl/). Doe één les per dag. De lessen 1 tot en met 7 hebben oefeningen en antwoorden. Les 8 geeft een dagelijkse oefening en een checklist.
-- **Regels.** Lees de [20 regels van Helder Nederlands](rules/HELDER-NEDERLANDS.md). De regels 19 en 20 gaan over het Nederlands.
+- **Regels.** Lees de [20 regels van Helder Nederlands](skills/teknika/resources/rules/HELDER-NEDERLANDS.md). De regels 19 en 20 gaan over het Nederlands.
 - **In het Engels.** Dezelfde cursus staat in het Engels in [course/en/](course/en/).
-- **Voor AI-agenten.** Laad Teknika, de vaardigheid in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Teknika legt uit hoe een agent teksten schrijft, controleert en de stijlen onderwijst. Teknika heeft een lokale kopie van de repository nodig, want Teknika leest de regels en de cursus.
-- **Teknika** · [Juridische richtlijnen voor teksten over personen en organisaties die bij naam worden genoemd](skills/teknika-addon/SKILL.md).
+- **Voor AI-agenten.** Laad Teknika, de vaardigheid in [SKILL.md](skills/teknika/SKILL.md). Teknika legt uit hoe een agent teksten schrijft, controleert en de stijlen onderwijst.
+- **Teknika** · [Juridische richtlijnen voor teksten over personen en organisaties die bij naam worden genoemd](skills/teknika/legal.md).
 
 ## Opbouw van de repository
 
 - [course/](course/). De cursus, met 8 lessen in elke taal.
-- [rules/](rules/). De 20 regels in elke taal.
-- [skills/](skills/). Teknika, de vaardigheid voor AI-agenten.
-- [third_party/](third_party/). Bestanden van twee projecten met een MIT-licentie. De map bevat de licenties van die projecten.
-- [tools/](tools/). Het programma van Teklingo dat een tekst controleert, en het programma dat de lijsten met feiten van Teknika controleert.
+- [rules/](skills/teknika/resources/rules/). De 20 regels in elke taal.
+- [teknika/](skills/teknika/). Teknika, de vaardigheid voor AI-agenten.
+- [third_party/](skills/teknika/resources/third_party/). Bestanden van twee projecten met een MIT-licentie. De map bevat de licenties van die projecten.
+- [tools/](skills/teknika/resources/tools/). Het programma van Teklingo dat een tekst controleert, en het programma dat de lijsten met feiten van Teknika controleert.
 - [LICENSE](LICENSE). De MIT-licentie van deze repository.
 - [README.nl.md](README.nl.md). Dit bestand.
 - [SOURCES.md](SOURCES.md). Gratis bronnen, en boeken die u kunt kopen of lenen.
@@ -31,7 +31,7 @@ De regels, de lessen en het controleprogramma volgen dezelfde afspraken voor woo
 
 ## Licentie
 
-Teklingo valt onder de [MIT-licentie](LICENSE). Teklingo gebruikt bestanden van [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) en [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Die twee projecten vallen ook onder de MIT-licentie. Hun auteursrechtvermeldingen staan in [third_party/](third_party/).
+Teklingo valt onder de [MIT-licentie](LICENSE). Teklingo gebruikt bestanden van [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) en [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Die twee projecten vallen ook onder de MIT-licentie. Hun auteursrechtvermeldingen staan in [third_party/](skills/teknika/resources/third_party/).
 
 ## Boeken met auteursrecht
 

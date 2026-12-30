@@ -9,20 +9,20 @@ Teklingo er eit kurs i å finne fakta i ei kjelde og skrive dei med vanlege ord.
 
 ## Start her
 
-- Ta [kurset i Klarspråk på nynorsk](course/nn/). Bruk [dei 20 reglane](rules/KLARSPRAK-PA-NYNORSK.md) som oppslagsverk. Leksjon 1 til 7 har oppgåver og svar. Leksjon 8 har ei øving du kan gjere kvar dag.
+- Ta [kurset i Klarspråk på nynorsk](course/nn/). Bruk [dei 20 reglane](skills/teknika/resources/rules/KLARSPRAK-PA-NYNORSK.md) som oppslagsverk. Leksjon 1 til 7 har oppgåver og svar. Leksjon 8 har ei øving du kan gjere kvar dag.
 - Ta [kurset i Simple English](course/en/) om du vil øve på engelsk.
-- KI-agentar kan laste [Teknika](skills/teknika/SKILL.md) frå ein lokal kopi av prosjektet. Teknika les reglane og leksjonane frå den kopien.
-- **Teknika** · [Juridiske råd om å skrive om namngjevne personar og organisasjonar](skills/teknika-addon/SKILL.md).
+- KI-agentar kan laste [Teknika](skills/teknika/SKILL.md).
+- **Teknika** · [Juridiske råd om å skrive om namngjevne personar og organisasjonar](skills/teknika/legal.md).
 
 ## Filer i prosjektet
 
-- [course/](course/) har leksjonane. [rules/](rules/) har reglane.
-- [tools/](tools/) har verktøya for å sjekke tekst og samanlikne faktalister.
+- [course/](course/) har leksjonane. [rules/](skills/teknika/resources/rules/) har reglane.
+- [tools/](skills/teknika/resources/tools/) har verktøya for å sjekke tekst og samanlikne faktalister.
 - [SOURCES.md](SOURCES.md) viser til fritt tilgjengelege kjelder og til bøker du kan låne eller kjøpe.
-- [THIRD-PARTY.md](THIRD-PARTY.md) viser kvar filene i [third_party/](third_party/) kjem frå.
+- [THIRD-PARTY.md](THIRD-PARTY.md) viser kvar filene i [third_party/](skills/teknika/resources/third_party/) kjem frå.
 
 ## Lisens og bøker
 
-Teklingo brukar [MIT-lisensen](LICENSE). Filene frå andre prosjekt har eigne merknader om opphavsrett i [third_party/](third_party/).
+Teklingo brukar [MIT-lisensen](LICENSE). Filene frå andre prosjekt har eigne merknader om opphavsrett i [third_party/](skills/teknika/resources/third_party/).
 
 Du kan låne eller kjøpe bøkene som har vern etter opphavsretten. [Kjeldelista](SOURCES.md) gir titlane. Teklingo oppbevarer ingen kopiar av bøkene og lenkjer heller ikkje til slike kopiar.

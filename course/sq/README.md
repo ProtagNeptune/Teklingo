@@ -2,7 +2,7 @@
 
 Ky kurs ju mëson të mendoni dhe të shkruani në Shqipe të qartë. Çdo mësim zgjat rreth 20 minuta. Bëni një mësim në ditë. Pastaj ndiqni praktikën e përditshme të mësimit 8.
 
-Lexoni [20 rregullat e Shqipes së qartë](../../rules/SHQIPE-E-QARTE.md). Të njëjtat mësime gjenden në [Simple English](../en/) dhe në botimet e tjera të renditura në [README.md](../../README.md#languages).
+Lexoni [20 rregullat e Shqipes së qartë](../../skills/teknika/resources/rules/SHQIPE-E-QARTE.md). Të njëjtat mësime gjenden në [Simple English](../en/) dhe në botimet e tjera të renditura në [README.md](../../README.md#languages).
 
 | Mësimi | Tema | Rregullat |
 |---|---|---|

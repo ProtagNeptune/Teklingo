@@ -2,7 +2,7 @@
 
 Aqueste cours vous ensigno à pensa e à escriéure en Prouvençau Clar (prouvençau roudanen en grafìo mistralenco, `oc-provenc-grmistr`). Cado leiçoun duro aperaqui 20 minuto. Fasès uno leiçoun pèr jour. Après, seguissès la pratico quoutidiano de la leiçoun 8.
 
-Legissès [li 20 règlo dóu Prouvençau Clar](../../rules/PROUVENCAU-CLAR.md). Li mèmi leiçoun soun tambèn dins lou [cours en anglés](../en/) e dins lis àutris edicioun de [README.md](../../README.md#languages). Lou prouvençau en grafìo classico a sa pròprio edicioun dins lou [cours de grafìo classico](../oc-provenc-grclass/).
+Legissès [li 20 règlo dóu Prouvençau Clar](../../skills/teknika/resources/rules/PROUVENCAU-CLAR.md). Li mèmi leiçoun soun tambèn dins lou [cours en anglés](../en/) e dins lis àutris edicioun de [README.md](../../README.md#languages). Lou prouvençau en grafìo classico a sa pròprio edicioun dins lou [cours de grafìo classico](../oc-provenc-grclass/).
 
 | Leiçoun | Sujèt | Règlo |
 |---|---|---|

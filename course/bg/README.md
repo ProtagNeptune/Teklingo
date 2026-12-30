@@ -2,7 +2,7 @@
 
 Този курс ви учи да мислите, а не само да пишете, на Ясен български. Всеки урок отнема около 20 минути. Правете по един урок на ден. След това следвайте ежедневната практика в урок 8.
 
-Правилата са в [rules/YASEN-BALGARSKI.md](../../rules/YASEN-BALGARSKI.md). Същите уроци на английски са в [курса по Simple English](../en/). Всички издания са изброени в [README.md](../../README.md#languages).
+Правилата са в [YASEN-BALGARSKI.md](../../skills/teknika/resources/rules/YASEN-BALGARSKI.md). Същите уроци на английски са в [курса по Simple English](../en/). Всички издания са изброени в [README.md](../../README.md#languages).
 
 | Урок | Тема | Правила |
 |---|---|---|

@@ -9,7 +9,7 @@ Tut las reglas.
 3. **Controllai (5 minutas).** Duvrai la glista da controlla. Alura laschai controllar il text cun quest cumond.
 
    ```sh
-   python -B tools/teklingo_lint.py --lang rm mes-text.md
+   python -B skills/teknika/resources/tools/teklingo_lint.py --lang rm mes-text.md
    ```
 
    Eliminai ils sbagls ch’il program annunzia. Per mintga avertiment, guardai sche la furma è adattada al context. Legiai puspè il text.

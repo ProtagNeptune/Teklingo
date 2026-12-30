@@ -12,17 +12,17 @@ Teklingo usa le varietà europee delle lingue per valorizzare il patrimonio ling
 ## Da dove iniziare
 
 - **Per le persone.** Inizia il [corso di Italiano Chiaro](course/it/). Fai una lezione al giorno. Le lezioni da 1 a 7 contengono esercizi e risposte. La lezione 8 propone una pratica quotidiana e una lista di controllo.
-- **Per gli agenti di IA.** Carica Teknika, la competenza in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ti spiega come scrivere, verificare i testi e insegnare gli stili. Teknika ha bisogno di una copia locale del repository perché legge le regole e il corso.
-- **Teknika** · [Indicazioni giuridiche per scrivere di persone ed enti identificabili](skills/teknika-addon/SKILL.md).
-- **Regole.** Consulta le [20 regole dell’Italiano Chiaro](rules/ITALIANO-CHIARO.md). Le regole 19 e 20 riguardano l’italiano.
+- **Per gli agenti di IA.** Carica Teknika, la competenza in [SKILL.md](skills/teknika/SKILL.md). Ti spiega come scrivere, verificare i testi e insegnare gli stili.
+- **Teknika** · [Indicazioni giuridiche per scrivere di persone ed enti identificabili](skills/teknika/legal.md).
+- **Regole.** Consulta le [20 regole dell’Italiano Chiaro](skills/teknika/resources/rules/ITALIANO-CHIARO.md). Le regole 19 e 20 riguardano l’italiano.
 
 ## Struttura del repository
 
 - [course/](course/). Il corso, con 8 lezioni in ogni lingua.
-- [rules/](rules/). Le 20 regole in ogni lingua.
-- [skills/](skills/). Teknika, la competenza per gli agenti di IA.
-- [third_party/](third_party/). File di due progetti con licenza MIT. La cartella contiene le licenze di quei progetti.
-- [tools/](tools/). Lo strumento Teklingo che controlla un testo e lo strumento che controlla le liste di fatti di Teknika.
+- [rules/](skills/teknika/resources/rules/). Le 20 regole in ogni lingua.
+- [teknika/](skills/teknika/). Teknika, la competenza per gli agenti di IA.
+- [third_party/](skills/teknika/resources/third_party/). File di due progetti con licenza MIT. La cartella contiene le licenze di quei progetti.
+- [tools/](skills/teknika/resources/tools/). Lo strumento Teklingo che controlla un testo e lo strumento che controlla le liste di fatti di Teknika.
 - [LICENSE](LICENSE). La licenza MIT di questo repository.
 - [README.it.md](README.it.md). Questo file.
 - [Lista delle lingue](README.md#languages). Questo file nelle altre edizioni.
@@ -31,7 +31,7 @@ Teklingo usa le varietà europee delle lingue per valorizzare il patrimonio ling
 
 ## Licenza
 
-Teklingo è distribuito con la [licenza MIT](LICENSE). Riusa file di [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Anche questi due progetti sono distribuiti con la licenza MIT. I loro avvisi sul diritto d’autore si trovano in [third_party/](third_party/).
+Teklingo è distribuito con la [licenza MIT](LICENSE). Riusa file di [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Anche questi due progetti sono distribuiti con la licenza MIT. I loro avvisi sul diritto d’autore si trovano in [third_party/](skills/teknika/resources/third_party/).
 
 ## Libri protetti dal diritto d’autore
 

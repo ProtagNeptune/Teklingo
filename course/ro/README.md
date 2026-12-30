@@ -2,7 +2,7 @@
 
 Fiecare lecție durează cam 20 de minute. Faceți o lecție pe zi. După ultima lecție, continuați cu practica zilnică.
 
-Citiți [regulile pentru Română Clară](../../rules/ROMANA-CLARA.md). Puteți urma același [curs în engleză](../en/). [README.md](../../README.md#languages) are lista tuturor edițiilor.
+Citiți [regulile pentru Română Clară](../../skills/teknika/resources/rules/ROMANA-CLARA.md). Puteți urma același [curs în engleză](../en/). [README.md](../../README.md#languages) are lista tuturor edițiilor.
 
 | Lecția | Subiectul | Regulile |
 |---|---|---|

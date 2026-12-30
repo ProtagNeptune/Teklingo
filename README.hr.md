@@ -12,18 +12,18 @@ Pravila, lekcije i alat za provjeru slijede iste norme za riječi, pravopis i in
 ## Počnite ovdje
 
 - **Za polaznike.** Počnite [tečaj Jasnoga hrvatskog](course/hr/). Prođite jednu lekciju na dan. Lekcije od 1 do 7 imaju vježbe i rješenja. Lekcija 8 donosi svakodnevnu vježbu i kontrolni popis.
-- **Pravila.** Pročitajte [20 pravila za Jasan hrvatski](rules/JASAN-HRVATSKI.md). Pravila 19 i 20 odnose se na hrvatski.
+- **Pravila.** Pročitajte [20 pravila za Jasan hrvatski](skills/teknika/resources/rules/JASAN-HRVATSKI.md). Pravila 19 i 20 odnose se na hrvatski.
 - **Na engleskome.** Isti je tečaj dostupan na engleskome u mapi [course/en/](course/en/).
-- **Za agente umjetne inteligencije.** Učitajte vještinu Teknika iz datoteke [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Ona objašnjava kako pisati, provjeravati tekstove i podučavati stilove. Teknika treba lokalnu kopiju repozitorija jer čita pravila i tečaj.
-- **Teknika** · [Pravne smjernice za pisanje o imenovanim osobama i organizacijama](skills/teknika-addon/SKILL.md).
+- **Za agente umjetne inteligencije.** Učitajte vještinu Teknika iz datoteke [SKILL.md](skills/teknika/SKILL.md). Ona objašnjava kako pisati, provjeravati tekstove i podučavati stilove.
+- **Teknika** · [Pravne smjernice za pisanje o imenovanim osobama i organizacijama](skills/teknika/legal.md).
 
 ## Struktura repozitorija
 
 - [course/](course/). Tečaj s osam lekcija na svakome jeziku.
-- [rules/](rules/). Dvadeset pravila na svakome jeziku.
-- [skills/](skills/). Teknika, vještina za agente umjetne inteligencije.
-- [third_party/](third_party/). Datoteke iz dvaju projekata s licencijom MIT. Mapa sadrži njihove licencije.
-- [tools/](tools/). Alat Teklingo za provjeru teksta i alat za provjeru popisa činjenica vještine Teknika.
+- [rules/](skills/teknika/resources/rules/). Dvadeset pravila na svakome jeziku.
+- [teknika/](skills/teknika/). Teknika, vještina za agente umjetne inteligencije.
+- [third_party/](skills/teknika/resources/third_party/). Datoteke iz dvaju projekata s licencijom MIT. Mapa sadrži njihove licencije.
+- [tools/](skills/teknika/resources/tools/). Alat Teklingo za provjeru teksta i alat za provjeru popisa činjenica vještine Teknika.
 - [LICENSE](LICENSE). Licencija MIT ovoga repozitorija.
 - [README.hr.md](README.hr.md). Ova datoteka.
 - [SOURCES.md](SOURCES.md). Slobodni izvori i knjige koje možete kupiti ili posuditi.
@@ -31,7 +31,7 @@ Pravila, lekcije i alat za provjeru slijede iste norme za riječi, pravopis i in
 
 ## Licencija
 
-Teklingo je objavljen pod [licencijom MIT](LICENSE). Ponovno rabi datoteke iz projekata [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekta imaju licenciju MIT. Njihove obavijesti o autorskim pravima sačuvane su u mapi [third_party/](third_party/).
+Teklingo je objavljen pod [licencijom MIT](LICENSE). Ponovno rabi datoteke iz projekata [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekta imaju licenciju MIT. Njihove obavijesti o autorskim pravima sačuvane su u mapi [third_party/](skills/teknika/resources/third_party/).
 
 ## Knjige zaštićene autorskim pravom
 

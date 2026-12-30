@@ -2,7 +2,7 @@
 
 Mae’r cwrs hwn yn dangos sut i feddwl mewn ffeithiau a’u cyflwyno mewn Cymraeg Clir. Mae pob gwers yn cymryd tua 20 munud. Gwnewch un wers bob dydd. Yna dilynwch y drefn ymarfer yng ngwers 8.
 
-Darllenwch [reolau Cymraeg Clir](../../rules/CYMRAEG-CLIR.md). Gallwch hefyd ddilyn y [cwrs yn Saesneg](../en/). Mae [README.md](../../README.md#languages) yn rhestru’r rhifynnau.
+Darllenwch [reolau Cymraeg Clir](../../skills/teknika/resources/rules/CYMRAEG-CLIR.md). Gallwch hefyd ddilyn y [cwrs yn Saesneg](../en/). Mae [README.md](../../README.md#languages) yn rhestru’r rhifynnau.
 
 | Gwers | Pwnc | Rheolau |
 |---|---|---|

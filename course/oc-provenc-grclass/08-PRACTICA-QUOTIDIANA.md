@@ -9,7 +9,7 @@ Totei lei règlas.
 3. **Verificatz (5 minutas).** Usatz la lista de contraròtle d’aquesta leiçon. Puei lançatz aquesta comanda.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang oc-provenc-grclass mon-texte.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang oc-provenc-grclass mon-texte.md
    ```
 
    Corregissètz leis errors que l’otís senhala. Per cada avís, verificatz se lo mot o la forma van ben dins la frasa. Un comptatge es pas un verdicte. Relegissètz sempre lo tèxte.

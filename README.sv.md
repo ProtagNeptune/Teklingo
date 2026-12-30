@@ -12,17 +12,17 @@ Regler, lektioner och kontrollverktyg följer samma konventioner för ord, stavn
 ## Börja här
 
 - **För människor.** Börja [kursen i Klar svenska](course/sv/). Gör en lektion om dagen. Lektion 1 till 7 har övningar och svar. Lektion 8 ger en daglig övning och en checklista.
-- **Regler.** Läs [de 20 reglerna för Klar svenska](rules/KLAR-SVENSKA.md). Regel 19 och 20 gäller svenska.
-- **För AI-agenter.** Ladda Teknika från [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Instruktionerna förklarar hur agenten skriver, kontrollerar och lär ut stilarna. Teknika behöver en lokal kopia av repot för att läsa reglerna och kursen.
-- **Teknika** · [Juridiska råd om att skriva om namngivna personer och organisationer](skills/teknika-addon/SKILL.md).
+- **Regler.** Läs [de 20 reglerna för Klar svenska](skills/teknika/resources/rules/KLAR-SVENSKA.md). Regel 19 och 20 gäller svenska.
+- **För AI-agenter.** Ladda Teknika från [SKILL.md](skills/teknika/SKILL.md). Instruktionerna förklarar hur agenten skriver, kontrollerar och lär ut stilarna.
+- **Teknika** · [Juridiska råd om att skriva om namngivna personer och organisationer](skills/teknika/legal.md).
 
 ## Repots innehåll
 
 - [course/](course/). Kursen, med 8 lektioner på varje språk.
-- [rules/](rules/). De 20 reglerna på varje språk.
-- [skills/](skills/). Teknika, instruktionerna för AI-agenter.
-- [third_party/](third_party/). Filer från två projekt med MIT-licens. Mappen innehåller projektens licenser.
-- [tools/](tools/). Teklingos verktyg som kontrollerar en text, och verktyget som kontrollerar Teknikas listor med fakta.
+- [rules/](skills/teknika/resources/rules/). De 20 reglerna på varje språk.
+- [teknika/](skills/teknika/). Teknika, instruktionerna för AI-agenter.
+- [third_party/](skills/teknika/resources/third_party/). Filer från två projekt med MIT-licens. Mappen innehåller projektens licenser.
+- [tools/](skills/teknika/resources/tools/). Teklingos verktyg som kontrollerar en text, och verktyget som kontrollerar Teknikas listor med fakta.
 - [LICENSE](LICENSE). MIT-licensen för det här repot.
 - [README.sv.md](README.sv.md). Den här filen.
 - [SOURCES.md](SOURCES.md). Fria källor och böcker som du kan köpa eller låna.
@@ -30,7 +30,7 @@ Regler, lektioner och kontrollverktyg följer samma konventioner för ord, stavn
 
 ## Licens
 
-Teklingo har [MIT-licensen](LICENSE). Projektet använder filer från [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) och [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). De två projekten har också MIT-licensen. Deras upphovsrättsmeddelanden finns i [third_party/](third_party/).
+Teklingo har [MIT-licensen](LICENSE). Projektet använder filer från [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) och [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). De två projekten har också MIT-licensen. Deras upphovsrättsmeddelanden finns i [third_party/](skills/teknika/resources/third_party/).
 
 ## Böcker som är skyddade av upphovsrätt
 

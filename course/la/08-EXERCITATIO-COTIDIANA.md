@@ -9,7 +9,7 @@ Omnes regulae.
 3. **Inspice (5 minuta).** Indicem infra scriptum adhibe. Deinde textum instrumento Teklingo inspice.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang la textus-meus.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang la textus-meus.md
    ```
 
    Error semper vitium est. Monitio verbum aut formam monstrat quam inspicere debes. Monitio non semper vitium est. Numerus monitionum non est iudicium.

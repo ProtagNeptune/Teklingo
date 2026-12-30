@@ -2,7 +2,7 @@
 
 Ikastaro honek Euskara Argian pentsatzen eta idazten irakasten dizu. Ikasgai bakoitzak 20 minutu inguru irauten du. Egin ikasgai bat egunean. Gero, jarraitu zortzigarren ikasgaiko ariketari.
 
-Irakurri [Euskara Argiaren arauak](../../rules/EUSKARA-ARGIA.md). Ikasgai berak [ingelesez](../en/) dituzu. [README.md](../../README.md#languages) fitxategiak edizio guztiak zerrendatzen ditu.
+Irakurri [Euskara Argiaren arauak](../../skills/teknika/resources/rules/EUSKARA-ARGIA.md). Ikasgai berak [ingelesez](../en/) dituzu. [README.md](../../README.md#languages) fitxategiak edizio guztiak zerrendatzen ditu.
 
 | Ikasgaia | Gaia | Arauak |
 |---|---|---|

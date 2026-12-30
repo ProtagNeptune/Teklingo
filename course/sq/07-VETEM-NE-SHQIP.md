@@ -23,7 +23,7 @@ Rregullat 19 dhe 20.
 | Hapësirë e pandashme para shenjës `%` | 32 % |
 | Apostrof tipografik në trajtat e shkurtra | për t’i dërguar, për t’u regjistruar, ç’është |
 
-Përdorni hapësirë të pandashme (U+00A0) në grupet e shifrave dhe para `%`, që pjesët e numrit të mos ndahen në rreshta të ndryshëm. Referencat për drejtshkrimin dhe tipografinë gjenden te [rregulli 20](../../rules/SHQIPE-E-QARTE.md#vetëm-në-shqip).
+Përdorni hapësirë të pandashme (U+00A0) në grupet e shifrave dhe para `%`, që pjesët e numrit të mos ndahen në rreshta të ndryshëm. Referencat për drejtshkrimin dhe tipografinë gjenden te [rregulli 20](../../skills/teknika/resources/rules/SHQIPE-E-QARTE.md#vetëm-në-shqip).
 
 ## Ushtrime
 

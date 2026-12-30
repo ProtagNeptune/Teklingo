@@ -12,23 +12,23 @@ Edizio bakoitzean, arauek, ikasgaiek eta egiaztatzeko tresnak idazteko irizpide 
 ## Hasi hemen
 
 - Hasi [Euskara Argiaren ikastaroa](course/eu/). Lehen zazpi ikasgaiek ariketak eta erantzunak dituzte. Zortzigarren ikasgaiak eguneroko ariketa bat eta egiaztatzeko zerrenda bat ematen ditu.
-- Irakurri [Euskara Argiaren 20 arauak](rules/EUSKARA-ARGIA.md). 19. eta 20. arauek euskara dute gai.
+- Irakurri [Euskara Argiaren 20 arauak](skills/teknika/resources/rules/EUSKARA-ARGIA.md). 19. eta 20. arauek euskara dute gai.
 - Ikastaroa [ingelesez ere eskura dago](course/en/).
-- Adimen artifizialeko agente batekin lan egiteko, kargatu [Teknika trebetasuna](skills/teknika/SKILL.md). Teknikak biltegiaren kopia bat behar du arauak eta ikasgaiak irakurtzeko.
-- **Teknika** · [Izen-abizenez aipatutako pertsonei eta izendatutako erakundeei buruz idazteko lege-gidalerroak](skills/teknika-addon/SKILL.md).
+- Adimen artifizialeko agente batekin lan egiteko, kargatu [Teknika trebetasuna](skills/teknika/SKILL.md).
+- **Teknika** · [Izen-abizenez aipatutako pertsonei eta izendatutako erakundeei buruz idazteko lege-gidalerroak](skills/teknika/legal.md).
 
 ## Biltegiaren edukia
 
 - [Ikastaroak](course/). Zortzi ikasgai hizkuntza bakoitzean.
-- [Arauak](rules/). 20 arau hizkuntza bakoitzean.
+- [Arauak](skills/teknika/resources/rules/). 20 arau hizkuntza bakoitzean.
 - [Teknika](skills/teknika/). Adimen artifizialeko agenteentzako trebetasuna.
-- [Tresnak](tools/). Testua eta gertakarien zerrendak egiaztatzeko programak.
-- [Beste proiektuetako fitxategiak](third_party/). Fitxategiekin batera daude haien lizentziak.
+- [Tresnak](skills/teknika/resources/tools/). Testua eta gertakarien zerrendak egiaztatzeko programak.
+- [Beste proiektuetako fitxategiak](skills/teknika/resources/third_party/). Fitxategiekin batera daude haien lizentziak.
 - [Iturriak](SOURCES.md). Doan irakurtzeko testuak eta erosi edo maileguan har ditzakezun liburuak.
 
 ## Lizentzia
 
-Teklingok [MIT lizentzia](LICENSE) du. [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) eta [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) proiektuetako fitxategiak erabiltzen ditu. Bi proiektu horiek ere MIT lizentzia dute. Haien egile-eskubideen oharrak [third_party/](third_party/) karpetan daude.
+Teklingok [MIT lizentzia](LICENSE) du. [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) eta [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) proiektuetako fitxategiak erabiltzen ditu. Bi proiektu horiek ere MIT lizentzia dute. Haien egile-eskubideen oharrak [third_party/](skills/teknika/resources/third_party/) karpetan daude.
 
 ## Egile-eskubideak dituzten liburuak
 

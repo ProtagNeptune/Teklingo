@@ -12,17 +12,17 @@ Teklingo usa variedades europeas para reflejar el patrimonio lingüístico de Eu
 ## Por dónde empezar
 
 - **Para personas.** Empiece el [curso de Español Claro](course/es/). Haga una lección al día. Las lecciones 1 a 7 tienen ejercicios y sus respuestas. La lección 8 ofrece una práctica diaria y una lista de comprobación.
-- **Para agentes de IA.** Cargue Teknika, la habilidad de [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Indica cómo escribir, revisar y enseñar los estilos. Necesita una copia local del repositorio porque lee las reglas y el curso.
-- **Teknika** · [Orientaciones jurídicas para escribir sobre personas y entidades identificables](skills/teknika-addon/SKILL.md).
-- **Reglas.** Consulte las [20 reglas del Español Claro](rules/ESPANOL-CLARO.md). Las reglas 19 y 20 son específicas del español.
+- **Para agentes de IA.** Cargue Teknika, la habilidad de [SKILL.md](skills/teknika/SKILL.md). Indica cómo escribir, revisar y enseñar los estilos.
+- **Teknika** · [Orientaciones jurídicas para escribir sobre personas y entidades identificables](skills/teknika/legal.md).
+- **Reglas.** Consulte las [20 reglas del Español Claro](skills/teknika/resources/rules/ESPANOL-CLARO.md). Las reglas 19 y 20 son específicas del español.
 
 ## Organización del repositorio
 
 - [course/](course/). El curso, con 8 lecciones en cada idioma.
-- [rules/](rules/). Las 20 reglas en cada idioma.
-- [skills/](skills/). Teknika, la habilidad para agentes de IA.
-- [third_party/](third_party/). Archivos de dos proyectos con licencia MIT. La carpeta incluye las licencias de esos proyectos.
-- [tools/](tools/). La herramienta Teklingo que revisa un texto y la herramienta que revisa las listas de hechos de Teknika.
+- [rules/](skills/teknika/resources/rules/). Las 20 reglas en cada idioma.
+- [teknika/](skills/teknika/). Teknika, la habilidad para agentes de IA.
+- [third_party/](skills/teknika/resources/third_party/). Archivos de dos proyectos con licencia MIT. La carpeta incluye las licencias de esos proyectos.
+- [tools/](skills/teknika/resources/tools/). La herramienta Teklingo que revisa un texto y la herramienta que revisa las listas de hechos de Teknika.
 - [LICENSE](LICENSE). La licencia MIT de este repositorio.
 - [README.es.md](README.es.md). Este archivo.
 - [Lista de idiomas](README.md#languages). Este archivo en las demás ediciones.
@@ -31,7 +31,7 @@ Teklingo usa variedades europeas para reflejar el patrimonio lingüístico de Eu
 
 ## Licencia
 
-Teklingo está bajo la [licencia MIT](LICENSE). Reutiliza archivos de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) y [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), dos proyectos que también están bajo la licencia MIT. Sus avisos de derechos de autor están en [third_party/](third_party/).
+Teklingo está bajo la [licencia MIT](LICENSE). Reutiliza archivos de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) y [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), dos proyectos que también están bajo la licencia MIT. Sus avisos de derechos de autor están en [third_party/](skills/teknika/resources/third_party/).
 
 ## Libros protegidos por derechos de autor
 

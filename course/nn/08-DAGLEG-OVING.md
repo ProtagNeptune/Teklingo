@@ -9,7 +9,7 @@ Alle reglane.
 3. **Sjekk i 5 minutt.** Gå gjennom sjekklista. Køyr så tekstkontrollen frå prosjektmappa.
 
    ```sh
-   python -B tools/teklingo_lint.py --lang nn min-tekst.md
+   python -B skills/teknika/resources/tools/teklingo_lint.py --lang nn min-tekst.md
    ```
 
    Rett feila. Vurder kvart varsel i samanhengen. Sjekk så kva teksten seier, mot kjelda.

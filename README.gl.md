@@ -12,18 +12,18 @@ En cada edición, as regras, as leccións e a ferramenta de control seguen as me
 ## Por onde empezar
 
 - **Para persoas.** Empece o [curso de Galego Claro](course/gl/). Faga unha lección ao día. As leccións 1 a 7 conteñen exercicios e respostas. A lección 8 propón unha práctica cotiá e unha lista de control.
-- **Regras.** Consulte as [20 regras do Galego Claro](rules/GALEGO-CLARO.md). As regras 19 e 20 son específicas do galego.
+- **Regras.** Consulte as [20 regras do Galego Claro](skills/teknika/resources/rules/GALEGO-CLARO.md). As regras 19 e 20 son específicas do galego.
 - **En inglés.** O mesmo curso está en inglés en [course/en/](course/en/).
-- **Para axentes de IA.** Cargue Teknika, a competencia en [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Explica como escribir, revisar e ensinar os estilos. Teknika precisa unha copia local do repositorio porque le as regras e o curso.
-- **Teknika** · [Orientacións xurídicas para escribir sobre persoas e entidades identificables](skills/teknika-addon/SKILL.md).
+- **Para axentes de IA.** Cargue Teknika, a competencia en [SKILL.md](skills/teknika/SKILL.md). Explica como escribir, revisar e ensinar os estilos.
+- **Teknika** · [Orientacións xurídicas para escribir sobre persoas e entidades identificables](skills/teknika/legal.md).
 
 ## Estrutura do repositorio
 
 - [course/](course/). O curso, con 8 leccións en cada lingua.
-- [rules/](rules/). As 20 regras en cada lingua.
-- [skills/](skills/). Teknika, a competencia para axentes de IA.
-- [third_party/](third_party/). Ficheiros de dous proxectos con licenza MIT. O cartafol inclúe as licenzas deses proxectos.
-- [tools/](tools/). A ferramenta de control de Teklingo para revisar textos e o comprobador das listas de feitos de Teknika.
+- [rules/](skills/teknika/resources/rules/). As 20 regras en cada lingua.
+- [teknika/](skills/teknika/). Teknika, a competencia para axentes de IA.
+- [third_party/](skills/teknika/resources/third_party/). Ficheiros de dous proxectos con licenza MIT. O cartafol inclúe as licenzas deses proxectos.
+- [tools/](skills/teknika/resources/tools/). A ferramenta de control de Teklingo para revisar textos e o comprobador das listas de feitos de Teknika.
 - [LICENSE](LICENSE). A licenza MIT deste repositorio.
 - [README.gl.md](README.gl.md). Este ficheiro.
 - [SOURCES.md](SOURCES.md). Fontes de acceso libre e libros que se poden mercar ou coller en préstamo.
@@ -31,7 +31,7 @@ En cada edición, as regras, as leccións e a ferramenta de control seguen as me
 
 ## Licenza
 
-Teklingo publícase baixo a [licenza MIT](LICENSE). Reutiliza ficheiros de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Eses dous proxectos tamén teñen licenza MIT. Os seus avisos de dereitos de autoría consérvanse en [third_party/](third_party/).
+Teklingo publícase baixo a [licenza MIT](LICENSE). Reutiliza ficheiros de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Eses dous proxectos tamén teñen licenza MIT. Os seus avisos de dereitos de autoría consérvanse en [third_party/](skills/teknika/resources/third_party/).
 
 ## Libros protexidos por dereitos de autoría
 

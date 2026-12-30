@@ -9,7 +9,7 @@ Alle regler.
 3. **Tjek (5 minutter).** Brug tjeklisten nedenfor. Kør derefter kommandoen:
 
    ```sh
-   python3 tools/teklingo_lint.py --lang da min-tekst.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang da min-tekst.md
    ```
 
    En linje med `error` er altid en fejl. En linje med `warning` viser et ord eller et mønster, som du skal tjekke. Det er ikke altid en fejl. Et antal er ikke en dom.

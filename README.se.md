@@ -10,21 +10,21 @@
 ## Álgge dás
 
 - Álgge [Čielga davvisámegiela kurssain](course/se/). Bargga ovtta oahppooasi beaivái. Oahppooasit 1 rájes 7 rádjai addet bargobihtáid ja vástádusaid. Oahppooasis 8 lea beaivválaš hárjehallan ja dárkkistanlistu.
-- Loga [20 njuolggadusa](rules/CIELGA-DAVVISAMEGIELLA.md). Njuolggadusat 19 ja 20 gusket davvisámegillii.
+- Loga [20 njuolggadusa](skills/teknika/resources/rules/CIELGA-DAVVISAMEGIELLA.md). Njuolggadusat 19 ja 20 gusket davvisámegillii.
 - Seamma kursa lea [eaŋgalasgillii](course/en/).
-- Geavat [Teknika-rávvaga](skills/teknika/SKILL.md) jus barggat dahkujirpmiin. Teknika dárbbaša báikkálaš kopiija prošeavtta fiillain vai dat sáhttá lohkat njuolggadusaid ja kurssa.
-- **Teknika** · [Lágalaš rávvagat namuhuvvon olbmuid ja organisašuvnnaid birra čállimii](skills/teknika-addon/SKILL.md).
+- Geavat [Teknika-rávvaga](skills/teknika/SKILL.md) jus barggat dahkujirpmiin.
+- **Teknika** · [Lágalaš rávvagat namuhuvvon olbmuid ja organisašuvnnaid birra čállimii](skills/teknika/legal.md).
 
 ## Fiillat
 
 - [course/](course/) siste leat oahppooasit.
-- [rules/](rules/) siste leat njuolggadusat.
-- [tools/](tools/) siste leat teavsttaid ja duohtaáššiid listtuid dárkkistanreaiddut.
+- [rules/](skills/teknika/resources/rules/) siste leat njuolggadusat.
+- [tools/](skills/teknika/resources/tools/) siste leat teavsttaid ja duohtaáššiid listtuid dárkkistanreaiddut.
 - [SOURCES.md](SOURCES.md) čájeha gálduid ja lohkanteavsttaid.
 - [THIRD-PARTY.md](THIRD-PARTY.md) muitala gos eará prošeavttaid fiillat bohtet.
 
 ## Liseansa
 
-Teklingo lea olámuttus [MIT-liseanssa](LICENSE) mielde. [third_party/](third_party/) siste leat eará prošeavttaid fiillat ja daid liseanssat.
+Teklingo lea olámuttus [MIT-liseanssa](LICENSE) mielde. [third_party/](skills/teknika/resources/third_party/) siste leat eará prošeavttaid fiillat ja daid liseanssat.
 
 Teklingo liŋke almmustahttiid iežaset rabas neahttaveršuvnnaide. Eará girjjiid maid dahkkivuoigatvuohta suodjala sáhtát oastit dahje luoikkahit. [SOURCES.md](SOURCES.md) namuha daid girjjiid.

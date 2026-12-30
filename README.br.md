@@ -10,20 +10,20 @@
 ## Evit kregiñ
 
 - **Ar c’hentelioù.** Krogit gant [kentelioù Brezhoneg Sklaer](course/br/). Grit ur gentel bemdez. Er c’hentelioù 1 da 7 ez eus poelladennoù ha respontoù. Ar gentel 8 a ginnig ur pleustr bemdeziek hag ur roll da wiriañ.
-- **Ar reolennoù.** Lennit [20 reolenn Brezhoneg Sklaer](rules/BREZHONEG-SKLAER.md). Ar reolennoù 19 ha 20 a denn d’ar brezhoneg.
+- **Ar reolennoù.** Lennit [20 reolenn Brezhoneg Sklaer](skills/teknika/resources/rules/BREZHONEG-SKLAER.md). Ar reolennoù 19 ha 20 a denn d’ar brezhoneg.
 - **E saozneg.** Kavout a rit ar memes [kentelioù e saozneg](course/en/).
-- **Evit ar meziantoù IA.** Kargit Teknika diwar [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Teknika a ziskouez d’ar meziant penaos skrivañ, gwiriañ ha kelenn. Ret eo d’ar meziant kaout ur skouerenn lec’hel eus ar raktres evit lenn ar reolennoù hag ar c’hentelioù.
-- **Teknika** · [Alioù war ar gwir evit skrivañ diwar-benn tud pe aozadurioù anvet](skills/teknika-addon/SKILL.md).
+- **Evit ar meziantoù IA.** Kargit Teknika diwar [SKILL.md](skills/teknika/SKILL.md). Teknika a ziskouez d’ar meziant penaos skrivañ, gwiriañ ha kelenn.
+- **Teknika** · [Alioù war ar gwir evit skrivañ diwar-benn tud pe aozadurioù anvet](skills/teknika/legal.md).
 
 ## Pelec’h kavout an teulioù
 
 - [course/](course/). Ar c’hentelioù.
-- [rules/](rules/). Ar reolennoù.
-- [skills/](skills/). Teknika evit an ajañsoù IA.
-- [tools/](tools/). Binvioù evit gwiriañ testennoù ha rolloù fedoù.
+- [rules/](skills/teknika/resources/rules/). Ar reolennoù.
+- [teknika/](skills/teknika/). Teknika evit an ajañsoù IA.
+- [tools/](skills/teknika/resources/tools/). Binvioù evit gwiriañ testennoù ha rolloù fedoù.
 - [SOURCES.md](SOURCES.md). An daveoù hag an testennoù da lenn.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Orin ar restroù a zeu eus raktresoù all.
 
 ## Aotre-implijout
 
-Teklingo zo dindan an [aotre MIT](LICENSE). Implijout a ra restroù eus raktresoù all. E [third_party/](third_party/) emañ o aotreoù hag o menegoù war gwirioù an aozerien.
+Teklingo zo dindan an [aotre MIT](LICENSE). Implijout a ra restroù eus raktresoù all. E [third_party/](skills/teknika/resources/third_party/) emañ o aotreoù hag o menegoù war gwirioù an aozerien.

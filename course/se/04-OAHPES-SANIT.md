@@ -10,7 +10,7 @@ Ovdamearkkaid ja bargobihtáid áššit, logut, beaivemearit ja gáldut leat hut
 
 Geavat seamma sáni čađa olles teavstta go muitalat seamma ášši birra. Jus dávjá muitalat barggu dili birra, vállje diliide stáđis namaid. Ovdamearkka dihte ”Jođus” mearkkaša ahte bargu lea álgán.
 
-Geavat riikkaid ja ásahusaid namaid mat leat anus davvisámegielas. Doala olbmuid namaid ja teavsttaid bajilčállagiid nu go dat leat almmuhuvvon. Dárkkis nama [njuolggadusa 12](../../rules/CIELGA-DAVVISAMEGIELLA.md) mielde.
+Geavat riikkaid ja ásahusaid namaid mat leat anus davvisámegielas. Doala olbmuid namaid ja teavsttaid bajilčállagiid nu go dat leat almmuhuvvon. Dárkkis nama [njuolggadusa 12](../../skills/teknika/resources/rules/CIELGA-DAVVISAMEGIELLA.md) mielde.
 
 ## Bargobihtát
 

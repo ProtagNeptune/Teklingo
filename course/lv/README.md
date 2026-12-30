@@ -2,7 +2,7 @@
 
 Kursā jūs no avota atlasīsiet faktus un iemācīsieties tos skaidri izteikt. Vienai nodarbībai atvēliet apmēram 20 minūtes. Pēc kursa turpiniet ar 8. nodarbības ikdienas vingrinājumu.
 
-Lasiet [20 noteikumus](../../rules/SKAIDRA-LATVIESU-VALODA.md). Šīs nodarbības ir pieejamas arī [angļu valodā](../en/). Visus izdevumus atradīsiet [README.md](../../README.md#languages).
+Lasiet [20 noteikumus](../../skills/teknika/resources/rules/SKAIDRA-LATVIESU-VALODA.md). Šīs nodarbības ir pieejamas arī [angļu valodā](../en/). Visus izdevumus atradīsiet [README.md](../../README.md#languages).
 
 | Nodarbība | Tēma | Noteikumi |
 |---|---|---|

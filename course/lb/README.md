@@ -2,7 +2,7 @@
 
 An dësem Cours léiert Dir, mat de Fakten unzefänken an se kloer ze vermëttelen. All Lektioun dauert ongeféier 20 Minutten. Maacht eng Lektioun pro Dag. Duerno kënnt Dir all Dag mat der Lektioun 8 üben.
 
-Liest d’[Reegele fir Kloert Lëtzebuergesch](../../rules/KLOERT-LETZEBUERGESCH.md). Et gëtt och e [Cours op Englesch](../en/). An der [README.md](../../README.md#languages) fannt Dir all d’Editiounen.
+Liest d’[Reegele fir Kloert Lëtzebuergesch](../../skills/teknika/resources/rules/KLOERT-LETZEBUERGESCH.md). Et gëtt och e [Cours op Englesch](../en/). An der [README.md](../../README.md#languages) fannt Dir all d’Editiounen.
 
 | Lektioun | Thema | Reegelen |
 |---|---|---|

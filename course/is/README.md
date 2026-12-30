@@ -2,7 +2,7 @@
 
 Námskeiðið kennir þér að finna staðreyndir í heimild og segja frá þeim á skýru máli. Hver kafli tekur um 20 mínútur. Taktu einn á dag og prófaðu svo æfinguna í áttunda kafla.
 
-Lestu [reglurnar fyrir Skýra íslensku](../../rules/SKYR-ISLENSKA.md). Þú getur líka tekið [námskeiðið á ensku](../en/). [README.md](../../README.md#languages) telur upp allar útgáfurnar.
+Lestu [reglurnar fyrir Skýra íslensku](../../skills/teknika/resources/rules/SKYR-ISLENSKA.md). Þú getur líka tekið [námskeiðið á ensku](../en/). [README.md](../../README.md#languages) telur upp allar útgáfurnar.
 
 | Kafli | Efni | Reglur |
 |---|---|---|

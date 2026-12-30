@@ -17,7 +17,7 @@ Utilisez le mot que la plupart des gens connaissent. Un mot long ou rare ne rend
 | une hausse significative | une hausse de 40 % |
 | procéder à la mise en œuvre de | appliquer |
 
-La liste de contrôle de [checklist.md](../../third_party/simple-french/references/checklist.md) donne d'autres exemples.
+La liste de contrôle de [checklist.md](../../skills/teknika/resources/third_party/simple-french/references/checklist.md) donne d'autres exemples.
 
 Quatre autres habitudes :
 

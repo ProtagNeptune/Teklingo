@@ -2,7 +2,7 @@
 
 Dan il-kors jgħallmek taħseb u tikteb bil-Malti Ċar. Kull lezzjoni tieħu madwar 20 minuta. Agħmel lezzjoni kuljum. Wara, kompli bit-taħriġ ta’ kuljum fil-lezzjoni 8.
 
-Aqra r-[regoli tal-Malti Ċar](../../rules/MALTI-CAR.md). L-istess lezzjonijiet jinsabu fil-[kors bl-Ingliż](../en/). [README.md](../../README.md#languages) jelenka l-edizzjonijiet kollha.
+Aqra r-[regoli tal-Malti Ċar](../../skills/teknika/resources/rules/MALTI-CAR.md). L-istess lezzjonijiet jinsabu fil-[kors bl-Ingliż](../en/). [README.md](../../README.md#languages) jelenka l-edizzjonijiet kollha.
 
 | Lezzjoni | Suġġett | Regoli |
 |---|---|---|

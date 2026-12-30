@@ -2,7 +2,7 @@
 
 De kursus begjint by de feiten dy’t jo yn in boarne fine. Nim foar elke les likernôch 20 minuten. Doch ien les deis. Yn les 8 stiet wat jo dêrnei alle dagen oefenje kinne.
 
-Lês de [20 regels](../../rules/DUDLIK-FRYSK.md). Deselde kursus is der yn it [Ingelsk](../en/). Yn [README.md](../../README.md#languages) steane alle edysjes.
+Lês de [20 regels](../../skills/teknika/resources/rules/DUDLIK-FRYSK.md). Deselde kursus is der yn it [Ingelsk](../en/). Yn [README.md](../../README.md#languages) steane alle edysjes.
 
 | Les | Underwerp | Regels |
 |---|---|---|

@@ -9,7 +9,7 @@ Arau guztiak.
 3. **Egiaztatu bost minutuz.** Erabili beheko zerrenda. Gero, exekutatu komandoa.
 
    ```sh
-   python -B tools/teklingo_lint.py --lang eu nire-testua.md
+   python -B skills/teknika/resources/tools/teklingo_lint.py --lang eu nire-testua.md
    ```
 
    Zuzendu akatsak. Abisu bakoitzean, begiratu adierazpena testuinguru horretan egokia den.

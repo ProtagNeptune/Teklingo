@@ -10,22 +10,22 @@ Teklingo on kursus. Teknika on sama kursuse põhjal loodud oskus AI-agentidele. 
 ## Alusta siit
 
 - **Kursus.** Alusta [selge eesti keele kursusest](course/et/). Tundides 1 kuni 7 on harjutused ja vastused. Tunnis 8 on päevakava ja kontrollnimekiri.
-- **Reeglid.** Loe [selge eesti keele 20 reeglit](rules/SELGE-EESTI-KEEL.md). Reeglid 19 ja 20 käsitlevad eesti keelt.
+- **Reeglid.** Loe [selge eesti keele 20 reeglit](skills/teknika/resources/rules/SELGE-EESTI-KEEL.md). Reeglid 19 ja 20 käsitlevad eesti keelt.
 - **Inglise keeles.** Sama kursus on [inglise keeles](course/en/).
-- **AI-agentidele.** Laadi [Teknika oskus](skills/teknika/SKILL.md). Teknika aitab kirjutada ja teksti kontrollida. Oskus kasutab reegleid ja kursust projekti kohalikust koopiast.
-- **Teknika** · [Õigusjuhised nimeliselt mainitud inimeste ja organisatsioonide kohta kirjutamiseks](skills/teknika-addon/SKILL.md).
+- **AI-agentidele.** Laadi [Teknika oskus](skills/teknika/SKILL.md). Teknika aitab kirjutada ja teksti kontrollida.
+- **Teknika** · [Õigusjuhised nimeliselt mainitud inimeste ja organisatsioonide kohta kirjutamiseks](skills/teknika/legal.md).
 
 ## Projekti sisu
 
 - [Kursused](course/) sisaldavad iga keele tunde.
-- [Reeglid](rules/) kirjeldavad iga keele kirjutusviisi.
-- [Tööriistad](tools/) aitavad kontrollida teksti ja võrrelda faktide loendeid.
+- [Reeglid](skills/teknika/resources/rules/) kirjeldavad iga keele kirjutusviisi.
+- [Tööriistad](skills/teknika/resources/tools/) aitavad kontrollida teksti ja võrrelda faktide loendeid.
 - [Allikad](SOURCES.md) annavad lugemisvara ja harjutustekste.
 - [Teistest projektidest pärit failide loend](THIRD-PARTY.md) kirjeldab iga faili päritolu.
 
 ## Litsents
 
-Teklingol on [MIT-litsents](LICENSE). Projekt kasutab ka [teiste projektide MIT-litsentsiga faile](THIRD-PARTY.md). Nende projektide autoriõiguse teated on [kaustas third_party](third_party/).
+Teklingol on [MIT-litsents](LICENSE). Projekt kasutab ka [teiste projektide MIT-litsentsiga faile](THIRD-PARTY.md). Nende projektide autoriõiguse teated on [kaustas third_party](skills/teknika/resources/third_party/).
 
 ## Autoriõigusega kaitstud raamatud
 

@@ -10,20 +10,20 @@ Mae *Teklingo* yn gwrs i bobl. Mae *Teknika* yn rhoi’r un rheolau i asiantau d
 ## Dechreuwch yma
 
 - **Y cwrs.** Dilynwch [gwrs Cymraeg Clir](course/cy/). Gwnewch un wers bob dydd. Mae ymarferion ac atebion yng ngwersi 1 i 7. Mae gwers 8 yn rhoi trefn ymarfer a rhestr wirio.
-- **Y rheolau.** Darllenwch [20 rheol Cymraeg Clir](rules/CYMRAEG-CLIR.md). Mae rheolau 19 ac 20 yn benodol i’r Gymraeg.
+- **Y rheolau.** Darllenwch [20 rheol Cymraeg Clir](skills/teknika/resources/rules/CYMRAEG-CLIR.md). Mae rheolau 19 ac 20 yn benodol i’r Gymraeg.
 - **Yn Saesneg.** Gallwch ddilyn yr un [cwrs yn Saesneg](course/en/).
-- **Ar gyfer asiantau DA.** Llwythwch y [sgìl Teknika](skills/teknika/SKILL.md). Mae’n dangos sut i ysgrifennu, gwirio testun a dysgu’r rheolau. Mae Teknika yn darllen y rheolau a’r gwersi o gopi lleol o’r storfa.
-- **Teknika** · [Canllawiau cyfreithiol ar ysgrifennu am bobl a sefydliadau sy’n cael eu henwi](skills/teknika-addon/SKILL.md).
+- **Ar gyfer asiantau DA.** Llwythwch y [sgìl Teknika](skills/teknika/SKILL.md). Mae’n dangos sut i ysgrifennu, gwirio testun a dysgu’r rheolau.
+- **Teknika** · [Canllawiau cyfreithiol ar ysgrifennu am bobl a sefydliadau sy’n cael eu henwi](skills/teknika/legal.md).
 
 ## Cynnwys y storfa
 
 - [course/](course/). Gwersi ac ymarferion.
-- [rules/](rules/). Yr 20 rheol ym mhob iaith.
-- [skills/](skills/). Y sgìl i asiantau DA.
-- [tools/](tools/). Offer i wirio testun a chymharu rhestrau o ffeithiau.
+- [rules/](skills/teknika/resources/rules/). Yr 20 rheol ym mhob iaith.
+- [teknika/](skills/teknika/). Y sgìl i asiantau DA.
+- [tools/](skills/teknika/resources/tools/). Offer i wirio testun a chymharu rhestrau o ffeithiau.
 - [SOURCES.md](SOURCES.md). Canllawiau, testunau ymarfer a llyfrau i’w prynu neu eu benthyg.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Manylion am ffeiliau o brosiectau eraill.
 
 ## Trwydded
 
-Mae Teklingo o dan [drwydded MIT](LICENSE). Mae rhai ffeiliau’n dod o [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a [simple-french](https://github.com/quantumsheep/simple-french). Mae gan y ddau brosiect drwydded MIT hefyd. Mae eu hysbysiadau hawlfraint yn [third_party/](third_party/).
+Mae Teklingo o dan [drwydded MIT](LICENSE). Mae rhai ffeiliau’n dod o [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a [simple-french](https://github.com/quantumsheep/simple-french). Mae gan y ddau brosiect drwydded MIT hefyd. Mae eu hysbysiadau hawlfraint yn [third_party/](skills/teknika/resources/third_party/).

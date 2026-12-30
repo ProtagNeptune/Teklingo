@@ -9,7 +9,7 @@ Visos taisyklės.
 3. **Tikrinkite 5 minutes.** Peržiūrėkite sąrašą ir paleiskite teksto tikrinimo įrankį.
 
    ```sh
-   python tools/teklingo_lint.py --lang lt mano-tekstas.md
+   python skills/teknika/resources/tools/teklingo_lint.py --lang lt mano-tekstas.md
    ```
 
    Ištaisykite klaidas. Gavę įspėjimą, patikrinkite, ar siūlomas pakeitimas tinka sakinyje.

@@ -9,7 +9,7 @@ Ir-regoli kollha.
 3. **Iċċekkja għal 5 minuti.** Uża l-lista ta’ kontroll hawn taħt. Imbagħad ħaddem il-kmand mill-folder tal-proġett.
 
    ```sh
-   python -B tools/teklingo_lint.py --lang mt it-test-tieghi.md
+   python -B skills/teknika/resources/tools/teklingo_lint.py --lang mt it-test-tieghi.md
    ```
 
    Irranġa l-iżbalji li turi l-għodda. Kull twissija tindika punt li tista’ tiċċekkja. Aqra t-test mill-ġdid.

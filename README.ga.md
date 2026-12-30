@@ -12,18 +12,18 @@ I ngach eagrán, leanann na rialacha, na ceachtanna agus na huirlisí seiceála 
 ## Tosaigh anseo
 
 - **Do dhaoine.** Tosaigh an [cúrsa i nGaeilge Shoiléir](course/ga/). Déan ceacht amháin in aghaidh an lae. Tá cleachtaí agus freagraí i gceachtanna 1 go 7. Tugann ceacht 8 cleachtadh laethúil agus seicliosta.
-- **Rialacha.** Léigh [na 20 riail don Ghaeilge Shoiléir](rules/GAEILGE-SHOILEIR.md). Baineann rialacha 19 agus 20 leis an nGaeilge.
+- **Rialacha.** Léigh [na 20 riail don Ghaeilge Shoiléir](skills/teknika/resources/rules/GAEILGE-SHOILEIR.md). Baineann rialacha 19 agus 20 leis an nGaeilge.
 - **I mBéarla.** Tá an cúrsa céanna i mBéarla in [course/en/](course/en/).
-- **Do ghníomhairí intleachta saorga.** Lódáil Teknika, an scil in [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Míníonn sí conas a scríobhann, a sheiceálann agus a mhúineann an gníomhaire na stíleanna. Teastaíonn cóip áitiúil den stór (repository) ó Teknika, mar léann sí na rialacha agus an cúrsa.
-- **Teknika** · [Treoir dhlíthiúil maidir le scríobh faoi dhaoine agus eagraíochtaí a ainmnítear](skills/teknika-addon/SKILL.md).
+- **Do ghníomhairí intleachta saorga.** Lódáil Teknika, an scil in [SKILL.md](skills/teknika/SKILL.md). Míníonn sí conas a scríobhann, a sheiceálann agus a mhúineann an gníomhaire na stíleanna.
+- **Teknika** · [Treoir dhlíthiúil maidir le scríobh faoi dhaoine agus eagraíochtaí a ainmnítear](skills/teknika/legal.md).
 
 ## Ábhar an stóir
 
 - [course/](course/). An cúrsa, le 8 gceacht i ngach teanga.
-- [rules/](rules/). Na 20 riail i ngach teanga.
-- [skills/](skills/). Teknika, an scil do ghníomhairí intleachta saorga.
-- [third_party/](third_party/). Comhaid ó dhá thionscadal faoi cheadúnas MIT. Tá ceadúnais na dtionscadal san fhillteán.
-- [tools/](tools/). Uirlis Teklingo a sheiceálann téacs, agus an uirlis a sheiceálann liostaí fíricí Teknika.
+- [rules/](skills/teknika/resources/rules/). Na 20 riail i ngach teanga.
+- [teknika/](skills/teknika/). Teknika, an scil do ghníomhairí intleachta saorga.
+- [third_party/](skills/teknika/resources/third_party/). Comhaid ó dhá thionscadal faoi cheadúnas MIT. Tá ceadúnais na dtionscadal san fhillteán.
+- [tools/](skills/teknika/resources/tools/). Uirlis Teklingo a sheiceálann téacs, agus an uirlis a sheiceálann liostaí fíricí Teknika.
 - [LICENSE](LICENSE). Ceadúnas MIT an stóir seo.
 - [README.ga.md](README.ga.md). An comhad seo.
 - [SOURCES.md](SOURCES.md). Foinsí saor in aisce, agus leabhair is féidir leat a cheannach nó a fháil ar iasacht.
@@ -31,7 +31,7 @@ I ngach eagrán, leanann na rialacha, na ceachtanna agus na huirlisí seiceála 
 
 ## Ceadúnas
 
-Tá [ceadúnas MIT](LICENSE) ag Teklingo. Úsáideann an tionscadal comhaid ó [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) agus ó [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Tá ceadúnas MIT ag an dá thionscadal sin freisin. Tá a bhfógraí cóipchirt in [third_party/](third_party/).
+Tá [ceadúnas MIT](LICENSE) ag Teklingo. Úsáideann an tionscadal comhaid ó [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) agus ó [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Tá ceadúnas MIT ag an dá thionscadal sin freisin. Tá a bhfógraí cóipchirt in [third_party/](skills/teknika/resources/third_party/).
 
 ## Leabhair faoi chóipcheart
 

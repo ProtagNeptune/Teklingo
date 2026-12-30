@@ -12,24 +12,24 @@ Pravila, lekcije i alat za provjeru slijede iste jezičke običaje. Izvore i por
 ## Odakle da počnete
 
 - **Za ljude.** Krenite od [kursa jasnog crnogorskog](course/cnr/). Radite jednu lekciju dnevno. Lekcije od 1 do 7 imaju zadatke i odgovore. Lekcija 8 ima dnevnu vježbu i spisak za provjeru.
-- **Pravila.** Pročitajte [20 pravila jasnog crnogorskog](rules/JASAN-CRNOGORSKI.md). Pravila 19 i 20 uređuju crnogorsku gramatiku i pravopis.
+- **Pravila.** Pročitajte [20 pravila jasnog crnogorskog](skills/teknika/resources/rules/JASAN-CRNOGORSKI.md). Pravila 19 i 20 uređuju crnogorsku gramatiku i pravopis.
 - **Na engleskom.** Iste lekcije možete čitati u [kursu na engleskom](course/en/).
-- **Za agente vještačke inteligencije.** Učitajte vodič [Teknika](skills/teknika/SKILL.md) za pisanje, provjeru i podučavanje. Agentu treba lokalna kopija projekta da bi čitao pravila i lekcije.
-- **Teknika** · [Pravne smjernice za pisanje o imenovanim licima i organizacijama](skills/teknika-addon/SKILL.md).
+- **Za agente vještačke inteligencije.** Učitajte vodič [Teknika](skills/teknika/SKILL.md) za pisanje, provjeru i podučavanje.
+- **Teknika** · [Pravne smjernice za pisanje o imenovanim licima i organizacijama](skills/teknika/legal.md).
 
 ## Datoteke projekta
 
 - [course/](course/). Osam lekcija za svako izdanje.
-- [rules/](rules/). Dvadeset pravila za svako izdanje.
-- [skills/](skills/). Vodič Teknika za agente.
-- [tools/](tools/). Alat za provjeru teksta i alat za provjeru spiskova činjenica.
-- [third_party/](third_party/). Datoteke iz drugih projekata s njihovim licencama.
+- [rules/](skills/teknika/resources/rules/). Dvadeset pravila za svako izdanje.
+- [teknika/](skills/teknika/). Vodič Teknika za agente.
+- [tools/](skills/teknika/resources/tools/). Alat za provjeru teksta i alat za provjeru spiskova činjenica.
+- [third_party/](skills/teknika/resources/third_party/). Datoteke iz drugih projekata s njihovim licencama.
 - [SOURCES.md](SOURCES.md). Besplatni izvori i knjige koje možete kupiti ili pozajmiti.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Porijeklo datoteka iz drugih projekata.
 
 ## Licenca
 
-Teklingo koristi [licencu MIT](LICENSE). Sadrži i datoteke iz projekata [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekta koriste licencu MIT. Njihova obavještenja o autorskim pravima nalaze se u [third_party/](third_party/).
+Teklingo koristi [licencu MIT](LICENSE). Sadrži i datoteke iz projekata [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekta koriste licencu MIT. Njihova obavještenja o autorskim pravima nalaze se u [third_party/](skills/teknika/resources/third_party/).
 
 ## Knjige pod zaštitom autorskog prava
 

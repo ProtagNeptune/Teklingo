@@ -9,7 +9,7 @@ Kaikki säännöt.
 3. **Tarkista (5 minuuttia).** Käytä alla olevaa tarkistuslistaa. Aja sitten komento:
 
    ```sh
-   python3 tools/teklingo_lint.py --lang fi oma-teksti.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang fi oma-teksti.md
    ```
 
    Virhe on aina virhe. Varoitus näyttää sanan, joka kannattaa tarkistaa, eikä se ole aina virhe. Määrä ei ole arvio tekstistä.

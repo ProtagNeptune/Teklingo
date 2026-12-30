@@ -12,25 +12,25 @@ D’Reegelen, d’Lektiounen an de Programm fir Texter ze kontrolléiere benotze
 ## Hei kënnt Dir ufänken
 
 - **Fir Mënschen.** Fänkt mam [Cours Kloert Lëtzebuergesch](course/lb/) un. Maacht eng Lektioun pro Dag. D’Lektiounen 1 bis 7 hunn Übungen an Äntwerten. D’Lektioun 8 huet en deeglechen Übungsplang an eng Lëscht fir Ären Text ze kontrolléieren.
-- **Reegelen.** Liest déi [20 Reegelen](rules/KLOERT-LETZEBUERGESCH.md). D’Reegelen 19 an 20 betreffen d’Lëtzebuergescht.
+- **Reegelen.** Liest déi [20 Reegelen](skills/teknika/resources/rules/KLOERT-LETZEBUERGESCH.md). D’Reegelen 19 an 20 betreffen d’Lëtzebuergescht.
 - **Op Englesch.** Déi selwecht Lektioune ginn et am [Cours op Englesch](course/en/).
-- **Fir KI-Agenten.** Luet d’[Uleedung Teknika](skills/teknika/SKILL.md). Se erkläert, wéi den Agent Texter schreift, se kontrolléiert an de Cours bäibréngt. Teknika brauch eng lokal Kopie vum Projet, fir d’Reegelen an de Cours ze liesen.
-- **Teknika** · [Juristesch Hiweiser fir Texter iwwer Persounen an Organisatiounen, déi mam Numm genannt ginn](skills/teknika-addon/SKILL.md).
+- **Fir KI-Agenten.** Luet d’[Uleedung Teknika](skills/teknika/SKILL.md). Se erkläert, wéi den Agent Texter schreift, se kontrolléiert an de Cours bäibréngt.
+- **Teknika** · [Juristesch Hiweiser fir Texter iwwer Persounen an Organisatiounen, déi mam Numm genannt ginn](skills/teknika/legal.md).
 
 ## Wat am Projet steet
 
 - [course/](course/). Aacht Lektioune pro Sprooch.
-- [rules/](rules/). Déi 20 Reegele pro Sprooch.
-- [skills/](skills/). D’Uleedung Teknika fir KI-Agenten.
-- [third_party/](third_party/). Fichiere vun anere Projete mat der MIT-Lizenz.
-- [tools/](tools/). Programmer fir Texter a Faktelëschten ze kontrolléieren.
+- [rules/](skills/teknika/resources/rules/). Déi 20 Reegele pro Sprooch.
+- [teknika/](skills/teknika/). D’Uleedung Teknika fir KI-Agenten.
+- [third_party/](skills/teknika/resources/third_party/). Fichiere vun anere Projete mat der MIT-Lizenz.
+- [tools/](skills/teknika/resources/tools/). Programmer fir Texter a Faktelëschten ze kontrolléieren.
 - [LICENSE](LICENSE). D’MIT-Lizenz vum Projet.
 - [SOURCES.md](SOURCES.md). Gratis Quellen a Bicher, déi Dir kafen oder ausléine kënnt.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Den Ursprong vun de Fichiere vun anere Projeten.
 
 ## Lizenz
 
-Fir Teklingo gëllt d’[MIT-Lizenz](LICENSE). Teklingo benotzt Fichiere vu [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a vu [simple-french](https://github.com/quantumsheep/simple-french). Béid Projete stinn ënner der MIT-Lizenz. Hir Hiweiser zum Urheberrecht stinn am Dossier [third_party/](third_party/).
+Fir Teklingo gëllt d’[MIT-Lizenz](LICENSE). Teklingo benotzt Fichiere vu [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a vu [simple-french](https://github.com/quantumsheep/simple-french). Béid Projete stinn ënner der MIT-Lizenz. Hir Hiweiser zum Urheberrecht stinn am Dossier [third_party/](skills/teknika/resources/third_party/).
 
 ## Bicher ënner Urheberrecht
 

@@ -2,7 +2,7 @@
 
 Ovaj kurs vam pomaže da krenete od činjenica i da ih napišete običnim riječima. Svaka lekcija traje oko 20 minuta. Radite jednu lekciju dnevno. Zatim probajte vježbu iz lekcije 8.
 
-Pogledajte [pravila jasnog crnogorskog](../../rules/JASAN-CRNOGORSKI.md). Iste lekcije možete čitati u [kursu na engleskom](../en/). Sva izdanja navodi [README.md](../../README.md#languages).
+Pogledajte [pravila jasnog crnogorskog](../../skills/teknika/resources/rules/JASAN-CRNOGORSKI.md). Iste lekcije možete čitati u [kursu na engleskom](../en/). Sva izdanja navodi [README.md](../../README.md#languages).
 
 | Lekcija | Tema | Pravila |
 |---|---|---|

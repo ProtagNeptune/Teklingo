@@ -9,7 +9,7 @@ Allar reglurnar.
 3. **Kanna í 5 minuttir.** Brúka listan niðanfyri. Koyr síðan kanningarforritið í Teklingo.
 
    ```sh
-   python -B tools/teklingo_lint.py --lang fo min-tekstur.md
+   python -B skills/teknika/resources/tools/teklingo_lint.py --lang fo min-tekstur.md
    ```
 
    Rætta villurnar, sum forritið finnur. Kanna, um hvør ávaring er viðkomandi í setninginum. Les allan tekstin eina ferð aftrat.

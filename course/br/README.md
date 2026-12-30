@@ -2,7 +2,7 @@
 
 Desk a rit dibab ar fedoù ha skrivañ anezho e brezhoneg sklaer. Pep kentel a gemer war-dro 20 munut. Grit ur gentel bemdez. Goude-se, pleustrit gant ar gentel 8.
 
-Lennit [20 reolenn Brezhoneg Sklaer](../../rules/BREZHONEG-SKLAER.md). Kavout a rit ar memes [kentelioù e saozneg](../en/). Roll an embannadurioù zo e [README.md](../../README.md#languages).
+Lennit [20 reolenn Brezhoneg Sklaer](../../skills/teknika/resources/rules/BREZHONEG-SKLAER.md). Kavout a rit ar memes [kentelioù e saozneg](../en/). Roll an embannadurioù zo e [README.md](../../README.md#languages).
 
 | Kentel | Danvez | Reolennoù |
 |---|---|---|

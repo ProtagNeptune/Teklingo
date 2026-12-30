@@ -10,21 +10,21 @@
 ## Byrja her
 
 - Tak [skeiðið í greiðum føroyskum](course/fo/). Í pørtunum 1 til 7 eru venjingar og svar. Partur 8 hevur eina dagliga venjing og ein lista til at kanna tín tekst.
-- Les [tær 20 reglurnar](rules/GREITT-FOROYSKT.md). Reglurnar 19 og 20 snúgva seg um føroyskt.
+- Les [tær 20 reglurnar](skills/teknika/resources/rules/GREITT-FOROYSKT.md). Reglurnar 19 og 20 snúgva seg um føroyskt.
 - Tak sama skeið á enskum í [Simple English](course/en/).
-- Gev einum forriti við eftirgjørdum viti [Teknika-vegleiðingina](skills/teknika/SKILL.md). Forritið skal hava atgongd til reglurnar og skeiðið.
-- **Teknika** · [Løgfrøðilig ráð um at skriva um navngivin fólk og feløg](skills/teknika-addon/SKILL.md).
+- Gev einum forriti við eftirgjørdum viti [Teknika-vegleiðingina](skills/teknika/SKILL.md).
+- **Teknika** · [Løgfrøðilig ráð um at skriva um navngivin fólk og feløg](skills/teknika/legal.md).
 
 ## Fílur og keldur
 
 - [course/](course/). Skeiðið við átta pørtum á hvørjum máli.
-- [rules/](rules/). Tær 20 reglurnar á hvørjum máli.
-- [tools/](tools/). Forrit til at kanna tekst og bera saman listar yvir tað, sum keldurnar siga.
+- [rules/](skills/teknika/resources/rules/). Tær 20 reglurnar á hvørjum máli.
+- [tools/](skills/teknika/resources/tools/). Forrit til at kanna tekst og bera saman listar yvir tað, sum keldurnar siga.
 - [SOURCES.md](SOURCES.md). Keldur, sum tú kanst lesa ókeypis, og bøkur, sum tú kanst keypa ella læna.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Upprunin til fílurnar úr øðrum verkætlanum.
 
 ## Loyvi
 
-Teklingo hevur [MIT-loyvi](LICENSE). Verkætlanin brúkar fílur úr [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [simple-french](https://github.com/quantumsheep/simple-french). Báðar verkætlanirnar hava MIT-loyvi. Tú finnur upplýsingar um upphavsrætt í [third_party/](third_party/).
+Teklingo hevur [MIT-loyvi](LICENSE). Verkætlanin brúkar fílur úr [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [simple-french](https://github.com/quantumsheep/simple-french). Báðar verkætlanirnar hava MIT-loyvi. Tú finnur upplýsingar um upphavsrætt í [third_party/](skills/teknika/resources/third_party/).
 
 Teklingo goymir og heintar ongantíð avrit av bókum, sum upphavsrætturin verjir. Tað er eisini galdandi, tá ið verkætlanin verður bygd. Verkætlanin leinkjar heldur ikki til slík avrit. Tú finnur bókaheitini í [SOURCES.md](SOURCES.md).

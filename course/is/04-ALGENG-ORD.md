@@ -16,7 +16,7 @@ Notaðu orð sem lesandinn þekkir. Settu sögn í stað runu nafnorða ef það
 - **Skýrðu fagorð þegar þau koma fyrst fyrir.** Skrifaðu til dæmis „jarðvegssýni (lítið magn af jarðvegi sem er tekið til rannsóknar)“.
 - **Haltu sama orðinu.** Ef „markmið“ vísar til ákveðinnar tölu skaltu nota sama orðið þegar þú vísar til hennar aftur.
 - **Haltu sömu stöðuheitum.** Ef „Í vinnslu“ er stöðuheiti í kerfinu skaltu nota það í yfirlitinu og í skilaboðum.
-- **Notaðu viðtekin íslensk heiti.** „Bretland“ er íslenskt heiti. Nánari dæmi um heiti eru í [reglu 12](../../rules/SKYR-ISLENSKA.md).
+- **Notaðu viðtekin íslensk heiti.** „Bretland“ er íslenskt heiti. Nánari dæmi um heiti eru í [reglu 12](../../skills/teknika/resources/rules/SKYR-ISLENSKA.md).
 
 Dæmin, tölurnar, dagsetningarnar og heimildirnar í kaflanum eru tilbúin. Heitið Bretland er raunverulegt.
 

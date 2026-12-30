@@ -17,7 +17,7 @@ Verwenden Sie Wörter, die die meisten Menschen kennen. Lange oder seltene Wört
 | ein signifikanter Anstieg | ein Anstieg um 40 % (wenn die Quelle diese Zahl nennt) | <!-- teklingo-lint ignore -->
 | zur Durchführung bringen | durchführen | <!-- teklingo-lint ignore -->
 
-Die [Regeln für Einfaches Deutsch](../../rules/EINFACHES-DEUTSCH.md) geben weitere Beispiele.
+Die [Regeln für Einfaches Deutsch](../../skills/teknika/resources/rules/EINFACHES-DEUTSCH.md) geben weitere Beispiele.
 
 Vier weitere Gewohnheiten helfen.
 

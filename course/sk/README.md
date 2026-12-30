@@ -2,7 +2,7 @@
 
 V kurze sa naučíte vybrať fakty zo zdroja a zapísať ich bežnými slovami. Každá lekcia trvá asi 20 minút. Prejdite jednu lekciu denne. Potom postupujte podľa ôsmej lekcie.
 
-Prečítajte si [20 pravidiel Zrozumiteľnej slovenčiny](../../rules/ZROZUMITELNA-SLOVENCINA.md). Tie isté lekcie nájdete v [anglickom kurze](../en/). Všetky vydania sú v [README.md](../../README.md#languages).
+Prečítajte si [20 pravidiel Zrozumiteľnej slovenčiny](../../skills/teknika/resources/rules/ZROZUMITELNA-SLOVENCINA.md). Tie isté lekcie nájdete v [anglickom kurze](../en/). Všetky vydania sú v [README.md](../../README.md#languages).
 
 | Lekcia | Téma | Pravidlá |
 |---|---|---|

@@ -9,7 +9,7 @@ Alle Regeln.
 3. **Prüfen (5 Minuten).** Verwenden Sie die folgende Prüfliste. Starten Sie dann das Prüfwerkzeug vom Hauptordner des Projekts aus.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang de mein-text.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang de mein-text.md
    ```
 
    Beheben Sie jeden gemeldeten Fehler. Sehen Sie sich jede Warnung an und entscheiden Sie, ob Sie etwas ändern. Prüfen Sie den Inhalt auch selbst.

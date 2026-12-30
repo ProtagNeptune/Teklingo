@@ -9,7 +9,7 @@ Aw the rules.
 3. **Check for five minutes.** Use the checklist, syne run the linter frae the repository.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang sco my-text.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang sco my-text.md
    ```
 
    Fix ilka error. For ilka warnin, read the words in the sentence tae see if thay need a chynge. Gae back tae the soorce tae check the facts.

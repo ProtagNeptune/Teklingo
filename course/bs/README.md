@@ -2,7 +2,7 @@
 
 Kurs Jasan bosanski pomaže vam da krenete od činjenica. Svaka lekcija traje oko 20 minuta. Radite jednu lekciju dnevno. Poslije toga vježbajte prema uputama u lekciji 8.
 
-Pročitajte [pravila izdanja](../../rules/JASAN-BOSANSKI.md). Iste lekcije možete čitati u [kursu na engleskom](../en/). Sva izdanja su navedena u [README.md](../../README.md#languages).
+Pročitajte [pravila izdanja](../../skills/teknika/resources/rules/JASAN-BOSANSKI.md). Iste lekcije možete čitati u [kursu na engleskom](../en/). Sva izdanja su navedena u [README.md](../../README.md#languages).
 
 | Lekcija | Tema | Pravila |
 |---|---|---|

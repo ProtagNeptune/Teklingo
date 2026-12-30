@@ -9,7 +9,7 @@ Allar reglurnar.
 3. **Farðu yfir í fimm mínútur.** Notaðu gátlistann hér á eftir. Keyrðu síðan yfirferðarforritið úr möppu verkefnisins.
 
    ```sh
-   python tools/teklingo_lint.py --lang is minn-texti.md
+   python skills/teknika/resources/tools/teklingo_lint.py --lang is minn-texti.md
    ```
 
    Lagaðu villur. Þegar forritið gefur viðvörun skaltu lesa setninguna og athuga hvort hún þurfi breytingu.

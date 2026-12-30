@@ -9,7 +9,7 @@ Alla regler.
 3. **Kontrollera (5 minuter).** Använd checklistan nedan. Kör sedan kommandot.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang sv min-text.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang sv min-text.md
    ```
 
    Ett fel är alltid ett misstag. En varning visar ett ord att kontrollera, och den är inte alltid ett misstag. Antalet är inte ett omdöme.

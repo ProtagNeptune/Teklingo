@@ -9,7 +9,7 @@ Todas las reglas.
 3. **Revise (5 minutos).** Use la lista de esta lección. Después, ejecute esta orden.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang es mi-texto.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang es mi-texto.md
    ```
 
    Corrija los errores que indica la herramienta. Ante un aviso, compruebe si la palabra o la forma encaja en ese contexto. Revise el texto además de mirar la cuenta.

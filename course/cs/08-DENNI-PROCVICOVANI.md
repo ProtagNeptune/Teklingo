@@ -9,7 +9,7 @@ Všechna pravidla.
 3. **Kontrolujte 5 minut.** Projděte seznam níže. Z kořenové složky projektu můžete spustit tento příkaz a zadat cestu ke svému souboru.
 
    ```sh
-   python -B tools/teklingo_lint.py --lang cs muj-text.md
+   python -B skills/teknika/resources/tools/teklingo_lint.py --lang cs muj-text.md
    ```
 
    Opravte chyby. U každého upozornění posuďte, zda je daný výraz v souvislosti správný. Potom text porovnejte se zdrojem.

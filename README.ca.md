@@ -12,17 +12,17 @@ Cada estil segueix una varietat escrita concreta. Així les regles, les lliçons
 ## Per on començar
 
 - **Per a persones.** Comença el [curs de Català Planer](course/ca/). Fes una lliçó al dia. Les lliçons 1 a 7 tenen exercicis i respostes. La lliçó 8 ofereix una pràctica quotidiana i una llista de control.
-- **Regles.** Llegeix les [20 regles del Català Planer](rules/CATALA-PLANER.md). Les regles 19 i 20 són pròpies del català.
-- **Per a agents d’IA.** Carrega Teknika, la guia de [skills/teknika/SKILL.md](skills/teknika/SKILL.md). Explica com escriure, revisar textos i ensenyar aquests estils. Teknika necessita una còpia local del repositori perquè llegeix les regles i el curs.
-- **Teknika** · [Orientacions jurídiques per escriure sobre persones i entitats identificables](skills/teknika-addon/SKILL.md).
+- **Regles.** Llegeix les [20 regles del Català Planer](skills/teknika/resources/rules/CATALA-PLANER.md). Les regles 19 i 20 són pròpies del català.
+- **Per a agents d’IA.** Carrega Teknika, la guia de [SKILL.md](skills/teknika/SKILL.md). Explica com escriure, revisar textos i ensenyar aquests estils.
+- **Teknika** · [Orientacions jurídiques per escriure sobre persones i entitats identificables](skills/teknika/legal.md).
 
 ## Estructura del repositori
 
 - [course/](course/). El curs, amb 8 lliçons en cada llengua.
-- [rules/](rules/). Les 20 regles en cada estil.
-- [skills/](skills/). Teknika, la guia per a agents d’IA.
-- [third_party/](third_party/). Fitxers de dos projectes amb llicència MIT. La carpeta conserva les seves llicències.
-- [tools/](tools/). L’eina de revisió Teklingo per a textos i l’eina que comprova les llistes de fets de Teknika.
+- [rules/](skills/teknika/resources/rules/). Les 20 regles en cada estil.
+- [teknika/](skills/teknika/). Teknika, la guia per a agents d’IA.
+- [third_party/](skills/teknika/resources/third_party/). Fitxers de dos projectes amb llicència MIT. La carpeta conserva les seves llicències.
+- [tools/](skills/teknika/resources/tools/). L’eina de revisió Teklingo per a textos i l’eina que comprova les llistes de fets de Teknika.
 - [LICENSE](LICENSE). La llicència MIT d’aquest repositori.
 - [README.ca.md](README.ca.md). Aquest fitxer.
 - [SOURCES.md](SOURCES.md). Fonts d’accés gratuït i llibres que pots comprar o agafar en préstec.
@@ -30,7 +30,7 @@ Cada estil segueix una varietat escrita concreta. Així les regles, les lliçons
 
 ## Llicència
 
-Teklingo es distribueix amb la [llicència MIT](LICENSE). Reusa fitxers d’[AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquests dos projectes també tenen llicència MIT. Els seus avisos de drets d’autor són a [third_party/](third_party/).
+Teklingo es distribueix amb la [llicència MIT](LICENSE). Reusa fitxers d’[AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquests dos projectes també tenen llicència MIT. Els seus avisos de drets d’autor són a [third_party/](skills/teknika/resources/third_party/).
 
 ## Llibres protegits pels drets d’autor
 

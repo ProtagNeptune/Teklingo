@@ -10,20 +10,20 @@
 ## Kde začít
 
 - Začněte [kurzem Srozumitelné češtiny](course/cs/). Projděte jednu lekci denně. Lekce 1 až 7 mají cvičení a odpovědi. Lekce 8 nabízí denní procvičování a seznam ke kontrole.
-- Při psaní si otevřete [20 pravidel Srozumitelné češtiny](rules/SROZUMITELNA-CESTINA.md). Pravidla 19 a 20 popisují české zvyklosti.
+- Při psaní si otevřete [20 pravidel Srozumitelné češtiny](skills/teknika/resources/rules/SROZUMITELNA-CESTINA.md). Pravidla 19 a 20 popisují české zvyklosti.
 - Stejné lekce najdete v [anglickém kurzu](course/en/).
-- Pro agenty umělé inteligence je určená [Teknika](skills/teknika/SKILL.md). Popisuje psaní, kontrolu textů a výuku. Agent potřebuje místní kopii projektu, aby mohl číst pravidla a lekce.
-- **Teknika** · [Právní pokyny pro psaní o konkrétních lidech a organizacích](skills/teknika-addon/SKILL.md).
+- Pro agenty umělé inteligence je určená [Teknika](skills/teknika/SKILL.md). Popisuje psaní, kontrolu textů a výuku.
+- **Teknika** · [Právní pokyny pro psaní o konkrétních lidech a organizacích](skills/teknika/legal.md).
 
 ## Co projekt obsahuje
 
-- [Kurz](course/) a [pravidla](rules/) ve všech jazycích projektu.
-- [Nástroje](tools/) pro kontrolu textů a seznamů faktů.
+- [Kurz](course/) a [pravidla](skills/teknika/resources/rules/) ve všech jazycích projektu.
+- [Nástroje](skills/teknika/resources/tools/) pro kontrolu textů a seznamů faktů.
 - [Přehled zdrojů](SOURCES.md) s odkazy na volně dostupné materiály. Uvádí také knihy, které si můžete koupit nebo půjčit.
 - [Přehled převzatých souborů](THIRD-PARTY.md) s informacemi o jejich původu.
 
 ## Licence
 
-Teklingo se šíří pod [licencí MIT](LICENSE). Používá soubory ze dvou projektů, které mají také licenci MIT. Jejich oznámení o autorských právech najdete ve složce [third_party/](third_party/).
+Teklingo se šíří pod [licencí MIT](LICENSE). Používá soubory ze dvou projektů, které mají také licenci MIT. Jejich oznámení o autorských právech najdete ve složce [third_party/](skills/teknika/resources/third_party/).
 
 Knihy chráněné autorským právem projekt uvádí v [přehledu zdrojů](SOURCES.md). Jejich kopie projekt neukládá, nestahuje ani na ně neodkazuje.
