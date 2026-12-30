@@ -23,9 +23,9 @@ The two projects write technical documentation, such as manuals and README files
 - **Modal verbs.** simple-english bans "should", "would", "may", "might" and "could" in documents. Our rules allow them when a source uses them, because removing them can change what is true (rule 5).
 - **Verb forms in French.** simple-french uses the infinitive for instructions ("Installer la pompe.") and the present for dated facts, even past ones. Our Français Simple uses the passé composé for past facts and the present for what is true now (rule 15).
 
-Use the third-party files for their word lists, their checklists and their linters. Use our rules for the style itself. Do not install the two third-party `SKILL.md` files as skills next to ours. An agent that loads them alone applies their rules instead of ours (American spelling, no modal verbs).
+Use the third-party files for their word lists, their checklists and their linters. Use our rules for the style itself. Do not install the two third-party guides as skills next to ours. An agent that loads them alone applies their rules instead of ours (American spelling, no modal verbs).
 
-Some copied files link to upstream files that are not copied here, for example `../evals/results/` in `third_party/simple-french/before-after.md`. Those links work only in the upstream repositories.
+Some copied files link to upstream files that are not copied here, for example `../evals/results/` in [before-after.md](skills/teknika/resources/third_party/simple-french/before-after.md). Those links work only in the upstream repositories.
 
 ## Tools
 

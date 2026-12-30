@@ -2,7 +2,7 @@
 
 Овој курс ве учи да размислувате, а не само да пишувате, на Јасен македонски. Секоја лекција трае околу 20 минути. Работете по една лекција на ден. Потоа следете ја секојдневната практика од лекцијата 8.
 
-Правилата се наоѓаат во [rules/JASEN-MAKEDONSKI.md](../../skills/teknika/resources/rules/JASEN-MAKEDONSKI.md). Истите лекции постојат на англиски во [Simple English](../en/) и на другите јазици наведени во [README.md](../../README.md#languages).
+Правилата се наоѓаат во [JASEN-MAKEDONSKI.md](../../skills/teknika/resources/rules/JASEN-MAKEDONSKI.md). Истите лекции постојат на англиски во [Simple English](../en/) и на другите јазици наведени во [README.md](../../README.md#languages).
 
 | Лекција | Тема | Правила |
 |---|---|---|

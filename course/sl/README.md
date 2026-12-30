@@ -2,7 +2,7 @@
 
 Ta tečaj vas uči misliti in pisati v Jasni slovenščini. Vsaka lekcija traja približno 20 minut. Naredite eno lekcijo na dan. Nato sledite vsakodnevni vaji iz lekcije 8.
 
-Pravila so v datoteki [rules/JASNA-SLOVENSCINA.md](../../skills/teknika/resources/rules/JASNA-SLOVENSCINA.md). Isti tečaj je na voljo v angleščini v mapi [course/en/](../en/). Vse jezike najdete v datoteki [README.md](../../README.md#languages).
+Pravila so v datoteki [JASNA-SLOVENSCINA.md](../../skills/teknika/resources/rules/JASNA-SLOVENSCINA.md). Isti tečaj je na voljo v angleščini v mapi [course/en/](../en/). Vse jezike najdete v datoteki [README.md](../../README.md#languages).
 
 | Lekcija | Tema | Pravila |
 |---|---|---|

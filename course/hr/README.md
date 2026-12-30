@@ -2,7 +2,7 @@
 
 Ovaj vas tečaj uči razmišljati i pisati na Jasnome hrvatskom. Svaka lekcija traje otprilike 20 minuta. Prođite jednu lekciju na dan. Zatim slijedite svakodnevnu vježbu iz lekcije 8.
 
-Pravila su u datoteci [rules/JASAN-HRVATSKI.md](../../skills/teknika/resources/rules/JASAN-HRVATSKI.md). Isti je tečaj dostupan na engleskome u mapi [course/en/](../en/). Ostala su izdanja navedena u datoteci [README.md](../../README.md#languages).
+Pravila su u datoteci [JASAN-HRVATSKI.md](../../skills/teknika/resources/rules/JASAN-HRVATSKI.md). Isti je tečaj dostupan na engleskome u mapi [course/en/](../en/). Ostala su izdanja navedena u datoteci [README.md](../../README.md#languages).
 
 | Lekcija | Tema | Pravila |
 |---|---|---|

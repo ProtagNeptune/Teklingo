@@ -6,7 +6,7 @@
 
 ```python
 CODE = "sv"                       # as in course/sv/ and README.sv.md
-RULES_FILENAME = "KLAR-SVENSKA"  # rules/KLAR-SVENSKA.md, without .md
+RULES_FILENAME = "KLAR-SVENSKA"  # the rules file KLAR-SVENSKA.md, without .md
 
 # Optional literal phrases for --legal and the local warning. Use whole words.
 LEGAL_REVIEW = (

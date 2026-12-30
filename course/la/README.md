@@ -2,7 +2,7 @@
 
 Hic cursus te docet ex factis cogitare et lingua Latina Plana scribere. Quaeque lectio circiter 20 minuta postulat. Unam lectionem cotidie fac. Deinde exercitationem cotidianam lectionis 8 sequere.
 
-Regulae sunt in [rules/LATINA-PLANA.md](../../skills/teknika/resources/rules/LATINA-PLANA.md). Idem cursus etiam [Anglice](../en/) legi potest. [README.md](../../README.md#languages) omnes editiones enumerat.
+Regulae sunt in [LATINA-PLANA.md](../../skills/teknika/resources/rules/LATINA-PLANA.md). Idem cursus etiam [Anglice](../en/) legi potest. [README.md](../../README.md#languages) omnes editiones enumerat.
 
 | Lectio | Res | Regulae |
 |---|---|---|
