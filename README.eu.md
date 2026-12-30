@@ -23,12 +23,12 @@ Edizio bakoitzean, arauek, ikasgaiek eta egiaztatzeko tresnak idazteko irizpide 
 - [Arauak](skills/teknika/resources/rules/). 20 arau hizkuntza bakoitzean.
 - [Teknika](skills/teknika/). Adimen artifizialeko agenteentzako trebetasuna.
 - [Tresnak](skills/teknika/resources/tools/). Testua eta gertakarien zerrendak egiaztatzeko programak.
-- [Beste proiektuetako fitxategiak](skills/teknika/resources/third_party/). Fitxategiekin batera daude haien lizentziak.
+- [Beste proiektuetako fitxategiak](third_party/). Fitxategiekin batera daude haien lizentziak.
 - [Iturriak](SOURCES.md). Doan irakurtzeko testuak eta erosi edo maileguan har ditzakezun liburuak.
 
 ## Lizentzia
 
-Teklingok [MIT lizentzia](LICENSE) du. [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) eta [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) proiektuetako fitxategiak erabiltzen ditu. Bi proiektu horiek ere MIT lizentzia dute. Haien egile-eskubideen oharrak [third_party/](skills/teknika/resources/third_party/) karpetan daude.
+Teklingok [MIT lizentzia](LICENSE) du. [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) eta [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) proiektuetako fitxategiak erabiltzen ditu. Bi proiektu horiek ere MIT lizentzia dute. Haien egile-eskubideen oharrak [third_party/](third_party/) karpetan daude.
 
 ## Egile-eskubideak dituzten liburuak
 

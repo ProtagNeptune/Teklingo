@@ -19,10 +19,10 @@ Teklingo er eit kurs i å finne fakta i ei kjelde og skrive dei med vanlege ord.
 - [course/](course/) har leksjonane. [rules/](skills/teknika/resources/rules/) har reglane.
 - [tools/](skills/teknika/resources/tools/) har verktøya for å sjekke tekst og samanlikne faktalister.
 - [SOURCES.md](SOURCES.md) viser til fritt tilgjengelege kjelder og til bøker du kan låne eller kjøpe.
-- [THIRD-PARTY.md](THIRD-PARTY.md) viser kvar filene i [third_party/](skills/teknika/resources/third_party/) kjem frå.
+- [THIRD-PARTY.md](THIRD-PARTY.md) viser kvar filene i [third_party/](third_party/) kjem frå.
 
 ## Lisens og bøker
 
-Teklingo brukar [MIT-lisensen](LICENSE). Filene frå andre prosjekt har eigne merknader om opphavsrett i [third_party/](skills/teknika/resources/third_party/).
+Teklingo brukar [MIT-lisensen](LICENSE). Filene frå andre prosjekt har eigne merknader om opphavsrett i [third_party/](third_party/).
 
 Du kan låne eller kjøpe bøkene som har vern etter opphavsretten. [Kjeldelista](SOURCES.md) gir titlane. Teklingo oppbevarer ingen kopiar av bøkene og lenkjer heller ikkje til slike kopiar.

@@ -229,18 +229,18 @@ All editions share the same 20 rule numbers. Each entry gives the language, its 
 - [course/](course/): the course, 8 lessons in each language
 - [rules/](skills/teknika/resources/rules/): the 20 rules, in each language
 - [teknika/](skills/teknika/): Teknika, the skill for AI agents, and its legal guide
-- [third_party/](skills/teknika/resources/third_party/): files from two projects under the MIT licence, with their own licences
+- [third_party/](third_party/): files from two projects under the MIT licence, with their own licences
 - [tools/](skills/teknika/resources/tools/): the Teklingo linter, which checks a text, and the checker for Teknika's fact lists
 - [LICENSE](LICENSE): the MIT licence of this repository
 - `README.<code>.md` introduces each edition in its own language.
 - [SOURCES.md](SOURCES.md): free sources, and books to buy or borrow
 - [THIRD-PARTY.md](THIRD-PARTY.md): where each third-party file comes from
 
-The rules, tools and third-party files live inside Teknika, so the skill works on its own.
+The rules, tools and legal sources live inside Teknika, so the skill works on its own.
 
 ## Licence
 
-Teklingo is under the [MIT licence](LICENSE). It reuses files from [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) and [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), which are under the MIT licence too. Their copyright notices are kept in [third_party/](skills/teknika/resources/third_party/).
+Teklingo is under the [MIT licence](LICENSE). It reuses files from [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) and [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), which are under the MIT licence too. Their copyright notices are kept in [third_party/](third_party/).
 
 ## Books under copyright
 

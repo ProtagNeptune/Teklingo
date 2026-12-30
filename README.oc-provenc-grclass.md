@@ -22,7 +22,7 @@ Lei règlas, lei liçons e l’otís de verificacion seguisson lei meteissei con
 - [course/](course/). Lo cors, amb 8 liçons dins cada lenga.
 - [rules/](skills/teknika/resources/rules/). Lei 20 règlas dins cada lenga.
 - [teknika/](skills/teknika/). Teknika, la competéncia per leis agents d’IA.
-- [third_party/](skills/teknika/resources/third_party/). Fichiers de dos projèctes amb licéncia MIT. Lo dorsier garda sei licéncias.
+- [third_party/](third_party/). Fichiers de dos projèctes amb licéncia MIT. Lo dorsier garda sei licéncias.
 - [tools/](skills/teknika/resources/tools/). L’otís Teklingo que verifica un tèxte e l’otís que verifica lei listas de fachs de Teknika.
 - [LICENSE](LICENSE). La licéncia MIT d’aqueste depaus.
 - [README.oc-provenc-grclass.md](README.oc-provenc-grclass.md). Aqueste fichier.
@@ -31,7 +31,7 @@ Lei règlas, lei liçons e l’otís de verificacion seguisson lei meteissei con
 
 ## Licéncia
 
-Teklingo es jos [licéncia MIT](LICENSE). Reusa de fichiers d’[AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquelei dos projèctes son tanben sota licéncia MIT. Seis avís de drech d’autor son dins [third_party/](skills/teknika/resources/third_party/).
+Teklingo es jos [licéncia MIT](LICENSE). Reusa de fichiers d’[AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquelei dos projèctes son tanben sota licéncia MIT. Seis avís de drech d’autor son dins [third_party/](third_party/).
 
 ## Libres protegits per lo drech d’autor
 

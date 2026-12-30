@@ -22,7 +22,7 @@ Pravila, lekcije i alat za provjeru slijede iste norme za riječi, pravopis i in
 - [course/](course/). Tečaj s osam lekcija na svakome jeziku.
 - [rules/](skills/teknika/resources/rules/). Dvadeset pravila na svakome jeziku.
 - [teknika/](skills/teknika/). Teknika, vještina za agente umjetne inteligencije.
-- [third_party/](skills/teknika/resources/third_party/). Datoteke iz dvaju projekata s licencijom MIT. Mapa sadrži njihove licencije.
+- [third_party/](third_party/). Datoteke iz dvaju projekata s licencijom MIT. Mapa sadrži njihove licencije.
 - [tools/](skills/teknika/resources/tools/). Alat Teklingo za provjeru teksta i alat za provjeru popisa činjenica vještine Teknika.
 - [LICENSE](LICENSE). Licencija MIT ovoga repozitorija.
 - [README.hr.md](README.hr.md). Ova datoteka.
@@ -31,7 +31,7 @@ Pravila, lekcije i alat za provjeru slijede iste norme za riječi, pravopis i in
 
 ## Licencija
 
-Teklingo je objavljen pod [licencijom MIT](LICENSE). Ponovno rabi datoteke iz projekata [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekta imaju licenciju MIT. Njihove obavijesti o autorskim pravima sačuvane su u mapi [third_party/](skills/teknika/resources/third_party/).
+Teklingo je objavljen pod [licencijom MIT](LICENSE). Ponovno rabi datoteke iz projekata [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekta imaju licenciju MIT. Njihove obavijesti o autorskim pravima sačuvane su u mapi [third_party/](third_party/).
 
 ## Knjige zaštićene autorskim pravom
 

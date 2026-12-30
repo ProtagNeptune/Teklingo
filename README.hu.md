@@ -22,7 +22,7 @@ Egy kiadáson belül a szabályok, a leckék és az ellenőrző program ugyanazo
 - [course/](course/). A tanfolyam, nyelvenként 8 leckével.
 - [rules/](skills/teknika/resources/rules/). A 20 szabály minden nyelven.
 - [teknika/](skills/teknika/). A Teknika, a készség AI-ügynököknek.
-- [third_party/](skills/teknika/resources/third_party/). Két MIT-licences projekt fájljai. A mappában vannak a két projekt licencei is.
+- [third_party/](third_party/). Két MIT-licences projekt fájljai. A mappában vannak a két projekt licencei is.
 - [tools/](skills/teknika/resources/tools/). A Teklingo szövegellenőrző programja, és a program, amely a Teknika tényekből álló listáit ellenőrzi.
 - [LICENSE](LICENSE). A tároló MIT-licence.
 - [README.hu.md](README.hu.md). Ez a fájl.
@@ -31,7 +31,7 @@ Egy kiadáson belül a szabályok, a leckék és az ellenőrző program ugyanazo
 
 ## Licenc
 
-A Teklingo [MIT-licences](LICENSE). A projekt az [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) és a [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) projekt fájljait használja. Ez a két projekt is MIT-licences. A szerzői jogi közleményük a [third_party/](skills/teknika/resources/third_party/) mappában van.
+A Teklingo [MIT-licences](LICENSE). A projekt az [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) és a [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) projekt fájljait használja. Ez a két projekt is MIT-licences. A szerzői jogi közleményük a [third_party/](third_party/) mappában van.
 
 ## Szerzői jogvédelem alatt álló könyvek
 

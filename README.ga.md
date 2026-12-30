@@ -22,7 +22,7 @@ I ngach eagrán, leanann na rialacha, na ceachtanna agus na huirlisí seiceála 
 - [course/](course/). An cúrsa, le 8 gceacht i ngach teanga.
 - [rules/](skills/teknika/resources/rules/). Na 20 riail i ngach teanga.
 - [teknika/](skills/teknika/). Teknika, an scil do ghníomhairí intleachta saorga.
-- [third_party/](skills/teknika/resources/third_party/). Comhaid ó dhá thionscadal faoi cheadúnas MIT. Tá ceadúnais na dtionscadal san fhillteán.
+- [third_party/](third_party/). Comhaid ó dhá thionscadal faoi cheadúnas MIT. Tá ceadúnais na dtionscadal san fhillteán.
 - [tools/](skills/teknika/resources/tools/). Uirlis Teklingo a sheiceálann téacs, agus an uirlis a sheiceálann liostaí fíricí Teknika.
 - [LICENSE](LICENSE). Ceadúnas MIT an stóir seo.
 - [README.ga.md](README.ga.md). An comhad seo.
@@ -31,7 +31,7 @@ I ngach eagrán, leanann na rialacha, na ceachtanna agus na huirlisí seiceála 
 
 ## Ceadúnas
 
-Tá [ceadúnas MIT](LICENSE) ag Teklingo. Úsáideann an tionscadal comhaid ó [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) agus ó [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Tá ceadúnas MIT ag an dá thionscadal sin freisin. Tá a bhfógraí cóipchirt in [third_party/](skills/teknika/resources/third_party/).
+Tá [ceadúnas MIT](LICENSE) ag Teklingo. Úsáideann an tionscadal comhaid ó [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) agus ó [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Tá ceadúnas MIT ag an dá thionscadal sin freisin. Tá a bhfógraí cóipchirt in [third_party/](third_party/).
 
 ## Leabhair faoi chóipcheart
 

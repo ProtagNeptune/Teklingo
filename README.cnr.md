@@ -23,13 +23,13 @@ Pravila, lekcije i alat za provjeru slijede iste jezičke običaje. Izvore i por
 - [rules/](skills/teknika/resources/rules/). Dvadeset pravila za svako izdanje.
 - [teknika/](skills/teknika/). Vodič Teknika za agente.
 - [tools/](skills/teknika/resources/tools/). Alat za provjeru teksta i alat za provjeru spiskova činjenica.
-- [third_party/](skills/teknika/resources/third_party/). Datoteke iz drugih projekata s njihovim licencama.
+- [third_party/](third_party/). Datoteke iz drugih projekata s njihovim licencama.
 - [SOURCES.md](SOURCES.md). Besplatni izvori i knjige koje možete kupiti ili pozajmiti.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Porijeklo datoteka iz drugih projekata.
 
 ## Licenca
 
-Teklingo koristi [licencu MIT](LICENSE). Sadrži i datoteke iz projekata [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekta koriste licencu MIT. Njihova obavještenja o autorskim pravima nalaze se u [third_party/](skills/teknika/resources/third_party/).
+Teklingo koristi [licencu MIT](LICENSE). Sadrži i datoteke iz projekata [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekta koriste licencu MIT. Njihova obavještenja o autorskim pravima nalaze se u [third_party/](third_party/).
 
 ## Knjige pod zaštitom autorskog prava
 

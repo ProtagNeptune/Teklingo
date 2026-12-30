@@ -64,7 +64,7 @@ python3 skills/teknika/resources/tools/teklingo_lint.py --lang sv README.sv.md s
 
 ### Check automatic language detection
 
-Omit `--lang` to check the project Markdown files by path. The quoted patterns let the linter expand the filenames. They exclude the third-party material in [third_party/](skills/teknika/resources/third_party/).
+Omit `--lang` to check the project Markdown files by path. The quoted patterns let the linter expand the filenames. They exclude the unchanged upstream material in [third_party/](third_party/).
 
 ```sh
 python3 skills/teknika/resources/tools/teklingo_lint.py "*.md" "course/*/*.md" "skills/teknika/*.md" "skills/teknika/resources/*.md" "skills/teknika/resources/rules/*.md" "skills/teknika/resources/tools/teklingo_langs/*.md"

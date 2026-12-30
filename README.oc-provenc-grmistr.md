@@ -22,7 +22,7 @@ Li règlo, li leiçoun e l’óutis de countourrole seguisson li mèmi counvenci
 - [course/](course/). Lou cours, emé 8 leiçoun dins cado lengo.
 - [rules/](skills/teknika/resources/rules/). Li 20 règlo dins cado lengo.
 - [teknika/](skills/teknika/). Teknika, la coumpetènci pèr lis agènt d’IA.
-- [third_party/](skills/teknika/resources/third_party/). Fichié de dous proujèt souto licènci MIT. Lou doussié countèn li licènci d’aquéli proujèt.
+- [third_party/](third_party/). Fichié de dous proujèt souto licènci MIT. Lou doussié countèn li licènci d’aquéli proujèt.
 - [tools/](skills/teknika/resources/tools/). L’óutis de countourrole de Teklingo pèr verifica un tèste, e l’óutis pèr verifica li listo de fa de Teknika.
 - [LICENSE](LICENSE). La licènci MIT d’aqueste depaus.
 - [README.oc-provenc-grmistr.md](README.oc-provenc-grmistr.md). Aqueste fichié.
@@ -31,7 +31,7 @@ Li règlo, li leiçoun e l’óutis de countourrole seguisson li mèmi counvenci
 
 ## Licènci
 
-Teklingo es souto la [licènci MIT](LICENSE). Re-emplego de fichié de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquéli dous proujèt soun tambèn souto la licènci MIT. Sis avis de dre d’autour soun dins [third_party/](skills/teknika/resources/third_party/).
+Teklingo es souto la [licènci MIT](LICENSE). Re-emplego de fichié de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e de [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquéli dous proujèt soun tambèn souto la licènci MIT. Sis avis de dre d’autour soun dins [third_party/](third_party/).
 
 ## Libre proutegi pèr lou dre d’autour
 

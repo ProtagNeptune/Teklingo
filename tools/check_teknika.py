@@ -29,7 +29,7 @@ def check_skill():
     for path in SKILL.rglob("*"):
         if path.is_symlink():
             yield f"Unexpected symlink in the skill: {path.relative_to(ROOT)}"
-        elif path.suffix == ".md" and "third_party" not in path.relative_to(SKILL).parts:
+        elif path.suffix == ".md":
             yield from check_links(path, SKILL)
     index = (ROOT / "README.md").read_text(encoding="utf-8")
     listed = set(re.findall(r"rules/[A-Z-]+\.md", index))

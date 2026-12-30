@@ -22,7 +22,7 @@ Säännöt, oppitunnit ja tarkistustyökalu noudattavat jokaisessa kieliversioss
 - [course/](course/). Kurssi, jossa on 8 oppituntia jokaisella kielellä.
 - [rules/](skills/teknika/resources/rules/). 20 sääntöä jokaisella kielellä.
 - [teknika/](skills/teknika/). Teknika, taito tekoälyagenteille.
-- [third_party/](skills/teknika/resources/third_party/). Tiedostoja kahdesta projektista, joilla on MIT-lisenssi. Kansiossa ovat projektien lisenssit.
+- [third_party/](third_party/). Tiedostoja kahdesta projektista, joilla on MIT-lisenssi. Kansiossa ovat projektien lisenssit.
 - [tools/](skills/teknika/resources/tools/). Teklingon työkalu, joka tarkistaa tekstin, ja työkalu, joka tarkistaa Teknikan tosiasialuettelot.
 - [LICENSE](LICENSE). Tämän repositorion MIT-lisenssi.
 - [README.fi.md](README.fi.md). Tämä tiedosto.
@@ -31,7 +31,7 @@ Säännöt, oppitunnit ja tarkistustyökalu noudattavat jokaisessa kieliversioss
 
 ## Lisenssi
 
-Teklingolla on [MIT-lisenssi](LICENSE). Projekti käyttää tiedostoja projekteista [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) ja [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Myös näillä kahdella projektilla on MIT-lisenssi. Niiden tekijänoikeusilmoitukset ovat kansiossa [third_party/](skills/teknika/resources/third_party/).
+Teklingolla on [MIT-lisenssi](LICENSE). Projekti käyttää tiedostoja projekteista [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) ja [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Myös näillä kahdella projektilla on MIT-lisenssi. Niiden tekijänoikeusilmoitukset ovat kansiossa [third_party/](third_party/).
 
 ## Tekijänoikeuden suojaamat kirjat
 

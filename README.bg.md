@@ -22,7 +22,7 @@
 - [course/](course/). Курсът с 8 урока на всеки език.
 - [rules/](skills/teknika/resources/rules/). 20-те правила на всеки език.
 - [teknika/](skills/teknika/). Teknika, умението за ИИ агенти.
-- [third_party/](skills/teknika/resources/third_party/). Файлове от два проекта под лиценз MIT, заедно с техните лицензи.
+- [third_party/](third_party/). Файлове от два проекта под лиценз MIT, заедно с техните лицензи.
 - [tools/](skills/teknika/resources/tools/). Инструментът Teklingo за проверка на текст и инструментът за проверка на списъците с факти на Teknika.
 - [LICENSE](LICENSE). Лицензът MIT на това хранилище.
 - [README.bg.md](README.bg.md). Този файл.
@@ -31,7 +31,7 @@
 
 ## Лиценз
 
-Teklingo се разпространява под [лиценз MIT](LICENSE). Проектът използва файлове от [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), които също са под лиценз MIT. Техните бележки за авторски права са запазени в [third_party/](skills/teknika/resources/third_party/).
+Teklingo се разпространява под [лиценз MIT](LICENSE). Проектът използва файлове от [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), които също са под лиценз MIT. Техните бележки за авторски права са запазени в [third_party/](third_party/).
 
 ## Книги под авторско право
 

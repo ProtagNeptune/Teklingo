@@ -26,6 +26,6 @@
 
 ## Licența și cărțile
 
-Proiectul are [licența MIT](LICENSE). Licențele fișierelor preluate din alte proiecte se găsesc în [third_party/](skills/teknika/resources/third_party/).
+Proiectul are [licența MIT](LICENSE). Licențele fișierelor preluate din alte proiecte se găsesc în [third_party/](third_party/).
 
 Teklingo indică în [SOURCES.md](SOURCES.md) cărți pe care le puteți cumpăra sau împrumuta. Proiectul nu păstrează, nu descarcă și nu oferă linkuri către copii ale cărților protejate de drepturi de autor.

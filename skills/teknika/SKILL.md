@@ -158,14 +158,9 @@ python3 tools/teklingo_lint.py --lang fr texte.md
 
 `--lang` takes any code from the [language list](resources/languages.md), such as `--lang es`, `--lang sv` or `--lang oc-provenc-grclass`. Without `--lang`, the linter guesses the language from the edition README (`README.es.md`), course folder (`course/es/`) or rules filename. If the output shows broken characters, set the environment variable `PYTHONUTF8=1`.
 
-An error is always a mistake. Errors cover rule 16 (semicolons, dashes used as punctuation, the abbreviations of each language), English rule 19 (contractions) and the rule-20 typography that is certain. That is French spaces, a missing Spanish ¿ or ¡, and a decimal point before a unit. In Greek, `;` is the question mark, so the linter does not count it as a semicolon. A warning shows a word or a pattern to check. Warnings cover rules 4, 6, 7, 8, 13 and 18, and some forms of rules 15, 17 and 19 in many languages. They also cover the rest of rule 20: spelling, quotation marks, digit groups, the space before %, and a dotted number that may be a decimal. Decide each one. The linter cannot check what needs the grammar of the sentence, such as the agreement of labels, verb aspect or initial mutations. Check these yourself, with the rules file. The third-party linters can also count problems:
+An error is always a mistake. Errors cover rule 16 (semicolons, dashes used as punctuation, the abbreviations of each language), English rule 19 (contractions) and the rule-20 typography that is certain. That is French spaces, a missing Spanish ¿ or ¡, and a decimal point before a unit. In Greek, `;` is the question mark, so the linter does not count it as a semicolon. A warning shows a word or a pattern to check. Warnings cover rules 4, 6, 7, 8, 13 and 18, and some forms of rules 15, 17 and 19 in many languages. They also cover the rest of rule 20: spelling, quotation marks, digit groups, the space before %, and a dotted number that may be a decimal. Decide each one. The linter cannot check what needs the grammar of the sentence, such as the agreement of labels, verb aspect or initial mutations. Check these yourself, with the rules file.
 
-```sh
-python3 third_party/simple-english/tools/ste_lint.py --type descriptive text.md
-python3 -X utf8 third_party/simple-french/tools/fr_lint.py --type descriptive texte.md
-```
-
-A count is not a verdict. No tool can say that a text is plain or fair. Say so when you report a count. The linters were written for technical manuals, so some counts do not apply to these rules. Ignore `banned_modal` (for a modal verb that the source uses) and `trailing_condition` in `ste_lint.py`. Ignore `temps_compose`, `conditionnel` (for a verb such as « pourrait » that the source uses) and `condition_en_fin` in `fr_lint.py`.
+A count is not a verdict. No tool can say that a text is plain or fair. Say so when you report a count.
 
 ## Teach a person
 
@@ -186,10 +181,6 @@ The course is online, in the Teklingo repository. Each edition has one folder: `
 - Search for `;` (not in Greek, where it is the question mark), `—`, and the abbreviations that the language's rule 16 names. EN: `e.g.`, `i.e.`, `etc.`, and `'` in contractions and American spellings. FR: `p. ex.`, `c.-à-d.`.
 - Check rules 19 and 20 in the edition’s rules file. These include the agreement of labels, the spelling norm and its letters, the quotation marks, the decimal separator, the digit groups and the space before %.
 - Exact dates are ISO dates (YYYY-MM-DD).
-
-## When the third-party skills disagree
-
-`third_party/simple-english/guide.md` and `third_party/simple-french/guide.md` are skills for technical documentation (ASD-STE100, français rationalisé). Use their word lists and checklists. Where they differ from these rules, these rules win: British spelling, not American. Modal verbs ("may", "could") stay when a source uses them (rule 5). French past facts use the passé composé, not the present tense that simple-french uses for them (simple-french uses the infinitive only for instructions). Use the third-party skills as they are only when a person asks for technical documentation or names ASD-STE100.
 
 ## Limits
 

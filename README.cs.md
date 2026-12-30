@@ -24,6 +24,6 @@
 
 ## Licence
 
-Teklingo se šíří pod [licencí MIT](LICENSE). Používá soubory ze dvou projektů, které mají také licenci MIT. Jejich oznámení o autorských právech najdete ve složce [third_party/](skills/teknika/resources/third_party/).
+Teklingo se šíří pod [licencí MIT](LICENSE). Používá soubory ze dvou projektů, které mají také licenci MIT. Jejich oznámení o autorských právech najdete ve složce [third_party/](third_party/).
 
 Knihy chráněné autorským právem projekt uvádí v [přehledu zdrojů](SOURCES.md). Jejich kopie projekt neukládá, nestahuje ani na ně neodkazuje.

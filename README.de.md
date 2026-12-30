@@ -21,7 +21,7 @@ Teklingo verwendet europäische Sprachvarianten, um das sprachliche Erbe Europas
 - [course/](course/). Der Kurs mit 8 Lektionen pro Sprache.
 - [rules/](skills/teknika/resources/rules/). Die 20 Regeln in jeder Sprache.
 - [teknika/](skills/teknika/). Teknika, die Erweiterung für KI-Agenten.
-- [third_party/](skills/teknika/resources/third_party/). Dateien aus zwei Projekten unter der MIT-Lizenz. Der Ordner enthält die Lizenzen dieser Projekte.
+- [third_party/](third_party/). Dateien aus zwei Projekten unter der MIT-Lizenz. Der Ordner enthält die Lizenzen dieser Projekte.
 - [tools/](skills/teknika/resources/tools/). Das Teklingo-Werkzeug zum Prüfen von Texten und das Werkzeug zum Prüfen von Teknikas Faktenlisten.
 - [LICENSE](LICENSE). Die MIT-Lizenz dieses Repositoriums.
 - [README.de.md](README.de.md). Diese Datei.
@@ -31,7 +31,7 @@ Teklingo verwendet europäische Sprachvarianten, um das sprachliche Erbe Europas
 
 ## Lizenz
 
-Teklingo steht unter der [MIT-Lizenz](LICENSE). Er übernimmt Dateien aus [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) und [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Beide Projekte stehen ebenfalls unter der MIT-Lizenz. Ihre Urheberrechtshinweise stehen in [third_party/](skills/teknika/resources/third_party/).
+Teklingo steht unter der [MIT-Lizenz](LICENSE). Er übernimmt Dateien aus [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) und [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Beide Projekte stehen ebenfalls unter der MIT-Lizenz. Ihre Urheberrechtshinweise stehen in [third_party/](third_party/).
 
 ## Urheberrechtlich geschützte Bücher
 

@@ -21,7 +21,7 @@ Reglerne, lektionerne og tjekværktøjet følger samme praksis for ordvalg, stav
 - [course/](course/). Kurset, med 8 lektioner på hvert sprog.
 - [rules/](skills/teknika/resources/rules/). De 20 regler på hvert sprog.
 - [teknika/](skills/teknika/). Teknika, færdigheden for AI-agenter.
-- [third_party/](skills/teknika/resources/third_party/). Filer fra to projekter med MIT-licens. Mappen indeholder de to projekters licenser.
+- [third_party/](third_party/). Filer fra to projekter med MIT-licens. Mappen indeholder de to projekters licenser.
 - [tools/](skills/teknika/resources/tools/). Teklingos værktøj, der tjekker en tekst, og værktøjet, der tjekker Teknikas lister over fakta.
 - [LICENSE](LICENSE). Dette repositoriums MIT-licens.
 - [README.da.md](README.da.md). Denne fil.
@@ -30,7 +30,7 @@ Reglerne, lektionerne og tjekværktøjet følger samme praksis for ordvalg, stav
 
 ## Licens
 
-Teklingo er udgivet under [MIT-licensen](LICENSE). Teklingo genbruger filer fra [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). De to projekter er også udgivet under MIT-licensen. Deres meddelelser om ophavsret står i [third_party/](skills/teknika/resources/third_party/).
+Teklingo er udgivet under [MIT-licensen](LICENSE). Teklingo genbruger filer fra [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). De to projekter er også udgivet under MIT-licensen. Deres meddelelser om ophavsret står i [third_party/](third_party/).
 
 ## Bøger med ophavsret
 

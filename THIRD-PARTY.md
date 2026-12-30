@@ -1,14 +1,11 @@
 # Third-party files
 
-Teklingo reuses files from two projects under the MIT licence. Each folder keeps its original `LICENSE` file with its copyright notices, as the MIT licence requires. The [third-party folder](skills/teknika/resources/third_party/) contains the files listed below. Our own notes about them are in [README.md](README.md) and in [SKILL.md](skills/teknika/SKILL.md).
+Teklingo reuses files from two projects under the MIT licence. Each folder keeps its original `LICENSE` file with its copyright notices, as the MIT licence requires. We did not change these files. Teklingo is based on them. They stay outside the Teknika skill, which does not need them. The sections below explain how they differ from our rules.
 
 | Folder | Source | Commit | Copyright | Licence |
 |---|---|---|---|---|
-| [third_party/simple-english/](skills/teknika/resources/third_party/simple-english/) | [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | `300432a9e4c473229a7049ab61b8ca2522d9214c` | Copyright (c) 2026 AminBlg | [MIT](skills/teknika/resources/third_party/simple-english/LICENSE) |
-| [third_party/simple-french/](skills/teknika/resources/third_party/simple-french/) | [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) | `f6b679498e8baf75d7d096dead3d6ac68d81ddb2` | Copyright (c) 2026 AminBlg, Copyright (c) 2026 Nathanael Demacon | [MIT](skills/teknika/resources/third_party/simple-french/LICENSE) |
-
-Teknika uses `guide.md` for each third-party `SKILL.md` so that agents load Teknika by default.
-Its copies update references to these filenames and use a single final newline in Markdown files.
+| [third_party/simple-english/](third_party/simple-english/) | [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | `300432a9e4c473229a7049ab61b8ca2522d9214c` | Copyright (c) 2026 AminBlg | [MIT](third_party/simple-english/LICENSE) |
+| [third_party/simple-french/](third_party/simple-french/) | [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) | `f6b679498e8baf75d7d096dead3d6ac68d81ddb2` | Copyright (c) 2026 AminBlg, Copyright (c) 2026 Nathanael Demacon | [MIT](third_party/simple-french/LICENSE) |
 
 Files taken from each project:
 
@@ -23,9 +20,9 @@ The two projects write technical documentation, such as manuals and README files
 - **Modal verbs.** simple-english bans "should", "would", "may", "might" and "could" in documents. Our rules allow them when a source uses them, because removing them can change what is true (rule 5).
 - **Verb forms in French.** simple-french uses the infinitive for instructions ("Installer la pompe.") and the present for dated facts, even past ones. Our Français Simple uses the passé composé for past facts and the present for what is true now (rule 15).
 
-Use the third-party files for their word lists, their checklists and their linters. Use our rules for the style itself. Do not install the two third-party guides as skills next to ours. An agent that loads them alone applies their rules instead of ours (American spelling, no modal verbs).
+Use the third-party files for their word lists, their checklists and their linters. Use our rules for the style itself. Do not install the two third-party `SKILL.md` files as skills next to ours. An agent that loads them alone applies their rules instead of ours (American spelling, no modal verbs).
 
-Some copied files link to upstream files that are not copied here, for example `../evals/results/` in [before-after.md](skills/teknika/resources/third_party/simple-french/before-after.md). Those links work only in the upstream repositories.
+Some copied files link to upstream files that are not copied here, for example `../evals/results/` in [before-after.md](third_party/simple-french/before-after.md). Those links work only in the upstream repositories.
 
 ## Tools
 
@@ -37,8 +34,8 @@ Some counts do not apply to our rules. Ignore them:
 - `fr_lint.py`: `temps_compose` (rule 15 asks for the passé composé), `conditionnel` for a verb such as « pourrait » that the source uses (rule 5), and `condition_en_fin`.
 
 ```sh
-python3 skills/teknika/resources/third_party/simple-english/tools/ste_lint.py --type descriptive my-text.md
-python3 -X utf8 skills/teknika/resources/third_party/simple-french/tools/fr_lint.py --type descriptive mon-texte.md
+python3 third_party/simple-english/tools/ste_lint.py --type descriptive my-text.md
+python3 -X utf8 third_party/simple-french/tools/fr_lint.py --type descriptive mon-texte.md
 ```
 
 `-X utf8` makes Python read the file as UTF-8 on every system. `fr_lint.py` otherwise uses the system's default encoding, which can misread French accents on Windows.

@@ -24,7 +24,7 @@
 
 ## Ліцензія
 
-Teklingo поширюється за [ліцензією MIT](LICENSE). У [third_party/](skills/teknika/resources/third_party/) є файли з інших проєктів та їхні ліцензії.
+Teklingo поширюється за [ліцензією MIT](LICENSE). У [third_party/](third_party/) є файли з інших проєктів та їхні ліцензії.
 
 ## Книги під охороною авторського права
 

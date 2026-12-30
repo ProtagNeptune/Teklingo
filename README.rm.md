@@ -26,4 +26,4 @@
 
 ## Licenza
 
-Teklingo ha la [licenza MIT](LICENSE). Las licenzas da las datotecas d’auters projects èn en [third_party/](skills/teknika/resources/third_party/). La glista en [SOURCES.md](SOURCES.md) dat ils links a funtaunas che Vus pudais leger gratuitamain. Ella inditgescha er cudeschs che Vus pudais cumprar u emprestar.
+Teklingo ha la [licenza MIT](LICENSE). Las licenzas da las datotecas d’auters projects èn en [third_party/](third_party/). La glista en [SOURCES.md](SOURCES.md) dat ils links a funtaunas che Vus pudais leger gratuitamain. Ella inditgescha er cudeschs che Vus pudais cumprar u emprestar.

@@ -25,7 +25,7 @@ Teklingo on kursus. Teknika on sama kursuse põhjal loodud oskus AI-agentidele. 
 
 ## Litsents
 
-Teklingol on [MIT-litsents](LICENSE). Projekt kasutab ka [teiste projektide MIT-litsentsiga faile](THIRD-PARTY.md). Nende projektide autoriõiguse teated on [kaustas third_party](skills/teknika/resources/third_party/).
+Teklingol on [MIT-litsents](LICENSE). Projekt kasutab ka [teiste projektide MIT-litsentsiga faile](THIRD-PARTY.md). Nende projektide autoriõiguse teated on [kaustas third_party](third_party/).
 
 ## Autoriõigusega kaitstud raamatud
 

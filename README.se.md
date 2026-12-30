@@ -25,6 +25,6 @@
 
 ## Liseansa
 
-Teklingo lea olámuttus [MIT-liseanssa](LICENSE) mielde. [third_party/](skills/teknika/resources/third_party/) siste leat eará prošeavttaid fiillat ja daid liseanssat.
+Teklingo lea olámuttus [MIT-liseanssa](LICENSE) mielde. [third_party/](third_party/) siste leat eará prošeavttaid fiillat ja daid liseanssat.
 
 Teklingo liŋke almmustahttiid iežaset rabas neahttaveršuvnnaide. Eará girjjiid maid dahkkivuoigatvuohta suodjala sáhtát oastit dahje luoikkahit. [SOURCES.md](SOURCES.md) namuha daid girjjiid.

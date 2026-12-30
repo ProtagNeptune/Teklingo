@@ -21,7 +21,7 @@ Cada estil segueix una varietat escrita concreta. Així les regles, les lliçons
 - [course/](course/). El curs, amb 8 lliçons en cada llengua.
 - [rules/](skills/teknika/resources/rules/). Les 20 regles en cada estil.
 - [teknika/](skills/teknika/). Teknika, la guia per a agents d’IA.
-- [third_party/](skills/teknika/resources/third_party/). Fitxers de dos projectes amb llicència MIT. La carpeta conserva les seves llicències.
+- [third_party/](third_party/). Fitxers de dos projectes amb llicència MIT. La carpeta conserva les seves llicències.
 - [tools/](skills/teknika/resources/tools/). L’eina de revisió Teklingo per a textos i l’eina que comprova les llistes de fets de Teknika.
 - [LICENSE](LICENSE). La llicència MIT d’aquest repositori.
 - [README.ca.md](README.ca.md). Aquest fitxer.
@@ -30,7 +30,7 @@ Cada estil segueix una varietat escrita concreta. Així les regles, les lliçons
 
 ## Llicència
 
-Teklingo es distribueix amb la [llicència MIT](LICENSE). Reusa fitxers d’[AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquests dos projectes també tenen llicència MIT. Els seus avisos de drets d’autor són a [third_party/](skills/teknika/resources/third_party/).
+Teklingo es distribueix amb la [llicència MIT](LICENSE). Reusa fitxers d’[AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Aquests dos projectes també tenen llicència MIT. Els seus avisos de drets d’autor són a [third_party/](third_party/).
 
 ## Llibres protegits pels drets d’autor
 

@@ -22,7 +22,7 @@ En cada edición, as regras, as leccións e a ferramenta de control seguen as me
 - [course/](course/). O curso, con 8 leccións en cada lingua.
 - [rules/](skills/teknika/resources/rules/). As 20 regras en cada lingua.
 - [teknika/](skills/teknika/). Teknika, a competencia para axentes de IA.
-- [third_party/](skills/teknika/resources/third_party/). Ficheiros de dous proxectos con licenza MIT. O cartafol inclúe as licenzas deses proxectos.
+- [third_party/](third_party/). Ficheiros de dous proxectos con licenza MIT. O cartafol inclúe as licenzas deses proxectos.
 - [tools/](skills/teknika/resources/tools/). A ferramenta de control de Teklingo para revisar textos e o comprobador das listas de feitos de Teknika.
 - [LICENSE](LICENSE). A licenza MIT deste repositorio.
 - [README.gl.md](README.gl.md). Este ficheiro.
@@ -31,7 +31,7 @@ En cada edición, as regras, as leccións e a ferramenta de control seguen as me
 
 ## Licenza
 
-Teklingo publícase baixo a [licenza MIT](LICENSE). Reutiliza ficheiros de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Eses dous proxectos tamén teñen licenza MIT. Os seus avisos de dereitos de autoría consérvanse en [third_party/](skills/teknika/resources/third_party/).
+Teklingo publícase baixo a [licenza MIT](LICENSE). Reutiliza ficheiros de [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Eses dous proxectos tamén teñen licenza MIT. Os seus avisos de dereitos de autoría consérvanse en [third_party/](third_party/).
 
 ## Libros protexidos por dereitos de autoría
 

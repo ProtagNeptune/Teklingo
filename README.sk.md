@@ -23,13 +23,13 @@ V každom vydaní sa pravidlá, lekcie a nástroj na kontrolu textu riadia rovna
 - [rules/](skills/teknika/resources/rules/). Pravidlá jednotlivých vydaní.
 - [teknika/](skills/teknika/). Návod pre agentov umelej inteligencie.
 - [tools/](skills/teknika/resources/tools/). Nástroj na kontrolu textu a nástroj na porovnávanie zoznamov faktov.
-- [third_party/](skills/teknika/resources/third_party/). Súbory z iných projektov s ich licenciami.
+- [third_party/](third_party/). Súbory z iných projektov s ich licenciami.
 - [SOURCES.md](SOURCES.md). Voľne prístupné zdroje a knihy, ktoré si môžete kúpiť alebo požičať.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Pôvod súborov z iných projektov.
 
 ## Licencia
 
-Teklingo má [licenciu MIT](LICENSE). Používa súbory z projektov [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekty majú licenciu MIT. Ich oznámenia o autorských právach sú v [third_party/](skills/teknika/resources/third_party/).
+Teklingo má [licenciu MIT](LICENSE). Používa súbory z projektov [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Oba projekty majú licenciu MIT. Ich oznámenia o autorských právach sú v [third_party/](third_party/).
 
 ## Knihy chránené autorským právom
 
