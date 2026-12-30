@@ -236,7 +236,7 @@ All editions share the same 20 rule numbers. Each entry gives the language, its 
 - [SOURCES.md](SOURCES.md): free sources, and books to buy or borrow
 - [THIRD-PARTY.md](THIRD-PARTY.md): where each third-party file comes from
 
-The rules, tools and third-party files live inside Teknika, so the skill works on its own.
+The rules, tools and legal sources live inside Teknika, so the skill works on its own.
 
 ## Licence
 
