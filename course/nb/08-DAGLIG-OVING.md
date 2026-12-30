@@ -9,7 +9,7 @@ Alle reglene.
 3. **Sjekk i 5 minutter.** Gå gjennom lista nedenfor og kjør tekstkontrollen fra prosjektmappa.
 
    ```sh
-   python -B tools/teklingo_lint.py --lang nb min-tekst.md
+   python -B skills/teknika/resources/tools/teklingo_lint.py --lang nb min-tekst.md
    ```
 
    Rett feilene. Les hver advarsel i sammenheng. Sjekk deretter fakta mot kilden.

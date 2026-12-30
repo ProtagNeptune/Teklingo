@@ -9,7 +9,7 @@ An holl reolennoù.
 3. **Gwiriit e-pad 5 munut.** Implijit ar roll amañ dindan. Goude-se, implijit benveg Teklingo.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang br ma-zestenn.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang br ma-zestenn.md
    ```
 
    Ur fazi a rank bezañ reizhet. Un evezhiad a verk un dra da wiriañ.

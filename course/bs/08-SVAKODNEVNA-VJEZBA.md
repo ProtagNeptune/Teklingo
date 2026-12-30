@@ -9,7 +9,7 @@ Ova lekcija obuhvata sva pravila.
 3. **Provjeravajte pet minuta.** Prođite kroz listu za provjeru ispod. Zatim pokrenite alat iz glavnog foldera projekta.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang bs moj-tekst.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang bs moj-tekst.md
    ```
 
    Ispravite greške. Pročitajte svako upozorenje i provjerite odnosi li se na vaš tekst.

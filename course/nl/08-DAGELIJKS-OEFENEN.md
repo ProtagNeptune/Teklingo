@@ -9,7 +9,7 @@ Alle regels.
 3. **Controleren (5 minuten).** Gebruik de checklist hieronder. Voer daarna dit commando uit:
 
    ```sh
-   python3 tools/teklingo_lint.py --lang nl mijn-tekst.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang nl mijn-tekst.md
    ```
 
    Een fout is altijd een fout. Een waarschuwing wijst op een woord dat u moet controleren. Dat woord is niet altijd fout. Een telling is geen oordeel.

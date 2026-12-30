@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
-"""Check the standalone skill, the links to it and the symlinks in the repository."""
+"""Check the standalone skill and the links to it."""
 
-import os
 import re
 from pathlib import Path
 from urllib.parse import unquote
@@ -42,34 +41,8 @@ def check_skill():
         yield from check_links(path, ROOT)
 
 
-def check_aliases():
-    # Git with core.symlinks=false writes the target as plain text.
-    for pattern in (
-        "rules/*.md", "third_party/*/*.md", "third_party/*/LICENSE",
-        "third_party/*/references/*.md", "third_party/legal-sources/*",
-        "tools/teklingo_langs/README.md",
-    ):
-        aliases = {path.relative_to(ROOT) for path in ROOT.glob(pattern)}
-        for path in RESOURCES.glob(pattern):
-            alias = path.relative_to(RESOURCES)
-            aliases.add(alias.with_name("SKILL.md") if path.name == "guide.md" else alias)
-        for relative in sorted(aliases):
-            path = ROOT / relative
-            expected = RESOURCES / relative
-            if path.name == "SKILL.md":
-                expected = expected.with_name("guide.md")
-            if path.is_symlink():
-                link = os.readlink(path)
-                matches = not Path(link).is_absolute() and path.resolve() == expected
-            else:
-                target = Path(os.path.relpath(expected, path.parent)).as_posix()
-                matches = path.is_file() and path.read_bytes() == target.encode("utf-8")
-            if not matches or not expected.is_file():
-                yield f"{relative}: expected a relative link to {expected.relative_to(ROOT)}"
-
-
 if __name__ == "__main__":
-    errors = [*check_skill(), *check_aliases()]
+    errors = list(check_skill())
     for error in errors:
         print(error)
     print(f"{len(errors)} path error(s)")

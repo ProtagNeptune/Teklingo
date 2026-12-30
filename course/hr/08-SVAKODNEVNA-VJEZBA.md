@@ -9,7 +9,7 @@ Sva pravila.
 3. **Provjerite (5 minuta).** Upotrijebite kontrolni popis iz ove lekcije. Zatim pokrenite alat za provjeru:
 
    ```sh
-   python3 tools/teklingo_lint.py --lang hr moj-tekst.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang hr moj-tekst.md
    ```
 
    Pogreška (error) uvijek zahtijeva ispravak. Upozorenje (warning) pokazuje riječ ili obrazac koji trebate provjeriti. Broj nalaza nije konačna ocjena.

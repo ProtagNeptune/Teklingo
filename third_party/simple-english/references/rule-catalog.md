@@ -1,1 +1,0 @@
-../../../skills/teknika/resources/third_party/simple-english/references/rule-catalog.md

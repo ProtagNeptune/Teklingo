@@ -9,7 +9,7 @@ Alle regels.
 3. **Kontrolearje fiif minuten.** Rin de list hjirûnder by del. Fier dan dit kommando út yn de map fan Teklingo.
 
    ```sh
-   python -B tools/teklingo_lint.py --lang fy myn-tekst.md
+   python -B skills/teknika/resources/tools/teklingo_lint.py --lang fy myn-tekst.md
    ```
 
    Ferbetterje de flaters dy’t it ark fynt. Lês by in warskôging de sin en besjoch oft it wurd of teken past.

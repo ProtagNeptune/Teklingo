@@ -1,1 +1,0 @@
-../skills/teknika/resources/rules/CATALA-PLANER.md

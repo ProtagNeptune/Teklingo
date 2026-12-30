@@ -9,7 +9,7 @@ Wszystkie zasady.
 3. **Sprawdź (5 minut).** Użyj listy kontrolnej poniżej. Potem uruchom narzędzie:
 
    ```sh
-   python3 tools/teklingo_lint.py --lang pl moj-tekst.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang pl moj-tekst.md
    ```
 
    Błąd zawsze oznacza pomyłkę. Ostrzeżenie wskazuje słowo lub formę do sprawdzenia. Ostrzeżenie nie zawsze oznacza pomyłkę. Liczba ostrzeżeń to nie wyrok.

@@ -9,7 +9,7 @@ Kõik 20 reeglit.
 3. **Kontrolli viis minutit.** Kasuta allolevat kontrollnimekirja. Käivita projekti kaustas ka teksti kontrolliv tööriist.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang et minu-tekst.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang et minu-tekst.md
    ```
 
    Tööriist märgib vead ja annab hoiatusi. Hoiatuse korral vaata, kas sõna või kuju sobib selles lauses.

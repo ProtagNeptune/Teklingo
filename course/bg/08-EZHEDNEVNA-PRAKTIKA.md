@@ -9,7 +9,7 @@
 3. **Проверявайте (5 минути).** Използвайте контролния списък по-долу. След това пуснете инструмента за проверка:
 
    ```sh
-   python3 tools/teklingo_lint.py --lang bg moyat-tekst.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang bg moyat-tekst.md
    ```
 
    Грешката винаги е пропуск. Предупреждението посочва дума или шаблон за проверка и не винаги е грешка. Броят на бележките не е присъда.

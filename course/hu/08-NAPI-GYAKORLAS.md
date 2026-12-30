@@ -9,7 +9,7 @@ Mind a 20 szabály.
 3. **Ellenőrizze (5 perc).** Használja az alábbi ellenőrzőlistát. Utána futtassa az ellenőrző programot:
 
    ```sh
-   python3 tools/teklingo_lint.py --lang hu szovegem.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang hu szovegem.md
    ```
 
    Javítsa ki a hibákat. A figyelmeztetéseknél ellenőrizze, hogy a szó vagy az alak illik-e a mondatba.

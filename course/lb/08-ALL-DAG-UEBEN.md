@@ -9,7 +9,7 @@ Dës Lektioun benotzt all d’Reegelen.
 3. **Kontrolléiert Ären Text (5 Minutten).** Benotzt d’Lëscht hei drënner. Da kënnt Dir de Programm lafe loossen.
 
    ```sh
-   python -B tools/teklingo_lint.py --lang lb meng-uebung.md
+   python -B skills/teknika/resources/tools/teklingo_lint.py --lang lb meng-uebung.md
    ```
 
    Verbessert d’Feeler, déi de Programm fënnt. Bei all Warnung kontrolléiert Dir, ob d’Form am Saz passt. Liest Ären Text nach eng Kéier.

@@ -9,7 +9,7 @@ Todas as regras.
 3. **Verifique (5 minutos).** Use a lista abaixo. Depois, execute a ferramenta de verificação.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang pt o-meu-texto.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang pt o-meu-texto.md
    ```
 
    Um erro assinala uma regra que o texto quebrou. Um aviso indica uma palavra ou forma a verificar. Reveja o texto para decidir se cada aviso exige uma alteração.

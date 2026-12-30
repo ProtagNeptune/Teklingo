@@ -9,7 +9,7 @@ Vsa pravila.
 3. **Preverite (5 minut).** Uporabite spodnji kontrolni seznam. Nato zaženite pregledovalnik:
 
    ```sh
-   python3 tools/teklingo_lint.py --lang sl moje-besedilo.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang sl moje-besedilo.md
    ```
 
    Napaka (`error`) je vedno napaka. Opozorilo (`warning`) označi besedo ali vzorec, ki ga preverite: ni vedno napaka. Število najdb ni končna sodba.

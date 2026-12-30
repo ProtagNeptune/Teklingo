@@ -1,1 +1,0 @@
-../../skills/teknika/resources/tools/teklingo_langs/README.md

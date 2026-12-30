@@ -9,7 +9,7 @@ Visi noteikumi.
 3. **Pārbaudiet 5 minūtes.** Izmantojiet zemāk doto sarakstu. Tad no projekta mapes palaidiet teksta pārbaudi.
 
    ```sh
-   python tools/teklingo_lint.py --lang lv mans-teksts.md
+   python skills/teknika/resources/tools/teklingo_lint.py --lang lv mans-teksts.md
    ```
 
    Izlabojiet rīka atrastās kļūdas. Brīdinājuma gadījumā pārbaudiet, vai vārds vai rakstība teikumā der. Beigās pārlasiet visu tekstu.

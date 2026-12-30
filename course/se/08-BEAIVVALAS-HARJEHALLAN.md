@@ -9,7 +9,7 @@ Buot njuolggadusat.
 3. **Dárkkis 5 minuhta.** Geavat dárkkistanlisttu ja dárkkistanreaiddu.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang se mu-teaksta.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang se mu-teaksta.md
    ```
 
    Meattáhusa fertet divvut. Váruhus čujuha sadjái maid galggat dárkkistit. Reaidu ii sáhte dadjat lea go teaksta čielggas.

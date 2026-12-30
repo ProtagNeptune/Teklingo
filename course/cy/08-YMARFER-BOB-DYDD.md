@@ -9,7 +9,7 @@ Pob rheol.
 3. **Gwiriwch am bum munud.** Defnyddiwch y rhestr isod i wirio eich fersiwn yn erbyn y ffynhonnell. Os ydych chi yn ffolder y prosiect, gallwch wirio ffeil destun fel hyn.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang cy fy-nhestun.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang cy fy-nhestun.md
    ```
 
    Mae gwall yn nodi rhywbeth i’w gywiro. Mae rhybudd yn nodi rhywbeth i’w wirio. Defnyddiwch y ffynhonnell a’r rheolau i benderfynu beth i’w newid.

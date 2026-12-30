@@ -9,7 +9,7 @@ Tutte le regole.
 3. **Controlla (5 minuti).** Usa la lista di questa lezione. Poi esegui il comando.
 
    ```sh
-   python -B tools/teklingo_lint.py --lang it mio-testo.md
+   python -B skills/teknika/resources/tools/teklingo_lint.py --lang it mio-testo.md
    ```
 
    Correggi gli errori segnalati dallo strumento. Per ogni avviso, controlla se la parola o la forma va bene nella frase. Rileggi sempre il testo.

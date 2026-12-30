@@ -9,7 +9,7 @@ Sva pravila.
 3. **Provjeravajte pet minuta.** Prođite kroz spisak ispod. Zatim pokrenite alat.
 
    ```sh
-   python -B tools/teklingo_lint.py --lang cnr moj-tekst.md
+   python -B skills/teknika/resources/tools/teklingo_lint.py --lang cnr moj-tekst.md
    ```
 
    Ispravite greške. Kod svakog upozorenja provjerite da li riječ ili znak odgovara toj rečenici. Zatim ponovo pročitajte tekst.

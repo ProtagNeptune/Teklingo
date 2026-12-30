@@ -1,1 +1,0 @@
-../skills/teknika/resources/rules/PROSTA-POLSZCZYZNA.md

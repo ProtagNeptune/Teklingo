@@ -1,1 +1,0 @@
-../skills/teknika/resources/rules/BREZHONEG-SKLAER.md

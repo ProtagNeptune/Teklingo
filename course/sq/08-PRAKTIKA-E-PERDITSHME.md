@@ -9,7 +9,7 @@ Të gjitha rregullat.
 3. **Kontrolloni (5 minuta).** Përdorni listën e kontrollit më poshtë. Pastaj ekzekutoni mjetin e kontrollit:
 
    ```sh
-   python3 tools/teklingo_lint.py --lang sq teksti-im.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang sq teksti-im.md
    ```
 
    Një gabim është gjithmonë shkelje e rregullit. Një paralajmërim tregon një fjalë ose formë që duhet ta kontrolloni. Një numërim nuk zëvendëson leximin e vëmendshëm.

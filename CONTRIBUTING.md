@@ -39,8 +39,7 @@ Keep jurisdiction-specific guidance in the [Teknika legal guide](skills/teknika/
 ## Shared files
 
 Edit [SKILL.md](skills/teknika/SKILL.md), [legal.md](skills/teknika/legal.md) and the [resources](skills/teknika/resources/) directly.
-The documents in `rules/`, `third_party/` and `tools/teklingo_langs/` are relative Git symlinks. Some checkouts store each link as a file containing its target path.
-Link to the files inside Teknika directly. When you add a rules file, add its symlink too. Keep links inside the skill relative to the file that contains them.
+The repository keeps one copy of the rules, linter and fact checker, inside Teknika. Keep links inside the skill relative to the file that contains them.
 Copy the whole `skills/teknika` folder to test an installation. Run both self-tests from its `resources` folder.
 
 ## Verification commands
@@ -51,8 +50,8 @@ Run these commands from the repository root with Python 3. If your Python 3 exec
 
 ```sh
 python3 tools/check_teknika.py
-python3 tools/teklingo_lint.py --self-test
-python3 tools/facts.py --self-test
+python3 skills/teknika/resources/tools/teklingo_lint.py --self-test
+python3 skills/teknika/resources/tools/facts.py --self-test
 ```
 
 ### Check one edition
@@ -60,7 +59,7 @@ python3 tools/facts.py --self-test
 This example uses Swedish. Substitute the code, README, rules file and course folder from the [language index](README.md#languages). The course pattern includes its index and all eight lessons.
 
 ```sh
-python3 tools/teklingo_lint.py --lang sv README.sv.md skills/teknika/resources/rules/KLAR-SVENSKA.md "course/sv/*.md"
+python3 skills/teknika/resources/tools/teklingo_lint.py --lang sv README.sv.md skills/teknika/resources/rules/KLAR-SVENSKA.md "course/sv/*.md"
 ```
 
 ### Check automatic language detection
@@ -68,7 +67,7 @@ python3 tools/teklingo_lint.py --lang sv README.sv.md skills/teknika/resources/r
 Omit `--lang` to check the project Markdown files by path. The quoted patterns let the linter expand the filenames. They exclude the third-party material in [third_party/](skills/teknika/resources/third_party/).
 
 ```sh
-python3 tools/teklingo_lint.py "*.md" "course/*/*.md" "skills/teknika/*.md" "skills/teknika/resources/*.md" "skills/teknika/resources/rules/*.md" "skills/teknika/resources/tools/teklingo_langs/*.md"
+python3 skills/teknika/resources/tools/teklingo_lint.py "*.md" "course/*/*.md" "skills/teknika/*.md" "skills/teknika/resources/*.md" "skills/teknika/resources/rules/*.md" "skills/teknika/resources/tools/teklingo_langs/*.md"
 ```
 
 Compare the results for the edition with the explicit language check. Compare existing editions with your saved output. Resolve errors and read each new warning. Check internal links, heading anchors and lesson navigation.

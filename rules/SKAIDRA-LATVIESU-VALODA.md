@@ -1,1 +1,0 @@
-../skills/teknika/resources/rules/SKAIDRA-LATVIESU-VALODA.md

@@ -9,7 +9,7 @@ Todas as regras.
 3. **Revise (5 minutos).** Use a lista desta lección. Despois execute a ferramenta de control.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang gl o-meu-texto.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang gl o-meu-texto.md
    ```
 
    Corrixa todos os erros que indique a ferramenta. En cada aviso, decida se a palabra ou a forma encaixa na frase. Unha conta non é un veredicto: relea sempre o texto.

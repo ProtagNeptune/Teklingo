@@ -9,7 +9,7 @@ Na 20 riaghailtean.
 3. **Thoiribh sùil air.** Cleachdaibh an liosta gu h-ìosal. An uair sin cleachdaibh inneal-sgrùdaidh Teklingo.
 
    ```sh
-   python3 tools/teklingo_lint.py --lang gd an-teacsa.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang gd an-teacsa.md
    ```
 
    Ceartaichibh mearachdan. Ma gheibh sibh rabhadh, thoiribh sùil air an abairt agus air a’ cho-theacsa.

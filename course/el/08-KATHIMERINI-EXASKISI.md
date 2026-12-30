@@ -9,7 +9,7 @@
 3. **Έλεγχος (5 λεπτά).** Χρησιμοποιήστε τη λίστα ελέγχου παρακάτω. Έπειτα τρέξτε το εργαλείο ελέγχου:
 
    ```sh
-   python3 tools/teklingo_lint.py --lang el to-keimeno-mou.md
+   python3 skills/teknika/resources/tools/teklingo_lint.py --lang el to-keimeno-mou.md
    ```
 
    Κάθε σφάλμα (error) είναι σίγουρο λάθος. Κάθε προειδοποίηση (warning) δείχνει μια λέξη ή μορφή που χρειάζεται έλεγχο. Ένας αριθμός ευρημάτων δεν είναι τελική κρίση.

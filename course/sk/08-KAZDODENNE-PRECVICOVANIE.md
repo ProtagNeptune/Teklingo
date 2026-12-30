@@ -9,7 +9,7 @@ Všetky pravidlá.
 3. **Kontrolujte 5 minút.** Prejdite otázky nižšie. Potom spustite nástroj na kontrolu slovenského textu.
 
    ```sh
-   python -B tools/teklingo_lint.py --lang sk moj-text.md
+   python -B skills/teknika/resources/tools/teklingo_lint.py --lang sk moj-text.md
    ```
 
    Opravte chyby. Pri upozornení skontrolujte, či výraz v danej vete vyhovuje pravidlu. Nakoniec porovnajte upravený text so zdrojom.
