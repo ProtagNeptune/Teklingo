@@ -1034,6 +1034,10 @@ def main(argv=None):
     for path in paths:
         try:
             text = path.read_text(encoding="utf-8-sig")
+            if re.fullmatch(r"(?:\.\./)+skills/teknika/resources/\S+", text):
+                # Without symlink support, Git writes the link target as text.
+                path = path.parent.resolve() / text
+                text = path.read_text(encoding="utf-8-sig")
         except OSError as e:
             print(f"{path}: cannot read: {e.strerror}", file=sys.stderr)
             return 2
