@@ -21,7 +21,7 @@ Teklingo usa le varietà europee delle lingue per valorizzare il patrimonio ling
 - [course/](course/). Il corso, con 8 lezioni in ogni lingua.
 - [rules/](skills/teknika/resources/rules/). Le 20 regole in ogni lingua.
 - [teknika/](skills/teknika/). Teknika, la competenza per gli agenti di IA.
-- [third_party/](skills/teknika/resources/third_party/). File di due progetti con licenza MIT. La cartella contiene le licenze di quei progetti.
+- [third_party/](third_party/). File di due progetti con licenza MIT. La cartella contiene le licenze di quei progetti.
 - [tools/](skills/teknika/resources/tools/). Lo strumento Teklingo che controlla un testo e lo strumento che controlla le liste di fatti di Teknika.
 - [LICENSE](LICENSE). La licenza MIT di questo repository.
 - [README.it.md](README.it.md). Questo file.
@@ -31,7 +31,7 @@ Teklingo usa le varietà europee delle lingue per valorizzare il patrimonio ling
 
 ## Licenza
 
-Teklingo è distribuito con la [licenza MIT](LICENSE). Riusa file di [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Anche questi due progetti sono distribuiti con la licenza MIT. I loro avvisi sul diritto d’autore si trovano in [third_party/](skills/teknika/resources/third_party/).
+Teklingo è distribuito con la [licenza MIT](LICENSE). Riusa file di [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) e [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Anche questi due progetti sono distribuiti con la licenza MIT. I loro avvisi sul diritto d’autore si trovano in [third_party/](third_party/).
 
 ## Libri protetti dal diritto d’autore
 

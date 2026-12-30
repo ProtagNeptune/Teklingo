@@ -22,7 +22,7 @@ De regels, de lessen en het controleprogramma volgen dezelfde afspraken voor woo
 - [course/](course/). De cursus, met 8 lessen in elke taal.
 - [rules/](skills/teknika/resources/rules/). De 20 regels in elke taal.
 - [teknika/](skills/teknika/). Teknika, de vaardigheid voor AI-agenten.
-- [third_party/](skills/teknika/resources/third_party/). Bestanden van twee projecten met een MIT-licentie. De map bevat de licenties van die projecten.
+- [third_party/](third_party/). Bestanden van twee projecten met een MIT-licentie. De map bevat de licenties van die projecten.
 - [tools/](skills/teknika/resources/tools/). Het programma van Teklingo dat een tekst controleert, en het programma dat de lijsten met feiten van Teknika controleert.
 - [LICENSE](LICENSE). De MIT-licentie van deze repository.
 - [README.nl.md](README.nl.md). Dit bestand.
@@ -31,7 +31,7 @@ De regels, de lessen en het controleprogramma volgen dezelfde afspraken voor woo
 
 ## Licentie
 
-Teklingo valt onder de [MIT-licentie](LICENSE). Teklingo gebruikt bestanden van [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) en [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Die twee projecten vallen ook onder de MIT-licentie. Hun auteursrechtvermeldingen staan in [third_party/](skills/teknika/resources/third_party/).
+Teklingo valt onder de [MIT-licentie](LICENSE). Teklingo gebruikt bestanden van [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) en [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Die twee projecten vallen ook onder de MIT-licentie. Hun auteursrechtvermeldingen staan in [third_party/](third_party/).
 
 ## Boeken met auteursrecht
 

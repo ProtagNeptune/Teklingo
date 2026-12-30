@@ -21,7 +21,7 @@ Regler, lektioner och kontrollverktyg följer samma konventioner för ord, stavn
 - [course/](course/). Kursen, med 8 lektioner på varje språk.
 - [rules/](skills/teknika/resources/rules/). De 20 reglerna på varje språk.
 - [teknika/](skills/teknika/). Teknika, instruktionerna för AI-agenter.
-- [third_party/](skills/teknika/resources/third_party/). Filer från två projekt med MIT-licens. Mappen innehåller projektens licenser.
+- [third_party/](third_party/). Filer från två projekt med MIT-licens. Mappen innehåller projektens licenser.
 - [tools/](skills/teknika/resources/tools/). Teklingos verktyg som kontrollerar en text, och verktyget som kontrollerar Teknikas listor med fakta.
 - [LICENSE](LICENSE). MIT-licensen för det här repot.
 - [README.sv.md](README.sv.md). Den här filen.
@@ -30,7 +30,7 @@ Regler, lektioner och kontrollverktyg följer samma konventioner för ord, stavn
 
 ## Licens
 
-Teklingo har [MIT-licensen](LICENSE). Projektet använder filer från [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) och [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). De två projekten har också MIT-licensen. Deras upphovsrättsmeddelanden finns i [third_party/](skills/teknika/resources/third_party/).
+Teklingo har [MIT-licensen](LICENSE). Projektet använder filer från [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) och [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). De två projekten har också MIT-licensen. Deras upphovsrättsmeddelanden finns i [third_party/](third_party/).
 
 ## Böcker som är skyddade av upphovsrätt
 

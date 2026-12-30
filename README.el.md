@@ -22,7 +22,7 @@
 - [course/](course/). Το μάθημα, με 8 ενότητες σε κάθε γλώσσα.
 - [rules/](skills/teknika/resources/rules/). Οι 20 κανόνες σε κάθε γλώσσα.
 - [teknika/](skills/teknika/). Το Teknika, η δεξιότητα για πράκτορες ΤΝ.
-- [third_party/](skills/teknika/resources/third_party/). Αρχεία από δύο έργα με άδεια MIT, μαζί με τις άδειές τους.
+- [third_party/](third_party/). Αρχεία από δύο έργα με άδεια MIT, μαζί με τις άδειές τους.
 - [tools/](skills/teknika/resources/tools/). Το εργαλείο ελέγχου Teklingo για κείμενα και το εργαλείο ελέγχου για τις λίστες γεγονότων του Teknika.
 - [LICENSE](LICENSE). Η άδεια MIT αυτού του αποθετηρίου.
 - [README.el.md](README.el.md). Αυτό το αρχείο.
@@ -31,7 +31,7 @@
 
 ## Άδεια χρήσης
 
-Το Teklingo διατίθεται με την [άδεια MIT](LICENSE). Χρησιμοποιεί αρχεία από τα έργα [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) και [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), που διατίθενται επίσης με άδεια MIT. Οι σχετικές σημειώσεις πνευματικών δικαιωμάτων διατηρούνται στον φάκελο [third_party/](skills/teknika/resources/third_party/).
+Το Teklingo διατίθεται με την [άδεια MIT](LICENSE). Χρησιμοποιεί αρχεία από τα έργα [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) και [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), που διατίθενται επίσης με άδεια MIT. Οι σχετικές σημειώσεις πνευματικών δικαιωμάτων διατηρούνται στον φάκελο [third_party/](third_party/).
 
 ## Βιβλία με πνευματικά δικαιώματα
 

@@ -22,7 +22,7 @@ D’Reegelen, d’Lektiounen an de Programm fir Texter ze kontrolléiere benotze
 - [course/](course/). Aacht Lektioune pro Sprooch.
 - [rules/](skills/teknika/resources/rules/). Déi 20 Reegele pro Sprooch.
 - [teknika/](skills/teknika/). D’Uleedung Teknika fir KI-Agenten.
-- [third_party/](skills/teknika/resources/third_party/). Fichiere vun anere Projete mat der MIT-Lizenz.
+- [third_party/](third_party/). Fichiere vun anere Projete mat der MIT-Lizenz.
 - [tools/](skills/teknika/resources/tools/). Programmer fir Texter a Faktelëschten ze kontrolléieren.
 - [LICENSE](LICENSE). D’MIT-Lizenz vum Projet.
 - [SOURCES.md](SOURCES.md). Gratis Quellen a Bicher, déi Dir kafen oder ausléine kënnt.
@@ -30,7 +30,7 @@ D’Reegelen, d’Lektiounen an de Programm fir Texter ze kontrolléiere benotze
 
 ## Lizenz
 
-Fir Teklingo gëllt d’[MIT-Lizenz](LICENSE). Teklingo benotzt Fichiere vu [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a vu [simple-french](https://github.com/quantumsheep/simple-french). Béid Projete stinn ënner der MIT-Lizenz. Hir Hiweiser zum Urheberrecht stinn am Dossier [third_party/](skills/teknika/resources/third_party/).
+Fir Teklingo gëllt d’[MIT-Lizenz](LICENSE). Teklingo benotzt Fichiere vu [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) a vu [simple-french](https://github.com/quantumsheep/simple-french). Béid Projete stinn ënner der MIT-Lizenz. Hir Hiweiser zum Urheberrecht stinn am Dossier [third_party/](third_party/).
 
 ## Bicher ënner Urheberrecht
 

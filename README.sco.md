@@ -20,14 +20,14 @@
 - [course/](course/). The lessons.
 - [rules/](skills/teknika/resources/rules/). The writin rules.
 - [teknika/](skills/teknika/). The Teknika skill for AI agents.
-- [third_party/](skills/teknika/resources/third_party/). Files an licences frae ither projects.
+- [third_party/](third_party/). Files an licences frae ither projects.
 - [tools/](skills/teknika/resources/tools/). Tools tae check the style o a text an compare lists o facts.
 - [SOURCES.md](SOURCES.md). Soorces ye can read for free an books ye can buy or borrow.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Whaur the files frae ither projects come frae.
 
 ## Licence
 
-Teklingo uses the [MIT licence](LICENSE). The projects that gied it files use the MIT licence anaw. See thair copyright notices in [third_party/](skills/teknika/resources/third_party/).
+Teklingo uses the [MIT licence](LICENSE). The projects that gied it files use the MIT licence anaw. See thair copyright notices in [third_party/](third_party/).
 
 ## Books unner copyright
 

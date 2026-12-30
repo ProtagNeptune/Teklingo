@@ -21,7 +21,7 @@ Teklingo uses European varieties to reflect Europe’s linguistic heritage. Each
 - [course/](course/): the course, 8 lessons in each language
 - [rules/](skills/teknika/resources/rules/): the 20 rules, in each language
 - [teknika/](skills/teknika/): Teknika, the skill for AI agents, and its legal guide
-- [third_party/](skills/teknika/resources/third_party/): files from two projects under the MIT licence, with their own licences
+- [third_party/](third_party/): files from two projects under the MIT licence, with their own licences
 - [tools/](skills/teknika/resources/tools/): the Teklingo linter, which checks a text, and the checker for Teknika's fact lists
 - [LICENSE](LICENSE): the MIT licence of this repository
 - [README.en.md](README.en.md) is the English edition.
@@ -31,7 +31,7 @@ Teklingo uses European varieties to reflect Europe’s linguistic heritage. Each
 
 ## Licence
 
-Teklingo is under the [MIT licence](LICENSE). It reuses files from [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) and [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), which are under the MIT licence too. Their copyright notices are kept in [third_party/](skills/teknika/resources/third_party/).
+Teklingo is under the [MIT licence](LICENSE). It reuses files from [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) and [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), which are under the MIT licence too. Their copyright notices are kept in [third_party/](third_party/).
 
 ## Books under copyright
 

@@ -22,7 +22,7 @@ Lês oer de [boarnen](SOURCES.md) en de [bestannen út oare projekten](THIRD-PAR
 - [course/](course/). Acht lessen yn elke taal.
 - [rules/](skills/teknika/resources/rules/). De 20 regels yn elke taal.
 - [teknika/](skills/teknika/). Teknika foar AI-aginten.
-- [third_party/](skills/teknika/resources/third_party/). Bestannen út twa projekten mei in MIT-lisinsje.
+- [third_party/](third_party/). Bestannen út twa projekten mei in MIT-lisinsje.
 - [tools/](skills/teknika/resources/tools/). Ark om teksten en listen mei feiten te kontrolearjen.
 - [LICENSE](LICENSE). De MIT-lisinsje fan dit projekt.
 - [SOURCES.md](SOURCES.md). Fergeze boarnen en boeken dy’t jo keapje of liene kinne.
@@ -30,7 +30,7 @@ Lês oer de [boarnen](SOURCES.md) en de [bestannen út oare projekten](THIRD-PAR
 
 ## Lisinsje
 
-Teklingo hat in [MIT-lisinsje](LICENSE). It projekt brûkt bestannen fan [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) en [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Beide projekten hawwe in MIT-lisinsje. De meidielingen oer auteursrjocht steane yn [third_party/](skills/teknika/resources/third_party/).
+Teklingo hat in [MIT-lisinsje](LICENSE). It projekt brûkt bestannen fan [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) en [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Beide projekten hawwe in MIT-lisinsje. De meidielingen oer auteursrjocht steane yn [third_party/](third_party/).
 
 ## Boeken mei auteursrjocht
 

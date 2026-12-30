@@ -22,7 +22,7 @@ Pravila, lekcije in pregledovalnik v vsaki izdaji sledijo istim dogovorom za bes
 - [course/](course/). Tečaj z 8 lekcijami v vsakem jeziku.
 - [rules/](skills/teknika/resources/rules/). 20 pravil v vsakem jeziku.
 - [teknika/](skills/teknika/). Teknika, veščina za agente UI.
-- [third_party/](skills/teknika/resources/third_party/). Datoteke dveh projektov z licenco MIT. Mapa vsebuje licenci teh projektov.
+- [third_party/](third_party/). Datoteke dveh projektov z licenco MIT. Mapa vsebuje licenci teh projektov.
 - [tools/](skills/teknika/resources/tools/). Pregledovalnik Teklingo, ki preverja besedila, in orodje, ki preverja sezname dejstev za Tekniko.
 - [LICENSE](LICENSE). Licenca MIT za ta repozitorij.
 - [README.sl.md](README.sl.md). Ta datoteka.
@@ -31,7 +31,7 @@ Pravila, lekcije in pregledovalnik v vsaki izdaji sledijo istim dogovorom za bes
 
 ## Licenca
 
-Teklingo ima [licenco MIT](LICENSE). Projekt uporablja datoteke projektov [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) in [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Tudi ta dva projekta imata licenco MIT. Njuni obvestili o avtorskih pravicah sta v mapi [third_party/](skills/teknika/resources/third_party/).
+Teklingo ima [licenco MIT](LICENSE). Projekt uporablja datoteke projektov [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) in [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Tudi ta dva projekta imata licenco MIT. Njuni obvestili o avtorskih pravicah sta v mapi [third_party/](third_party/).
 
 ## Knjige, zaščitene z avtorskim pravom
 

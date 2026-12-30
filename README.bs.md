@@ -20,7 +20,7 @@
 - [Kursevi](course/) i [pravila](skills/teknika/resources/rules/) za svako izdanje.
 - [Alati](skills/teknika/resources/tools/) za provjeru teksta i poređenje popisa činjenica.
 - [Izvori](SOURCES.md) za čitanje i vježbu.
-- [Datoteke iz drugih projekata](THIRD-PARTY.md) i njihove [licence](skills/teknika/resources/third_party/).
+- [Datoteke iz drugih projekata](THIRD-PARTY.md) i njihove [licence](third_party/).
 
 ## Licenca
 

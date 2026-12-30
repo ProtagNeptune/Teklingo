@@ -26,4 +26,4 @@
 
 ## Aotre-implijout
 
-Teklingo zo dindan an [aotre MIT](LICENSE). Implijout a ra restroù eus raktresoù all. E [third_party/](skills/teknika/resources/third_party/) emañ o aotreoù hag o menegoù war gwirioù an aozerien.
+Teklingo zo dindan an [aotre MIT](LICENSE). Implijout a ra restroù eus raktresoù all. E [third_party/](third_party/) emañ o aotreoù hag o menegoù war gwirioù an aozerien.

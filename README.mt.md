@@ -23,11 +23,11 @@ Ir-regoli, il-lezzjonijiet u l-għodda tal-iċċekkjar jużaw l-istess konvenzjo
 - [rules/](skills/teknika/resources/rules/) jiġbor ir-regoli.
 - [teknika/](skills/teknika/) fih il-ħila Teknika.
 - [tools/](skills/teknika/resources/tools/) fih għodda biex tiċċekkja t-test u oħra biex tqabbel il-fatti.
-- [third_party/](skills/teknika/resources/third_party/) fih il-fajls minn proġetti oħra u l-liċenzji tagħhom.
+- [third_party/](third_party/) fih il-fajls minn proġetti oħra u l-liċenzji tagħhom.
 
 ## Liċenzja
 
-Teklingo għandu l-[liċenzja MIT](LICENSE). Il-proġetti li minnhom ġejjin il-fajls l-oħra jużaw ukoll il-liċenzja MIT. L-avviżi tad-drittijiet tal-awtur jinsabu f’[third_party/](skills/teknika/resources/third_party/).
+Teklingo għandu l-[liċenzja MIT](LICENSE). Il-proġetti li minnhom ġejjin il-fajls l-oħra jużaw ukoll il-liċenzja MIT. L-avviżi tad-drittijiet tal-awtur jinsabu f’[third_party/](third_party/).
 
 ## Kotba bid-drittijiet tal-awtur
 

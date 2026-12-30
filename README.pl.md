@@ -22,7 +22,7 @@ Zobacz [źródła](SOURCES.md) i [pliki stron trzecich](THIRD-PARTY.md).
 - [course/](course/). Kurs, 8 lekcji w każdym języku.
 - [rules/](skills/teknika/resources/rules/). 20 zasad w każdym języku.
 - [teknika/](skills/teknika/). Teknika, umiejętność dla agentów AI.
-- [third_party/](skills/teknika/resources/third_party/). Pliki z dwóch projektów na licencji MIT, razem z ich licencjami.
+- [third_party/](third_party/). Pliki z dwóch projektów na licencji MIT, razem z ich licencjami.
 - [tools/](skills/teknika/resources/tools/). Narzędzie Teklingo, które sprawdza tekst, i narzędzie, które sprawdza listy faktów Tekniki.
 - [LICENSE](LICENSE). Licencja MIT tego repozytorium.
 - [README.pl.md](README.pl.md). Ten plik.
@@ -31,7 +31,7 @@ Zobacz [źródła](SOURCES.md) i [pliki stron trzecich](THIRD-PARTY.md).
 
 ## Licencja
 
-Teklingo jest udostępniane na [licencji MIT](LICENSE). Korzysta z plików projektów [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Te dwa projekty też są na licencji MIT. Ich informacje o prawach autorskich są w folderze [third_party/](skills/teknika/resources/third_party/).
+Teklingo jest udostępniane na [licencji MIT](LICENSE). Korzysta z plików projektów [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) i [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Te dwa projekty też są na licencji MIT. Ich informacje o prawach autorskich są w folderze [third_party/](third_party/).
 
 ## Książki chronione prawem autorskim
 

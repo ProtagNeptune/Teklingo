@@ -18,7 +18,7 @@ The rules are for the texts that you write. They do not apply to text that is no
 
 6. **Use neutral verbs.** Use "said" or "stated", not "claimed", "admitted", "boasted" or "conceded". Use "did not meet the target", not "failed". Use "changed its position", not "made a U-turn".
 7. **Do not use words that judge.** For example: lie, betray, scandal, disaster, shameful, so-called, finally, only or merely (when they comment on a figure), despite (when it suggests bad faith), massive, dramatic, record (unless the source uses it about a figure). Give the figure or the fact.
-8. **Use everyday words.** Use "use", not "utilise". Use "start", not "commence". Use "about", not "approximately". Do not use filler words: "significant", "robust", "comprehensive", "crucial", "it is worth noting that". The word list in [word-swaps.md](../third_party/simple-english/references/word-swaps.md) gives many more pairs.
+8. **Use everyday words.** Use "use", not "utilise". Use "start", not "commence". Use "about", not "approximately". Use "to", not "in order to". Use "before", not "prior to". Use "because", not "due to the fact that". Use "help", not "facilitate". Do not use filler words: "significant", "robust", "comprehensive", "crucial", "it is worth noting that".
 9. **Explain a technical term the first time you use it,** in a few words: "an NDC (a country's national climate plan under the Paris Agreement)". Do not explain well-known names.
 10. **One word, one meaning.** Use "target" for a target. Do not change between "target", "goal", "aim" and "objective" for the same thing.
 11. **Fix your key terms once.** When a text uses a set of labels (statuses, categories, levels), choose each label once and never change it from one text to the next.

@@ -22,7 +22,7 @@ Regulae, lectiones et instrumentum quod textus inspicit eandem formam verborum, 
 - [course/](course/). Cursus, cum 8 lectionibus in quaque lingua.
 - [rules/](skills/teknika/resources/rules/). Viginti regulae in quaque lingua.
 - [teknika/](skills/teknika/). Teknika, ars pro instrumentis intellegentiae artificialis.
-- [third_party/](skills/teknika/resources/third_party/). Documenta ex duobus inceptis sub licentia MIT. Licentiae eorum in hoc loco sunt.
+- [third_party/](third_party/). Documenta ex duobus inceptis sub licentia MIT. Licentiae eorum in hoc loco sunt.
 - [tools/](skills/teknika/resources/tools/). Instrumentum quod textum inspicit et instrumentum quod indices factorum comparat.
 - [LICENSE](LICENSE). Licentia MIT huius incepti.
 - [README.la.md](README.la.md). Hoc documentum.
@@ -31,7 +31,7 @@ Regulae, lectiones et instrumentum quod textus inspicit eandem formam verborum, 
 
 ## Licentia
 
-Teklingo sub [licentia MIT](LICENSE) editur. Documentis ex [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) et [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) utitur. Haec duo incepta etiam sub licentia MIT eduntur. Notitiae de iure auctoris eorum in [third_party/](skills/teknika/resources/third_party/) sunt.
+Teklingo sub [licentia MIT](LICENSE) editur. Documentis ex [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) et [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) utitur. Haec duo incepta etiam sub licentia MIT eduntur. Notitiae de iure auctoris eorum in [third_party/](third_party/) sunt.
 
 ## Libri iure auctoris protecti
 

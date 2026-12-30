@@ -22,7 +22,7 @@
 - [course/](course/). Курсот, со 8 лекции на секој јазик.
 - [rules/](skills/teknika/resources/rules/). 20-те правила на секој јазик.
 - [teknika/](skills/teknika/). Teknika, вештината за ВИ-агенти.
-- [third_party/](skills/teknika/resources/third_party/). Датотеки од два проекта со MIT-лиценца. Папката ги содржи лиценците на тие проекти.
+- [third_party/](third_party/). Датотеки од два проекта со MIT-лиценца. Папката ги содржи лиценците на тие проекти.
 - [tools/](skills/teknika/resources/tools/). Алатката на Teklingo што проверува текст и алатката што ги проверува листите со факти на Teknika.
 - [LICENSE](LICENSE). MIT-лиценцата на овој репозиториум.
 - [README.mk.md](README.mk.md). Оваа датотека.
@@ -31,7 +31,7 @@
 
 ## Лиценца
 
-Teklingo има [MIT-лиценца](LICENSE). Проектот користи датотеки од [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). И тие два проекта имаат MIT-лиценца. Нивните известувања за авторски права се зачувани во [third_party/](skills/teknika/resources/third_party/).
+Teklingo има [MIT-лиценца](LICENSE). Проектот користи датотеки од [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). И тие два проекта имаат MIT-лиценца. Нивните известувања за авторски права се зачувани во [third_party/](third_party/).
 
 ## Книги заштитени со авторски права
 

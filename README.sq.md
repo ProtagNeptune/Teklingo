@@ -22,7 +22,7 @@ Rregullat, mësimet dhe mjeti i kontrollit ndjekin të njëjtat konvencione për
 - [course/](course/). Kursi, me 8 mësime në çdo gjuhë.
 - [rules/](skills/teknika/resources/rules/). 20 rregullat në çdo gjuhë.
 - [teknika/](skills/teknika/). Teknika, aftësia për agjentët e IA-së.
-- [third_party/](skills/teknika/resources/third_party/). Skedarë nga dy projekte me licencë MIT, me licencat e tyre.
+- [third_party/](third_party/). Skedarë nga dy projekte me licencë MIT, me licencat e tyre.
 - [tools/](skills/teknika/resources/tools/). Mjeti i kontrollit Teklingo dhe mjeti që kontrollon listat e fakteve të Teknika-s.
 - [LICENSE](LICENSE). Licenca MIT e kësaj depoje.
 - [README.sq.md](README.sq.md). Ky skedar.
@@ -31,7 +31,7 @@ Rregullat, mësimet dhe mjeti i kontrollit ndjekin të njëjtat konvencione për
 
 ## Licenca
 
-Teklingo shpërndahet me [licencën MIT](LICENSE). Projekti ripërdor skedarë nga [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) dhe [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), të cilët kanë gjithashtu licencën MIT. Njoftimet e tyre të së drejtës së autorit ruhen në [third_party/](skills/teknika/resources/third_party/).
+Teklingo shpërndahet me [licencën MIT](LICENSE). Projekti ripërdor skedarë nga [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) dhe [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french), të cilët kanë gjithashtu licencën MIT. Njoftimet e tyre të së drejtës së autorit ruhen në [third_party/](third_party/).
 
 ## Librat e mbrojtur me të drejtë autori
 

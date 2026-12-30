@@ -22,13 +22,13 @@
 - [course/](course/) садржи по 8 лекција на сваком језику.
 - [rules/](skills/teknika/resources/rules/) садржи 20 правила на сваком језику.
 - [teknika/](skills/teknika/) садржи водич Teknika.
-- [third_party/](skills/teknika/resources/third_party/) садржи датотеке из других пројеката и њихове лиценце.
+- [third_party/](third_party/) садржи датотеке из других пројеката и њихове лиценце.
 - [tools/](skills/teknika/resources/tools/) садржи алат за проверу текста и алат за поређење спискова чињеница.
 - [SOURCES.md](SOURCES.md) наводи бесплатне изворе и књиге које можете да купите или позајмите.
 
 ## Лиценца
 
-Teklingo користи [лиценцу MIT](LICENSE). Користи и датотеке из пројеката [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Оба пројекта имају лиценцу MIT. Њихова обавештења о ауторским правима су у [third_party/](skills/teknika/resources/third_party/).
+Teklingo користи [лиценцу MIT](LICENSE). Користи и датотеке из пројеката [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) и [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Оба пројекта имају лиценцу MIT. Њихова обавештења о ауторским правима су у [third_party/](third_party/).
 
 ## Књиге под ауторским правом
 

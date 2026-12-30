@@ -23,13 +23,13 @@ Katra izdevuma noteikumos, nodarbībās un teksta pārbaudes rīkā ievēro vien
 - [rules/](skills/teknika/resources/rules/). Rakstīšanas noteikumi.
 - [teknika/](skills/teknika/). Teknika prasme.
 - [tools/](skills/teknika/resources/tools/). Rīki teksta un faktu sarakstu pārbaudei.
-- [third_party/](skills/teknika/resources/third_party/). Citu projektu faili un licences.
+- [third_party/](third_party/). Citu projektu faili un licences.
 - [SOURCES.md](SOURCES.md). Brīvi lasāmi avoti un grāmatas, ko var nopirkt vai aizņemties.
 - [THIRD-PARTY.md](THIRD-PARTY.md). Citu projektu failu izcelsme.
 
 ## Licence
 
-Uz Teklingo attiecas [MIT licence](LICENSE). Projektā izmantoti faili no [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) un [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Uz abiem projektiem attiecas MIT licence. Autortiesību paziņojumi ir mapē [third_party/](skills/teknika/resources/third_party/).
+Uz Teklingo attiecas [MIT licence](LICENSE). Projektā izmantoti faili no [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) un [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Uz abiem projektiem attiecas MIT licence. Autortiesību paziņojumi ir mapē [third_party/](third_party/).
 
 ## Ar autortiesībām aizsargātas grāmatas
 

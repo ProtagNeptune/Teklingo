@@ -23,12 +23,12 @@ Reglurnar, kennsluefnið og yfirferðarforritið nota sömu venjur um orð, staf
 - [rules/](skills/teknika/resources/rules/). Reglurnar.
 - [teknika/](skills/teknika/). Leiðbeiningar fyrir gervigreindarverkfæri.
 - [tools/](skills/teknika/resources/tools/). Forrit sem fer yfir texta og forrit sem ber saman lista yfir staðreyndir.
-- [third_party/](skills/teknika/resources/third_party/). Skrár úr tveimur verkefnum með MIT-leyfi.
+- [third_party/](third_party/). Skrár úr tveimur verkefnum með MIT-leyfi.
 - [SOURCES.md](SOURCES.md). Heimildir sem má lesa án greiðslu og bækur sem má kaupa eða fá að láni.
 
 ## Leyfi
 
-Teklingo er gefið út með [MIT-leyfi](LICENSE). Verkefnið notar skrár úr [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Bæði verkefnin eru með MIT-leyfi. Tilkynningar um höfundarrétt þeirra eru í [third_party/](skills/teknika/resources/third_party/).
+Teklingo er gefið út með [MIT-leyfi](LICENSE). Verkefnið notar skrár úr [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) og [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french). Bæði verkefnin eru með MIT-leyfi. Tilkynningar um höfundarrétt þeirra eru í [third_party/](third_party/).
 
 ## Bækur sem njóta höfundarréttar
 

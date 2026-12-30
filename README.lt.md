@@ -22,11 +22,11 @@ Teklingo yra kursas žmonėms. Teknika yra šio kurso įgūdis dirbtinio intelek
 - [teknika/](skills/teknika/). Teknikos įgūdis.
 - [tools/](skills/teknika/resources/tools/). Įrankiai tekstams ir faktų sąrašams tikrinti.
 - [SOURCES.md](SOURCES.md). Šaltiniai ir jų naudojimo sąlygos.
-- [third_party/](skills/teknika/resources/third_party/). Kitų projektų failai ir licencijos. Jų kilmė aprašyta [THIRD-PARTY.md](THIRD-PARTY.md).
+- [third_party/](third_party/). Kitų projektų failai ir licencijos. Jų kilmė aprašyta [THIRD-PARTY.md](THIRD-PARTY.md).
 
 ## Licencija
 
-Teklingo taikoma [MIT licencija](LICENSE). Projektas naudoja [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) ir [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) failus pagal šių projektų MIT licencijas. Autorių teisių pranešimus rasite [third_party/](skills/teknika/resources/third_party/).
+Teklingo taikoma [MIT licencija](LICENSE). Projektas naudoja [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) ir [quantumsheep/simple-french](https://github.com/quantumsheep/simple-french) failus pagal šių projektų MIT licencijas. Autorių teisių pranešimus rasite [third_party/](third_party/).
 
 ## Knygos, kurias saugo autorių teisės
 
